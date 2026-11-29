@@ -2,7 +2,7 @@
 
 export const garageDoorEssays = {
     tampa: {
-        title: "Tampa Garage Doors, Springs to Openers",
+        title: "Tampa Garage Doors, Springs to Openers | Brothers Remodelers",
         description: "Garage door springs, track, panels, and openers in Tampa. A new door is confirmed with the building department before it is ordered.",
         answer: "Tampa treats a spring repair and a new garage door as different filings. Springs, track, panels, and the opener can be repaired without that new-door permit. Replacing the door can need a permit where the opening needs a wind rating. Brothers Remodelers asks the building department before the door is ordered. The license is CGC1542451.",
         included: [
@@ -65,7 +65,7 @@ export const garageDoorEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Garage Door Service",
+        title: "St. Petersburg Garage Door Service | Brothers Remodelers",
         description: "Springs, track, panels, and openers in St. Petersburg. Door replacement waits on the city's answer about the opening.",
         answer: "In St. Petersburg a noisy spring and a worn opener are repairs. A new door is a different decision. The city is asked, before a replacement is ordered, whether that opening needs a wind rating and a permit. Brothers Remodelers does the springs, track, panels, and opener work under CGC1542451. St. Petersburg is incorporated, coastal, and in Pinellas County.",
         included: [
@@ -128,7 +128,7 @@ export const garageDoorEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Garage Doors and Openers",
+        title: "Clearwater Garage Doors and Openers | Brothers Remodelers",
         description: "Clearwater springs, track, panels, and openers. A replacement door is confirmed with the City of Clearwater before ordering.",
         answer: "Clearwater garage work begins with the springs, not a new-door speech. Panels and openers are repaired when that is the honest scope. A replacement can need a permit if the opening needs a wind rating, so Brothers Remodelers asks the City of Clearwater before ordering. Clearwater is incorporated and coastal, inside Pinellas County. License CGC1542451.",
         included: [
@@ -191,7 +191,7 @@ export const garageDoorEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Garage Door Repair",
+        title: "Sarasota Garage Door Repair | Brothers Remodelers",
         description: "Sarasota springs, track, panels, and openers. City or Sarasota County is confirmed before a replacement door is ordered.",
         answer: "Sarasota garage doors are repaired at the part that failed: springs, track, panels, or the opener. Replacing the whole door can need a permit when the opening needs a wind rating. That question goes to the City of Sarasota inside the limits and to Sarasota County outside them, and Brothers Remodelers asks it before ordering. CGC1542451 is the license.",
         included: [
@@ -254,7 +254,7 @@ export const garageDoorEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Garage Doors and Springs",
+        title: "Bradenton Garage Doors and Springs | Brothers Remodelers",
         description: "Bradenton garage springs, track, panels, and openers. City or Manatee County confirms a wind rating before a new door is ordered.",
         answer: "Bradenton garage repairs stay with the failed part, whether that is the springs, the track, a panel, or the opener. A new door is held until the right department says if the opening needs a wind rating. Inside the limits that department is the City of Bradenton. Unincorporated addresses are Manatee County. Brothers Remodelers carries CGC1542451.",
         included: [
@@ -317,7 +317,7 @@ export const garageDoorEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Garage Door Repair",
+        title: "Brandon Garage Door Repair | Brothers Remodelers",
         description: "Brandon springs, track, panels, and openers, with county confirmation before any new door is ordered. Hillsborough only.",
         answer: "Brandon garage doors are county business if they become a permitted replacement, because the community is unincorporated Hillsborough. Most visits are springs, track, panels, or the opener, and those are not filed as a new door. When the door is replaced, Brothers Remodelers asks the county whether the opening needs a wind rating before ordering. The license is CGC1542451.",
         included: [
@@ -380,7 +380,7 @@ export const garageDoorEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Garage Doors and Openers",
+        title: "Riverview Garage Doors and Openers | Brothers Remodelers",
         description: "Riverview springs, track, panels, and openers. South of Brandon, Hillsborough County confirms any wind rating before a door is ordered.",
         answer: "South of Brandon, a Riverview garage is still unincorporated Hillsborough, and a spring job is still not a new door. Track, panels, and openers are repaired on their own terms. If the door is replaced, Brothers Remodelers confirms with the county whether that opening needs a wind rating, and only then orders. License CGC1542451.",
         included: [
@@ -443,7 +443,7 @@ export const garageDoorEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Garage Door Work",
+        title: "Wesley Chapel Garage Door Work | Brothers Remodelers",
         description: "Wesley Chapel springs, track, panels, and openers. Pasco County is asked about a wind rating before a replacement door is ordered.",
         answer: "Wesley Chapel garages are in unincorporated Pasco County. Springs, track, panels, and openers are repaired as repairs. A new door is not ordered until Pasco has said whether that opening needs a wind rating and a permit. Brothers Remodelers does not paste a Hillsborough assumption onto a Pasco opening. The license is CGC1542451.",
         included: [
@@ -506,7 +506,7 @@ export const garageDoorEssays = {
         ],
     },
     largo: {
-        title: "Largo Garage Springs, Doors, Openers",
+        title: "Largo Garage Springs, Doors, Openers | Brothers Remodelers",
         description: "Largo garage repairs for springs, track, panels, and openers. City or Pinellas County is confirmed before a new door is ordered.",
         answer: "A Largo garage repair names the part: springs, track, panels, or opener. It does not automatically become a new door. If the door is replaced, the wind-rating question goes to the City of Largo inside the limits or to Pinellas County outside them, and the order waits for that answer. Brothers Remodelers files any required permit under CGC1542451.",
         included: [
@@ -569,7 +569,7 @@ export const garageDoorEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Garage Door Service",
+        title: "Lakewood Ranch Garage Door Service | Brothers Remodelers",
         description: "Lakewood Ranch springs, track, panels, and openers. Manatee or Sarasota County confirms any wind rating. Not a coastal specification.",
         answer: "Lakewood Ranch is unincorporated and not coastal. Garage repairs are springs, track, panels, and openers, and a spring repair is not filed as a new door. Which county is asked about a replacement depends on the line: Manatee or Sarasota. Brothers Remodelers waits for that county's word on any wind rating before ordering. CGC1542451.",
         included: [

@@ -5,7 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "vite --host :: --port 3000",
-    "build": "vite build --outDir ../../dist/apps/web && node tools/prerender.mjs",
+    "build": "node tools/responsive-images.mjs && vite build --outDir ../../dist/apps/web && node tools/prerender.mjs",
+    "images": "node tools/responsive-images.mjs",
     "logos": "node tools/render-logo.mjs",
     "start": "vite preview --outDir ../../dist/apps/web --host :: --port 3000",
     "lint": "eslint . --quiet; lint_status=$?; eslint \"src/**/*.jsx\" --config eslint.config.mjs --format ./eslint.unicode-escapes-formatter.mjs --no-error-on-unmatched-pattern; exit $lint_status",

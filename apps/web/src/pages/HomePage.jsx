@@ -4,6 +4,8 @@ import { Link } from 'react-router-dom';
 import SiteLayout, { CtaBand, Eyebrow } from '@/components/SiteLayout';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
 import { company, services } from '@/data/site';
+import LcpImage from '@/components/LcpImage';
+import { imageSources } from '@/lib/images';
 import { homeGraph } from '@/data/schema';
 
 const PhoneIcon = () => (
@@ -70,7 +72,7 @@ const HomePage = () => (
         </Helmet>
 
         <section className="hero">
-            <img className="hero-img" src="/images/hero-great-room.webp" alt="Bright double-height great room with a white kitchen behind" fetchPriority="high" width="1440" height="810" />
+            <LcpImage className="hero-img" src="/images/hero-great-room.webp" alt="Bright double-height great room with a white kitchen behind" fetchPriority="high" decoding="sync" width="1440" height="810" />
             <div className="wrap">
                 <div className="hero-body">
                     <Eyebrow>Luxury remodeling · Tampa Bay &amp; Sarasota</Eyebrow>
@@ -102,7 +104,7 @@ const HomePage = () => (
             <div className="svc-feature">
                 {featured.map((item) => (
                     <Link className="tile" key={item.href + item.n} to={item.href}>
-                        <img src={item.image} alt={item.alt} />
+                        <img {...imageSources(item.image, '(max-width: 760px) 100vw, 40vw')} alt={item.alt} />
                         <div className="tile-body"><div className="tile-num">{item.n}</div><h3>{item.title}</h3><p>{item.text}</p></div>
                     </Link>
                 ))}
@@ -175,7 +177,7 @@ const HomePage = () => (
         </div></section>
 
         <section className="sec bg-paper"><div className="wrap why">
-            <div className="why-img"><img src="/images/about-plans.webp" alt="Contractor reviewing plans" /></div>
+            <div className="why-img"><img {...imageSources('/images/about-plans.webp', '(max-width: 760px) 100vw, 45vw')} alt="Contractor reviewing plans" /></div>
             <div>
                 <Eyebrow>Why Brothers</Eyebrow>
                 <h2 style={{ marginBottom: 48 }}>What you can check before you hire us.</h2>

@@ -1,6 +1,6 @@
 export const epoxyEssays = {
     tampa: {
-        title: "Tampa Epoxy on an Existing Slab",
+        title: "Tampa Epoxy on an Existing Slab | Brothers Remodelers",
         description: "Tampa concrete is ground, cracks are patched, and the coating you select is applied. Moisture can stop the job. CGC1542451.",
         answer: "Brothers Remodelers grinds the concrete, patches the cracks, and applies the coating you select. A coating on an existing Tampa slab usually does not need its own building permit. Moisture in the slab can stop the work. Inside a larger permitted remodel, the coating rides with that permit. License CGC1542451. Two-year workmanship warranty.",
         included: [
@@ -36,7 +36,7 @@ export const epoxyEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Slab Coatings",
+        title: "St. Petersburg Slab Coatings | Brothers Remodelers",
         description: "St. Petersburg slabs are ground and patched, then coated with the product you select. Moisture can halt the work. CGC1542451.",
         answer: "In St. Petersburg we grind the slab, patch cracks, and apply the coating you chose. Moisture in the concrete can stop that coating. A coating on an existing slab usually needs no building permit of its own. When it belongs to a larger city-permitted remodel, it rides along. Brothers Remodelers, CGC1542451, warrants workmanship for two years.",
         included: [
@@ -72,7 +72,7 @@ export const epoxyEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Concrete Coatings",
+        title: "Clearwater Concrete Coatings | Brothers Remodelers",
         description: "Clearwater floors: grind, patch, and the coating you select. A slab coating usually needs no permit of its own. CGC1542451.",
         answer: "Clearwater epoxy work starts with grinding the concrete and patching cracks, then the coating you select. Moisture in the slab can stop the coating even after the grind. An existing-slab coating usually does not need its own building permit. On a larger permitted remodel it rides with the City of Clearwater file. CGC1542451. Two-year workmanship warranty.",
         included: [
@@ -108,7 +108,7 @@ export const epoxyEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Slab Grind and Coating",
+        title: "Sarasota Slab Grind and Coating | Brothers Remodelers",
         description: "Sarasota coatings follow a grind and crack patch. Usually no separate permit. City or county only if a remodel is filed.",
         answer: "We grind the concrete, patch the cracks, and apply the coating you select on a Sarasota slab. Moisture in that slab can stop the job. A coating alone usually needs no building permit. Inside a larger remodel it rides with the city or Sarasota County permit. Workmanship is warranted for two years under CGC1542451.",
         included: [
@@ -144,7 +144,7 @@ export const epoxyEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Epoxy and Slab Moisture",
+        title: "Bradenton Epoxy and Slab Moisture | Brothers Remodelers",
         description: "Bradenton slabs ground and patched before the coating you select. Usually no separate permit. Moisture can stop the work.",
         answer: "Bradenton floors are ground, cracked areas are patched, and the coating you select is applied. Moisture in the slab can halt the coating. A coating on an existing slab usually does not need a building permit of its own. It rides along when a larger city or Manatee County remodel is already permitted. License CGC1542451. Two-year workmanship warranty.",
         included: [
@@ -180,7 +180,7 @@ export const epoxyEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Epoxy on a County Slab",
+        title: "Brandon Epoxy on a County Slab | Brothers Remodelers",
         description: "Brandon garage and interior slabs are ground, patched, and coated. Hillsborough County only if a remodel permit exists.",
         answer: "On a Brandon slab, Brothers Remodelers grinds the concrete, patches cracks, and applies the coating you select. Moisture in the slab can stop the coating. The work usually needs no building permit of its own. If a larger remodel is permitted, the coating rides with that Hillsborough County permit. CGC1542451. Workmanship is warranted for two years.",
         included: [
@@ -216,7 +216,7 @@ export const epoxyEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Coatings South of Brandon",
+        title: "Riverview Coatings South of Brandon | Brothers Remodelers",
         description: "Riverview slabs are ground and patched before coating. Hillsborough County permit only when a larger remodel is filed.",
         answer: "Riverview coatings start with a grind and a crack patch, then the product you select. Moisture in the slab can stop the coating. A coating on the existing concrete usually does not need its own building permit. South of Brandon, any larger permitted remodel is Hillsborough County, and the coating rides with it. Two-year workmanship warranty, CGC1542451.",
         included: [
@@ -252,7 +252,7 @@ export const epoxyEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Epoxy, Pasco County",
+        title: "Wesley Chapel Epoxy, Pasco County | Brothers Remodelers",
         description: "Wesley Chapel concrete is ground, cracks patched, and coated as you select. Pasco County only if a larger remodel is permitted.",
         answer: "We grind Wesley Chapel concrete, patch the cracks, and apply the coating you select. Moisture in the slab can stop that coating. A standalone coating usually does not need a building permit. When the floor is part of a larger remodel, it rides with the Pasco County permit. Brothers Remodelers, CGC1542451, warrants the workmanship for two years.",
         included: [
@@ -288,7 +288,7 @@ export const epoxyEssays = {
         ],
     },
     largo: {
-        title: "Largo Epoxy, With or Without a Permit",
+        title: "Largo Epoxy, With or Without a Permit | Brothers Remodelers",
         description: "Largo slabs are ground, patched, and coated. City of Largo or Pinellas County only when a larger remodel carries the floor.",
         answer: "A Largo coating is a grind, a crack patch, and the finish you select. Moisture in the slab can stop the work before any coating goes down. The coating usually has no building permit of its own. If a larger remodel is permitted, it rides with the City of Largo or with Pinellas County. CGC1542451. Two-year workmanship warranty.",
         included: [
@@ -324,7 +324,7 @@ export const epoxyEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Slab Coatings",
+        title: "Lakewood Ranch Slab Coatings | Brothers Remodelers",
         description: "Lakewood Ranch floors are ground, patched, and coated. Manatee or Sarasota County only if a larger remodel is permitted.",
         answer: "Lakewood Ranch slabs are ground, cracks are patched, and the coating you select is applied. Moisture in the concrete can stop the coating. A coating on an existing slab usually needs no permit of its own. Inside a larger remodel it rides with Manatee County or Sarasota County, by the county line. License CGC1542451. Two years of workmanship warranty.",
         included: [

@@ -2,7 +2,7 @@
 
 export const electricalEssays = {
     tampa: {
-        title: "Electrical Work for a Tampa Remodel",
+        title: "Electrical Work for a Tampa Remodel | Brothers Remodelers",
         description: "New circuits, lighting, and panel work in Tampa when the service cannot carry the remodel. City or county electrical permit.",
         answer: "A Tampa remodel that needs new circuits, lighting, or outlets is scoped before the walls close. If the existing service cannot carry the added load, panel work is part of the same conversation. New circuits and panel changes need an electrical permit and an inspection. Swapping a like-for-like device in an existing box often does not. Brothers Remodelers holds CGC1542451.",
         included: [
@@ -65,7 +65,7 @@ export const electricalEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Electrical for Remodels",
+        title: "St. Petersburg Electrical for Remodels | Brothers Remodelers",
         description: "Circuits, lighting, and panel work in St. Petersburg when the service is too small. Permitted with the city. License CGC1542451.",
         answer: "St. Petersburg electrical work follows the remodel, not a gadget list. New circuits, lighting, and outlets are permitted with the city and inspected. A like-for-like device in a sound box is often outside that filing. When the service cannot feed the new load, the panel joins the scope. The license is CGC1542451.",
         included: [
@@ -128,7 +128,7 @@ export const electricalEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Circuits, Lighting, Panels",
+        title: "Clearwater Circuits, Lighting, Panels | Brothers Remodelers",
         description: "Clearwater remodel electrical: new circuits, lighting, outlets, and a panel only if the service cannot carry the load.",
         answer: "Clearwater lighting and new outlets are drawn room by room, then checked against the panel. New circuits and any panel change are permitted with the City of Clearwater and inspected. A matching device in the old box often skips that filing. Brothers Remodelers carries the permit under CGC1542451. The city is incorporated, coastal, and in Pinellas County.",
         included: [
@@ -191,7 +191,7 @@ export const electricalEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Electrical Remodel Work",
+        title: "Sarasota Electrical Remodel Work | Brothers Remodelers",
         description: "Sarasota circuits, lighting, and outlets, permitted by the city or Sarasota County. Panel work only when the service falls short.",
         answer: "Sarasota electrical permits live in two places. Inside the city limits the City of Sarasota reviews them. Outside, Sarasota County does. New circuits and panel changes are inspected either way. A like-for-like device in the existing box often is not part of that permit. If the service cannot carry the remodel, the panel is in the scope under CGC1542451.",
         included: [
@@ -254,7 +254,7 @@ export const electricalEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Electrical for Remodels",
+        title: "Bradenton Electrical for Remodels | Brothers Remodelers",
         description: "Bradenton new circuits and lighting, with panel work only if the service cannot carry them. City or Manatee County permit.",
         answer: "A Bradenton remodel gets new circuits only where the rooms need them, and a panel only where the service cannot keep up. Inside city limits the City of Bradenton permits that work. Unincorporated addresses go to Manatee County. Both paths inspect new circuits and panel changes. A like-for-like device often stays off the permit. The license is CGC1542451.",
         included: [
@@ -317,7 +317,7 @@ export const electricalEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Electrical Permits and Circuits",
+        title: "Brandon Electrical Permits, Circuits | Brothers Remodelers",
         description: "Brandon remodel circuits, lighting, and outlets permitted only through Hillsborough County. Panel changes when the service cannot carry the work.",
         answer: "Brandon has no city electrical counter. Hillsborough County permits new circuits and panel changes, and those are inspected. Brothers Remodelers writes that scope for the remodel under CGC1542451. A like-for-like device in the existing box often needs no filing. The panel is opened because the service might not have room, not because a panel sale is the starting point.",
         included: [
@@ -380,7 +380,7 @@ export const electricalEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Electrical Circuits and Lighting",
+        title: "Riverview Electrical Circuits, Lights | Brothers Remodelers",
         description: "Riverview electrical for remodels, south of Brandon, permitted by Hillsborough County. New circuits inspected. Panel work only when required.",
         answer: "Riverview is south of Brandon and just as unincorporated, so the electrical permit is Hillsborough County's and nobody else's. New lighting, new outlets, and new circuits are inspected. Panel work joins the remodel only when the service cannot carry it. A like-for-like device usually does not make the application. CGC1542451 is the license Brothers Remodelers files under.",
         included: [
@@ -443,7 +443,7 @@ export const electricalEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Electrical Remodels",
+        title: "Wesley Chapel Electrical Remodels | Brothers Remodelers",
         description: "Wesley Chapel circuits and lighting permitted by Pasco County. Panel work only when the service cannot carry the remodel.",
         answer: "Wesley Chapel electrical permits are Pasco County permits, because the place is unincorporated. New circuits are inspected. So is a panel change, and that change is proposed only when the service cannot carry the remodel. Replacing a like-for-like device in the box it already occupies often needs no application. Brothers Remodelers files the permitted work under CGC1542451.",
         included: [
@@ -506,7 +506,7 @@ export const electricalEssays = {
         ],
     },
     largo: {
-        title: "Largo Electrical Work in a Remodel",
+        title: "Largo Electrical Work in a Remodel | Brothers Remodelers",
         description: "Largo circuits and lighting filed with the city or Pinellas County, matching the lot. Panel work only if the service is short.",
         answer: "Largo separates a tired device from a new circuit, and city from county. Inside the limits, the City of Largo reviews new circuits and panel changes. Outside them, Pinellas County does. Both inspect that work. A like-for-like swap in the existing box often is not filed. The service changes only when it cannot carry the remodel. License CGC1542451.",
         included: [
@@ -569,7 +569,7 @@ export const electricalEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Electrical Remodels",
+        title: "Lakewood Ranch Electrical Remodels | Brothers Remodelers",
         description: "Lakewood Ranch lighting and circuits, permitted by Manatee or Sarasota County. Not coastal. Panel work only when the service is short.",
         answer: "Lakewood Ranch is unincorporated and not coastal, and the county line picks the electrical reviewer: Manatee on one side, Sarasota County on the other. New circuits are permitted and inspected there. A panel is changed only when the service cannot carry the remodel. A like-for-like device in its existing box often needs no permit. Brothers Remodelers files under CGC1542451.",
         included: [

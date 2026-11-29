@@ -2,7 +2,6 @@
   TEMPLATE STYLES: These styles are used as a base template.
   AI is allowed to modify these styles as needed.
 */
-@import url('/fonts/fonts.css');
 @import './brothers.css';
 
 @tailwind base;
@@ -17,7 +16,7 @@ body,
 }
 
 body {
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", "Inter Fallback", sans-serif;
 }
 
 img,
@@ -33,7 +32,7 @@ textarea {
 }
 
 .font-display {
-  font-family: "Barlow Condensed", "Inter", sans-serif;
+  font-family: "Barlow Condensed", "Barlow Condensed Fallback", "Inter", sans-serif;
   letter-spacing: 0.01em;
 }
 

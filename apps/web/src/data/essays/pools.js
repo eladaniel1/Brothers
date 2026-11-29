@@ -2,7 +2,7 @@
 
 export const poolsEssays = {
     tampa: {
-        title: "Tampa Pool Surface, Equipment, Deck",
+        title: "Tampa Pool Surface, Equipment, Deck | Brothers Remodelers",
         description: "Pool surface work, equipment replacement, and deck repairs in Tampa. Permits for equipment and structural work. License CGC1542451.",
         answer: "Pool work in Tampa means the surface, the equipment, and the deck. Equipment changes and structural repairs need a permit and an inspection. A fence that is also the barrier has to meet the Florida Building Code on height, gaps, and a self-closing gate. Brothers Remodelers holds CGC1542451.",
         included: [
@@ -65,7 +65,7 @@ export const poolsEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Pool Equipment and Decks",
+        title: "St. Petersburg Pool Equipment, Decks | Brothers Remodelers",
         description: "Surface, equipment, and deck work for St. Petersburg pools. Equipment and structural changes permitted with the city.",
         answer: "St. Petersburg pool work, as Brothers Remodelers does it, is the interior finish, the equipment, and the deck. The City of St. Petersburg permits equipment changes and structural repairs, and those are inspected. A barrier we work on must meet code height, gap, and self-closing gate rules. St. Petersburg is an incorporated coastal city in Pinellas County. License CGC1542451.",
         included: [
@@ -128,7 +128,7 @@ export const poolsEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Pool Decks and Equipment",
+        title: "Clearwater Pool Decks and Equipment | Brothers Remodelers",
         description: "Clearwater pool surface, equipment replacement, and deck repair. City permits for equipment and structural work.",
         answer: "Clearwater pools are repaired at the finish, the equipment, or the deck. The City of Clearwater permits equipment changes and structural work. Brothers Remodelers writes that scope under CGC1542451. If a fence is serving as the barrier, height, gaps, and a self-closing gate are part of doing it right. The city is coastal and incorporated, in Pinellas County.",
         included: [
@@ -191,7 +191,7 @@ export const poolsEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Pool Surface and Equipment",
+        title: "Sarasota Pool Surface and Equipment | Brothers Remodelers",
         description: "Sarasota pool finish, equipment, and deck repairs. City permits inside the limits, Sarasota County outside. No published price.",
         answer: "A Sarasota pool permit depends on the limits. The City of Sarasota reviews equipment changes and structural work inside the city. Sarasota County reviews them outside it. Brothers Remodelers also does surface and deck repairs under CGC1542451. A pool barrier we build or alter meets height, gap, and self-closing gate rules, with no invented code citation.",
         included: [
@@ -254,7 +254,7 @@ export const poolsEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Pool Repairs and Equipment",
+        title: "Bradenton Pool Repairs and Equipment | Brothers Remodelers",
         description: "Bradenton pool surfaces, equipment, and decks. City or Manatee County permits equipment changes and structural repairs.",
         answer: "Bradenton pool repairs stay specific: surface, equipment, or deck. Inside the city, equipment changes and structural work are permitted by the City of Bradenton. Unincorporated addresses use Manatee County. Brothers Remodelers carries CGC1542451. A fence used as the barrier is held to height, gap, and self-closing gate rules.",
         included: [
@@ -317,7 +317,7 @@ export const poolsEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Pool Equipment and Decks",
+        title: "Brandon Pool Equipment and Decks | Brothers Remodelers",
         description: "Brandon pool surface, equipment, and deck repairs permitted through Hillsborough County. Unincorporated, no city pool desk.",
         answer: "Brandon pools are permitted by Hillsborough County alone, because the place is unincorporated. Brothers Remodelers replaces equipment and repairs structural decks on a county permit and an inspection. Surface work is scoped as surface work. A barrier fence in the job must meet height, gap, and self-closing rules. The license is CGC1542451.",
         included: [
@@ -380,7 +380,7 @@ export const poolsEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Pool Surface and Equipment",
+        title: "Riverview Pool Surface and Equipment | Brothers Remodelers",
         description: "Pool finish, equipment, and deck repairs in Riverview, south of Brandon. Hillsborough County permits equipment and structural work.",
         answer: "Riverview sits south of Brandon, unincorporated, so a pool permit is a Hillsborough County permit. Brothers Remodelers handles surface work, equipment replacement, and deck repairs under CGC1542451. Equipment changes and structural repairs are inspected. Barrier fences in the scope follow height, gap, and self-closing gate rules.",
         included: [
@@ -443,7 +443,7 @@ export const poolsEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Pool Repairs",
+        title: "Wesley Chapel Pool Repairs | Brothers Remodelers",
         description: "Wesley Chapel pool surfaces, equipment, and decks. Pasco County permits equipment changes and structural repairs.",
         answer: "Wesley Chapel is unincorporated Pasco County, and pool equipment changes are Pasco permits. Structural deck and shell repairs are too. Brothers Remodelers scopes surface work separately under CGC1542451. When a fence is the barrier, it is held to height, gap, and self-closing gate rules. A Hillsborough form is not reused here.",
         included: [
@@ -506,7 +506,7 @@ export const poolsEssays = {
         ],
     },
     largo: {
-        title: "Largo Pool Decks, Gates, Equipment",
+        title: "Largo Pool Decks, Gates, Equipment | Brothers Remodelers",
         description: "Largo pool surface and equipment work, filed with the city or Pinellas County. Barrier gates must self-close. License CGC1542451.",
         answer: "Largo pool permits split with the city limits. The City of Largo takes equipment changes and structural work inside them. Pinellas County takes the same work outside them. Brothers Remodelers also repairs surfaces and decks under CGC1542451. A pool-barrier fence in the scope meets height, gap, and self-closing rules. The setting is coastal.",
         included: [
@@ -569,7 +569,7 @@ export const poolsEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Pool and Deck Work",
+        title: "Lakewood Ranch Pool and Deck Work | Brothers Remodelers",
         description: "Lakewood Ranch pool surfaces, equipment, and decks. Manatee or Sarasota County permits the structural and equipment work. Not coastal.",
         answer: "Lakewood Ranch is unincorporated and not coastal. Pool equipment and structural repairs are permitted by Manatee County or Sarasota County, whichever side of the line the lot is on. Brothers Remodelers does the surface, the equipment, and the deck under CGC1542451. Barrier fences still follow height, gap, and self-closing gate rules.",
         included: [
