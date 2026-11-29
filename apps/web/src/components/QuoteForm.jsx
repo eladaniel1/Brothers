@@ -3,14 +3,26 @@ import { useLocation } from 'react-router-dom';
 import { CheckCircle2, Loader2, AlertTriangle } from 'lucide-react';
 import { services, areas } from '@/data/site';
 
-const empty = { name: '', email: '', phone: '', city: '', service: '', budget: '', timeline: '', message: '' };
+const empty = { name: '', email: '', phone: '', city: '', service: '', budget: '', timeline: '', message: '', company_website: '' };
+
+const honeypotStyle = {
+    position: 'absolute',
+    width: '1px',
+    height: '1px',
+    padding: 0,
+    margin: '-1px',
+    overflow: 'hidden',
+    clip: 'rect(0, 0, 0, 0)',
+    whiteSpace: 'nowrap',
+    border: 0,
+};
 
 const field = 'min-h-[44px] w-full border border-neutral-300 bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-[hsl(var(--brand))]';
 const label = 'text-xs font-bold uppercase tracking-widest text-neutral-600';
 
 const projectTypes = ['Kitchen', 'Bathroom', 'Addition', 'Whole home', 'Concrete', 'Other'];
 
-const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false }) => {
+const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '' }) => {
     const location = useLocation();
     const [form, setForm] = useState({
         ...empty,
@@ -29,10 +41,10 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
         setStatus('loading');
         setError('');
         try {
-            const response = await fetch('/api/estimate', {
+            const response = await fetch('/api/estimate/', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ ...form, source_page: location.pathname }),
+                body: JSON.stringify({ ...form, source_page: sourcePage || location.pathname }),
             });
             const payload = await response.json().catch(() => ({}));
             if (!response.ok) {
@@ -64,6 +76,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
     if (bare) {
         return (
             <form className="form" onSubmit={submit}>
+                <input id="qf-company-website" name="company_website" type="text" value={form.company_website} onChange={set('company_website')} tabIndex={-1} autoComplete="off" aria-hidden="true" style={honeypotStyle} />
                 <div><label htmlFor="qf-name">Full name</label><input id="qf-name" required value={form.name} onChange={set('name')} placeholder="First and last name" /></div>
                 <div><label htmlFor="qf-phone">Phone</label><input id="qf-phone" required value={form.phone} onChange={set('phone')} placeholder="(000) 000-0000" /></div>
                 <div><label htmlFor="qf-email">Email</label><input id="qf-email" type="email" required value={form.email} onChange={set('email')} placeholder="you@email.com" /></div>
@@ -102,6 +115,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
 
     return (
         <form onSubmit={submit} className="border border-neutral-200 bg-white p-6 md:p-8">
+            <input id="qf-company-website" name="company_website" type="text" value={form.company_website} onChange={set('company_website')} tabIndex={-1} autoComplete="off" aria-hidden="true" style={honeypotStyle} />
             <p className="font-display text-2xl font-bold uppercase">Request your free quote</p>
             <p className="mt-1 text-sm text-neutral-600">No obligation. Licensed and local.</p>
 
@@ -116,7 +130,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                 </div>
                 <div className="grid gap-2">
                     <label className={label} htmlFor="qf-phone">Phone</label>
-                    <input id="qf-phone" value={form.phone} onChange={set('phone')} className={field} placeholder="(813) 555-0100" />
+                    <input id="qf-phone" required value={form.phone} onChange={set('phone')} className={field} placeholder="(813) 555-0100" />
                 </div>
                 <div className="grid gap-2">
                     <label className={label} htmlFor="qf-city">Project location</label>

@@ -1,11 +1,20 @@
+/* global process */
 // Vercel serverless function. Delivers estimate and contact form posts.
 // Requires RESEND_API_KEY and ESTIMATE_FROM_EMAIL (a sender Resend has
 // verified for brothersremodelers.com). Without them the function returns
 // 503 and does not pretend the lead was sent.
+// Recipient defaults to support@; override with ESTIMATE_TO_EMAIL.
 
-const TO = 'estimates@brothersremodelers.com';
+const TO = process.env.ESTIMATE_TO_EMAIL || 'support@brothersremodelers.com';
 
 const clean = (value, max = 2000) => String(value || '').replace(/\s+/g, ' ').trim().slice(0, max);
+
+const escapeHtml = (value) => String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 
 export default async function handler(req, res) {
     if (req.method !== 'POST') {
@@ -14,6 +23,12 @@ export default async function handler(req, res) {
     }
 
     const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+
+    // Bots fill the hidden field. Pretend the lead was accepted and do not send.
+    if (clean(body.company_website, 300)) {
+        return res.status(200).json({ ok: true });
+    }
+
     const name = clean(body.name, 120);
     const email = clean(body.email, 180);
     const phone = clean(body.phone, 40);
@@ -34,18 +49,23 @@ export default async function handler(req, res) {
         });
     }
 
-    const lines = [
-        `Name: ${name}`,
-        `Email: ${email}`,
-        `Phone: ${phone}`,
-        `ZIP or city: ${clean(body.city, 80)}`,
-        `Project: ${clean(body.service, 120)}`,
-        `Timing: ${clean(body.timeline, 80)}`,
-        `Financing: ${clean(body.budget, 80)}`,
-        `Page: ${clean(body.source_page, 180)}`,
-        '',
-        message || '(no details)',
+    const fields = [
+        ['Name', name],
+        ['Email', email],
+        ['Phone', phone],
+        ['City / ZIP', clean(body.city, 80)],
+        ['Service', clean(body.service, 120)],
+        ['Budget', clean(body.budget, 80)],
+        ['Timeline', clean(body.timeline, 80)],
+        ['Source page', clean(body.source_page, 180)],
+        ['Details', message || '(no details)'],
     ];
+    const text = fields.map(([label, value]) => `${label}: ${value}`).join('\n');
+    const rows = fields.map(([label, value]) => (
+        `<tr><th style="text-align:left;padding:6px 16px 6px 0;vertical-align:top;font-family:sans-serif;font-size:14px;">${escapeHtml(label)}</th>`
+        + `<td style="padding:6px 0;font-family:sans-serif;font-size:14px;">${escapeHtml(value)}</td></tr>`
+    )).join('');
+    const html = `<!DOCTYPE html><html><body><h1 style="font-family:sans-serif;font-size:18px;">Estimate request from ${escapeHtml(name)}</h1><table style="border-collapse:collapse;">${rows}</table></body></html>`;
 
     const response = await fetch('https://api.resend.com/emails', {
         method: 'POST',
@@ -58,7 +78,8 @@ export default async function handler(req, res) {
             to: [TO],
             reply_to: email,
             subject: `Estimate request from ${name}`,
-            text: lines.join('\n'),
+            text,
+            html,
         }),
     });
 

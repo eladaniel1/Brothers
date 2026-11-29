@@ -628,7 +628,7 @@ export const CareersPage = () => (
                 <p>We are regularly hiring lead carpenters, skilled laborers and project managers. Pay is competitive and weekly, tools and PPE are provided, and we promote from the field.</p>
                 <p>Send your experience and the trades you are strongest in to <a className="font-semibold underline" href={`mailto:${company.email}`}>{company.email}</a>, or use the form below and note the role in the details field.</p>
             </Prose>
-            <div className="mt-10"><QuoteForm compact /></div>
+            <div className="mt-10"><QuoteForm compact sourcePage="/careers/" /></div>
         </Section>
     </SiteLayout>
 );
