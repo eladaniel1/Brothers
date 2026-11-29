@@ -1,10 +1,11 @@
-@import url("/fonts/fonts.css");
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Arimo"),local("Liberation Sans");size-adjust:104.95%;ascent-override:92.31%;descent-override:22.98%;line-gap-override:0%}
+@font-face{font-family:"Barlow Condensed Fallback";src:local("Arial"),local("Arimo"),local("Liberation Sans");size-adjust:71.71%;ascent-override:139.46%;descent-override:27.89%;line-gap-override:0%}
 :root{
   --navy-900:#0f223d; --navy:#0f223d; --sand:#D9C7A7; --sand-600:#C9B38C; --cream:#F3EEE4; --bronze:#6E5A3C; --black:#111111;
   --paper:#F3EEE4; --white:#fff; --ink:#111111; --slate:#556070; --slate-300:#a9b1bd;
   --line:#ddd8ce; --line-dark:rgba(255,255,255,.16);
   --wrap:1280px; --pad:40px; --gap:32px; --sec:112px;
-  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Inter",system-ui,sans-serif;
+  --display:"Barlow Condensed","Barlow Condensed Fallback","Arial Narrow",sans-serif; --body:"Inter","Inter Fallback",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
@@ -212,7 +213,7 @@ fieldset.full legend{font-size:12px;font-weight:700;letter-spacing:.08em;text-tr
 .ftr-top{display:grid;grid-template-columns:4fr 2fr 2fr 2fr 2fr;gap:var(--gap);padding-top:80px;padding-bottom:56px}
 .ftr-logo{display:inline-flex;align-items:center;margin-bottom:24px}
 .ftr-logo img{display:block;height:76px;width:118px}
-.ftr h4{font:700 16px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+.ftr h4,.ftr .ftr-label{font:700 16px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:18px}
 .ftr li{margin-bottom:10px}
 .ftr a:hover{color:#fff}
 .ftr address{font-style:normal;line-height:1.7}
@@ -222,7 +223,7 @@ fieldset.full legend{font-size:12px;font-weight:700;letter-spacing:.08em;text-tr
 
 /* inner page hero */
 .phero{position:relative;background:var(--navy-900);color:#fff;overflow:hidden}
-.phero > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phero > img,.phero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .phero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,34,61,.95) 0%,rgba(15,34,61,.82) 45%,rgba(15,34,61,.3) 100%)}
 .phero.plain::after{background:none}
 .phero .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:80px}

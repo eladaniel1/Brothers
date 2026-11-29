@@ -413,6 +413,21 @@ export default defineConfig({
 		...(isDev ? [addTransformIndexHtml] : []),
 		domainCheckoutDevPlugin,
 		ecommerceTrackingPlugin(),
+		{
+			name: 'perf-entry-priority',
+			apply: 'build',
+			enforce: 'post',
+			transformIndexHtml: {
+				order: 'post',
+				handler(html) {
+					// The app bundle is not needed for first paint. Keep it behind the
+					// hero image. Do not touch the GTM snippet or any third-party script.
+					return html
+						.replace(/<script type="module"(?![^>]*fetchpriority=)([^>]*\ssrc="\/assets\/[^"]+\.js"[^>]*)>/g, '<script type="module" fetchpriority="low"$1>')
+						.replace(/<link rel="modulepreload"(?![^>]*fetchpriority=)([^>]*href="\/assets\/[^"]+\.js"[^>]*)>/g, '<link rel="modulepreload" fetchpriority="low"$1>');
+				},
+			},
+		},
 	],
 	server: {
 		port: 3000,

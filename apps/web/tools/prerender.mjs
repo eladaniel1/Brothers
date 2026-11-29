@@ -364,6 +364,29 @@ try {
 
     // Every prerendered page gets Open Graph and Twitter tags, even when the
     // page component did not set them. Existing tags are left alone.
+    // The LCP photo is in the body. Repeat its srcset as a preload immediately
+    // after the GTM snippet so the image request starts before CSS and our bundle.
+    const heroPreload = (html) => {
+        const img = html.match(/<img\b[^>]*(?:class="[^"]*\bhero-img\b[^"]*"|fetchpriority="high")[^>]*>/i);
+        if (!img) return html;
+        const tag = img[0];
+        const src = (tag.match(/\ssrc="([^"]+)"/i) || [])[1];
+        if (!src) return html;
+        const srcset = (tag.match(/\ssrcset="([^"]+)"/i) || [])[1];
+        const sizes = (tag.match(/\ssizes="([^"]+)"/i) || [])[1] || '100vw';
+        const link = srcset
+            ? `<link rel="preload" as="image" href="${src}" imagesrcset="${srcset}" imagesizes="${sizes}" fetchpriority="high">`
+            : `<link rel="preload" as="image" href="${src}" fetchpriority="high">`;
+        let next = html
+            .replace(/<link\b[^>]*rel="preload"[^>]*as="image"[^>]*>/gi, '')
+            .replace(/<link\b[^>]*as="image"[^>]*rel="preload"[^>]*>/gi, '');
+        // After the viewport meta. A preload before it is sized against the
+        // default 980px layout width and downloads the desktop candidate too.
+        const viewport = '<meta name="viewport" content="width=device-width, initial-scale=1.0" />';
+        if (next.includes(viewport)) return next.replace(viewport, `${viewport}\n\t\t${link}`);
+        return next.replace('</head>', `${link}</head>`);
+    };
+
     const walkHtml = async (dir) => {
         const entries = await fs.readdir(dir, { withFileTypes: true });
         for (const entry of entries) {
@@ -412,6 +435,12 @@ try {
                 if (!html.includes('name="twitter:card"')) bits.push('<meta name="twitter:card" content="summary_large_image">');
                 if (bits.length) {
                     html = html.replace('</head>', `${bits.join('')}</head>`);
+                    dirty = true;
+                }
+                html = html.replace(/\ssrcSet=/g, ' srcset=').replace(/\sfetchPriority=/g, ' fetchpriority=');
+                const withHeroPreload = heroPreload(html);
+                if (withHeroPreload !== html) {
+                    html = withHeroPreload;
                     dirty = true;
                 }
                 html = html.replace(/<img\b([^>]*?)\/?>/g, (full, attrs) => {

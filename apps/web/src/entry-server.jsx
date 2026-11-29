@@ -3,6 +3,7 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
 import { AppRoutes } from '@/App';
+import { serverPages } from '@/serverPages';
 
 // Render a single route to static HTML for build-time prerendering.
 // Returns the body markup plus the collected react-helmet head tags so the
@@ -11,7 +12,7 @@ import { AppRoutes } from '@/App';
 export function render(url) {
     const html = renderToString(
         <StaticRouter location={url}>
-            <AppRoutes />
+            <AppRoutes pages={serverPages} />
         </StaticRouter>
     );
     const helmet = Helmet.renderStatic();

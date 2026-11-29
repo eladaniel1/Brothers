@@ -1,39 +1,6 @@
-import React from 'react';
+import React, { Suspense } from 'react';
 import { Navigate, Route, Routes, BrowserRouter as Router, useLocation } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop';
-import HomePage from './pages/HomePage';
-import KitchenRemodelingPage from './pages/KitchenRemodelingPage';
-import BathroomRemodelingPage from './pages/BathroomRemodelingPage';
-import GeneralContractingPage from './pages/GeneralContractingPage';
-import HomeAdditionsPage from './pages/HomeAdditionsPage';
-import SitemapPage from './pages/SitemapPage';
-import NotFoundPage from './pages/NotFoundPage';
-import Fema50PercentRuleGuidePage from './pages/Fema50PercentRuleGuidePage';
-import RemodelingPermitsGuidePage from './pages/RemodelingPermitsGuidePage';
-import RemodelingCostGuidePage from './pages/RemodelingCostGuidePage';
-import TampaPage from './pages/TampaPage';
-import BrandonPage from './pages/BrandonPage';
-import HillsboroughCityPage from './pages/HillsboroughCityPage';
-import CityPage from './pages/CityPage';
-import LocalServicePage from './pages/LocalServicePage';
-import {
-    AboutPage,
-    AreaDetailPage,
-    AreasPage,
-    CareersPage,
-    ContactPage,
-    FaqPage,
-    FinancingPage,
-    PrivacyPage,
-    ProcessPage,
-    ProjectsPage,
-    QuotePage,
-    ReviewsPage,
-    SafetyPage,
-    ServiceDetailPage,
-    ServicesPage,
-    TermsPage,
-} from './pages/Pages';
 
 // Adds a trailing slash to any non-root URL and redirects (client-side,
 // via a history replace) to the trailing-slash canonical version. This
@@ -52,9 +19,44 @@ const SlashNormalizer = ({ children }) => {
     return children;
 };
 
-export const AppRoutes = () => (
+export const AppRoutes = ({ pages }) => {
+    const {
+        HomePage,
+        KitchenRemodelingPage,
+        BathroomRemodelingPage,
+        GeneralContractingPage,
+        HomeAdditionsPage,
+        SitemapPage,
+        NotFoundPage,
+        Fema50PercentRuleGuidePage,
+        RemodelingPermitsGuidePage,
+        RemodelingCostGuidePage,
+        TampaPage,
+        BrandonPage,
+        HillsboroughCityPage,
+        CityPage,
+        LocalServicePage,
+        AboutPage,
+        AreaDetailPage,
+        AreasPage,
+        CareersPage,
+        ContactPage,
+        FaqPage,
+        FinancingPage,
+        PrivacyPage,
+        ProcessPage,
+        ProjectsPage,
+        QuotePage,
+        ReviewsPage,
+        SafetyPage,
+        ServiceDetailPage,
+        ServicesPage,
+        TermsPage,
+    } = pages;
+    return (
     <SlashNormalizer>
         <ScrollToTop />
+        <Suspense fallback={null}>
         <Routes>
                 <Route path="/" element={<HomePage />} />
                 <Route path="/services" element={<ServicesPage />} />
@@ -92,13 +94,15 @@ export const AppRoutes = () => (
                 <Route path="/guides/remodeling-cost-tampa-bay" element={<RemodelingCostGuidePage />} />
                 <Route path="*" element={<NotFoundPage />} />
             </Routes>
+        </Suspense>
         </SlashNormalizer>
-);
+    );
+};
 
-function App() {
+function App({ pages }) {
     return (
         <Router>
-            <AppRoutes />
+            <AppRoutes pages={pages} />
         </Router>
     );
 }

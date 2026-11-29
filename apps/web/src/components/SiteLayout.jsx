@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { company, logoOnDarkUrl, logoUrl } from '@/data/site';
+import LcpImage from '@/components/LcpImage';
+import { imageSources } from '@/lib/images';
 
 const PhoneIcon = () => (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="square" aria-hidden="true">
@@ -39,7 +41,7 @@ export const Section = ({ children, className = '', id }) => {
 
 export const PageHero = ({ title, subtitle, image, crumbs = [], imageAlt = '' }) => (
     <section className={`phero ${image ? '' : 'plain'}`}>
-        {image ? <img src={image} alt={imageAlt || title} fetchPriority="high" width="1440" height="640" /> : null}
+        {image ? <LcpImage src={image} alt={imageAlt || title} fetchPriority="high" decoding="sync" width="1440" height="640" /> : null}
         <div className="wrap">
             <div className="crumbs">
                 <Link to="/">Home</Link>
@@ -58,7 +60,7 @@ export const PageHero = ({ title, subtitle, image, crumbs = [], imageAlt = '' })
 
 export const CtaBand = ({ heading = 'Tell us what you want built.' }) => (
     <section className="cta">
-        <img src="/images/construction-site.webp" alt="" />
+        <img {...imageSources('/images/construction-site.webp')} alt="" />
         <div className="wrap">
             <div>
                 <Eyebrow>Free estimate</Eyebrow>
@@ -126,7 +128,7 @@ const Footer = () => (
                 <p>Republic Renovations Inc d/b/a Brothers Remodelers.<br />License <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: '#fff', borderBottom: '1px solid rgba(255,255,255,.35)' }}>{company.licenseNumber}</a> is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc.</p>
             </div>
             <div>
-                <h4>Services</h4>
+                <p className="ftr-label">Services</p>
                 <ul>
                     <li><Link to="/services/kitchen-remodeling/">Kitchen Remodeling</Link></li>
                     <li><Link to="/services/bathroom-remodeling/">Bathroom Remodeling</Link></li>
@@ -137,7 +139,7 @@ const Footer = () => (
                 </ul>
             </div>
             <div>
-                <h4>Counties</h4>
+                <p className="ftr-label">Counties</p>
                 <ul>
                     <li><Link to="/areas-we-serve/hillsborough/">Hillsborough</Link></li>
                     <li><Link to="/areas-we-serve/pinellas/">Pinellas</Link></li>
@@ -147,7 +149,7 @@ const Footer = () => (
                 </ul>
             </div>
             <div>
-                <h4>Company</h4>
+                <p className="ftr-label">Company</p>
                 <ul>
                     <li><Link to="/about/">About</Link></li>
                     <li><Link to="/financing/">Financing</Link></li>
@@ -156,7 +158,7 @@ const Footer = () => (
                 </ul>
             </div>
             <div>
-                <h4>Tampa Office</h4>
+                <p className="ftr-label">Tampa Office</p>
                 <address>13542 N Florida Ave<br />Tampa, FL 33613</address>
                 <a className="ph" href={company.phoneHref}>{company.phone}</a>
                 <a href={`mailto:${company.email}`}>{company.email}</a><br />Mon–Sat, 7:00am–6:00pm
