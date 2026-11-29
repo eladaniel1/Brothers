@@ -18,7 +18,9 @@ export const company = {
     licenseNumber: 'CGC1542451',
 };
 
-export const logoUrl = '/images/brothers-logo.webp';
+export const logoUrl = '/images/logo/brothers-logo-full-color.svg';
+export const logoOnDarkUrl = '/images/logo/brothers-logo-white.svg';
+export const logoRasterUrl = 'https://brothersremodelers.com/images/logo/brothers-logo-full-color-1000.png';
 export const legalName = 'Republic Renovations Inc';
 
 export const heroImage = '/images/hero-carpenter.webp';

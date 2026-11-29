@@ -10,7 +10,8 @@ export const contractorNode = {
     url: 'https://brothersremodelers.com/',
     telephone: '+1-855-445-2551',
     email: 'estimates@brothersremodelers.com',
-    image: 'https://brothersremodelers.com/images/brothers-logo.webp',
+    image: 'https://brothersremodelers.com/images/logo/brothers-logo-full-color-1000.png',
+    logo: 'https://brothersremodelers.com/images/logo/brothers-logo-full-color-1000.png',
     address: {
         '@type': 'PostalAddress',
         streetAddress: '13542 N Florida Ave',

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { company, logoUrl } from '@/data/site';
+import { company, logoOnDarkUrl, logoUrl } from '@/data/site';
 
 const PhoneIcon = () => (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="square" aria-hidden="true">
@@ -18,7 +18,7 @@ const nav = [
 
 export const Logo = () => (
     <Link className="logo" to="/" aria-label="Brothers Remodelers home">
-        <img src={logoUrl} alt="Brothers Remodelers" />
+        <img src={logoUrl} alt="Brothers Remodelers" width="80" height="52" />
     </Link>
 );
 
@@ -106,6 +106,9 @@ const Header = () => {
                 </div>
                 {open ? (
                     <nav className="mnav" aria-label="Mobile">
+                        <Link className="mnav-logo" to="/" aria-label="Brothers Remodelers home">
+                            <img src={logoOnDarkUrl} alt="" width="62" height="40" />
+                        </Link>
                         {nav.map((item) => (
                             <Link key={item.to} to={item.to.endsWith('/') ? item.to : `${item.to}/`}>{item.label}</Link>
                         ))}
@@ -120,7 +123,7 @@ const Footer = () => (
     <footer className="ftr">
         <div className="wrap ftr-top">
             <div>
-                <Link className="ftr-logo" to="/"><img src={logoUrl} alt="Brothers Remodelers" /></Link>
+                <Link className="ftr-logo" to="/" aria-label="Brothers Remodelers home"><img src={logoOnDarkUrl} alt="Brothers Remodelers" width="118" height="76" /></Link>
                 <p>Republic Renovations Inc d/b/a Brothers Remodelers.<br />License <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: '#fff', borderBottom: '1px solid rgba(255,255,255,.35)' }}>{company.licenseNumber}</a> is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc.</p>
             </div>
             <div>
