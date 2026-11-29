@@ -18,7 +18,7 @@ const nav = [
 
 export const Logo = () => (
     <Link className="logo" to="/" aria-label="Brothers Remodelers home">
-        <img src={logoUrl} alt="Brothers Remodelers" width="80" height="52" />
+        <img src={logoUrl} alt="Brothers Remodelers" width="105" height="68" />
     </Link>
 );
 
