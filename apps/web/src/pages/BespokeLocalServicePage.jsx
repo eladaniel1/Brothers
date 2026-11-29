@@ -9,6 +9,7 @@ import GetEstimateCTA from '@/components/GetEstimateCTA';
 import QuoteForm from '@/components/QuoteForm';
 import { brandSchemaFor } from '@/data/brands';
 import { company } from '@/data/site';
+import { CONTRACTOR_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
 
 const SITE = 'https://brothersremodelers.com';
 
@@ -36,32 +37,12 @@ const BespokeLocalServicePage = ({ page }) => {
     const graph = {
         '@context': 'https://schema.org',
         '@graph': [
+            organizationNode,
+            websiteNode,
             {
-                '@type': ['GeneralContractor', 'HomeAndConstructionBusiness'],
-                '@id': 'https://brothersremodelers.com/#contractor',
-                name: company.name,
-                url: `${SITE}/`,
-                telephone: company.telephone,
+                ...contractorNode,
+                '@type': ['GeneralContractor', 'HomeAndConstructionBusiness', 'LocalBusiness'],
                 priceRange: '$$$',
-                address: {
-                    '@type': 'PostalAddress',
-                    streetAddress: company.streetAddress,
-                    addressLocality: company.addressLocality,
-                    addressRegion: company.addressRegion,
-                    postalCode: company.postalCode,
-                    addressCountry: 'US',
-                },
-                geo: {
-                    '@type': 'GeoCoordinates',
-                    latitude: company.latitude,
-                    longitude: company.longitude,
-                },
-                identifier: {
-                    '@type': 'PropertyValue',
-                    name: 'Florida Certified General Contractor License',
-                    propertyID: 'FL-DBPR-CGC',
-                    value: company.licenseNumber,
-                },
                 hasCredential: {
                     '@type': 'EducationalOccupationalCredential',
                     credentialCategory: 'license',
@@ -72,13 +53,6 @@ const BespokeLocalServicePage = ({ page }) => {
                         url: 'https://www.myfloridalicense.com/',
                     },
                 },
-                areaServed: [
-                    { '@type': 'AdministrativeArea', name: 'Hillsborough County, FL' },
-                    { '@type': 'AdministrativeArea', name: 'Pinellas County, FL' },
-                    { '@type': 'AdministrativeArea', name: 'Pasco County, FL' },
-                    { '@type': 'AdministrativeArea', name: 'Sarasota County, FL' },
-                    { '@type': 'AdministrativeArea', name: 'Manatee County, FL' },
-                ],
             },
             {
                 '@type': 'Service',
@@ -87,7 +61,7 @@ const BespokeLocalServicePage = ({ page }) => {
                 serviceType: page.serviceType,
                 url,
                 description: page.capsule,
-                provider: { '@id': 'https://brothersremodelers.com/#contractor' },
+                provider: { '@id': CONTRACTOR_ID },
                 areaServed: {
                     '@type': 'City',
                     name: page.schema.cityName,
@@ -136,12 +110,7 @@ const BespokeLocalServicePage = ({ page }) => {
                 datePublished: page.reviewedDate,
                 dateModified: page.reviewedDate,
                 lastReviewed: page.reviewedDate,
-                isPartOf: {
-                    '@type': 'WebSite',
-                    '@id': `${SITE}/#website`,
-                    name: company.name,
-                    url: `${SITE}/`,
-                },
+                isPartOf: { '@id': WEBSITE_ID },
                 about: { '@id': `${url}#service` },
                 breadcrumb: { '@id': `${url}#breadcrumb` },
                 speakable: {

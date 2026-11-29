@@ -40,7 +40,7 @@ const SitemapPage = () => {
 
     const serviceLinks = [
         { label: 'All Services', to: '/services' },
-        ...services.map((s) => ({ label: s.title, to: `/services/${s.slug}` })),
+        ...services.filter((s) => !['roofing', 'roof-repair', 'roof-insulation'].includes(s.slug)).map((s) => ({ label: s.title, to: `/services/${s.slug}` })),
     ];
 
     const areaLinks = [

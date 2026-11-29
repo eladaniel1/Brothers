@@ -2,7 +2,7 @@
 
 export const hvacEssays = {
     tampa: {
-        title: 'HVAC in Tampa | Brothers',
+        title: 'HVAC in Tampa | Brothers Remodelers',
         description:
             'Heating and cooling replacement in Tampa, including duct connections that change with the equipment. City of Tampa permit when the system is swapped.',
         answer:
@@ -67,7 +67,7 @@ export const hvacEssays = {
         ],
     },
     'st-petersburg': {
-        title: 'HVAC in St. Petersburg | Brothers',
+        title: 'HVAC in St. Petersburg | Brothers Remodelers',
         description:
             'Heating and cooling in St. Petersburg, repaired or replaced. The city permits an equipment change, not a narrow repair.',
         answer:
@@ -132,7 +132,7 @@ export const hvacEssays = {
         ],
     },
     clearwater: {
-        title: 'HVAC in Clearwater | Brothers',
+        title: 'HVAC in Clearwater | Brothers Remodelers',
         description:
             'Clearwater heating and cooling work, including duct repairs that belong to a new system. The city permits equipment replacement, not a minor repair.',
         answer:
@@ -197,7 +197,7 @@ export const hvacEssays = {
         ],
     },
     sarasota: {
-        title: 'HVAC in Sarasota | Brothers',
+        title: 'HVAC in Sarasota | Brothers Remodelers',
         description:
             'Sarasota heating and cooling replacement as a matched pair, with duct joints at the new cabinet. City or county permit follows the lot.',
         answer:
@@ -262,7 +262,7 @@ export const hvacEssays = {
         ],
     },
     bradenton: {
-        title: 'HVAC in Bradenton | Brothers',
+        title: 'HVAC in Bradenton | Brothers Remodelers',
         description:
             'Bradenton heating and cooling service that separates a repair from a full equipment change. City and county permits are not the same desk.',
         answer:
@@ -327,7 +327,7 @@ export const hvacEssays = {
         ],
     },
     brandon: {
-        title: 'HVAC in Brandon | Brothers',
+        title: 'HVAC in Brandon | Brothers Remodelers',
         description:
             'Brandon heating and cooling replacement with only the duct seams the new equipment requires. Hillsborough County is the permit authority.',
         answer:
@@ -392,7 +392,7 @@ export const hvacEssays = {
         ],
     },
     riverview: {
-        title: 'HVAC in Riverview | Brothers',
+        title: 'HVAC in Riverview | Brothers Remodelers',
         description:
             'Riverview heat and cool work south of Brandon, repair or a full change. Hillsborough County permits a system change and the duct collars that go with it.',
         answer:
@@ -457,7 +457,7 @@ export const hvacEssays = {
         ],
     },
     'wesley-chapel': {
-        title: 'HVAC in Wesley Chapel | Brothers',
+        title: 'HVAC in Wesley Chapel | Brothers Remodelers',
         description:
             'Wesley Chapel heating and cooling change-outs permitted by Pasco County, including the duct changes that travel with new equipment.',
         answer:
@@ -522,7 +522,7 @@ export const hvacEssays = {
         ],
     },
     largo: {
-        title: 'HVAC in Largo | Brothers',
+        title: 'HVAC in Largo | Brothers Remodelers',
         description:
             'Largo heat-and-cool replacement, with short duct runs rebuilt at the new handler. City of Largo or Pinellas County, matching the address.',
         answer:
@@ -587,7 +587,7 @@ export const hvacEssays = {
         ],
     },
     'lakewood-ranch': {
-        title: 'HVAC in Lakewood Ranch | Brothers',
+        title: 'HVAC in Lakewood Ranch | Brothers Remodelers',
         description:
             'Lakewood Ranch heating and cooling change-outs. Manatee County or Sarasota County permits the job, depending on which side of the line the house is on.',
         answer:

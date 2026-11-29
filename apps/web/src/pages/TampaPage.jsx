@@ -6,6 +6,7 @@ import { BadgeCheck, Calculator, CalendarClock, CalendarDays, Check, DraftingCom
 import SiteLayout, { CtaBand, Eyebrow, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import { company, kitchenImage, projects } from '@/data/site';
+import { SITE, areaGraph } from '@/data/schema';
 
 const crumbs = [
     { label: 'Areas We Serve', to: '/areas-we-serve' },
@@ -93,26 +94,24 @@ const faqItems = [    ['What remodeling services does Brothers Remodelers provid
     ['What should I consider before hiring a Tampa remodeling contractor?', 'Verify the Florida license and insurance certificates, ask for a written line-item scope rather than a single number, check references from recent projects, and confirm the change-order and warranty policies in writing. How a contractor communicates before the contract is a fair preview of the build.'],
 ];
 
+const tampaUrl = `${SITE}/areas-we-serve/hillsborough/tampa/`;
 const structuredData = [
-    {
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-            { '@type': 'ListItem', position: 2, name: 'Areas We Serve', item: 'https://brothersremodelers.com/areas-we-serve' },
-            { '@type': 'ListItem', position: 3, name: 'Hillsborough County', item: 'https://brothersremodelers.com/areas-we-serve/hillsborough' },
-            { '@type': 'ListItem', position: 4, name: 'Tampa', item: 'https://brothersremodelers.com/areas-we-serve/hillsborough/tampa' },
+    areaGraph({
+        url: tampaUrl,
+        name: 'Tampa Home Remodeling & General Contractor | Brothers Remodelers',
+        description: 'Brothers Remodelers provides Tampa homeowners kitchen and bathroom remodeling, home additions, whole-home remodels and concrete work. Request a free quote.',
+        serviceName: 'Home remodeling in Tampa',
+        placeName: 'Tampa',
+        placeType: 'City',
+        containedIn: 'Hillsborough County, Florida',
+        crumbs: [
+            { name: 'Home', item: `${SITE}/` },
+            { name: 'Areas We Serve', item: `${SITE}/areas-we-serve/` },
+            { name: 'Hillsborough County', item: `${SITE}/areas-we-serve/hillsborough/` },
+            { name: 'Tampa', item: tampaUrl },
         ],
-    },
-    {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: faqItems.map(([q, a]) => ({
-            '@type': 'Question',
-            name: q,
-            acceptedAnswer: { '@type': 'Answer', text: a },
-        })),
-    },
+        faqs: faqItems,
+    }),
 ];
 
 const TampaPage = () => (

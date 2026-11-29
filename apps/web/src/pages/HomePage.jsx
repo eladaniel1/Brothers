@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import SiteLayout, { CtaBand, Eyebrow } from '@/components/SiteLayout';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
 import { company, services } from '@/data/site';
+import { homeGraph } from '@/data/schema';
 
 const PhoneIcon = () => (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="square" aria-hidden="true">
@@ -65,32 +66,7 @@ const HomePage = () => (
             <meta name="twitter:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
             <meta name="twitter:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta name="twitter:image" content="https://brothersremodelers.com/images/hero-great-room.webp" />
-            <script type="application/ld+json">{JSON.stringify({
-                '@context': 'https://schema.org',
-                '@type': ['GeneralContractor', 'LocalBusiness'],
-                '@id': 'https://brothersremodelers.com/#contractor',
-                name: 'Brothers Remodelers',
-                legalName: 'Republic Renovations Inc',
-                url: 'https://brothersremodelers.com/',
-                telephone: company.telephone,
-                email: company.email,
-                image: 'https://brothersremodelers.com/images/hero-great-room.webp',
-                address: {
-                    '@type': 'PostalAddress',
-                    streetAddress: company.streetAddress,
-                    addressLocality: company.addressLocality,
-                    addressRegion: company.addressRegion,
-                    postalCode: company.postalCode,
-                    addressCountry: 'US',
-                },
-                identifier: {
-                    '@type': 'PropertyValue',
-                    propertyID: 'Florida DBPR CGC',
-                    value: 'CGC1542451',
-                    description: 'Held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc d/b/a Brothers Remodelers. The Tampa street address is the business office, not the license address.',
-                },
-                areaServed: ['Hillsborough County', 'Pinellas County', 'Pasco County', 'Sarasota County', 'Manatee County'].map((name) => ({ '@type': 'AdministrativeArea', name })),
-            })}</script>
+            <script type="application/ld+json">{JSON.stringify(homeGraph())}</script>
         </Helmet>
 
         <section className="hero">

@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import { brandSchemaFor } from '@/data/brands';
-import { CONTRACTOR_ID, contractorNode } from '@/data/contractor';
+import { CONTRACTOR_ID, ORGANIZATION_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
 import { LAST_UPDATED, getCityEssay } from '@/data/essays';
 import { getLocalCity, isTradePageCity, tradePageCities } from '@/data/localCities';
 import { getLocalTrade, localTrades } from '@/data/localTrades';
@@ -45,6 +45,8 @@ const LocalServicePage = () => {
     const graph = {
         '@context': 'https://schema.org',
         '@graph': [
+            organizationNode,
+            websiteNode,
             contractorNode,
             {
                 '@type': 'WebPage',
@@ -53,9 +55,9 @@ const LocalServicePage = () => {
                 name: essay.title,
                 description: essay.description,
                 dateModified: '2026-11-19',
-                isPartOf: { '@type': 'WebSite', name: 'Brothers Remodelers', url: `${SITE}/` },
+                isPartOf: { '@id': WEBSITE_ID },
                 about: { '@id': `${url}#service` },
-                publisher: { '@id': CONTRACTOR_ID },
+                publisher: { '@id': ORGANIZATION_ID },
                 breadcrumb: { '@id': `${url}#breadcrumb` },
             },
             {

@@ -2,7 +2,7 @@
 
 export const acRepairEssays = {
     tampa: {
-        title: 'AC Repair in Tampa | Brothers',
+        title: 'AC Repair in Tampa | Brothers Remodelers',
         description:
             'Capacitor, contactor, and drain checks for Tampa houses, plus a written replacement comparison. City paperwork only if a new system goes in.',
         answer:
@@ -67,7 +67,7 @@ export const acRepairEssays = {
         ],
     },
     'st-petersburg': {
-        title: 'AC Repair in St. Petersburg | Brothers',
+        title: 'AC Repair in St. Petersburg | Brothers Remodelers',
         description:
             'St. Petersburg AC repair for attic condensate trouble, contactors, and leak checks. The city permits system replacement; a narrow repair usually does not.',
         answer:
@@ -132,7 +132,7 @@ export const acRepairEssays = {
         ],
     },
     clearwater: {
-        title: 'AC Repair in Clearwater | Brothers',
+        title: 'AC Repair in Clearwater | Brothers Remodelers',
         description:
             'Clearwater AC repair that starts from a silent outdoor unit, names the failed part, and reserves a mechanical permit for replacing the equipment.',
         answer:
@@ -197,7 +197,7 @@ export const acRepairEssays = {
         ],
     },
     sarasota: {
-        title: 'AC Repair in Sarasota | Brothers',
+        title: 'AC Repair in Sarasota | Brothers Remodelers',
         description:
             'Sarasota AC repair built around a refrigerant leak check and a written repair-or-replacement page. City or county review depends on the address.',
         answer:
@@ -262,7 +262,7 @@ export const acRepairEssays = {
         ],
     },
     bradenton: {
-        title: 'AC Repair in Bradenton | Brothers',
+        title: 'AC Repair in Bradenton | Brothers Remodelers',
         description:
             'Bradenton AC repair that sets a diagnosed repair beside full system replacement. City limits and unincorporated addresses are permitted apart.',
         answer:
@@ -327,7 +327,7 @@ export const acRepairEssays = {
         ],
     },
     brandon: {
-        title: 'AC Repair in Brandon | Brothers',
+        title: 'AC Repair in Brandon | Brothers Remodelers',
         description:
             'Attic air-handler repair in Brandon, plus pans and outdoor start parts. Hillsborough County permits a system change; a small repair usually does not.',
         answer:
@@ -393,7 +393,7 @@ export const acRepairEssays = {
         ],
     },
     riverview: {
-        title: 'AC Repair in Riverview | Brothers',
+        title: 'AC Repair in Riverview | Brothers Remodelers',
         description:
             'Riverview AC repair centered on condensate drain lines and the parts that actually stop cooling. Hillsborough County permits system replacement only.',
         answer:
@@ -458,7 +458,7 @@ export const acRepairEssays = {
         ],
     },
     'wesley-chapel': {
-        title: 'AC Repair in Wesley Chapel | Brothers',
+        title: 'AC Repair in Wesley Chapel | Brothers Remodelers',
         description:
             'Wesley Chapel cooling repair, including the Pasco County mechanical permit required when a new system is installed rather than patched.',
         answer:
@@ -523,7 +523,7 @@ export const acRepairEssays = {
         ],
     },
     largo: {
-        title: 'AC Repair in Largo | Brothers',
+        title: 'AC Repair in Largo | Brothers Remodelers',
         description:
             'Largo AC repair for a failed outdoor capacitor or contactor, with the City of Largo or Pinellas County named before any system change is filed.',
         answer:
@@ -588,7 +588,7 @@ export const acRepairEssays = {
         ],
     },
     'lakewood-ranch': {
-        title: 'AC Repair in Lakewood Ranch | Brothers',
+        title: 'AC Repair in Lakewood Ranch | Brothers Remodelers',
         description:
             'Drain-line diagnosis first at Lakewood Ranch. Manatee County or Sarasota County permits the change-out, on the side of the line where the lot sits.',
         answer:

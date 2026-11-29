@@ -55,14 +55,15 @@ h3{font-size:30px;line-height:1;font-weight:700}
 .hdr .wrap{display:flex;align-items:center;height:96px;gap:40px}
 .logo{display:flex;align-items:center;flex:none}
 .logo img{display:block;height:68px;width:105px}
-.nav{display:flex;gap:30px;margin-left:auto}
-.nav a{font:600 15px/1 var(--body);color:var(--ink);padding:8px 0;border-bottom:2px solid transparent}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{font:600 15px/1 var(--body);color:var(--ink);padding:8px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a.on{border-color:var(--sand-600)}
 .hdr-cta{display:flex;align-items:center;gap:22px}
 .hdr-phone{font:700 20px/1 var(--display);letter-spacing:.03em;color:var(--navy-900)}
 .hdr-phone small{display:block;font:500 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-bottom:5px}
 .burger{display:none}
 .mnav{display:grid;background:#0f223d;color:#F3EEE4;padding:8px var(--pad) 16px}
+.mnav[hidden]{display:none !important}
 .mnav-logo{display:flex;align-items:center;padding:10px 0 14px;border-bottom:1px solid rgba(255,255,255,.16)}
 .mnav-logo img{display:block;height:40px;width:62px}
 .mnav a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16);font-weight:600;color:#F3EEE4}

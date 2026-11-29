@@ -94,8 +94,7 @@ const breadcrumbSchema = {
     '@type': 'BreadcrumbList',
     itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: ORG_URL },
-        { '@type': 'ListItem', position: 2, name: 'Guides' },
-        { '@type': 'ListItem', position: 3, name: 'Remodeling Permits', item: GUIDE_URL },
+        { '@type': 'ListItem', position: 2, name: 'Remodeling Permits', item: GUIDE_URL },
     ],
 };
 
@@ -144,7 +143,7 @@ const RemodelingPermitsGuidePage = () => (
             siteName={company.name}
         />
 
-        <PageHero title="Remodeling Permits in Tampa Bay and Sarasota: City or County?" crumbs={[{ label: 'Guides' }, { label: 'Remodeling Permits' }]} />
+        <PageHero title="Remodeling Permits in Tampa Bay and Sarasota: City or County?" crumbs={[{ label: 'Remodeling Permits' }]} />
 
         <article className="px-4 py-14 md:py-20">
             <div className="mx-auto max-w-[44rem]">

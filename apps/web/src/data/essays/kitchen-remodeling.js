@@ -3,7 +3,7 @@
 
 export const kitchenEssays = {
     tampa: {
-        title: 'Kitchen Remodeling in Tampa | Brothers',
+        title: 'Kitchen Remodeling in Tampa | Brothers Remodelers',
         description:
             'Kitchen remodeling in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County for unincorporated addresses.',
         answer:
@@ -69,7 +69,7 @@ export const kitchenEssays = {
     },
 
     'st-petersburg': {
-        title: 'Kitchen Remodeling in St. Petersburg | Brothers',
+        title: 'Kitchen Remodeling in St. Petersburg | Brothers Remodelers',
         description:
             'Kitchen remodeling in St. Petersburg by Brothers Remodelers. City of St. Petersburg permits for this incorporated Pinellas city, license CGC1542451.',
         answer:
@@ -135,7 +135,7 @@ export const kitchenEssays = {
     },
 
     clearwater: {
-        title: 'Kitchen Remodeling in Clearwater | Brothers',
+        title: 'Kitchen Remodeling in Clearwater | Brothers Remodelers',
         description:
             'Kitchen remodeling in Clearwater by Brothers Remodelers. City of Clearwater permits, Pinellas County, incorporated and coastal. License CGC1542451.',
         answer:
@@ -201,7 +201,7 @@ export const kitchenEssays = {
     },
 
     sarasota: {
-        title: 'Kitchen Remodeling in Sarasota | Brothers',
+        title: 'Kitchen Remodeling in Sarasota | Brothers Remodelers',
         description:
             'Kitchen remodeling in Sarasota by Brothers Remodelers. City permits inside the limits, Sarasota County outside them, license CGC1542451.',
         answer:
@@ -268,7 +268,7 @@ export const kitchenEssays = {
     },
 
     bradenton: {
-        title: 'Kitchen Remodeling in Bradenton | Brothers',
+        title: 'Kitchen Remodeling in Bradenton | Brothers Remodelers',
         description:
             'Kitchen remodeling in Bradenton by Brothers Remodelers. City of Bradenton inside the limits, Manatee County outside. License CGC1542451.',
         answer:
@@ -334,7 +334,7 @@ export const kitchenEssays = {
     },
 
     brandon: {
-        title: 'Kitchen Remodeling in Brandon | Brothers',
+        title: 'Kitchen Remodeling in Brandon | Brothers Remodelers',
         description:
             'Kitchen remodeling in Brandon by Brothers Remodelers. Unincorporated Hillsborough County permits only, license CGC1542451, two-year warranty.',
         answer:
@@ -400,7 +400,7 @@ export const kitchenEssays = {
     },
 
     riverview: {
-        title: 'Kitchen Remodeling in Riverview | Brothers',
+        title: 'Kitchen Remodeling in Riverview | Brothers Remodelers',
         description:
             'Kitchen remodeling in Riverview by Brothers Remodelers. Unincorporated Hillsborough County, south of Brandon. License CGC1542451.',
         answer:
@@ -466,7 +466,7 @@ export const kitchenEssays = {
     },
 
     'wesley-chapel': {
-        title: 'Kitchen Remodeling in Wesley Chapel | Brothers',
+        title: 'Kitchen Remodeling in Wesley Chapel | Brothers Remodelers',
         description:
             'Kitchen remodeling in Wesley Chapel by Brothers Remodelers. Unincorporated Pasco County permits, license CGC1542451, two-year workmanship warranty.',
         answer:
@@ -532,7 +532,7 @@ export const kitchenEssays = {
     },
 
     largo: {
-        title: 'Kitchen Remodeling in Largo | Brothers',
+        title: 'Kitchen Remodeling in Largo | Brothers Remodelers',
         description:
             'Kitchen remodeling in Largo by Brothers Remodelers. City of Largo inside the limits, Pinellas County outside. License CGC1542451.',
         answer:
@@ -598,7 +598,7 @@ export const kitchenEssays = {
     },
 
     'lakewood-ranch': {
-        title: 'Kitchen Remodeling in Lakewood Ranch | Brothers',
+        title: 'Kitchen Remodeling in Lakewood Ranch | Brothers Remodelers',
         description:
             'Kitchen remodeling in Lakewood Ranch by Brothers Remodelers. Manatee County or Sarasota County by address. License CGC1542451.',
         answer:

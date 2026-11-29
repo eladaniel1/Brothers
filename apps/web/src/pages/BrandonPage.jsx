@@ -6,6 +6,7 @@ import { Check, Phone } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import { company, kitchenImage, projects } from '@/data/site';
+import { SITE, areaGraph } from '@/data/schema';
 
 const crumbs = [
     { label: 'Areas We Serve', to: '/areas-we-serve' },
@@ -91,26 +92,24 @@ const faqItems = [
     ['How do I request a remodeling estimate in Brandon?', 'Call us or submit the quote form on this page. We schedule a free site walkthrough, then send a written line-item proposal with an outline schedule, usually within five business days.'],
 ];
 
+const brandonUrl = `${SITE}/areas-we-serve/hillsborough/brandon/`;
 const structuredData = [
-    {
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-            { '@type': 'ListItem', position: 2, name: 'Areas We Serve', item: 'https://brothersremodelers.com/areas-we-serve' },
-            { '@type': 'ListItem', position: 3, name: 'Hillsborough County', item: 'https://brothersremodelers.com/areas-we-serve/hillsborough' },
-            { '@type': 'ListItem', position: 4, name: 'Brandon', item: 'https://brothersremodelers.com/areas-we-serve/hillsborough/brandon' },
+    areaGraph({
+        url: brandonUrl,
+        name: 'Brandon Home Remodeling & General Contractor | Brothers Remodelers',
+        description: 'Brothers Remodelers serves Brandon, FL homeowners with kitchen and bathroom remodeling, additions, whole-home renovations and concrete work. Request a free quote.',
+        serviceName: 'Home remodeling in Brandon',
+        placeName: 'Brandon',
+        placeType: 'City',
+        containedIn: 'Hillsborough County, Florida',
+        crumbs: [
+            { name: 'Home', item: `${SITE}/` },
+            { name: 'Areas We Serve', item: `${SITE}/areas-we-serve/` },
+            { name: 'Hillsborough County', item: `${SITE}/areas-we-serve/hillsborough/` },
+            { name: 'Brandon', item: brandonUrl },
         ],
-    },
-    {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: faqItems.map(([q, a]) => ({
-            '@type': 'Question',
-            name: q,
-            acceptedAnswer: { '@type': 'Answer', text: a },
-        })),
-    },
+        faqs: faqItems,
+    }),
 ];
 
 const BrandonPage = () => (

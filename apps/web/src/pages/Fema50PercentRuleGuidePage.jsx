@@ -105,8 +105,7 @@ const breadcrumbSchema = {
     '@type': 'BreadcrumbList',
     itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: ORG_URL },
-        { '@type': 'ListItem', position: 2, name: 'Guides' },
-        { '@type': 'ListItem', position: 3, name: 'FEMA 50% Rule', item: GUIDE_URL },
+        { '@type': 'ListItem', position: 2, name: 'FEMA 50% Rule', item: GUIDE_URL },
     ],
 };
 
@@ -154,7 +153,7 @@ const Fema50PercentRuleGuidePage = () => (
             siteName={company.name}
         />
 
-        <PageHero title="The FEMA 50% Rule for Florida Home Remodels" crumbs={[{ label: 'Guides' }, { label: 'FEMA 50% Rule' }]} />
+        <PageHero title="The FEMA 50% Rule for Florida Home Remodels" crumbs={[{ label: 'FEMA 50% Rule' }]} />
 
         <article className="px-4 py-14 md:py-20">
             <div className="mx-auto max-w-[44rem]">

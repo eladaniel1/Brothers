@@ -216,7 +216,7 @@ try {
             return new Date(max).toISOString().slice(0, 10);
         };
 
-        const sitemapEntries = routes.map((route) => {
+        const sitemapEntries = routes.filter((route) => route !== '/sitemap').map((route) => {
             const url = route === '/' ? 'https://brothersremodelers.com/' : `https://brothersremodelers.com${route.endsWith('/') ? route : `${route}/`}`;
             const lastmod = lastmodFor(route);
             return `  <url><loc>${url}</loc><lastmod>${lastmod}</lastmod></url>`;
@@ -280,7 +280,9 @@ try {
         const { brandsFor } = await vite.ssrLoadModule('/src/data/brands.js');
         const { localTrades } = await vite.ssrLoadModule('/src/data/localTrades.js');
         const { tradePageCities } = await vite.ssrLoadModule('/src/data/localCities.js');
-        const { bespokeLocalPages, bespokePageToLlms } = await vite.ssrLoadModule('/src/data/bespokeLocalPages.js');
+        const redirected = new Set(['roofing', 'roof-repair', 'roof-insulation']);
+        const liveServices = services.filter((service) => !redirected.has(service.slug));
+        const liveTrades = localTrades.filter((trade) => !redirected.has(trade.slug));
         const site = 'https://brothersremodelers.com';
         const brandLine = (slug) => brandsFor(slug).map(([cat, names]) => `${cat}: ${names.join(', ')}`).join('; ');
         const areaNames = areas.map((a) => a.city).join(', ');
@@ -309,19 +311,15 @@ try {
             ...header,
             '## Services',
             '',
-            ...services.map((s) => `- [${s.title}](${site}/services/${s.slug}/): ${s.summary}`),
+            ...liveServices.map((s) => `- [${s.title}](${site}/services/${s.slug}/): ${s.summary}`),
             '',
             '## Services by city',
             '',
-            ...localTrades.map((t) => `- ${t.name}: ${tradePageCities.map((c) => `[${c.name}](${site}/services/${t.slug}/${c.slug}/)`).join(', ')}`),
+            ...liveTrades.map((t) => `- ${t.name}: ${tradePageCities.map((c) => `[${c.name}](${site}/services/${t.slug}/${c.slug}/)`).join(', ')}`),
             '',
             '## Service areas',
             '',
             ...areas.map((a) => `- [${a.city}](${site}/areas-we-serve/${a.slug}/): ${a.blurb}`),
-            '',
-            '## Bespoke local remodeling pages',
-            '',
-            ...bespokeLocalPages.map((page) => `- [${page.title}](${site}${page.path}): ${page.llmsSummary}`),
             '',
             '## Guides',
             '',
@@ -343,7 +341,7 @@ try {
             ...faqs.flatMap(([q, a]) => [`### ${q}`, '', a, '']),
             '## Services',
             '',
-            ...services.flatMap((s) => [
+            ...liveServices.flatMap((s) => [
                 `### ${s.title}`,
                 '',
                 `URL: ${site}/services/${s.slug}/`,
@@ -354,12 +352,11 @@ try {
                 ...(brandsFor(s.slug).length ? [`Brands we install: ${brandLine(s.slug)}.`, ''] : []),
                 ...(s.faqs?.length ? s.faqs.flatMap(([q, a]) => [`Q: ${q}`, `A: ${a}`, '']) : []),
             ]),
-            ...bespokeLocalPages.flatMap((page) => [bespokePageToLlms(page, site), '']),
         ].join('\n');
 
         await fs.writeFile(path.join(outDir, 'llms.txt'), llms, 'utf-8');
         await fs.writeFile(path.join(outDir, 'llms-full.txt'), full, 'utf-8');
-        console.log(`Generated llms.txt (${services.length} services) and llms-full.txt -> ${path.relative(root, outDir) || outDir}`);
+        console.log(`Generated llms.txt (${liveServices.length} services) and llms-full.txt -> ${path.relative(root, outDir) || outDir}`);
     } catch (err) {
         console.error(`llms.txt generation failed: ${err?.message || String(err)}`);
         process.exitCode = 1;
@@ -381,13 +378,20 @@ try {
                     const sp = cut.lastIndexOf(' ');
                     return (sp > max * 0.6 ? cut.slice(0, sp) : cut).trim();
                 };
-                let title = (html.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1].trim();
+                const rawTitle = (html.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1].trim();
+                let title = rawTitle.replace(/ \| Brothers$/, ' | Brothers Remodelers');
                 let desc = (html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/i) || html.match(/<meta[^>]*content="([^"]*)"[^>]*name="description"/i) || [, ''])[1];
-                const shortTitle = clip(title, 60);
+                // Keep the full brand suffix. Clipping at 60 characters was cutting
+                // "| Brothers Remodelers" off the longer service titles.
+                const shortTitle = title.endsWith(' | Brothers Remodelers') ? title : clip(title, 60);
                 const shortDesc = clip(desc, 155);
                 let dirty = false;
+                if (title !== rawTitle) {
+                    html = html.replaceAll(rawTitle, title);
+                    dirty = true;
+                }
                 if (shortTitle !== title) {
-                    html = html.replace(title, shortTitle);
+                    html = html.replaceAll(title, shortTitle);
                     title = shortTitle;
                     dirty = true;
                 }

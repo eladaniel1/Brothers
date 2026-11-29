@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet';
 import BrandsSection from '@/components/BrandsSection';
 import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
+import { SITE, areaGraph, faqPageGraph, pageGraph, serviceHubGraph } from '@/data/schema';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { Check, Clock, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
@@ -81,6 +82,17 @@ export const CitiesWeServe = () => (
 export const ServicesPage = () => (
     <SiteLayout>
         <Meta title="Construction Services in the Tampa Bay & Sarasota Region | Brothers Remodelers" description="Explore our home remodeling services: whole-home renovations, kitchen and bathroom remodeling, home additions, commercial build-outs, concrete and foundations across the Tampa Bay and Sarasota region." />
+        <Helmet>
+            <script type="application/ld+json">{JSON.stringify(pageGraph({
+                url: `${SITE}/services/`,
+                name: 'Construction Services in the Tampa Bay & Sarasota Region | Brothers Remodelers',
+                description: 'Explore our home remodeling services: whole-home renovations, kitchen and bathroom remodeling, home additions, commercial build-outs, concrete and foundations across the Tampa Bay and Sarasota region.',
+                crumbs: [
+                    { name: 'Home', item: `${SITE}/` },
+                    { name: 'Services', item: `${SITE}/services/` },
+                ],
+            }))}</script>
+        </Helmet>
         <PageHero title="Construction Services" subtitle="Licensed home remodeling and general contracting services delivered by one Florida contractor across the Tampa Bay and Sarasota region." image={heroImage} crumbs={[{ label: 'Services' }]} />
         <Section width="wide">
             <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
@@ -105,47 +117,15 @@ export const ServiceDetailPage = () => {
     const metaDescription = service.metaDescription || `${service.summary} Licensed and insured ${lowerTitle(service.title)} contractors serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties.`;
     const canonicalUrl = `https://brothersremodelers.com/services/${service.slug}/`;
     const enh = serviceEnhancements[service.slug];
-    const webPageSchema = enh ? {
-        '@context': 'https://schema.org',
-        '@type': 'WebPage',
+    const hubSchema = serviceHubGraph({
+        slug: service.slug,
+        serviceType: service.title,
         name: metaTitle,
         description: metaDescription,
-        url: canonicalUrl,
-        isPartOf: { '@type': 'WebSite', name: company.name, url: 'https://brothersremodelers.com/' },
-        about: { '@type': 'Service', name: service.title },
-        breadcrumb: {
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-                { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://brothersremodelers.com/services/' },
-                { '@type': 'ListItem', position: 3, name: service.title, item: canonicalUrl },
-            ],
-        },
-    } : null;
-
-    const serviceSchema = {
-        '@context': 'https://schema.org',
-        '@type': 'Service',
-        serviceType: service.title,
-        provider: { '@id': 'https://brothersremodelers.com/#contractor' },
-        areaServed: 'Tampa Bay and Sarasota region, Florida',
-        description: service.summary,
+        summary: service.summary,
         brand: brandSchemaFor(service.slug),
-    };
-    const breadcrumbSchema = {
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-            { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://brothersremodelers.com/services/' },
-            { '@type': 'ListItem', position: 3, name: service.title, item: canonicalUrl },
-        ],
-    };
-    const faqSchema = service.faqs && service.faqs.length ? {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: service.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-    } : null;
+        faqs: service.faqs,
+    });
 
     return (
         <SiteLayout>
@@ -153,10 +133,7 @@ export const ServiceDetailPage = () => {
                 <title>{metaTitle}</title>
                 <meta name="description" content={metaDescription} />
                 <link rel="canonical" href={canonicalUrl} />
-                <script type="application/ld+json">{JSON.stringify(serviceSchema)}</script>
-                <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-                {webPageSchema && <script type="application/ld+json">{JSON.stringify(webPageSchema)}</script>}
-                {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
+                <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
             </Helmet>
             <PageHero title={service.title} subtitle={service.summary} image={service.image} crumbs={[{ label: 'Services', to: '/services' }, { label: service.title }]} />
             <Section width="wide">
@@ -399,6 +376,17 @@ export const ServiceDetailPage = () => {
 export const AreasPage = () => (
     <SiteLayout>
         <Meta title="Areas We Serve | Tampa Bay & Sarasota Home Remodelers | Brothers Remodelers" description="Brothers Remodelers serves Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties with licensed general contracting, renovations and concrete work." />
+        <Helmet>
+            <script type="application/ld+json">{JSON.stringify(pageGraph({
+                url: `${SITE}/areas-we-serve/`,
+                name: 'Areas We Serve | Tampa Bay & Sarasota Home Remodelers | Brothers Remodelers',
+                description: 'Brothers Remodelers serves Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties with licensed general contracting, renovations and concrete work.',
+                crumbs: [
+                    { name: 'Home', item: `${SITE}/` },
+                    { name: 'Areas We Serve', item: `${SITE}/areas-we-serve/` },
+                ],
+            }))}</script>
+        </Helmet>
         <PageHero title="Areas We Serve" subtitle="Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties." image={officeImage} crumbs={[{ label: 'Areas We Serve' }]} />
         <section className="sec"><div className="wrap"><GulfCoastMap /></div></section>
         <Section width="wide">
@@ -426,9 +414,26 @@ export const AreaDetailPage = ({ slugOverride }) => {
     const { slug } = useParams();
     const area = areas.find((a) => a.slug === (slugOverride ?? slug));
     if (!area) return <Navigate to="/areas-we-serve/" replace />;
+    const areaUrl = `${SITE}/areas-we-serve/${area.slug}/`;
+    const areaDescription = `Licensed home remodeler in ${area.city}, ${area.region}. Whole-home renovations, kitchens, bathrooms, additions and concrete work with free estimates.`;
     return (
         <SiteLayout>
-            <Meta title={`${area.city} Home Remodeler | Brothers Remodelers`} description={`Licensed home remodeler in ${area.city}, ${area.region}. Whole-home renovations, kitchens, bathrooms, additions and concrete work with free estimates.`} />
+            <Meta title={`${area.city} Home Remodeler | Brothers Remodelers`} description={areaDescription} />
+            <Helmet>
+                <script type="application/ld+json">{JSON.stringify(areaGraph({
+                    url: areaUrl,
+                    name: `${area.city} Home Remodeler | Brothers Remodelers`,
+                    description: areaDescription,
+                    serviceName: `Home remodeling in ${area.city}`,
+                    placeName: area.city,
+                    placeType: 'AdministrativeArea',
+                    crumbs: [
+                        { name: 'Home', item: `${SITE}/` },
+                        { name: 'Areas We Serve', item: `${SITE}/areas-we-serve/` },
+                        { name: area.city, item: areaUrl },
+                    ],
+                }))}</script>
+            </Helmet>
             <PageHero title={`${area.city} Home Remodeler`} subtitle={area.blurb} image={area.image} crumbs={[{ label: 'Areas We Serve', to: '/areas-we-serve' }, { label: area.city }]} />
             <Section width="wide">
                 <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
@@ -513,6 +518,18 @@ export const AreaDetailPage = ({ slugOverride }) => {
 export const AboutPage = () => (
     <SiteLayout>
         <Meta title="About | Brothers Remodelers" description="Brothers Remodelers is the name used by Republic Renovations Inc. License CGC1542451 is held by Daniel Alejandro Cardenas Romero, the qualifier." />
+        <Helmet>
+            <script type="application/ld+json">{JSON.stringify(pageGraph({
+                type: 'AboutPage',
+                url: `${SITE}/about/`,
+                name: 'About | Brothers Remodelers',
+                description: 'Brothers Remodelers is the name used by Republic Renovations Inc. License CGC1542451 is held by Daniel Alejandro Cardenas Romero, the qualifier.',
+                crumbs: [
+                    { name: 'Home', item: `${SITE}/` },
+                    { name: 'About', item: `${SITE}/about/` },
+                ],
+            }))}</script>
+        </Helmet>
         <PageHero title="A licensed remodeling contractor out of Tampa." subtitle="Brothers Remodelers is the name we use for remodeling across five Gulf Coast counties. License CGC1542451 is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc." image="/images/construction-site.webp" crumbs={[{ label: 'About' }]} />
         <section className="sec"><div className="wrap">
             <dl className="lic">
@@ -636,22 +653,46 @@ export const CareersPage = () => (
 export const FaqPage = () => (
     <SiteLayout>
         <Meta title="Frequently Asked Questions | Brothers Remodelers" description="Answers about licensing, pricing, timelines, change orders, warranties and service areas for Brothers Remodelers." />
+        <Helmet>
+            <script type="application/ld+json">{JSON.stringify(faqPageGraph({
+                url: `${SITE}/faq/`,
+                name: 'Frequently Asked Questions | Brothers Remodelers',
+                description: 'Answers about licensing, pricing, timelines, change orders, warranties and service areas for Brothers Remodelers.',
+                crumbs: [
+                    { name: 'Home', item: `${SITE}/` },
+                    { name: 'FAQ', item: `${SITE}/faq/` },
+                ],
+                faqs,
+            }))}</script>
+        </Helmet>
         <PageHero title="Frequently Asked Questions" subtitle="Straight answers to what owners ask before signing a construction contract." image={heroImage} crumbs={[{ label: 'FAQ' }]} />
         <Section width="narrow"><FaqList items={faqs} /></Section>
         <CtaBand />
     </SiteLayout>
 );
 
-const EstimatePage = ({ title, description }) => (
+const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
     <SiteLayout>
         <Meta title={title} description={description} />
+        <Helmet>
+            <script type="application/ld+json">{JSON.stringify(pageGraph({
+                type: pageType,
+                url: `${SITE}${path}`,
+                name: title,
+                description,
+                crumbs: [
+                    { name: 'Home', item: `${SITE}/` },
+                    { name: crumb, item: `${SITE}${path}` },
+                ],
+            }))}</script>
+        </Helmet>
         <section className="sec bg-paper" style={{ paddingTop: 72 }}>
             <div className="wrap">
-                <div className="crumbs on-light"><Link to="/">Home</Link> <span>/</span> Get an Estimate</div>
+                <div className="crumbs on-light"><Link to="/">Home</Link> <span>/</span> {crumb}</div>
                 <div className="split contact">
                     <div>
                         <Eyebrow>Free estimate</Eyebrow>
-                        <h1 className="page-h1">Get an estimate.</h1>
+                        <h1 className="page-h1">{h1}</h1>
                         <p className="lead" style={{ marginBottom: 40, maxWidth: 620 }}>Tell us a little about the job. We will call you back to set up a site visit, then send a written proposal.</p>
                         <QuoteForm bare />
                     </div>
@@ -672,11 +713,25 @@ const EstimatePage = ({ title, description }) => (
 );
 
 export const ContactPage = () => (
-    <EstimatePage title="Get an Estimate | Brothers Remodelers" description={`Get a remodeling estimate from Brothers Remodelers. Call ${company.phone} or send the form. Office at ${company.address}.`} />
+    <EstimatePage
+        title="Get an Estimate | Brothers Remodelers"
+        description={`Get a remodeling estimate from Brothers Remodelers. Call ${company.phone} or send the form. Office at ${company.address}.`}
+        h1="Contact us."
+        crumb="Contact"
+        path="/contact/"
+        pageType="ContactPage"
+    />
 );
 
 export const QuotePage = () => (
-    <EstimatePage title="Request a Quote | Brothers Remodelers" description="Tell us about the job. We will call you back to set up a site visit, then send a written proposal." />
+    <EstimatePage
+        title="Request a Quote | Brothers Remodelers"
+        description="Tell us about the job. We will call you back to set up a site visit, then send a written proposal."
+        h1="Request a quote."
+        crumb="Request a Quote"
+        path="/quote/"
+        pageType="WebPage"
+    />
 );
 
 export const PrivacyPage = () => (

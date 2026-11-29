@@ -14,6 +14,7 @@ const nav = [
     { label: 'Financing', to: '/financing/' },
     { label: 'About', to: '/about/' },
     { label: 'Contact', to: '/contact/' },
+    { label: 'Quote', to: '/quote/' },
 ];
 
 export const Logo = () => (
@@ -104,16 +105,14 @@ const Header = () => {
                         </button>
                     </div>
                 </div>
-                {open ? (
-                    <nav className="mnav" aria-label="Mobile">
-                        <Link className="mnav-logo" to="/" aria-label="Brothers Remodelers home">
-                            <img src={logoOnDarkUrl} alt="" width="62" height="40" />
-                        </Link>
-                        {nav.map((item) => (
-                            <Link key={item.to} to={item.to.endsWith('/') ? item.to : `${item.to}/`}>{item.label}</Link>
-                        ))}
-                    </nav>
-                ) : null}
+                <nav className="mnav" aria-label="Mobile" hidden={!open}>
+                    <Link className="mnav-logo" to="/" aria-label="Brothers Remodelers home">
+                        <img src={logoOnDarkUrl} alt="" width="62" height="40" />
+                    </Link>
+                    {nav.map((item) => (
+                        <Link key={item.to} to={item.to.endsWith('/') ? item.to : `${item.to}/`}>{item.label}</Link>
+                    ))}
+                </nav>
             </header>
         </>
     );
@@ -152,8 +151,8 @@ const Footer = () => (
                 <ul>
                     <li><Link to="/about/">About</Link></li>
                     <li><Link to="/financing/">Financing</Link></li>
-                    <li><Link to="/contact/">Get an Estimate</Link></li>
                     <li><Link to="/contact/">Contact</Link></li>
+                    <li><Link to="/quote/">Request a Quote</Link></li>
                 </ul>
             </div>
             <div>
@@ -175,7 +174,7 @@ const Footer = () => (
 const MobileBar = () => (
     <div className="mbar">
         <a className="btn btn-line" href={company.phoneHref}><PhoneIcon /> Call</a>
-        <Link className="btn btn-primary" to="/contact/">Get a Quote</Link>
+        <Link className="btn btn-primary" to="/quote/">Get a Quote</Link>
     </div>
 );
 
