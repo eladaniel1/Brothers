@@ -129,7 +129,7 @@ try {
             '    RewriteRule ^service-areas/?$ /areas-we-serve/ [R=301,L]',
             '    RewriteRule ^services/roofing(/.*)?$ /services/ [R=301,L]',
             '    RewriteRule ^services/roof-repair(/.*)?$ /services/ [R=301,L]',
-            '    RewriteRule ^services/roof-insulation/?$ /services/ [R=301,L]',
+            '    RewriteRule ^services/roof-insulation(/.*)?$ /services/ [R=301,L]',
             '    RewriteRule ^areas-we-serve/sarasota/university-park/?$ /areas-we-serve/manatee/university-park/ [R=301,L]',
             '    RewriteRule ^areas-we-serve/sarasota/lakewood-ranch/?$ /areas-we-serve/manatee/lakewood-ranch/ [R=301,L]',
             '    RewriteRule ^services/(ac-repair|plumbing|kitchen-remodeling|bathroom-remodeling|garage-doors|electrical|windows|pools|hvac|solar|epoxy-flooring|fencing|driveways)/(palm-harbor|new-port-richey|venice|temple-terrace|valrico|lutz|apollo-beach|plant-city|tarpon-springs|dunedin|pinellas-park|seminole|ellenton|parrish|palmetto|north-port|land-o-lakes)/?$ /services/$1/ [R=301,L]',
