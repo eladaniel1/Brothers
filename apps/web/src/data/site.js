@@ -5,7 +5,7 @@ export const company = {
     phone: '(855) 445-2551',
     phoneHref: 'tel:+18554452551',
     telephone: '+1-855-445-2551',
-    email: 'estimates@brothersremodelers.com',
+    email: 'support@brothersremodelers.com',
     address: '13542 N Florida Ave, Tampa, FL 33613',
     streetAddress: '13542 N Florida Ave',
     addressLocality: 'Tampa',
