@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet';
 import BrandsSection from '@/components/BrandsSection';
 import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
+import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
 import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
@@ -103,61 +104,15 @@ const relatedServices = [
     { slug: 'concrete-foundations', label: 'Concrete & Foundations' },
 ];
 
-const serviceSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    brand: brandSchemaFor('kitchen-remodeling'),
+const hubSchema = serviceHubGraph({
+    slug: 'kitchen-remodeling',
     serviceType: 'Kitchen Remodeling',
-    provider: { '@id': 'https://brothersremodelers.com/#contractor' },
-    areaServed: 'Tampa Bay and Sarasota region, Florida',
-    description:
-        'Full kitchen rebuilds including relocated plumbing, custom and semi-custom cabinetry, stone countertops, lighting and permits, managed end to end by a licensed Florida general contractor.',
-};
-
-const webPageSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
     name: META_TITLE,
     description: META_DESC,
-    url: 'https://brothersremodelers.com/services/kitchen-remodeling',
-    isPartOf: {
-        '@type': 'WebSite',
-        name: company.name,
-        url: 'https://brothersremodelers.com/',
-    },
-    about: {
-        '@type': 'Service',
-        name: 'Kitchen Remodeling',
-    },
-    breadcrumb: {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-            { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://brothersremodelers.com/services' },
-            { '@type': 'ListItem', position: 3, name: 'Kitchen Remodeling', item: 'https://brothersremodelers.com/services/kitchen-remodeling' },
-        ],
-    },
-};
-
-const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://brothersremodelers.com/services' },
-        { '@type': 'ListItem', position: 3, name: 'Kitchen Remodeling', item: 'https://brothersremodelers.com/services/kitchen-remodeling' },
-    ],
-};
-
-const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-        '@type': 'Question',
-        name: q,
-        acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-};
+    summary: 'Full kitchen rebuilds including relocated plumbing, custom and semi-custom cabinetry, stone countertops, lighting and permits, managed end to end by a licensed Florida general contractor.',
+    brand: brandSchemaFor('kitchen-remodeling'),
+    faqs,
+});
 
 const KitchenRemodelingPage = () => (
     <SiteLayout>
@@ -165,10 +120,7 @@ const KitchenRemodelingPage = () => (
             <title>{META_TITLE}</title>
             <meta name="description" content={META_DESC} />
             <link rel="canonical" href="https://brothersremodelers.com/services/kitchen-remodeling/" />
-            <script type="application/ld+json">{JSON.stringify(serviceSchema)}</script>
-            <script type="application/ld+json">{JSON.stringify(webPageSchema)}</script>
-            <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-            <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+            <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
         </Helmet>
 
         <PageHero

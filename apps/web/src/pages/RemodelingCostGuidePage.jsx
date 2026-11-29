@@ -75,8 +75,7 @@ const breadcrumbSchema = {
     '@type': 'BreadcrumbList',
     itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: ORG_URL },
-        { '@type': 'ListItem', position: 2, name: 'Guides' },
-        { '@type': 'ListItem', position: 3, name: 'Remodeling Costs', item: GUIDE_URL },
+        { '@type': 'ListItem', position: 2, name: 'Remodeling Costs', item: GUIDE_URL },
     ],
 };
 
@@ -125,7 +124,7 @@ const RemodelingCostGuidePage = () => (
             siteName={company.name}
         />
 
-        <PageHero title="What Affects Remodeling Costs in Tampa Bay and Sarasota" crumbs={[{ label: 'Guides' }, { label: 'Remodeling Costs' }]} />
+        <PageHero title="What Affects Remodeling Costs in Tampa Bay and Sarasota" crumbs={[{ label: 'Remodeling Costs' }]} />
 
         <article className="px-4 py-14 md:py-20">
             <div className="mx-auto max-w-[44rem]">

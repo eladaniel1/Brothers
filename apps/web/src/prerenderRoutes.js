@@ -7,6 +7,10 @@ import { allCities } from '@/data/allCities';
 import { tradePageCities } from '@/data/localCities';
 import { localTrades } from '@/data/localTrades';
 
+// These service URLs 301 to /services/ (see vercel.json). They are not
+// prerendered or listed in the sitemap.
+const REDIRECTED_SERVICE_SLUGS = new Set(['roofing', 'roof-repair', 'roof-insulation']);
+
 export function getRoutes() {
     const routes = [
         '/',
@@ -31,11 +35,13 @@ export function getRoutes() {
     ];
 
     for (const s of services) {
+        if (REDIRECTED_SERVICE_SLUGS.has(s.slug)) continue;
         routes.push(`/services/${s.slug}`);
     }
 
     // Trade-by-city pages, e.g. /services/ac-repair/st-petersburg.
     for (const t of localTrades) {
+        if (REDIRECTED_SERVICE_SLUGS.has(t.slug)) continue;
         for (const c of tradePageCities) {
             routes.push(`/services/${t.slug}/${c.slug}`);
         }

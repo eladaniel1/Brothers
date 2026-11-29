@@ -6,6 +6,7 @@ import { Check, Phone } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import { company, kitchenImage, projects } from '@/data/site';
+import { SITE, areaGraph } from '@/data/schema';
 import { cityProcess, homeownerInfo, getCity, citiesByCounty } from '@/data/allCities';
 
 const cityWork = [
@@ -20,29 +21,26 @@ const CityPage = () => {
     if (!city) return <Navigate to={`/areas-we-serve/${countySlug}`} replace />;
 
     const siblings = citiesByCounty(countySlug).filter((c) => c.slug !== city.slug);
-    const cityUrl = `https://brothersremodelers.com/areas-we-serve/${countySlug}/${city.slug}`;
-    const countyUrl = `https://brothersremodelers.com/areas-we-serve/${countySlug}`;
+    const cityUrl = `${SITE}/areas-we-serve/${countySlug}/${city.slug}/`;
+    const countyUrl = `${SITE}/areas-we-serve/${countySlug}/`;
 
     const structuredData = [
-        {
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-                { '@type': 'ListItem', position: 2, name: 'Areas We Serve', item: 'https://brothersremodelers.com/areas-we-serve' },
-                { '@type': 'ListItem', position: 3, name: city.countyName, item: countyUrl },
-                { '@type': 'ListItem', position: 4, name: city.name, item: cityUrl },
+        areaGraph({
+            url: cityUrl,
+            name: city.metaTitle,
+            description: city.metaDescription,
+            serviceName: `Home remodeling in ${city.name}`,
+            placeName: city.name,
+            placeType: 'City',
+            containedIn: `${city.countyName}, Florida`,
+            crumbs: [
+                { name: 'Home', item: `${SITE}/` },
+                { name: 'Areas We Serve', item: `${SITE}/areas-we-serve/` },
+                { name: city.countyName, item: countyUrl },
+                { name: city.name, item: cityUrl },
             ],
-        },
-        {
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: city.faqs.map(([q, a]) => ({
-                '@type': 'Question',
-                name: q,
-                acceptedAnswer: { '@type': 'Answer', text: a },
-            })),
-        },
+            faqs: city.faqs,
+        }),
     ];
 
     return (

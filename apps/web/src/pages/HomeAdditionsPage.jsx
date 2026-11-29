@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import BrandsSection from '@/components/BrandsSection';
 import { brandSchemaFor } from '@/data/brands';
+import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
 import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench, Home, Hammer } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
@@ -111,61 +112,15 @@ const relatedServices = [
     { slug: 'concrete-foundations', label: 'Concrete & Foundations' },
 ];
 
-const serviceSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    brand: brandSchemaFor('home-additions'),
+const hubSchema = serviceHubGraph({
+    slug: 'home-additions',
     serviceType: 'Home Additions & Extensions',
-    provider: { '@id': 'https://brothersremodelers.com/#contractor' },
-    areaServed: 'Tampa Bay and Sarasota region, Florida',
-    description:
-        'Home additions and extensions including engineered foundations, wind-code framing, roof tie-ins, impact-rated glazing and full mechanical rough-in, managed end to end by a licensed Florida general contractor.',
-};
-
-const webPageSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
     name: META_TITLE,
     description: META_DESC,
-    url: 'https://brothersremodelers.com/services/home-additions',
-    isPartOf: {
-        '@type': 'WebSite',
-        name: company.name,
-        url: 'https://brothersremodelers.com/',
-    },
-    about: {
-        '@type': 'Service',
-        name: 'Home Additions & Extensions',
-    },
-    breadcrumb: {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-            { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://brothersremodelers.com/services' },
-            { '@type': 'ListItem', position: 3, name: 'Home Additions & Extensions', item: 'https://brothersremodelers.com/services/home-additions' },
-        ],
-    },
-};
-
-const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://brothersremodelers.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://brothersremodelers.com/services' },
-        { '@type': 'ListItem', position: 3, name: 'Home Additions & Extensions', item: 'https://brothersremodelers.com/services/home-additions' },
-    ],
-};
-
-const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(([q, a]) => ({
-        '@type': 'Question',
-        name: q,
-        acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-};
+    summary: 'Home additions and extensions including engineered foundations, wind-code framing, roof tie-ins, impact-rated glazing and full mechanical rough-in, managed end to end by a licensed Florida general contractor.',
+    brand: brandSchemaFor('home-additions'),
+    faqs,
+});
 
 const HomeAdditionsPage = () => (
     <SiteLayout>
@@ -174,10 +129,7 @@ const HomeAdditionsPage = () => (
             <meta name="description" content={META_DESC} />
             <link rel="canonical" href="https://brothersremodelers.com/services/home-additions/" />
             <meta name="robots" content="index, follow" />
-            <script type="application/ld+json">{JSON.stringify(serviceSchema)}</script>
-            <script type="application/ld+json">{JSON.stringify(webPageSchema)}</script>
-            <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-            <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+            <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
         </Helmet>
 
         <PageHero

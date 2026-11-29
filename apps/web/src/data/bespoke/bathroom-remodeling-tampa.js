@@ -6,7 +6,7 @@ const page = {
     serviceType: 'Bathroom Remodeling',
     path: '/services/bathroom-remodeling/tampa/',
     title: 'Bathroom Remodeling in Tampa, FL',
-    metaTitle: 'Bathroom Remodeling in Tampa, FL | Brothers',
+    metaTitle: 'Bathroom Remodeling in Tampa, FL | Brothers Remodelers',
     metaDescription: 'Bathroom remodeling in Tampa, FL by Brothers Remodelers, license CGC1542451. City of Tampa permits, with a two-year workmanship warranty.',
     llmsSummary: '2026 Tampa bathroom costs are $14,500–$22,500 for a hall-bath pull-and-replace, $18,500–$31,000 for a curbless tub conversion, $28,000–$46,000 for a primary gut, and $48,000–$78,000+ for a structural suite. Permits inside the city go through Accela Citizen Access; Carrollwood, Town \'n\' Country, Westchase, and Lake Magdalene use HillsGovHub. South Tampa and Davis Islands use the FEMA 50% rule. License CGC1542451.',
     heroSubtitle: 'Hall baths in Seminole Heights bungalows, Hyde Park historic houses, Palma Ceia terrazzo ranches, Davis Islands flood-zone homes, Harbour Island condos, and New Tampa HOA primaries — permitted through City of Tampa Accela and built under FL CGC #CGC1542451.',

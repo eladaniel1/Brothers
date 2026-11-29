@@ -26,9 +26,11 @@ export const LAST_UPDATED = 'November 19, 2026';
 
 const words = (s) => s.trim().split(/\s+/).filter(Boolean);
 
+const BRAND_SUFFIX = ' | Brothers Remodelers';
+
 export const clipTitle = (s) => {
-    const clean = s.replace(/\s+/g, ' ').trim();
-    if (clean.length <= 60) return clean;
+    const clean = s.replace(/\s+/g, ' ').trim().replace(/ \| Brothers$/, BRAND_SUFFIX);
+    if (clean.length <= 60 || clean.endsWith(BRAND_SUFFIX)) return clean;
     const cut = clean.slice(0, 60);
     const space = cut.lastIndexOf(' ');
     return (space > 30 ? cut.slice(0, space) : cut).trim();
@@ -113,7 +115,7 @@ export const getLocalPageCopy = (tradeSlug, city) => {
 
     return {
         trade,
-        title: clipTitle(`${trade.name} in ${c} | Brothers`),
+        title: clipTitle(`${trade.name} in ${c} | Brothers Remodelers`),
         description: clipDescription(`${trade.name} in ${c}, ${city.county}. Brothers Remodelers files with ${city.permitOffice}. Written price. Two-year workmanship warranty.`),
         h1: `${trade.name} in ${c}, FL`,
         answerHeading: `Who handles ${t} in ${c}?`,
