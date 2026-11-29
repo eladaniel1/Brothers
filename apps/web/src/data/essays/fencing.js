@@ -1,6 +1,6 @@
 export const fencingEssays = {
     tampa: {
-        title: "Tampa Fence Layout, Posts, and Permits",
+        title: "Tampa Fence Layout, Posts, and Permits | Brothers Remodelers",
         description: "Tampa fence layout from your survey, with posts, panels, and gates. City or county permit. Brothers Remodelers, CGC1542451.",
         answer: "Brothers Remodelers lays out a Tampa fence from the survey you bring, then sets the posts, hangs the panels, and builds the gates. Most new fences need a permit and must stand on your side of the property line. License CGC1542451. The office is at 13542 N Florida Ave. Workmanship is warranted for two years.",
         included: [
@@ -36,7 +36,7 @@ export const fencingEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Fence from Your Survey",
+        title: "St. Petersburg Fence from Your Survey | Brothers Remodelers",
         description: "St. Petersburg fence posts, panels, and gates laid out from your survey. City permit. Brothers Remodelers, CGC1542451.",
         answer: "A new fence in St. Petersburg is laid out from your survey, on your side of the property line, then built as posts, panels, and gates. Most new fences need a City of St. Petersburg permit. Brothers Remodelers holds Florida license CGC1542451 and warrants the workmanship for two years.",
         included: [
@@ -73,7 +73,7 @@ export const fencingEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Fence Posts, Panels, Gates",
+        title: "Clearwater Fence Posts, Panels, Gates | Brothers Remodelers",
         description: "Clearwater fences laid out on your side of the survey line. City of Clearwater permit. CGC1542451. Two-year workmanship warranty.",
         answer: "Brothers Remodelers builds Clearwater fences from the survey: posts, panels, and the gates the yard needs. The new fence sits on your side of the line, and most new fences need a City of Clearwater permit. Bring the survey. We will not place that line from memory. License CGC1542451. Workmanship carries a two-year warranty.",
         included: [
@@ -109,7 +109,7 @@ export const fencingEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Fence Line and Permit Path",
+        title: "Sarasota Fence Line and Permit Path | Brothers Remodelers",
         description: "Sarasota fence layout from your survey. City permit inside the limits, Sarasota County outside. CGC1542451.",
         answer: "Fence work in Sarasota starts with your survey and ends with posts, panels, and gates on your side of the property line. Most new fences need a permit. Inside the city limits that permit is the City of Sarasota. Outside them it is Sarasota County. Brothers Remodelers, CGC1542451, warrants workmanship for two years.",
         included: [
@@ -145,7 +145,7 @@ export const fencingEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Fence Survey and Gates",
+        title: "Bradenton Fence Survey and Gates | Brothers Remodelers",
         description: "Bradenton fence posts, panels, and gates from your survey. City or Manatee County permit. License CGC1542451.",
         answer: "In Bradenton, Brothers Remodelers lays the fence out from the survey you own, then sets posts, panels, and gates on your side of the line. Most new fences are permitted. The city reviews addresses inside the limits. Manatee County reviews unincorporated addresses. License CGC1542451. The workmanship warranty is two years.",
         included: [
@@ -181,7 +181,7 @@ export const fencingEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Fence Permits, County Only",
+        title: "Brandon Fence Permits, County Only | Brothers Remodelers",
         description: "Brandon fence layout from your survey. Hillsborough County permit, posts, panels, and gates. CGC1542451.",
         answer: "Brandon is unincorporated, so a new fence is a Hillsborough County permit, not a city one. Most new fences need that permit. Brothers Remodelers still starts from your survey, keeps the fence on your side of the line, and builds the posts, panels, and gates. License CGC1542451. Workmanship is warranted for two years.",
         included: [
@@ -217,7 +217,7 @@ export const fencingEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Fence Layout and County File",
+        title: "Riverview Fence Layout and County File | Brothers Remodelers",
         description: "Riverview fences on your side of the survey line. Hillsborough County permit only. Brothers Remodelers, CGC1542451.",
         answer: "Riverview sits in unincorporated Hillsborough County, south of Brandon, and the county is the only permit counter for a new fence. Most new fences need the permit. Bring the survey. Brothers Remodelers lays the run out from your survey, on your side of the line, then installs posts, panels, and gates. CGC1542451. Two-year workmanship warranty.",
         included: [
@@ -254,7 +254,7 @@ export const fencingEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Fence, Pasco County",
+        title: "Wesley Chapel Fence, Pasco County | Brothers Remodelers",
         description: "Wesley Chapel fence posts, panels, and gates from your survey. Pasco County permit. Two-year workmanship warranty.",
         answer: "Wesley Chapel is unincorporated Pasco County, so the county reviews a new fence. Brothers Remodelers places it from your survey, on your side of the property line, and builds the posts, panels, and gates. Most new fences need that permit. License CGC1542451. Workmanship is covered for two years.",
         included: [
@@ -290,7 +290,7 @@ export const fencingEssays = {
         ],
     },
     largo: {
-        title: "Largo Fence, City or Pinellas County",
+        title: "Largo Fence, City or Pinellas County | Brothers Remodelers",
         description: "Largo fence layout from your survey. City of Largo inside the limits, Pinellas County outside. CGC1542451.",
         answer: "A Largo fence is built from your survey: posts, panels, and gates, on your side of the property line. Inside the city limits the City of Largo permits most new fences. Outside those limits the file is Pinellas County. Brothers Remodelers, license CGC1542451, warrants workmanship for two years.",
         included: [
@@ -326,7 +326,7 @@ export const fencingEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Fence by County Line",
+        title: "Lakewood Ranch Fence by County Line | Brothers Remodelers",
         description: "Lakewood Ranch fences from your survey. Manatee or Sarasota County permit, by the county line. CGC1542451.",
         answer: "Lakewood Ranch is unincorporated. The county line decides whether Manatee County or Sarasota County permits the fence. Brothers Remodelers lays the fence out from your survey, on your side of the line, as posts, panels, and gates. Most new fences need that permit. License CGC1542451. Two-year workmanship warranty.",
         included: [

@@ -2,7 +2,7 @@
 
 export const solarEssays = {
     tampa: {
-        title: "Tampa Solar Layout and Interconnection",
+        title: "Tampa Solar Layout and Interconnection | Brothers Remodelers",
         description: "Tampa solar: array layout, electrical path, building permit, and utility interconnection. Roofs are not replaced. License CGC1542451.",
         answer: "A Tampa solar project starts with the roof that is already there. Brothers Remodelers does not replace roofs. If that roof cannot carry the array, we say so before the job is scheduled. When it can, the layout, the electrical path, the building permit, and the utility interconnection are one scope under CGC1542451.",
         included: [
@@ -65,7 +65,7 @@ export const solarEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Solar, Roof Checked First",
+        title: "St. Petersburg Solar, Roof First | Brothers Remodelers",
         description: "St. Petersburg arrays laid out only after the roof is judged. Building permit, electrical path, and utility interconnection included.",
         answer: "St. Petersburg solar is refused, politely, when the roof cannot carry it. Brothers Remodelers does not put a new roof on in order to say yes. On a roof that can, we lay out the array, build the electrical path, pull the city building permit, and follow the utility interconnection. License CGC1542451. The city is incorporated and coastal.",
         included: [
@@ -128,7 +128,7 @@ export const solarEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Solar Arrays, Roof First",
+        title: "Clearwater Solar Arrays, Roof First | Brothers Remodelers",
         description: "Clearwater solar layout, electrical path, city building permit, and utility interconnection. Unfit roofs are declined before scheduling.",
         answer: "Clearwater solar is a layout, an electrical path, a City of Clearwater building permit, and a utility interconnection. It is not a roof replacement. Brothers Remodelers, CGC1542451, looks at the existing roof and says, before any schedule, whether it can carry the array. Clearwater is an incorporated coastal city in Pinellas County.",
         included: [
@@ -191,7 +191,7 @@ export const solarEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Solar Permit and Layout",
+        title: "Sarasota Solar Permit and Layout | Brothers Remodelers",
         description: "Sarasota arrays permitted by the city or Sarasota County. Layout, electrical path, interconnection. Roofs are not replaced.",
         answer: "Sarasota solar permits follow the lot. The City of Sarasota reviews an array inside the limits. Sarasota County reviews one outside them. Brothers Remodelers lays out the modules, builds the electrical path, and pursues utility interconnection under CGC1542451. If the roof cannot carry the array, we say so before scheduling. We do not replace roofs.",
         included: [
@@ -254,7 +254,7 @@ export const solarEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Solar, Structure Before Schedule",
+        title: "Bradenton Solar, Structure First | Brothers Remodelers",
         description: "Bradenton solar layout and electrical path. City or Manatee County permit. Interconnection included. No roof replacement.",
         answer: "Before a Bradenton array is scheduled, the roof has to be able to carry it. Brothers Remodelers does not replace roofs, so an unfit one is a stop. A fit one gets a layout, an electrical path, a building permit, and utility interconnection. Inside the limits the city permits it. Unincorporated addresses are Manatee County. CGC1542451.",
         included: [
@@ -317,7 +317,7 @@ export const solarEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Solar Layout and County Permit",
+        title: "Brandon Solar Layout and County Permit | Brothers Remodelers",
         description: "Brandon solar for roofs that can carry an array. Hillsborough County building permit, electrical path, and utility interconnection.",
         answer: "Brandon is unincorporated, so a solar building permit is Hillsborough County and only Hillsborough County. Brothers Remodelers checks that the roof can carry the array before scheduling anything. We do not replace roofs. A qualifying roof gets a layout, an electrical path, and utility interconnection under license CGC1542451.",
         included: [
@@ -380,7 +380,7 @@ export const solarEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Solar on a Fit Roof",
+        title: "Riverview Solar on a Fit Roof | Brothers Remodelers",
         description: "Riverview solar south of Brandon: county building permit, array layout, electrical path, and utility interconnection. No reroof.",
         answer: "South of Brandon, Riverview solar is still a Hillsborough County building permit. Brothers Remodelers will not schedule an array on a roof that cannot carry it, and we will not replace that roof. When the roof is fit, the work is layout, electrical path, and utility interconnection, under CGC1542451.",
         included: [
@@ -443,7 +443,7 @@ export const solarEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Solar and Pasco Permit",
+        title: "Wesley Chapel Solar and Pasco Permit | Brothers Remodelers",
         description: "Wesley Chapel arrays permitted by Pasco County after the roof is accepted. Electrical path and utility interconnection included. No reroof.",
         answer: "Wesley Chapel solar permits belong to Pasco County, because the community is unincorporated. Brothers Remodelers first decides whether the roof can carry an array and will not schedule one that cannot. We do not replace roofs. The living project is layout, electrical path, building permit, and utility interconnection, license CGC1542451.",
         included: [
@@ -506,7 +506,7 @@ export const solarEssays = {
         ],
     },
     largo: {
-        title: "Largo Solar Layout and Interconnection",
+        title: "Largo Solar Layout and Interconnection | Brothers Remodelers",
         description: "Largo solar filed with the city or Pinellas County. Roof judged before scheduling. Electrical path and utility interconnection included.",
         answer: "A Largo array is permitted by the City of Largo inside the limits and by Pinellas County outside them. Brothers Remodelers will not schedule it unless the existing roof can carry the modules, and we do not replace roofs. The scope that proceeds is layout, electrical path, building permit, and utility interconnection. CGC1542451.",
         included: [
@@ -569,7 +569,7 @@ export const solarEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Solar by County Line",
+        title: "Lakewood Ranch Solar by County Line | Brothers Remodelers",
         description: "Lakewood Ranch solar, Manatee or Sarasota County by the lot. Not coastal. Roof checked before scheduling. No roof replacement.",
         answer: "Lakewood Ranch is unincorporated and not coastal. The solar building permit is Manatee County or Sarasota County, by the side of the line the house is on. Brothers Remodelers lays out the array and the electrical path, and files utility interconnection, only after the roof proves it can carry the modules. We do not replace roofs. CGC1542451.",
         included: [

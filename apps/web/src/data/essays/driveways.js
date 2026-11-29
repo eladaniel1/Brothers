@@ -1,6 +1,6 @@
 export const drivewayEssays = {
     tampa: {
-        title: "Tampa Driveway Replacement and Aprons",
+        title: "Tampa Driveway Replacement and Aprons | Brothers Remodelers",
         description: "Tampa driveways rebuilt with a compacted base, concrete or pavers, and slope away from the house. Apron permits. CGC1542451.",
         answer: "Brothers Remodelers replaces a Tampa driveway by removing the old surface, compacting a new base, and placing concrete or pavers that slope water away from the house. The apron at the street is often public right of way and needs a permit. License CGC1542451. Workmanship is warranted for two years.",
         included: [
@@ -36,7 +36,7 @@ export const drivewayEssays = {
         ],
     },
     "st-petersburg": {
-        title: "St. Petersburg Driveways and Street Aprons",
+        title: "St. Petersburg Driveways and Aprons | Brothers Remodelers",
         description: "St. Petersburg driveway replacement: removal, compacted base, concrete or pavers, slope off the house. City apron permit.",
         answer: "A St. Petersburg driveway replacement takes out the old surface, builds a compacted base, and finishes in concrete or pavers sloped away from the house. Where the apron enters the public right of way, the City of St. Petersburg permit is part of the job. Brothers Remodelers, CGC1542451, warrants workmanship for two years.",
         included: [
@@ -72,7 +72,7 @@ export const drivewayEssays = {
         ],
     },
     clearwater: {
-        title: "Clearwater Driveway Base and Apron",
+        title: "Clearwater Driveway Base and Apron | Brothers Remodelers",
         description: "Clearwater driveways: old surface removed, base compacted, concrete or pavers sloped off the house. City apron permit.",
         answer: "Clearwater driveway work, done by Brothers Remodelers under CGC1542451, removes the failed surface, compacts the base, and installs concrete or pavers so water moves away from the house. The street apron is often public right of way and is permitted with the City of Clearwater. The workmanship warranty is two years.",
         included: [
@@ -108,7 +108,7 @@ export const drivewayEssays = {
         ],
     },
     sarasota: {
-        title: "Sarasota Driveway Slope and Right of Way",
+        title: "Sarasota Driveway and Right of Way | Brothers Remodelers",
         description: "Sarasota driveway removal, compacted base, and concrete or pavers. City permit inside the limits, county outside.",
         answer: "Replacing a driveway in Sarasota means removing the old surface, compacting the base, and placing concrete or pavers sloped away from the house. The apron is often in the public right of way and needs a permit from the City of Sarasota or from Sarasota County, matching the parcel. CGC1542451. Two-year workmanship warranty.",
         included: [
@@ -144,7 +144,7 @@ export const drivewayEssays = {
         ],
     },
     bradenton: {
-        title: "Bradenton Driveways, City or County",
+        title: "Bradenton Driveways, City or County | Brothers Remodelers",
         description: "Bradenton driveways rebuilt to drain off the house. City of Bradenton or Manatee County apron permit. CGC1542451.",
         answer: "Brothers Remodelers replaces Bradenton driveways by taking out the old surface, compacting a base, and installing concrete or pavers that send water away from the house. An apron in the public right of way needs a permit, city or Manatee County depending on the limits. License CGC1542451. Workmanship is warranted for two years.",
         included: [
@@ -180,7 +180,7 @@ export const drivewayEssays = {
         ],
     },
     brandon: {
-        title: "Brandon Driveway Replacement, County File",
+        title: "Brandon Driveway Replacement, County | Brothers Remodelers",
         description: "Brandon driveways in unincorporated Hillsborough County. Removal, compacted base, concrete or pavers, apron permit.",
         answer: "Brandon driveways are Hillsborough County work because the community is unincorporated. Brothers Remodelers removes the old surface, compacts the base, and places concrete or pavers sloped away from the house. A street apron in the public right of way is a county permit. CGC1542451. Workmanship is warranted for two years.",
         included: [
@@ -216,7 +216,7 @@ export const drivewayEssays = {
         ],
     },
     riverview: {
-        title: "Riverview Driveways South of Brandon",
+        title: "Riverview Driveways South of Brandon | Brothers Remodelers",
         description: "Riverview driveway replacement under Hillsborough County. Compacted base, concrete or pavers, water away from the house.",
         answer: "South of Brandon, a Riverview driveway is an unincorporated Hillsborough County project. We remove the old surface, compact the base, and finish with concrete or pavers that slope water away from the house. The street apron often sits in public right of way and needs a permit. The contract warrants workmanship for two years under license CGC1542451.",
         included: [
@@ -252,7 +252,7 @@ export const drivewayEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Wesley Chapel Driveways, Pasco County",
+        title: "Wesley Chapel Driveways, Pasco County | Brothers Remodelers",
         description: "Wesley Chapel driveway replacement permitted by Pasco County. Compacted base, concrete or pavers, slope off the house.",
         answer: "Wesley Chapel is unincorporated Pasco County, and Pasco reviews the driveway apron when that apron is public right of way. Brothers Remodelers removes the old surface, compacts the base, and installs concrete or pavers sloped away from the house. License CGC1542451. The workmanship warranty runs two years.",
         included: [
@@ -288,7 +288,7 @@ export const drivewayEssays = {
         ],
     },
     largo: {
-        title: "Largo Driveway Aprons, City or County",
+        title: "Largo Driveway Aprons, City or County | Brothers Remodelers",
         description: "Largo driveways sloped off the house, with a compacted base. City of Largo or Pinellas County apron permit. CGC1542451.",
         answer: "Driveway replacement in Largo removes the old surface, rebuilds a compacted base, and places concrete or pavers so water leaves the house. The apron is often public right of way. Inside city limits the City of Largo permits it. Outside them, Pinellas County does. We warrant the workmanship for two years under CGC1542451.",
         included: [
@@ -324,7 +324,7 @@ export const drivewayEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Lakewood Ranch Driveways by County",
+        title: "Lakewood Ranch Driveways by County | Brothers Remodelers",
         description: "Lakewood Ranch driveways permitted by Manatee or Sarasota County. Compacted base, concrete or pavers, apron filing.",
         answer: "Lakewood Ranch has no city driveway permit. Manatee County or Sarasota County reviews the apron, depending on the county line, because the apron is often public right of way. We take out the old surface, compact a base, and set concrete or pavers so water slopes away from the house. CGC1542451. Two-year workmanship warranty.",
         included: [
