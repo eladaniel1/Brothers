@@ -414,10 +414,11 @@ try {
                     html = html.replace('</head>', `${bits.join('')}</head>`);
                     dirty = true;
                 }
-                html = html.replace(/<img\b([^>]*?)>/g, (full, attrs) => {
-                    if (/\bloading=/.test(attrs) || /hero-img|class="logo"|ftr-logo|fetchpriority="high"|fetchPriority/.test(attrs)) return full;
+                html = html.replace(/<img\b([^>]*?)\/?>/g, (full, attrs) => {
+                    const clean = attrs.replace(/\s*\/\s*$/, '');
+                    if (/\bloading=/.test(clean) || /hero-img|class="logo"|ftr-logo|fetchpriority="high"|fetchPriority/.test(clean)) return full;
                     dirty = true;
-                    return `<img${attrs} loading="lazy" decoding="async">`;
+                    return `<img${clean} loading="lazy" decoding="async">`;
                 });
                 const slashed = html.replace(/href="(\/[^"#?]*)"/g, (full, href) => {
                     if (href === '/' || href.endsWith('/') || href.startsWith('/assets') || href.startsWith('/images') || href.startsWith('/fonts') || /\.[a-z0-9]+$/i.test(href)) return full;
