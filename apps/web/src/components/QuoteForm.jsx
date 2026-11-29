@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { CheckCircle2, Loader2, AlertTriangle } from 'lucide-react';
-import { services, areas } from '@/data/site';
+import { services, areas, company } from '@/data/site';
 
 const empty = { name: '', email: '', phone: '', city: '', service: '', budget: '', timeline: '', message: '', company_website: '' };
 
@@ -21,6 +21,15 @@ const field = 'min-h-[44px] w-full border border-neutral-300 bg-white px-3 py-2 
 const label = 'text-xs font-bold uppercase tracking-widest text-neutral-600';
 
 const projectTypes = ['Kitchen', 'Bathroom', 'Addition', 'Whole home', 'Concrete', 'Other'];
+
+const consentLink = 'font-semibold text-[var(--navy)] underline decoration-[var(--sand-600)] underline-offset-2 hover:text-[var(--bronze)]';
+
+const ConsentNotice = ({ className }) => (
+    <p className={className} data-consent-notice>
+        By submitting this form, you agree that {company.name} may call and text you at the number you provided, including by automated means, about your project and estimate. Consent is not a condition of purchase. Message and data rates may apply; message frequency varies. Reply STOP to opt out or HELP for help. We never sell your information. See our{' '}
+        <Link to="/privacy/" className={consentLink}>Privacy Policy</Link>.
+    </p>
+);
 
 const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '' }) => {
     const location = useLocation();
@@ -108,7 +117,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                 <div className="full"><label htmlFor="qf-message">About the project</label><textarea id="qf-message" value={form.message} onChange={set('message')} placeholder="What do you want done?" /></div>
                 {status === 'error' ? <p className="full fine">{error}</p> : null}
                 <div className="full"><button className="btn btn-primary" type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Sending…' : 'Request My Estimate'}</button></div>
-                <p className="full fine">By sending this form you agree to be contacted about your project by phone, text or email.</p>
+                <ConsentNotice className="full fine leading-relaxed" />
             </form>
         );
     }
@@ -188,7 +197,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                 {status === 'loading' && <Loader2 className="h-4 w-4 animate-spin" />}
                 {status === 'loading' ? 'Sending…' : 'Get My Free Estimate'}
             </button>
-            <p className="mt-3 text-xs text-neutral-500">We reply within one business day. Your details are never sold or shared.</p>
+            <ConsentNotice className="mt-3 text-sm leading-relaxed text-[var(--slate)]" />
         </form>
     );
 };

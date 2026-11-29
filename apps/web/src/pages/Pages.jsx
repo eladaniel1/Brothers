@@ -743,6 +743,10 @@ export const PrivacyPage = () => (
                 <p>We collect only the details you submit through our quote and contact forms: name, email, phone, project location and project description. We use them to prepare your estimate and to contact you about your project.</p>
                 <p>We do not sell or rent your information. We share it only with team members and trade partners who need it to price or perform your work.</p>
                 <p>To request deletion of your information, email <a className="font-semibold underline" href={`mailto:${company.email}`}>{company.email}</a>.</p>
+                <h2 id="information-we-collect" className="!mt-10 text-3xl font-bold leading-tight">Information we collect and how we use it</h2>
+                <p>We collect the name, phone, email, ZIP or project location, and project details you submit. We use that information only to contact you about your request, schedule estimates, and provide our services. We do not sell, rent, or trade your personal information, and we do not share your phone number or text-messaging consent with third parties or affiliates for their marketing.</p>
+                <h2 id="calls-and-text-messages" className="!mt-10 text-3xl font-bold leading-tight">Calls and text messages</h2>
+                <p>By submitting a form, you consent to calls and text messages from {company.name} about your project and estimate. Message and data rates may apply, and message frequency varies. Reply STOP to opt out or HELP for help. To have your information updated or deleted, contact <a className="font-semibold underline" href="mailto:support@brothersremodelers.com">support@brothersremodelers.com</a>.</p>
             </Prose>
         </Section>
     </SiteLayout>
