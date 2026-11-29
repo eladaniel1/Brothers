@@ -29,6 +29,11 @@
       "permanent": true
     },
     {
+      "source": "/services/roofing/:city/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
       "source": "/services/roof-repair",
       "destination": "/services/",
       "permanent": true
@@ -44,12 +49,27 @@
       "permanent": true
     },
     {
+      "source": "/services/roof-repair/:city/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
       "source": "/services/roof-insulation",
       "destination": "/services/",
       "permanent": true
     },
     {
       "source": "/services/roof-insulation/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-insulation/:city",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/roof-insulation/:city/",
       "destination": "/services/",
       "permanent": true
     },
