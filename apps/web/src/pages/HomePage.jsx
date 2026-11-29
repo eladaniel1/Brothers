@@ -57,7 +57,7 @@ const HomePage = () => (
             <title>Tampa Bay Remodeling | Brothers Remodelers</title>
             <meta name="description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <link rel="canonical" href="https://brothersremodelers.com/" />
-            <link rel="preload" as="image" href="/images/hero-great-room.webp" fetchpriority="high" />
+            <link rel="preload" as="image" href="/images/hero-great-room-768.webp" fetchpriority="high" />
             <meta property="og:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
             <meta property="og:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta property="og:url" content="https://brothersremodelers.com/" />
