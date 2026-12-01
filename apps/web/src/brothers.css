@@ -163,8 +163,29 @@ fieldset.full legend{font-size:12px;font-weight:700;letter-spacing:.08em;text-tr
 .offer-note{max-width:860px;margin-top:22px;font-size:15px;line-height:1.55;color:var(--slate)}
 .lender-logos{display:grid;grid-template-columns:1fr;gap:12px;list-style:none;margin:28px 0 0;padding:0}
 .lender-logos li{display:flex;align-items:center;justify-content:center;min-height:84px;padding:16px 20px;background:var(--paper);border:1px solid var(--line)}
-.lender-logos li.on-navy{background:var(--navy)}
 .lender-logos img{display:block;height:40px;max-width:100%;width:auto;object-fit:contain}
+.fin-cards{display:grid;grid-template-columns:1fr;gap:14px}
+.fin-card{background:#fff;border:1px solid var(--line);border-top:2px solid var(--navy);padding:22px 22px 20px}
+.fin-card svg{width:28px;height:28px;stroke:var(--navy);fill:none;stroke-width:1.6}
+.fin-card h3{font-size:26px;margin:12px 0 8px}
+.fin-card p{margin:0;font-size:16px;line-height:1.5;color:#2f3845}
+.fin-start{margin-top:36px}
+.fin-start h3{font-size:32px;margin-bottom:18px}
+.fin-options{display:grid;grid-template-columns:1fr;gap:18px}
+.fin-option{border:2px solid var(--navy);background:var(--paper);padding:26px 24px}
+.fin-option h3{font-size:32px;margin-bottom:10px}
+.fin-option > p{margin:0 0 16px;font-size:16.5px;line-height:1.55;color:#2f3845}
+.fin-option dl{margin:0}
+.fin-option dl div{padding:12px 0;border-top:1px solid var(--line)}
+.fin-option dt{font:700 12px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--bronze);margin-bottom:6px}
+.fin-option dd{margin:0;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.fin-sources{margin-top:8px}
+.fin-sources li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.45}
+.fin-sources a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--sand-600);text-underline-offset:3px}
+@media (min-width:761px){
+  .fin-cards{grid-template-columns:1fr 1fr;gap:16px}
+  .fin-options{grid-template-columns:1fr 1fr;align-items:start}
+}
 @media (min-width:761px){.lender-logos{grid-template-columns:repeat(4,1fr);gap:16px}}
 
 /* why */
