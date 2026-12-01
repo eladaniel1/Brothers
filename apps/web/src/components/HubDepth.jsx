@@ -39,7 +39,7 @@ const sources = [
 const answers = {
     'kitchen-remodeling': 'Brothers Remodelers rebuilds kitchens in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. In Florida, moving plumbing, wiring, or a gas line needs a permit from your city or county. We handle that filing, and you see the full scope before anyone opens a wall.',
     'bathroom-remodeling': 'Brothers Remodelers rebuilds bathrooms in Tampa Bay and Sarasota. In Florida, a new shower pan, valve, or circuit needs a permit from your city or county. The wet wall is waterproofed before any tile goes on, and you see the scope before demolition.',
-    'windows': 'Brothers Remodelers replaces windows in Tampa Bay and Sarasota, outside the high-velocity hurricane zone. If your house sits in a wind-borne debris region, the new glass needs opening protection and a Florida product approval. We file the permit with the city or county for your address.',
+    'windows': 'Brothers Remodelers installs impact windows in Tampa Bay and Sarasota. Laminated impact glass resists wind-borne debris where the Florida Building Code puts the house in that region. A standard window with an approved shutter is the other code path. The product needs a Florida product approval for that wall, and we file the permit with your city or county.',
     hvac: 'Brothers Remodelers coordinates air-conditioning replacement across Tampa Bay and Sarasota. A licensed air-conditioning contractor does the mechanical work. Changing the whole system needs a mechanical permit from your city or county, and you see that scope before any equipment is ordered.',
     'home-additions': 'Brothers Remodelers builds room additions in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. An addition is new structure, so your city or county reviews it under the Florida Building Code. Wind design follows your address, and flood rules apply when the map says they do.',
 };
@@ -65,14 +65,14 @@ const extraFaqs = {
         ['Can I finance a bathroom remodel?', 'Yes. Service Finance, Ygrene, Renew Financial, and GreenSky are the partners, subject to credit approval. You see the scope before anyone talks about a payment.'],
     ],
     windows: [
-        ['When does a replacement window need opening protection?', 'When the wall is in a wind-borne debris region under the Florida Building Code. That region is not the same thing as the high-velocity hurricane zone. Tampa Bay and Sarasota are outside the high-velocity zone, and many sites here are still in the debris region. The design pressure of that wall decides the product.'],
-        ['What is a Florida product approval?', 'It is the approval the Florida Building Code uses for a window, door, or shutter. The product has to be approved for the design pressure of the wall it goes in. A Miami-Dade notice of acceptance is the high-velocity hurricane zone path. Outside that zone we use a Florida product approval that matches the site.'],
-        ['Do impact windows qualify for My Safe Florida Home?', 'Opening protection is one of the items the program and a wind-mitigation inspection look at, when the program is funded. The grant is the state’s, and any insurance credit is the insurer’s.'],
-        ['Who permits window replacement?', 'The city, if the house is inside Tampa, St. Petersburg, Clearwater, Sarasota, or another city. The county, if it is unincorporated. § 553.79 is why a replacement opening needs a permit. We file it and book the inspection.'],
-        ['Are Tampa Bay windows the same specification as Miami?', 'No. Miami-Dade and Broward are the high-velocity hurricane zone, with their own test protocols. A Tampa or Sarasota wall gets the approval that matches its own design pressure.'],
-        ['What drives the cost of new windows, without a price list?', 'The number of openings, the design pressure, impact glass versus an approved shutter, the frame in salt air, and whether any opening gets larger. After we measure the house, you see those items in the scope. There is no statewide price on this page.'],
-        ['Is there a page just for impact windows?', 'Yes. The impact-windows page sits under this hub and covers opening protection where the code requires it.'],
-        ['Can windows be financed?', 'Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. The proposal is written first.'],
+        ['When does an impact window become the code path?', 'When the wall is in a wind-borne debris region under the Florida Building Code. That region is separate from the high-velocity hurricane zone. Tampa Bay and Sarasota are outside the high-velocity zone, and many houses here are still in the debris region. Laminated impact glass is one compliant path. An approved shutter over a standard window is the other.'],
+        ['What is a Florida product approval?', 'It is the approval the Florida Building Code uses for an impact window, a door, or a shutter. The product has to be approved for the design pressure of the wall it goes in. A Miami-Dade notice of acceptance is the high-velocity hurricane zone path. On a Tampa Bay or Sarasota wall we use a Florida product approval that matches the site, and an NOA only when that approval also covers the address.'],
+        ['Do impact windows qualify for a wind-mitigation discount?', 'Opening protection is one of the items My Safe Florida Home and a wind-mitigation inspection can record, when the program is funded. Any discount is the insurer’s decision after that inspection. We install the specified product. We do not quote a premium.'],
+        ['Who permits impact window replacement?', 'The city, if the house is inside Tampa, St. Petersburg, Clearwater, Sarasota, or another city. The county, if it is unincorporated. § 553.79 is why a replacement opening needs a permit. We file it and book the inspection.'],
+        ['Are Tampa Bay impact windows the same specification as Miami?', 'No. Miami-Dade and Broward are the high-velocity hurricane zone, with their own test protocols. An impact window in Tampa or Sarasota is specified to the design pressure of that wall.'],
+        ['What changes the cost of impact windows, without a price list?', 'The number of openings, the design pressure, laminated impact glass versus an approved shutter, the frame in salt air, and whether any opening gets larger. After we measure the house, those items are in the scope. There is no statewide price on this page.'],
+        ['Is there a longer page on opening protection?', 'Yes. The page under this hub goes further into the code path. This page is the impact-window overview for Tampa Bay and Sarasota.'],
+        ['Can impact windows be financed?', 'Yes, through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. You see the scope before anyone talks about a payment.'],
     ],
     hvac: [
         ['Who is licensed to change an air conditioner in Florida?', 'An air-conditioning contractor licensed with the Department of Business and Professional Regulation. That partner does the mechanical work. Brothers Remodelers coordinates the project. Their license is not a general contractor license.'],
@@ -106,9 +106,9 @@ const articles = {
         ['Slab floors, salt, and floods', 'Most houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota are slab-on-grade. Moving a shower drain means cutting that slab. We locate the drain with the pan layout before demolition, because a missed drain is a second cut. Coastal bathrooms also take salt air on metal trim and on a window frame. A bathroom in a mapped flood zone follows the same FEMA substantial-improvement test as any other room, and a single bath usually stays under it. We still ask whether the house is in a mapped flood zone before we price a gut.'],
     ],
     windows: [
-        ['Opening protection is the code question', 'On this coast, a window replacement starts as a wind question. The Florida Building Commission’s code separates the high-velocity hurricane zone, Miami-Dade and Broward, from the rest of the state. Brothers Remodelers works in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Those counties sit outside the high-velocity zone, and they still have wind design. Where the house is in a wind-borne debris region, the new opening needs protection: impact glass or an approved shutter, tested for the design pressure of that wall.', 'The product has to carry a Florida product approval that matches that pressure. A label from a different approval, or a unit that was fine on a lower-pressure wall, is not a substitute. The product is named in the permit set. If the whole job is opening protection, the impact-windows page under this hub is the longer read.'],
-        ['What a permit is actually for', 'Replacing the glass in an existing opening is still an alteration, and § 553.79 is the law that requires the permit. The city reviews it inside Tampa, St. Petersburg, Clearwater, and the City of Sarasota. The county reviews it in unincorporated Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Palm Harbor is unincorporated Pinellas, so that application goes to the county.', 'My Safe Florida Home is the state program that has funded wind-mitigation inspections and opening-protection grants when the legislature funds it. An inspection can record the protection you installed. Any insurance credit comes from the insurer after that inspection. We install the product that was specified.'],
-        ['Salt, water, and the frame', 'A vinyl or aluminum frame that survives inland heat can pit on the Intracoastal or the Gulf. Coastal St. Petersburg, Clearwater, Sarasota, and the barrier islands need a finish specified for salt. The same house in Wesley Chapel or east Manatee still needs wind design and heat, with less salt on the frame. The scope names the frame for that exposure. A house in a flood zone has one more check. Changing an opening does not, by itself, decide substantial improvement. FEMA’s threshold compares the cost of the work with the building’s value, and the flood reviewer is the one who makes that comparison.'],
+        ['What does the wind-borne debris region require in Tampa Bay and Sarasota?', 'Impact windows are a wind question before they are a style question. The Florida Building Commission’s code separates the high-velocity hurricane zone, Miami-Dade and Broward, from the rest of the state. Brothers Remodelers works in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Those counties sit outside the high-velocity zone, and they still have wind design. Where the house is in a wind-borne debris region, the new opening needs protection tested for the design pressure of that wall. Laminated impact glass is the protection that stays in the frame. An approved shutter over a standard window is the other path the code allows.', 'The product has to carry a Florida product approval that matches that pressure. A label from a different approval, or a unit that was fine on a lower-pressure wall, is not a substitute. The impact window, or the shutter, is named in the permit set. A longer explanation of the code path sits on the opening-protection page under this hub.'],
+        ['Impact windows or standard windows with shutters?', 'Laminated impact glass has an interlayer that holds the opening together if debris strikes it. You do not put it up before a storm. It is the window. A shutter or a panel can meet the same wind-borne debris rule when its own approval covers that wall, and it protects the glass only while it is deployed. Households that want the opening clear on an ordinary afternoon usually choose the impact unit. Households that already have a shutter plan, and want to keep a standard window, can stay on that path when the approval matches. We specify one path and install that product. Substituting a unit from stock, with a different approval, is how a final inspection fails.', 'Replacing the glass in an existing opening is still an alteration, and Florida Statutes § 553.79 is why it needs a permit. The city reviews it inside Tampa, St. Petersburg, Clearwater, and the City of Sarasota. The county reviews it in unincorporated Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Palm Harbor is unincorporated Pinellas, so that application goes to the county.'],
+        ['What do a Florida product approval and a Miami-Dade NOA mean here?', 'A Florida product approval is the statewide approval the building department looks for on an impact window or a shutter. The Florida Building Commission publishes that program with the code. A Miami-Dade notice of acceptance is the approval path inside the high-velocity hurricane zone. Tampa Bay and Sarasota are outside that zone, so an NOA is used on a house here only when the approval also covers the design pressure at the address. We do not carry a Miami detail onto a local wall just because the label is familiar.', 'My Safe Florida Home is the state program that has funded wind-mitigation inspections and opening-protection grants when the legislature funds it. An inspection can record impact glass or approved shutters. Any wind-mitigation discount comes from the insurer after that inspection. We leave you the product approvals. We do not quote a premium. Salt air is the other local fact. A frame that survives inland heat can pit on the Intracoastal or the Gulf, so coastal St. Petersburg, Clearwater, Sarasota, and the barrier islands get a finish specified for salt. The same impact window in Wesley Chapel or east Manatee still needs the wind approval, with less salt on the hardware.'],
     ],
     hvac: [
         ['A general contractor does not replace the refrigerant system', 'Florida licenses air-conditioning work as its own trade. The Department of Business and Professional Regulation license search is where you confirm that the mechanical contractor is licensed. Brothers Remodelers coordinates the replacement: the scope, the permit path, and the schedule. A licensed air-conditioning partner does the mechanical work. That license is theirs, and you can look it up yourself.', 'Changing the system is a mechanical alteration, and § 553.79 is why it needs a permit. The city or county mechanical inspector looks at a replacement. A repair of a failed part lives on the AC repair page. This page is the replacement.'],
@@ -138,11 +138,11 @@ const facts = {
         ['Related pages', 'Tub-to-shower conversions, walk-in showers, walk-in tubs, and Venice bathrooms each have their own page.'],
     ],
     windows: [
-        ['Zone', 'Tampa Bay and Sarasota sit outside the high-velocity hurricane zone, and the wind-borne debris region is a separate test.'],
-        ['Approval', 'The new window needs a Florida product approval that matches the design pressure of that wall.'],
-        ['Permit', 'Your city or county building department reviews the replacement.'],
-        ['Insurance', 'My Safe Florida Home can look at opening protection, and any premium change is the insurer’s decision.'],
-        ['Deeper page', 'Projects that are mainly about opening protection have their own impact-windows page.'],
+        ['Impact glass', 'Laminated impact windows stay in the opening. An approved shutter over a standard window is the other code path in a wind-borne debris region.'],
+        ['Zone', 'Tampa Bay and Sarasota sit outside the high-velocity hurricane zone. Many houses here are still in a wind-borne debris region, where the Florida Building Code requires that protection.'],
+        ['Approval', 'The impact window or the shutter needs a Florida product approval for the wall’s design pressure. A Miami-Dade NOA is used here only when it also covers the site.'],
+        ['Insurance', 'My Safe Florida Home can record opening protection on a wind-mitigation inspection. Any discount is the insurer’s decision.'],
+        ['Where', 'We install them in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota, with the city or the county that has the house.'],
     ],
     hvac: [
         ['License', 'A licensed air-conditioning contractor does the mechanical work, and Brothers Remodelers coordinates the project.'],
@@ -177,10 +177,10 @@ const steps = {
     ],
     windows: [
         ['List every opening', 'We measure each unit and note which walls are in the wind-borne debris region.'],
-        ['Match an approval', 'The product approval has to cover the design pressure. We do not substitute at delivery.'],
-        ['Permit the replacement', 'One application to the city or county, with the product data attached.'],
+        ['Choose impact glass or shutters', 'One path is laminated impact glass. The other is a standard window with an approved shutter. The approval has to cover the design pressure.'],
+        ['Permit the impact windows', 'One application to the city or county, with the product approval attached.'],
         ['Install and inspect', 'The opening is flashed for wind-driven rain, then inspected.'],
-        ['Leave the paperwork', 'You keep the product approvals for a wind-mitigation inspection if you want one.'],
+        ['Leave the paperwork', 'You keep the approvals for a wind-mitigation inspection if you want one.'],
     ],
     hvac: [
         ['See the house', 'The trade partner looks at the equipment, the ducts, and the exposure, coastal or inland.'],
@@ -214,11 +214,11 @@ const costs = {
         ['Access', 'A hall bath on the second floor is a different carry path from a master on a slab.'],
     ],
     windows: [
-        ['Design pressure', 'A higher pressure means a different product. The approval is matched to the wall.'],
-        ['Impact glass or shutters', 'Both can be code-compliant. They are not the same price and not the same daily use.'],
-        ['Count and size', 'The number of openings, and whether any opening gets larger, drives the job.'],
-        ['Frame and salt', 'Coastal hardware and finish are specified for the exposure.'],
-        ['The opening itself', 'Rotted buck or stucco repair around the frame is written when it is found.'],
+        ['Laminated impact glass', 'The interlayer, the design pressure, and the size of each opening decide the unit.'],
+        ['Approved shutters', 'A shutter can meet the same wind-borne debris rule. It protects the opening only when it is in place, and it is a different line in the scope.'],
+        ['Design pressure', 'A higher pressure means a different product approval. The approval is matched to the wall.'],
+        ['Frame and salt', 'Coastal hardware and finish are specified for salt air on Pinellas, Manatee, and Sarasota waterfront houses.'],
+        ['The opening itself', 'A rotted buck or stucco repair around the frame is written when it is found.'],
     ],
     hvac: [
         ['Capacity and the ducts', 'The load and the duct condition decide the equipment. A condenser-only swap is not always the job.'],
@@ -254,7 +254,7 @@ const links = {
         [FIN, 'Financing'],
     ],
     windows: [
-        ['/services/windows/impact-windows/', 'Impact windows'],
+        ['/services/windows/impact-windows/', 'Opening protection, in more detail'],
         ['/services/windows/tampa/', 'Windows in Tampa'],
         ['/services/windows/sarasota/', 'Windows in Sarasota'],
         ['/services/doors/', 'Doors'],
@@ -290,8 +290,8 @@ export const HubDepth = ({ slug }) => {
     if (!blocks) return null;
     return (
         <div className="hub-depth">
-            <h2 className="font-display">What does Florida change about this work?</h2>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-600">The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.</p>
+            <h2 className="font-display">{slug === 'windows' ? 'What do impact windows change in Tampa Bay and Sarasota?' : 'What does Florida change about this work?'}</h2>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-600">{slug === 'windows' ? 'Laminated impact glass, an approved shutter, and a Florida product approval are the rules that decide a window job in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.' : 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
             <div className="key-facts mt-6 border-2 border-[var(--navy)] bg-[var(--paper)] p-5">
                 <p className="text-xs font-bold uppercase tracking-widest text-[var(--bronze)]">Key facts</p>
                 <dl className="mt-3 grid gap-4 sm:grid-cols-2">
