@@ -161,7 +161,7 @@ const tradeServicesRaw = [
         image: '/images/service-electrical.webp',
         metaTitle: 'Electrical Contractor in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Panel upgrades, rewiring, lighting, EV chargers and generator hookups in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties, by licensed electricians. Permitted and inspected.',
-        intro: 'Many Tampa Bay homes were built with panels and wiring sized for a different era, before EV chargers, pool equipment and modern kitchens. Brothers Remodelers coordinates electrical work through licensed electricians under one Florida Certified General Contractor license, so panel upgrades, new circuits and lighting are permitted, inspected and sequenced with the rest of your project.',
+        intro: 'A licensed electrical contractor does the wiring on a Tampa Bay or Sarasota house. Brothers Remodelers coordinates that work with the rest of the remodel so a new circuit, a panel change, or a generator connection is permitted and inspected before the wall closes.',
         scope: [
             'Electrical panel upgrades and replacement',
             'New circuits for kitchens, additions and pools',
@@ -184,13 +184,13 @@ const tradeServicesRaw = [
             ['Final inspection', 'The final inspection is passed and the panel directory is labeled.'],
         ],
         floridaNotes: [
-            ['Surge and lightning', 'Florida has some of the highest lightning activity in the country. Whole-home surge protection at the panel protects appliances and electronics.'],
+            ['Surge and storms', 'Homeowners here ask about surge protection at the panel and a way to run a few circuits after a storm. Those are options in the scope. We do not publish a strike count.'],
             ['Hurricane power outages', 'A generator inlet and interlock, or a standby generator, keeps refrigerators, fans and medical equipment running after a storm.'],
             ['Older panels', 'Some older panel brands found in Florida homes have known problems and can make insurance harder to get. We identify them during the assessment.'],
         ],
         faqs: [
             ['Do I need a permit for electrical work in Florida?', 'Most electrical work beyond replacing a device needs a permit and inspection. We file it.'],
-            ['Who does the electrical work?', 'Licensed electricians perform the work, coordinated under our Florida Certified General Contractor license.'],
+            ['Who does the electrical work?', 'A licensed electrical contractor does the wiring. Brothers Remodelers coordinates the scope, the permit, and the schedule.'],
             ['Do I need a panel upgrade for an EV charger?', 'Not always. It depends on your panel size and existing loads. We do a load calculation before recommending an upgrade.'],
             ['Can you connect a generator to my house?', 'Yes. A transfer switch or interlock with an inlet is required so the generator cannot back-feed the utility lines. We install both portable and standby setups.'],
             ['Will my insurance company care about my electrical panel?', 'Some insurers ask about the panel type and age. Replacing an outdated panel can remove that question.'],
