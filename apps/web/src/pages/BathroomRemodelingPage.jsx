@@ -8,6 +8,7 @@ import { Link } from 'react-router-dom';
 import { Check, Clock, Droplets, FileCheck, Layers, Ruler, ShieldCheck, Wrench } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
+import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company } from '@/data/site';
 
@@ -289,6 +290,8 @@ const BathroomRemodelingPage = () => (
                     <LocalCityLinks slug="bathroom-remodeling" />
 
                     <BrandsSection slug="bathroom-remodeling" title="Bathroom remodeling" />
+
+                    <TopicHubLinks id="bathroom" />
 
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
                     <div className="mt-4 flex flex-wrap gap-2">

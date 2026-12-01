@@ -31,7 +31,7 @@ const ConsentNotice = ({ className }) => (
     </p>
 );
 
-const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '' }) => {
+const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '', serviceChoices = [] }) => {
     const location = useLocation();
     const [form, setForm] = useState({
         ...empty,
@@ -153,7 +153,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                     <label className={label} htmlFor="qf-service">Service needed</label>
                     <select id="qf-service" value={form.service} onChange={set('service')} className={field}>
                         <option value="">Select service</option>
-                        {services.map((s) => <option key={s.slug} value={s.title}>{s.title}</option>)}
+                        {[...new Set([...serviceChoices, ...services.map((s) => s.title)])].map((title) => <option key={title} value={title}>{title}</option>)}
                         <option value="Other">Something else</option>
                     </select>
                 </div>

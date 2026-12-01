@@ -1,4 +1,5 @@
 import { lazy } from 'react';
+import { topicRoutes } from '@/data/topicRoutes';
 
 // Route chunks. The entry only downloads the page that matches the URL, so the
 // homepage does not pay for every city essay. Prerender uses serverPages.js.
@@ -16,6 +17,7 @@ const loaders = {
     fema: () => import('./pages/Fema50PercentRuleGuidePage.jsx'),
     permits: () => import('./pages/RemodelingPermitsGuidePage.jsx'),
     cost: () => import('./pages/RemodelingCostGuidePage.jsx'),
+    topic: () => import('./pages/TopicPage.jsx'),
     sitemap: () => import('./pages/SitemapPage.jsx'),
     notfound: () => import('./pages/NotFoundPage.jsx'),
     bundle: () => import('./pages/Pages.jsx'),
@@ -35,6 +37,7 @@ const direct = {
     Fema50PercentRuleGuidePage: 'fema',
     RemodelingPermitsGuidePage: 'permits',
     RemodelingCostGuidePage: 'cost',
+    TopicPage: 'topic',
     SitemapPage: 'sitemap',
     NotFoundPage: 'notfound',
 };
@@ -72,6 +75,7 @@ export const pageKey = (pathname) => {
     if (path === '/services/bathroom-remodeling') return 'bathroom';
     if (path === '/services/general-contracting') return 'general';
     if (path === '/services/home-additions') return 'additions';
+    if (topicRoutes.includes(path)) return 'topic';
     if (parts[0] === 'services' && parts.length === 3) return 'local';
     if (parts[0] === 'services') return 'bundle';
     if (path === '/areas-we-serve/hillsborough/tampa') return 'tampa';

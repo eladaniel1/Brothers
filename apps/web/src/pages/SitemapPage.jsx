@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import SiteLayout, { Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import { areas, services } from '@/data/site';
+import { topicIndex } from '@/data/topicRoutes';
 import { hillsboroughCities } from '@/data/cities';
 import { allCities, citiesByCounty } from '@/data/allCities';
 
@@ -74,6 +75,9 @@ const SitemapPage = () => {
                 <div className="mt-8 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
                     <Group title="Main Pages" links={mainLinks} />
                     <Group title="Services" links={serviceLinks} />
+                    <Group title="Project pages" links={topicIndex.filter((item) => item.group === 'Services').map((item) => ({ label: item.label, to: item.to }))} />
+                    <Group title="Service and city pages" links={topicIndex.filter((item) => item.group === 'Cities').map((item) => ({ label: item.label, to: item.to }))} />
+                    <Group title="Cost guides" links={topicIndex.filter((item) => item.group === 'Guides').map((item) => ({ label: item.label, to: item.to }))} />
                     <Group title="Areas We Serve" links={areaLinks} />
                     <Group title="Hillsborough County Cities" links={hillsboroughCityLinks} />
                     {pinellasLinks.length > 0 && <Group title="Pinellas County Cities" links={pinellasLinks} />}

@@ -6,6 +6,7 @@ import { hillsboroughCities } from '@/data/cities';
 import { allCities } from '@/data/allCities';
 import { tradePageCities } from '@/data/localCities';
 import { localTrades } from '@/data/localTrades';
+import { topicRoutes } from '@/data/topicRoutes';
 
 // These service URLs 301 to /services/ (see vercel.json). They are not
 // prerendered or listed in the sitemap.
@@ -32,6 +33,7 @@ export function getRoutes() {
         '/guides/fema-50-percent-rule/',
         '/guides/remodeling-permits-tampa-bay-sarasota/',
         '/guides/remodeling-cost-tampa-bay/',
+        ...topicRoutes,
     ];
 
     for (const s of services) {

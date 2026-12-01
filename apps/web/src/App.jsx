@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react';
 import { Navigate, Route, Routes, BrowserRouter as Router, useLocation } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop';
+import { topicRoutes } from '@/data/topicRoutes';
 
 // Adds a trailing slash to any non-root URL and redirects (client-side,
 // via a history replace) to the trailing-slash canonical version. This
@@ -52,6 +53,7 @@ export const AppRoutes = ({ pages }) => {
         ServiceDetailPage,
         ServicesPage,
         TermsPage,
+        TopicPage,
     } = pages;
     return (
     <SlashNormalizer>
@@ -64,6 +66,9 @@ export const AppRoutes = ({ pages }) => {
                 <Route path="/services/bathroom-remodeling" element={<BathroomRemodelingPage />} />
                 <Route path="/services/general-contracting" element={<GeneralContractingPage />} />
                 <Route path="/services/home-additions" element={<HomeAdditionsPage />} />
+                {topicRoutes.map((path) => (
+                    <Route key={path} path={path} element={<TopicPage />} />
+                ))}
                 <Route path="/services/:slug" element={<ServiceDetailPage />} />
                 <Route path="/services/:slug/:citySlug" element={<LocalServicePage />} />
                 <Route path="/service-areas" element={<Navigate to="/areas-we-serve/" replace />} />

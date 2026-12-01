@@ -13,6 +13,7 @@ import BrandonPage from './pages/BrandonPage';
 import HillsboroughCityPage from './pages/HillsboroughCityPage';
 import CityPage from './pages/CityPage';
 import LocalServicePage from './pages/LocalServicePage';
+import TopicPage from './pages/TopicPage';
 import {
     AboutPage,
     AreaDetailPage,
@@ -49,6 +50,7 @@ export const serverPages = {
     HillsboroughCityPage,
     CityPage,
     LocalServicePage,
+    TopicPage,
     AboutPage,
     AreaDetailPage,
     AreasPage,
