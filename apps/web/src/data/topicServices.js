@@ -1,7 +1,7 @@
 const DATE = '2026-12-01';
 const STATUTE = 'https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0713/Sections/0713.135.html';
 const FBC = 'https://www.floridabuilding.org/';
-const CVV = 'https://www.jlconline.com/cost-vs-value/2025/';
+const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const byline = 'Brothers Remodelers · Updated December 2026 · Florida CGC1542451';
 
 const noc = ['When the direct contract is greater than $5,000, Florida requires a recorded notice of commencement, and a copy filed with the building department before the first inspection (', { t: 'Fla. Stat. § 713.135', href: STATUTE }, '). You sign it. We record it and file the copy.'];
@@ -29,7 +29,7 @@ export const servicePages = [
                 h2: 'How is cabinet refacing different from cabinet refinishing?',
                 blocks: [
                     { p: 'Refacing changes what you see and what you touch: the door, the drawer front, and usually the hinge. The box, the shelf pin holes, and the plumbing behind the sink base stay. Refinishing keeps that same door and changes the finish. If a door is warped, swollen, or delaminating, paint will not make it square. We say so at the measure, and the proposal is either a reface, a refinish, or new boxes.' },
-                    { p: ['The 2025 Cost vs. Value Report prices a minor kitchen remodel, which keeps 30 linear feet of boxes and replaces the fronts, at a national average of $28,458. That package also includes appliances, a sink, laminate counters, paint, and flooring. It is not a price for doors alone. The full breakdown is on the ', { t: 'kitchen remodel cost', to: '/guides/kitchen-remodel-cost/' }, ' page.'] },
+                    { p: ['The 2025 Cost vs. Value Report prices its minor kitchen remodel in the Sarasota, Florida market at $28,579. That project keeps 30 linear feet of boxes and also includes appliances, a sink, laminate counters, paint, and flooring. It is not a price for doors alone. The full breakdown is on the ', { t: 'kitchen remodel cost', to: '/guides/kitchen-remodel-cost/' }, ' page.'] },
                 ],
             },
             {
@@ -55,7 +55,7 @@ export const servicePages = [
             { q: 'What is cabinet refacing?', a: 'New doors, drawer fronts, and hardware on the cabinet boxes you already have. The boxes stay. The faces change.' },
             { q: 'Is cabinet refinishing the same thing?', a: 'No. Refinishing paints or stains the existing doors. Refacing replaces those doors. We recommend refinishing only when the doors are still flat and the hinges still close.' },
             { q: 'Can you reface cabinets in Tampa and Sarasota?', a: 'Yes. The service area is Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties, which includes Tampa, St. Petersburg, Clearwater, Bradenton, and Sarasota.' },
-            { q: 'Do you publish a flat price for cabinet refacing?', a: 'No. Door style, the number of openings, and the condition of the boxes set the price. The Cost vs. Value minor kitchen, at $28,458 nationally, includes more than doors. Your number is the written proposal after we measure.' },
+            { q: 'Do you publish a flat price for cabinet refacing?', a: 'No. Door style, the number of openings, and the condition of the boxes set the price. The Cost vs. Value minor kitchen, at $28,579 in the Sarasota market, includes more than doors. Your number is the written proposal after we measure.' },
             { q: 'Does cabinet refacing need a permit?', a: 'Often no, when the pipes, the circuits, and the walls stay as they are. Moving a sink or adding a circuit makes it a permitted kitchen, and we file that permit.' },
             { q: 'Can the counter change during a reface?', a: 'Yes. The new top is an allowance until you choose it, and it is templated from the boxes after the new doors are on.' },
             { q: 'What if the boxes are water damaged?', a: 'We do not reface a swollen box. That run is replaced, and the proposal says so before anything is ordered.' },
@@ -163,7 +163,7 @@ export const servicePages = [
                 h2: 'Who asks for this conversion',
                 blocks: [
                     { p: 'Owners who never use the tub. Owners who want one level step instead of a high tub wall. Parents who want a shower the household will actually use. The conversion is also the usual first step toward a walk-in shower. A zero-entry pan is a further step, and it is only promised when the floor can be sloped. Grab-bar blocking goes in the wall while it is open, even if the bars are not mounted yet.' },
-                    { p: ['The Cost vs. Value midrange bathroom, at a national average of $26,138, still includes a tub. It is not the price of this conversion. See the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page for those national figures, and the ', { t: 'walk-in shower', to: '/services/bathroom-remodeling/walk-in-showers/' }, ' page if the curb is the thing you want gone.'] },
+                    { p: ['The Cost vs. Value midrange bathroom, at $26,113 in the Sarasota market, still includes a tub. It is not the price of this conversion. See the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page for those Sarasota figures, and the ', { t: 'walk-in shower', to: '/services/bathroom-remodeling/walk-in-showers/' }, ' page if the curb is the thing you want gone.'] },
                 ],
             },
             {
@@ -181,7 +181,7 @@ export const servicePages = [
             { q: 'What is a tub to shower conversion?', a: 'Removing the bathtub and building a waterproofed shower, usually in the same opening, with a new valve and a sloped pan.' },
             { q: 'Can you do a tub to shower conversion near me?', a: 'Yes, if the house is in Hillsborough, Pinellas, Pasco, Manatee, or Sarasota County. That is the whole service area.' },
             { q: 'Does the drain have to move?', a: 'Not always. If the shower can use the tub drain location, the slab stays closed. If you want the drain in a new spot, the slab is cut and the new trap is inspected.' },
-            { q: 'Is a tub to shower conversion the same price as the national $26,138 bathroom?', a: 'No. That Cost vs. Value figure is a midrange bathroom that still has a tub. A conversion is priced from your opening after a visit.' },
+            { q: 'Is a tub to shower conversion the same price as the $26,113 Sarasota bathroom?', a: 'No. That Cost vs. Value figure is a midrange bathroom in the Sarasota market that still has a tub. A conversion is priced from your opening after a visit.' },
             { q: 'Do I need a permit?', a: 'Yes. Replacing the valve and building a new pan is plumbing work. We file the permit with the city or the county and book the inspections.' },
             { q: 'Can I use the other bathroom during the work?', a: 'Yes, if the house has one. The bathroom under construction is out of service until the final inspection and the walkthrough.' },
             { q: 'Will you add grab-bar blocking?', a: 'Yes. Blocking goes in while the wall is open, so bars can be mounted now or later without opening the tile.' },
@@ -228,7 +228,7 @@ export const servicePages = [
                 h2: 'What makes a shower accessible?',
                 blocks: [
                     { p: 'An accessible shower, in a private house, is the one the person who lives there can enter and use. That usually means a low or absent curb, a seat or a place to add one, controls that can be reached from outside the spray, and solid blocking behind the tile for grab bars. A private single-family house is not automatically held to the commercial accessibility code. We still build the blocking and the entry the household asked for, and we say when a true zero-entry pan does not fit the structure.' },
-                    { p: ['The 2025 Cost vs. Value universal-design bathroom, which includes a zero-threshold shower in a 5-by-7-foot room, averages $42,183 nationally. That is a defined project in the report, not a price list for every curbless shower. Details are on the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page. A ', { t: 'walk-in tub', to: '/services/bathroom-remodeling/walk-in-tubs/' }, ' is the other bathing option when a shower is not what you want.'] },
+                    { p: ['The 2025 Cost vs. Value universal-design bathroom, which includes a zero-threshold shower in a 5-by-7-foot room, is $41,630 in the Sarasota market. That is one defined project, not a price list for every curbless shower. Details are on the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page. A ', { t: 'walk-in tub', to: '/services/bathroom-remodeling/walk-in-tubs/' }, ' is the other bathing option when a shower is not what you want.'] },
                 ],
             },
             {
@@ -250,7 +250,7 @@ export const servicePages = [
             { q: 'Can every bathroom be made curbless?', a: 'No. Joists, a post-tensioned slab, or a floor that cannot be lowered will stop a true zero-entry pan. We say that at the visit and price a low curb when that is the buildable version.' },
             { q: 'Do you add grab bars?', a: 'We add solid blocking while the wall is open, and we mount bars when you want them. The blocking is what lets a bar be added later without breaking tile.' },
             { q: 'Does a walk-in shower need a permit?', a: 'Yes. A new pan and valve are plumbing work. We file with the city or the county and inspect the waterproofing before tile.' },
-            { q: 'Is $42,183 the price of a curbless shower?', a: 'No. That is the national average for one universal-design bathroom in the 2025 Cost vs. Value Report. Your shower is priced from the room.' },
+            { q: 'Is $41,630 the price of a curbless shower?', a: 'No. That is the Sarasota market figure for one universal-design bathroom in the 2025 Cost vs. Value Report. Your shower is priced from the room.' },
             { q: 'What warranty covers the shower?', a: 'Two years on workmanship under CGC1542451, plus the manufacturer warranties on the membrane, the valve, and the glass.' },
         ],
         related: [
@@ -348,7 +348,7 @@ export const servicePages = [
                 h2: 'What is a sunroom addition?',
                 blocks: [
                     { p: 'A sunroom addition is new conditioned space. It needs a foundation or a slab detail that matches the engineer\'s drawings, walls and glazing rated for the site\'s wind, insulation, and a tie-in to the existing house that does not dump water into the wall. Electrical and, if you are heating and cooling it, mechanical work are part of the permit. It is an addition, and our home-additions service is the wider version of that structural work.' },
-                    { p: ['The 2025 Cost vs. Value Report prices a midrange primary-suite addition at a national average of $170,517. A sunroom is not that project. The figure is a reminder that a real addition is a structure, not a kit of windows. Your sunroom is priced from the footprint and the engineering. See ', { t: 'home additions in Tampa', to: '/services/home-additions/tampa/' }, ' for how a city addition is permitted.'] },
+                    { p: ['The 2025 Cost vs. Value Report prices a midrange primary-suite addition at $165,185 in the Sarasota market. A sunroom is not that project. The figure is a reminder that a real addition is a structure, not a kit of windows. Your sunroom is priced from the footprint and the engineering. See ', { t: 'home additions in Tampa', to: '/services/home-additions/tampa/' }, ' for how a city addition is permitted.'] },
                 ],
             },
             {
@@ -414,7 +414,7 @@ export const servicePages = [
                 h2: 'Is a garage conversion an ADU?',
                 blocks: [
                     { p: ['Sometimes. An ADU is a second dwelling: a place to cook, bathe, and sleep, with the zoning to match. A converted garage that opens into the existing house and has no kitchen is living space, not an ADU. Both are useful. They are permitted differently. The ADU requirements for a detached unit are on our ', { t: 'accessory dwelling units', to: '/services/accessory-dwelling-units/' }, ' page. Start there if the goal is a separate apartment. Start here if the goal is to use the garage you have.'] },
-                    { p: 'The 2025 Cost vs. Value Report lists a national average job cost of $166,406 for its defined accessory dwelling unit project. A garage conversion is not that project. The existing slab, the existing walls, and the question of whether you are adding a bath are why the number has to come from the building, not from the report.' },
+                    { p: 'The 2025 Cost vs. Value Report lists a Sarasota market job cost of $160,428 for its defined accessory dwelling unit project. A garage conversion is not that project. The existing slab, the existing walls, and the question of whether you are adding a bath are why the number has to come from the building, not from the report.' },
                 ],
             },
             {
@@ -439,7 +439,7 @@ export const servicePages = [
             { q: 'What is a garage conversion?', a: 'Turning a garage into permitted living space: framed opening, insulation, electrical, and the finishes the room needs. A bath or a kitchen is added only when that is the scope.' },
             { q: 'Is a garage conversion the same as an ADU?', a: 'No. An ADU is a second dwelling and has to be allowed by zoning. A garage that becomes a bedroom off the existing house is living space. We tell you which one your lot can be.' },
             { q: 'Can every garage be converted?', a: 'No. Parking rules, flood elevation, a slab that cannot take a bedroom, or an HOA prohibition will stop it. We check those before design.' },
-            { q: 'Do you publish a garage conversion price?', a: 'No. The national ADU figure of $166,406 is a different project. Your conversion is priced from the garage after a visit.' },
+            { q: 'Do you publish a garage conversion price?', a: 'No. The Sarasota market ADU figure of $160,428 is a different project. Your conversion is priced from the garage after a visit.' },
             { q: 'Does the work need a permit?', a: 'Yes. Changing the garage into living space is a permit, plus electrical and any plumbing or mechanical work. We file them.' },
             { q: 'Will I still have a place to park?', a: 'Only if the lot and the rules still provide one. If the code or the HOA requires a parking space, the conversion has to leave one or it does not proceed.' },
             { q: 'Can you add a bathroom in the garage?', a: 'Yes, when the drain route and the zoning allow it. The plumbing is drawn and priced before the slab is cut.' },
@@ -487,7 +487,7 @@ export const servicePages = [
             {
                 h2: 'What a whole-home price depends on',
                 blocks: [
-                    { p: ['Square footage, how many wet rooms are rebuilt, whether walls open, and the finish level. We do not print a price per square foot for a whole house, because that number hides the slab cuts and the allowances. The ', { t: 'kitchen cost guide', to: '/guides/kitchen-remodel-cost/' }, ' and the ', { t: 'bathroom cost guide', to: '/guides/bathroom-remodel-cost/' }, ' show national benchmarks for those rooms. The whole house is the sum of a real scope, in a line-item proposal, usually within five business days of the walkthrough.'] },
+                    { p: ['Square footage, how many wet rooms are rebuilt, whether walls open, and the finish level. We do not print a price per square foot for a whole house, because that number hides the slab cuts and the allowances. The ', { t: 'kitchen cost guide', to: '/guides/kitchen-remodel-cost/' }, ' and the ', { t: 'bathroom cost guide', to: '/guides/bathroom-remodel-cost/' }, ' show the Sarasota market benchmarks for those rooms. The whole house is the sum of a real scope, in a line-item proposal, usually within five business days of the walkthrough.'] },
                     { p: 'Change orders are priced in writing before the work. The workmanship warranty is two years. Financing through Upgrade and Ygrene is available, subject to credit approval.' },
                     { p: noc },
                 ],
@@ -553,7 +553,7 @@ export const servicePages = [
             {
                 h2: 'What this page does not price',
                 blocks: [
-                    { p: 'The 2025 Cost vs. Value Report prices a vinyl window replacement at a national average of $22,073, and a wood window replacement at $26,781. Those projects are not impact-window projects. Using either number as an impact-window price would be wrong, so this page does not. Impact glass, the design pressure, and the number of openings set the local price. You get that price in a line-item proposal after the measure.' },
+                    { p: 'The 2025 Cost vs. Value Report prices a vinyl window replacement at $20,688 in the Sarasota market, and a wood window replacement at $25,754. Those projects are not impact-window projects. Using either number as an impact-window price would be wrong, so this page does not treat them as one. Impact glass, the design pressure, and the number of openings set the local price. You get that price in a line-item proposal after the measure.' },
                     { p: ['The parent service, including styles and the replacement sequence, is ', { t: 'window replacement', to: '/services/windows/' }, '. Whole-house projects that include the openings are ', { t: 'whole-home remodeling', to: '/services/whole-home-remodeling/' }, '.'] },
                     { p: noc },
                     { sources: [
@@ -574,7 +574,7 @@ export const servicePages = [
             { q: 'Do shutters count instead?', a: 'Yes, when they are an approved impact-resistant covering and they are what the permit allows for that opening. We specify one path and install that path.' },
             { q: 'Is this the High-Velocity Hurricane Zone?', a: 'No. The High-Velocity Hurricane Zone is Miami-Dade and Broward. We do not work there. Tampa Bay and Sarasota openings are reviewed under the code that applies outside that zone.' },
             { q: 'Do replacement windows need a permit?', a: 'Yes. We file it with the city or the county and meet the inspection.' },
-            { q: 'Why is there no impact-window price on this page?', a: 'The national window prices in the Cost vs. Value Report are for vinyl and wood replacements, not for impact glass. An impact price without your opening sizes would be a guess. The proposal is the price.' },
+            { q: 'Why is there no impact-window price on this page?', a: 'The Sarasota market window prices in the Cost vs. Value Report are for vinyl and wood replacements, at $20,688 and $25,754, not for impact glass. An impact price without your opening sizes would be a guess. The proposal is the price.' },
             { q: 'What warranty covers the installation?', a: 'Two years on workmanship under CGC1542451, plus the manufacturer warranty on the window.' },
         ],
         related: [

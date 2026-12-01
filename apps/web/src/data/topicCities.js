@@ -5,7 +5,7 @@ const VENICE_CODE = 'https://www.venicegov.com/government/building-and-code/plan
 const VENICE_PORTAL = 'https://trakit.venicegov.com/etrakit/default.aspx';
 const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
 const SCGOV = 'https://www.scgov.net/';
-const CVV = 'https://www.jlconline.com/cost-vs-value/2025/';
+const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const byline = 'Brothers Remodelers · Updated December 2026 · Florida CGC1542451';
 
 const noc = ['When the direct contract is greater than $5,000, a notice of commencement is recorded and a copy is filed with the building department before the first inspection (', { t: 'Fla. Stat. § 713.135', href: STATUTE }, '). You sign it. We record it and file the copy.'];
@@ -50,7 +50,7 @@ export const cityPages = [
                 h2: 'What a Tampa addition has to clear',
                 blocks: [
                     { p: 'An addition is a structure: foundation or slab, walls engineered for the wind at that address, a connection to the existing house, insulation, and the mechanical, electrical, and plumbing the new room needs. For Tampa we plan Risk Category II design wind speeds of 140 to 145 mph and then use the speed the code assigns to the specific lot. New glazed openings in the wind-borne debris region are impact-rated or protected with an approved covering.' },
-                    { p: ['The 2025 Cost vs. Value Report prices a midrange primary-suite addition at a national average of $170,517, and a midrange bathroom addition at $60,645. Those are defined national projects, not a Tampa bid. A Tampa addition is priced from the footprint, the engineering, and the finishes after we walk the lot. The parent service is ', { t: 'home additions', to: '/services/home-additions/' }, '.'] },
+                    { p: ['The 2025 Cost vs. Value Report prices a midrange primary-suite addition at $165,185 in the Sarasota market, and a midrange bathroom addition at $59,424. Those are defined projects in that Florida market, not a Tampa bid. A Tampa addition is priced from the footprint, the engineering, and the finishes after we walk the lot. The parent service is ', { t: 'home additions', to: '/services/home-additions/' }, '.'] },
                 ],
             },
             {
@@ -104,7 +104,7 @@ export const cityPages = [
         faqs: [
             { q: 'Who builds home additions in Tampa?', a: 'Brothers Remodelers, license CGC1542451, from the office at 13542 N Florida Ave. The service area includes the city and the rest of Hillsborough County.' },
             { q: 'Who permits a home addition in Tampa?', a: 'The City of Tampa, through Accela, when the lot is inside the city limits. Hillsborough County, when the lot is unincorporated. The mailing city is not the test.' },
-            { q: 'How much does a home addition in Tampa cost?', a: 'The Cost vs. Value Report\'s midrange primary-suite addition averages $170,517 nationally, and that is a defined project, not your footprint. Your price is the line-item proposal after we walk the lot.' },
+            { q: 'How much does a home addition in Tampa cost?', a: 'The Cost vs. Value Report\'s midrange primary-suite addition is $165,185 in the Sarasota market, and that is a defined project, not your footprint. Your price is the line-item proposal after we walk the lot.' },
             { q: 'Do Tampa additions need impact windows?', a: 'New glazed openings need impact-rated glass or an approved covering when the lot is in the wind-borne debris region. We confirm that for the address before the windows are ordered.' },
             { q: 'Can we stay in the house during a rear addition?', a: 'Often yes. The work is separated from the rooms you are using, and the connection to the existing house is opened when the new space is ready to tie in.' },
             { q: 'Do New Tampa HOAs review additions?', a: 'Yes, in communities that have architectural control. That review runs with the building permit, and the license and the drawings go in the packet.' },
@@ -283,7 +283,7 @@ export const cityPages = [
             {
                 h2: 'Permits, cost, and the warranty',
                 blocks: [
-                    { p: ['The city\'s permitting office is at City Hall, and applications are electronic. See the ', { t: 'City of Venice permitting page', href: VENICE }, ' and ', { t: 'eTRAKiT', href: VENICE_PORTAL }, '. The national bathroom figures, a midrange average of $26,138 and an upscale average of $81,612, are explained on the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page. They are not a Venice quote.'] },
+                    { p: ['The city\'s permitting office is at City Hall, and applications are electronic. See the ', { t: 'City of Venice permitting page', href: VENICE }, ' and ', { t: 'eTRAKiT', href: VENICE_PORTAL }, '. The Sarasota market figures, a midrange bath at $26,113 and an upscale bath at $80,449, are explained on the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page. They are not a Venice quote.'] },
                     { p: noc },
                     { p: ['Tub conversions, curbless showers, and walk-in tubs each have their own page if that is the whole scope. The Venice kitchen page is here if both rooms are in the plan: ', { t: 'kitchen remodeling in Venice', to: '/services/kitchen-remodeling/venice/' }, '.'] },
                     { sources: [

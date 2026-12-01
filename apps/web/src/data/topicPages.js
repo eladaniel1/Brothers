@@ -1,8 +1,43 @@
 import { cityPages } from './topicCities';
+import { depthByPath } from './topicDepth';
+import { depthB } from './topicDepthB';
+import { depthC } from './topicDepthC';
+import { depthD } from './topicDepthD';
+import { depthExtra } from './topicDepthExtra';
 import { guidePages } from './topicGuides';
 import { servicePages } from './topicServices';
 
-const pages = [...servicePages, ...cityPages, ...guidePages];
+const mergeDepth = (...maps) => {
+    const out = {};
+    for (const map of maps) {
+        for (const [path, extra] of Object.entries(map)) {
+            const prev = out[path];
+            if (!prev) {
+                out[path] = extra;
+                continue;
+            }
+            out[path] = {
+                sections: [...(prev.sections || []), ...(extra.sections || [])],
+                faqs: [...(prev.faqs || []), ...(extra.faqs || [])],
+            };
+        }
+    }
+    return out;
+};
+
+const depth = mergeDepth(depthByPath, depthB, depthC, depthD, depthExtra);
+
+const withDepth = (page) => {
+    const extra = depth[page.path];
+    if (!extra) return page;
+    return {
+        ...page,
+        sections: [...page.sections, ...(extra.sections || [])],
+        faqs: [...page.faqs, ...(extra.faqs || [])],
+    };
+};
+
+const pages = [...servicePages, ...cityPages, ...guidePages].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];
