@@ -135,7 +135,7 @@ const Footer = () => (
                     <li><Link to="/services/home-additions/">Home Additions</Link></li>
                     <li><Link to="/services/whole-home-remodeling/">Whole-Home Remodeling</Link></li>
                     <li><Link to="/services/cabinet-refacing/">Cabinet Refacing</Link></li>
-                    <li><Link to="/services/windows/impact-windows/">Impact Windows</Link></li>
+                    <li><Link to="/services/windows/impact-windows/">Hurricane Impact Window Installation</Link></li>
                     <li><Link to="/services/concrete-foundations/">Concrete</Link></li>
                     <li><Link to="/services/general-contracting/">General Contracting</Link></li>
                 </ul>

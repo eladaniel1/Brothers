@@ -37,7 +37,7 @@ export const topicIndex = [
     { group: 'Services', label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/', blurb: 'Florida rooms, sunroom additions, screen enclosures and lanai enclosures.' },
     { group: 'Services', label: 'Garage conversions', to: '/services/garage-conversions/', blurb: 'Turn a garage into living space, or into an accessory dwelling when zoning allows.' },
     { group: 'Services', label: 'Whole-home remodeling', to: '/services/whole-home-remodeling/', blurb: 'A whole house remodel sequenced as one permitted project.' },
-    { group: 'Services', label: 'Impact windows', to: '/services/windows/impact-windows/', blurb: 'Impact-rated glazing where the Florida Building Code requires opening protection.' },
+    { group: 'Services', label: 'Hurricane impact window installation', to: '/services/windows/impact-windows/', blurb: 'Impact-rated glazing where the Florida Building Code requires opening protection.' },
     { group: 'Cities', label: 'Home additions in Tampa', to: '/services/home-additions/tampa/', blurb: 'Additions permitted through the City of Tampa or Hillsborough County, depending on the parcel.' },
     { group: 'Cities', label: 'Kitchen remodeling in Venice', to: '/services/kitchen-remodeling/venice/', blurb: 'Kitchens on Venice Island and in the inland communities, permitted with the city or Sarasota County.' },
     { group: 'Cities', label: 'Bathroom remodeling in Venice', to: '/services/bathroom-remodeling/venice/', blurb: 'Bathrooms in Venice, including tub-to-shower work, permitted with the city or Sarasota County.' },
@@ -89,7 +89,7 @@ export const hubLinks = {
     windows: {
         heading: 'Window pages',
         links: [
-            link('Impact windows', '/services/windows/impact-windows/'),
+            link('Hurricane impact window installation', '/services/windows/impact-windows/'),
             link('Window replacement', '/services/windows/'),
         ],
     },
