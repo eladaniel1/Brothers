@@ -63,7 +63,7 @@ const tradeServicesRaw = [
         image: '/images/service-ac-repair.webp',
         metaTitle: 'AC Repair in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Air conditioning repair in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties by licensed HVAC technicians. Diagnostics, refrigerant leaks, compressors, capacitors and drain lines. Written estimates.',
-        intro: 'In Florida an air conditioner that stops working is a health problem, not just a comfort one, and humidity starts damaging a house within days. Brothers Remodelers coordinates air conditioning diagnostics and repair through licensed HVAC technicians under one Florida Certified General Contractor license, explains what failed and why, and tells you honestly when a repair makes sense and when the system is due for replacement.',
+        intro: 'In Florida an air conditioner that stops working is more than a comfort problem, because the system is also what pulls moisture out of the house. Brothers Remodelers coordinates the diagnosis and the repair. A licensed air-conditioning contractor does the mechanical work. You see what failed, and a replacement scope when both are real choices, before any part is ordered.',
         scope: [
             'System diagnostics and written findings',
             'Capacitor, contactor and fan motor replacement',
@@ -75,7 +75,7 @@ const tradeServicesRaw = [
         options: [
             ['Diagnostic and repair', 'A technician finds the failed part, explains the cause and repairs it, with the price agreed before work starts.'],
             ['Refrigerant leak repair', 'Leaks are located and repaired before the system is recharged, because adding refrigerant without fixing the leak only buys time.'],
-            ['Drain line and humidity problems', 'Clogged condensate lines are the most common Florida AC call. We clear the line and fit a float switch so a future clog shuts the system off before it floods the ceiling.'],
+            ['Drain line and humidity problems', 'A clogged condensate line is a common Florida service call. The licensed contractor clears the line and can fit a float switch so a future clog shuts the system off before it floods the ceiling.'],
             ['Replacement when repair is not worth it', 'When an older system needs an expensive repair, we price a properly sized replacement so you can compare the two side by side.'],
         ],
         processSteps: [
@@ -87,15 +87,15 @@ const tradeServicesRaw = [
         ],
         floridaNotes: [
             ['Humidity control', 'A Florida AC removes moisture as well as heat. An oversized or poorly running system can cool the air without drying it, which leads to a clammy house and mold risk.'],
-            ['Refrigerant changes', 'Older R-22 systems can no longer be recharged economically, and new systems are moving to lower-impact refrigerants. Your system’s refrigerant type affects whether repair or replacement makes sense.'],
+            ['Refrigerant', 'The refrigerant already in the system is one thing the licensed contractor looks at when comparing a repair with a replacement. We do not print a price for refrigerant, and we do not describe how to add it.'],
             ['Salt air and coastal exposure', 'Outdoor units near the Gulf corrode faster. Coil coatings and regular rinsing extend their life in coastal neighborhoods.'],
         ],
         faqs: [
             ['Why is my AC running but not cooling?', 'Common causes are a failed capacitor, a dirty coil or filter, low refrigerant from a leak, or a frozen evaporator coil. A technician needs to test the system to know which.'],
             ['Why is water leaking from my air handler?', 'Usually a clogged condensate drain line. Clearing it and adding a float switch prevents the next clog from overflowing into the ceiling.'],
-            ['Should I repair or replace my AC?', 'If the system is newer and the repair is modest, repair it. If it is older, uses R-22, or needs a compressor or coil, replacement is often the better value. We price both so you can decide.'],
-            ['Who performs the AC work?', 'Licensed HVAC technicians perform the work, coordinated under our Florida Certified General Contractor license.'],
-            ['How often should a Florida AC be serviced?', 'Once a year at minimum, and twice a year is common in Florida because systems run most of the year. Service includes cleaning coils and clearing the drain line.'],
+            ['Should I repair or replace my AC?', 'The licensed contractor writes both scopes when the system is old enough that both are real choices. A modest repair on a newer system is a different job from a compressor or a coil on an old one. You decide after you see both. We do not publish a rule of thumb.'],
+            ['Who performs the AC work?', 'A licensed air-conditioning contractor does the diagnosis and the repair. Brothers Remodelers coordinates the visit and the scope. You can confirm that license on the DBPR search. We do not print the number here.'],
+            ['Does a repair need a permit?', 'Replacing the system needs a mechanical permit. A repair of a failed part is a different job, and the city or county decides which repairs they want to see. We file when they do.'],
             ['Can you replace the whole system if needed?', 'Yes. See our HVAC page for full system replacement, including load calculation, ductwork and permits.'],
         ],
         relatedServices: [

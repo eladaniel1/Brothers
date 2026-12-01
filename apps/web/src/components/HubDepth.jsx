@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { batch2 } from '@/data/hubBatch2';
 import { batch3 } from '@/data/hubBatch3';
+import { batch4 } from '@/data/hubBatch4';
 
 const FBC = 'https://floridabuilding.org/';
 const PERMIT = 'https://www.flsenate.gov/Laws/Statutes/2026/553.79';
@@ -289,17 +290,20 @@ Object.assign(facts, batch2.facts);
 Object.assign(steps, batch2.steps);
 Object.assign(costs, batch2.costs);
 Object.assign(links, batch2.links);
-for (const key of ['answers', 'faqs', 'articles', 'facts', 'steps', 'costs', 'links']) {
-    Object.assign(
-        { answers, faqs: extraFaqs, articles, facts, steps, costs, links }[key],
-        batch3[key],
-    );
+for (const batch of [batch3, batch4]) {
+    for (const key of ['answers', 'faqs', 'articles', 'facts', 'steps', 'costs', 'links']) {
+        Object.assign(
+            { answers, faqs: extraFaqs, articles, facts, steps, costs, links }[key],
+            batch[key],
+        );
+    }
 }
 
 const openers = {
     windows: ['What do impact windows change in Tampa Bay and Sarasota?', 'Laminated impact glass, an approved shutter, and a Florida product approval are the rules that decide a window job in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'],
     ...batch2.openers,
     ...batch3.openers,
+    ...batch4.openers,
 };
 
 const A = ({ href, children }) => <a href={href}>{children}</a>;

@@ -160,7 +160,7 @@ export const serviceEnhancements = {
         whyText: 'Posts anchored to engineered footings sized for your wind zone, so the structure stands up to storms.',
     },
     driveways: {
-        timeline: 'A typical residential driveway is completed in a few days, plus curing time before it can be driven on.',
+        timeline: 'A written schedule after the base, the surface, and any right-of-way review are known. Concrete has to cure before it is driven on.',
         permitTypes: 'Permit where required, especially where the driveway meets the right-of-way.',
         costDrivers: 'Size and square footage, surface material, sub-base and drainage, reinforcement, aprons.',
         costFactors: [
@@ -192,7 +192,7 @@ export const serviceEnhancements = {
         whyText: 'Full permit set and inspections, from zoning review through final sign-off.',
     },
     flooring: {
-        timeline: 'A single room is usually 1–2 days; a whole home takes longer, plus acclimation time for wood products.',
+        timeline: 'A written schedule after the slab, the prep, and any acclimation the product needs are known.',
         permitTypes: 'Flooring replacement rarely requires a permit on its own.',
         costDrivers: 'Square footage, material, moisture protection and subfloor prep, removal, transitions.',
         costFactors: [
@@ -208,7 +208,7 @@ export const serviceEnhancements = {
         whyText: 'Moisture barriers and subfloor prep suited to Florida slab construction.',
     },
     stucco: {
-        timeline: 'Small repairs take a day or two; a full stucco installation takes longer as each coat cures.',
+        timeline: 'A written schedule after the wall is seen. Each new coat has to cure before the next.',
         permitTypes: 'Permit typically required for full installation; small repairs usually do not need one.',
         costDrivers: 'Square footage and height, stucco system, repair vs. resurfacing, moisture barrier, finish.',
         costFactors: [
@@ -224,7 +224,7 @@ export const serviceEnhancements = {
         whyText: 'Water-resistive barrier and weep screeds behind the stucco, not just the finish coat.',
     },
     drywall: {
-        timeline: 'Small repairs take a day or two while each coat dries; full rooms take longer.',
+        timeline: 'A written schedule after the rooms are seen. Each coat has to dry before the next.',
         permitTypes: 'Small repairs usually need no permit; larger replacement is often part of a building permit.',
         costDrivers: 'Square footage, board type, water-damage removal, finish level, texture matching.',
         costFactors: [
@@ -255,12 +255,12 @@ export const serviceEnhancements = {
         whyText: 'We trace the leak to its source and photograph it before we quote.',
     },
     'ac-repair': {
-        timeline: 'Most AC repairs are completed in the same visit once the part is available.',
+        timeline: 'A written schedule after a licensed air-conditioning contractor diagnoses the failed part.',
         permitTypes: 'Most repairs need no permit; system replacement does.',
         costDrivers: 'Failed component, refrigerant type, system age, access to the air handler.',
         costFactors: [
             ['Failed component', 'Capacitors, contactors and drain lines are quick repairs; compressors and coils are major ones.'],
-            ['Refrigerant type', 'Older R-22 systems are expensive to recharge, which often tips the decision toward replacement.'],
+            ['Refrigerant type', 'The refrigerant already in the system is one reason the licensed contractor compares a repair with a replacement. We do not print a price for it.'],
             ['System age and condition', 'On an older system, a large repair may be better spent on a new, properly sized system.'],
             ['Access', 'Air handlers in tight attics or closets take longer to work on.'],
             ['After-hours service', 'Emergency and weekend calls can cost more than scheduled service.'],

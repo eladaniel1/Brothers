@@ -17,7 +17,15 @@ Body photos that were not already in this repo. Each file is a photograph from P
 | courtyard-doors.webp | Pew Nguyen | https://www.pexels.com/photo/a-house-with-sliding-doors-13573495/ |
 | palm-cottage.webp | Uday Ahir | https://www.pexels.com/photo/charming-tropical-cottage-with-palm-trees-39656756/ |
 | walk-in-shower.webp | Max Vakhtbovych | https://www.pexels.com/photo/minimalist-styled-bathroom-with-tiled-walls-and-shower-cabin-6492399/ |
-| solar-house.webp | Robert So | https://www.pexels.com/photo/a-house-with-solar-panel-on-the-roof-12243093/ |
+| solar-florida.webp | Chris S | https://www.pexels.com/photo/house-by-grassfield-17240063/ |
+| driveway-concrete.webp | Curtis Adams | https://www.pexels.com/photo/view-of-modern-suburban-detached-house-with-driveway-8583638/ |
+| driveway-garage.webp | Curtis Adams | https://www.pexels.com/photo/concrete-paving-on-driveway-8031952/ |
+| driveway-pavers.webp | Max Vakhtbovych | https://www.pexels.com/photo/modern-house-exterior-design-8134821/ |
+| floor-tile.webp | Max Vakhtbovych | https://www.pexels.com/photo/open-plan-living-with-floor-tiles-and-white-walls-7587774/ |
+| floor-transition.webp | Max Vakhtbovych | https://www.pexels.com/photo/brown-and-white-floor-tiles-8143680/ |
+| stucco-texture.webp | Nothing Ahead | https://www.pexels.com/photo/uneven-building-wall-with-white-stucco-5731049/ |
+| drywall-bath.webp | Dave Garcia | https://www.pexels.com/photo/home-renovation-man-installing-drywall-in-bathroom-38076239/ |
+| drywall-compound.webp | Tima Miroshnichenko | https://www.pexels.com/photo/a-man-in-white-shirt-painting-a-house-6474308/ |
 | solar-roof.webp | Budget Bizar | https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/ |
 | pergola-wood.webp | Renan Lima | https://www.pexels.com/photo/small-pergola-with-tiled-roof-and-flowerpots-in-street-2637112/ |
 | pergola-shade.webp | kirpiklipencere | https://www.pexels.com/photo/tranquil-outdoor-pergola-with-sunlight-shadows-38268703/ |
