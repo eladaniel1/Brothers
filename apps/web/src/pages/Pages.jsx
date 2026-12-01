@@ -534,11 +534,29 @@ export const AreaDetailPage = ({ slugOverride }) => {
     );
 };
 
-const founderRoles = [
-    'General contractor',
-    'Exterior & roofing background',
-    'Kitchen & bath specialist',
+const founders = [
+    { role: 'General contractor', name: '', photo: '' },
+    { role: 'Exterior & roofing background', name: '', photo: '' },
+    { role: 'Kitchen & bath specialist', name: '', photo: '' },
 ];
+
+const FounderCards = ({ people }) => {
+    const ready = people.filter((person) => person.name && person.photo);
+    if (!ready.length) return null;
+    return (
+        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+            {ready.map((person) => (
+                <article key={person.role} data-founder-slot className="min-w-0 border border-[var(--line)] bg-[var(--cream)]">
+                    <img src={person.photo} alt={person.name} className="aspect-[4/3] w-full object-cover" />
+                    <div className="p-4">
+                        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">{person.name}</p>
+                        <h3 className="font-display mt-2 text-2xl font-bold uppercase leading-tight">{person.role}</h3>
+                    </div>
+                </article>
+            ))}
+        </div>
+    );
+};
 
 const CompactQuote = ({ heading, text }) => (
     <section id="quote" className="bg-[var(--paper)]">
@@ -618,7 +636,11 @@ export const AboutPage = () => (
         />
 
         <section className="sec bg-paper about-story">
-            <img className="about-watermark" src="/images/three-friends-illustration.webp" alt="" aria-hidden="true" />
+            <div className="about-watermark-frame" aria-hidden="true">
+                <div className="about-watermark">
+                    <img src="/images/three-friends-illustration.webp" alt="" />
+                </div>
+            </div>
             <div className="wrap">
             <div className="about-origin">
             <div className="friends-ring">
@@ -633,27 +655,14 @@ export const AboutPage = () => (
             <div className="about-origin-copy">
             <Eyebrow>The name</Eyebrow>
             <h2>The name stuck. The work is the point.</h2>
-            <p className="lead" style={{ marginTop: 16 }}>One of us is a general contractor. One came up as a roofer. One is a kitchen and bath specialist. Working together, we learned the rest of a remodel.</p>
+            <p className="lead">One of us is a general contractor. One came up as a roofer. One is a kitchen and bath specialist. Working together, we learned the rest of a remodel.</p>
             <div className="prose">
                 <p>People hear the name and picture a family firm. It is a friendship. Each of us started in a different part of the building, and the gaps were obvious: a beautiful kitchen still needs a permit, a straight wall, and a house that stays dry. Over time we stopped handing those pieces to whoever was free. We learned them.</p>
                 <p>We work with top vendors and top installers. The finish you see is only as good as the person who sets it and the product they are given. We pick both. The promise is not that one person swings every hammer. The promise is that the scope, the price, and the sequence are clear, and the people on the job are the ones we trust with it.</p>
             </div>
             </div>
             </div>
-            <p className="small mute" style={{ marginTop: 28, letterSpacing: '.12em', textTransform: 'uppercase', fontWeight: 700 }}>Names and photos to be added</p>
-            <div className="mt-4 grid gap-4 sm:grid-cols-3">
-                {founderRoles.map((role) => (
-                    <article key={role} data-founder-slot className="min-w-0 border-2 border-dashed border-[var(--navy)] bg-[var(--cream)]">
-                        <div className="flex aspect-[4/3] items-end bg-[var(--sand)] p-4">
-                            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--navy)]">Photo to be added</p>
-                        </div>
-                        <div className="p-4">
-                            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Name to be added</p>
-                            <h3 className="font-display mt-2 text-2xl font-bold uppercase leading-tight">{role}</h3>
-                        </div>
-                    </article>
-                ))}
-            </div>
+            <FounderCards people={founders} />
         </div></section>
 
         <section className="sec bg-navy"><div className="wrap">
