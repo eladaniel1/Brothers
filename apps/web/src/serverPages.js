@@ -14,7 +14,6 @@ import HillsboroughCityPage from './pages/HillsboroughCityPage';
 import CityPage from './pages/CityPage';
 import LocalServicePage from './pages/LocalServicePage';
 import TopicPage from './pages/TopicPage';
-import QuoteSectionMockups from './pages/QuoteSectionMockups';
 import {
     AboutPage,
     AreaDetailPage,
@@ -52,7 +51,6 @@ export const serverPages = {
     CityPage,
     LocalServicePage,
     TopicPage,
-    QuoteSectionMockups,
     AboutPage,
     AreaDetailPage,
     AreasPage,

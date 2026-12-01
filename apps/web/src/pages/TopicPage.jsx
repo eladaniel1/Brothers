@@ -284,23 +284,54 @@ const TopicPage = () => {
                     </section>
                 ))}
             </Section>
-            <Section id="quote" className="bg-paper">
-                <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
-                    <div className="min-w-0">
-                        <Eyebrow>Free estimate</Eyebrow>
-                        <h2 className="font-display mt-3 break-words text-3xl font-bold uppercase md:text-4xl">{page.quoteHeading}</h2>
-                        <p className="mt-4 break-words leading-relaxed text-neutral-700">{page.quoteText}</p>
-                        <p className="mt-4 text-sm text-neutral-600">
-                            <a className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-4" href={company.phoneHref}>{company.phone}</a>
-                            {' · '}
-                            {company.hours}
-                            {' · '}
-                            Two-year workmanship warranty
-                        </p>
-                    </div>
-                    <QuoteForm defaultService={page.serviceName} defaultCity={page.defaultCity} serviceChoices={[page.serviceName]} />
+            <section id="quote" className="bg-[var(--paper)]">
+                <div className="wrap py-6 lg:py-7">
+                    <QuoteForm
+                        variant="tight"
+                        defaultService={page.serviceName}
+                        defaultCity={page.defaultCity}
+                        serviceChoices={[page.serviceName]}
+                        aside={(
+                            <>
+                                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Free estimate</p>
+                                <h2 className="font-display mt-1 break-words font-bold uppercase text-[#111]" style={{ fontSize: '1.7rem', lineHeight: 1.02 }}>{page.quoteHeading}</h2>
+                                <p className="mt-2 break-words text-sm leading-snug text-neutral-700">{page.quoteText}</p>
+                                <dl className="mt-3 grid gap-2 border-y border-neutral-300 py-2.5 sm:grid-cols-3">
+                                    <div>
+                                        <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">License</dt>
+                                        <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">{company.licenseNumber}</dd>
+                                    </div>
+                                    <div>
+                                        <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Warranty</dt>
+                                        <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">2-year workmanship</dd>
+                                    </div>
+                                    <div>
+                                        <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Call</dt>
+                                        <dd className="font-display text-lg font-bold leading-none">
+                                            <a className="text-[var(--navy)]" href={company.phoneHref}>{company.phone}</a>
+                                        </dd>
+                                    </div>
+                                </dl>
+                                <ul className="mt-2.5 space-y-1.5">
+                                    {[
+                                        'Measure on site, then a written scope',
+                                        'Line-item written proposal',
+                                        'Changes are written change orders before the work',
+                                    ].map((item) => (
+                                        <li key={item} className="flex items-start gap-2 text-sm leading-snug text-neutral-800">
+                                            <svg viewBox="0 0 16 16" className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true">
+                                                <rect width="16" height="16" fill="#0f223d" />
+                                                <path d="M3.5 8.2 6.4 11l6.1-6.2" fill="none" stroke="#F3EEE4" strokeWidth="1.8" />
+                                            </svg>
+                                            <span>{item}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </>
+                        )}
+                    />
                 </div>
-            </Section>
+            </section>
             <Section>
                 <h2 className="font-display break-words text-3xl font-bold uppercase md:text-4xl">Where we work</h2>
                 <p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">

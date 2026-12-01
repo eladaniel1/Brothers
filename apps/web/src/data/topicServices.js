@@ -487,7 +487,7 @@ export const servicePages = [
             {
                 h2: 'What a whole-home price depends on',
                 blocks: [
-                    { p: ['Square footage, how many wet rooms are rebuilt, whether walls open, and the finish level. We do not print a price per square foot for a whole house, because that number hides the slab cuts and the allowances. The ', { t: 'kitchen cost guide', to: '/guides/kitchen-remodel-cost/' }, ' and the ', { t: 'bathroom cost guide', to: '/guides/bathroom-remodel-cost/' }, ' show the Sarasota market benchmarks for those rooms. The whole house is the sum of a real scope, in a line-item proposal, usually within five business days of the walkthrough.'] },
+                    { p: ['Square footage, how many wet rooms are rebuilt, whether walls open, and the finish level. We do not print a price per square foot for a whole house, because that number hides the slab cuts and the allowances. The ', { t: 'kitchen cost guide', to: '/guides/kitchen-remodel-cost/' }, ' and the ', { t: 'bathroom cost guide', to: '/guides/bathroom-remodel-cost/' }, ' show the Sarasota market benchmarks for those rooms. The whole house is the sum of a real scope, in a line-item written proposal.'] },
                     { p: 'Change orders are priced in writing before the work. The workmanship warranty is two years. Financing through Upgrade and Ygrene is available, subject to credit approval.' },
                     { p: noc },
                 ],

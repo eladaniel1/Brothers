@@ -33,9 +33,6 @@ export function getRoutes() {
         '/guides/fema-50-percent-rule/',
         '/guides/remodeling-permits-tampa-bay-sarasota/',
         '/guides/remodeling-cost-tampa-bay/',
-        // Temporary design preview. Prerendered so the deploy can serve it,
-        // and excluded from sitemap.xml in tools/prerender.mjs.
-        '/mockups/quote-section',
         ...topicRoutes,
     ];
 
