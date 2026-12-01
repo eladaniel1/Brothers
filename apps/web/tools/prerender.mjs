@@ -132,7 +132,8 @@ try {
             '    RewriteRule ^services/roof-insulation(/.*)?$ /services/ [R=301,L]',
             '    RewriteRule ^areas-we-serve/sarasota/university-park/?$ /areas-we-serve/manatee/university-park/ [R=301,L]',
             '    RewriteRule ^areas-we-serve/sarasota/lakewood-ranch/?$ /areas-we-serve/manatee/lakewood-ranch/ [R=301,L]',
-            '    RewriteRule ^services/(ac-repair|plumbing|kitchen-remodeling|bathroom-remodeling|garage-doors|electrical|windows|pools|hvac|solar|epoxy-flooring|fencing|driveways)/(palm-harbor|new-port-richey|venice|temple-terrace|valrico|lutz|apollo-beach|plant-city|tarpon-springs|dunedin|pinellas-park|seminole|ellenton|parrish|palmetto|north-port|land-o-lakes)/?$ /services/$1/ [R=301,L]',
+            '    RewriteRule ^services/(ac-repair|plumbing|garage-doors|electrical|windows|pools|hvac|solar|epoxy-flooring|fencing|driveways)/venice/?$ /services/$1/ [R=301,L]',
+            '    RewriteRule ^services/(ac-repair|plumbing|kitchen-remodeling|bathroom-remodeling|garage-doors|electrical|windows|pools|hvac|solar|epoxy-flooring|fencing|driveways)/(palm-harbor|new-port-richey|temple-terrace|valrico|lutz|apollo-beach|plant-city|tarpon-springs|dunedin|pinellas-park|seminole|ellenton|parrish|palmetto|north-port|land-o-lakes)/?$ /services/$1/ [R=301,L]',
             '# 301 redirect any slashless URL to its trailing-slash canonical form (the',
             '# homepage keeps its single slash). Only real directories (prerendered',
             '# routes) are redirected; unknown slashless URLs fall through to the 404 rule.',
@@ -181,6 +182,8 @@ try {
                 files.push('src/pages/GeneralContractingPage.jsx');
             } else if (route === '/services/home-additions') {
                 files.push('src/pages/HomeAdditionsPage.jsx');
+            } else if (route.startsWith('/guides/kitchen-remodel-cost') || route.startsWith('/guides/bathroom-remodel-cost') || route.startsWith('/services/cabinet-refacing') || route.startsWith('/services/outdoor-kitchens') || route.startsWith('/services/sunrooms-lanais') || route.startsWith('/services/garage-conversions') || route.startsWith('/services/whole-home-remodeling') || route.startsWith('/services/windows/impact-windows') || route.startsWith('/services/home-additions/tampa') || route.startsWith('/services/kitchen-remodeling/venice') || route.startsWith('/services/bathroom-remodeling/venice') || route.startsWith('/services/bathroom-remodeling/tub-to-shower') || route.startsWith('/services/bathroom-remodeling/walk-in')) {
+                files.push('src/pages/TopicPage.jsx', 'src/data/topicPages.js');
             } else if (/^\/services\/[^/]+\/[^/]+$/.test(route)) {
                 files.push('src/pages/LocalServicePage.jsx', 'src/data/localTrades.js', 'src/data/localCities.js');
             } else if (route === '/services' || route.startsWith('/services/')) {
@@ -290,6 +293,8 @@ try {
             ['FEMA 50% Rule Guide', '/guides/fema-50-percent-rule/', 'How the FEMA substantial improvement rule affects remodels in Florida flood zones.'],
             ['Remodeling Permits in Tampa Bay & Sarasota', '/guides/remodeling-permits-tampa-bay-sarasota/', 'Which city or county issues your permit and what remodels need one.'],
             ['Remodeling Cost Guide for Tampa Bay', '/guides/remodeling-cost-tampa-bay/', 'What drives remodeling cost in the Tampa Bay area.'],
+            ['Kitchen Remodel Cost', '/guides/kitchen-remodel-cost/', 'National Cost vs. Value kitchen figures, framed for Tampa Bay.'],
+            ['Bathroom Remodel Cost', '/guides/bathroom-remodel-cost/', 'National Cost vs. Value bathroom figures, framed for Tampa.'],
         ];
 
         const header = [
@@ -312,6 +317,10 @@ try {
             '## Services',
             '',
             ...liveServices.map((s) => `- [${s.title}](${site}/services/${s.slug}/): ${s.summary}`),
+            '',
+            '## Specialty pages',
+            '',
+            ...(await vite.ssrLoadModule('/src/data/topicRoutes.js')).topicIndex.map((item) => `- [${item.label}](${site}${item.to}): ${item.blurb}`),
             '',
             '## Services by city',
             '',

@@ -133,7 +133,9 @@ const Footer = () => (
                     <li><Link to="/services/kitchen-remodeling/">Kitchen Remodeling</Link></li>
                     <li><Link to="/services/bathroom-remodeling/">Bathroom Remodeling</Link></li>
                     <li><Link to="/services/home-additions/">Home Additions</Link></li>
-                    <li><Link to="/services/general-contracting/">Whole-Home Remodeling</Link></li>
+                    <li><Link to="/services/whole-home-remodeling/">Whole-Home Remodeling</Link></li>
+                    <li><Link to="/services/cabinet-refacing/">Cabinet Refacing</Link></li>
+                    <li><Link to="/services/windows/impact-windows/">Impact Windows</Link></li>
                     <li><Link to="/services/concrete-foundations/">Concrete</Link></li>
                     <li><Link to="/services/general-contracting/">General Contracting</Link></li>
                 </ul>
@@ -155,6 +157,8 @@ const Footer = () => (
                     <li><Link to="/financing/">Financing</Link></li>
                     <li><Link to="/contact/">Contact</Link></li>
                     <li><Link to="/quote/">Request a Quote</Link></li>
+                    <li><Link to="/guides/kitchen-remodel-cost/">Kitchen Remodel Cost</Link></li>
+                    <li><Link to="/guides/bathroom-remodel-cost/">Bathroom Remodel Cost</Link></li>
                 </ul>
             </div>
             <div>

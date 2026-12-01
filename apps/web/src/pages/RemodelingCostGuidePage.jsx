@@ -222,6 +222,17 @@ const RemodelingCostGuidePage = () => (
                     </p>
                 </section>
 
+                <section className="mt-12 scroll-mt-28">
+                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">Kitchen and bathroom cost guides</h2>
+                    <p className="mt-4 leading-relaxed text-neutral-600">
+                        Room-level national figures, with the Florida conditions called out, are on the{' '}
+                        <Link to="/guides/kitchen-remodel-cost/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">kitchen remodel cost</Link>
+                        {' '}and{' '}
+                        <Link to="/guides/bathroom-remodel-cost/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">bathroom remodel cost</Link>
+                        {' '}pages. Both link back here.
+                    </p>
+                </section>
+
                 <section id="faq" className="mt-12 scroll-mt-28">
                     <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">FAQ</h2>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">

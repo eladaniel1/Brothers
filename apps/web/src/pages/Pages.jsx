@@ -12,6 +12,8 @@ import QuoteForm from '@/components/QuoteForm';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import ServiceCardGrid from '@/components/ServiceCardGrid';
+import TopicHubLinks from '@/components/TopicHubLinks';
+import { topicIndex } from '@/data/topicRoutes';
 import { areas, company, concreteImage, faqs, heroImage, kitchenImage, officeImage, processSteps, services } from '@/data/site';
 import { serviceEnhancements, processStepIcons } from '@/data/serviceEnhancements';
 import { cityPageByNeighborhood } from '@/data/cities';
@@ -103,6 +105,21 @@ export const ServicesPage = () => (
                 </div>
             </div>
             <ServiceCardGrid items={services} />
+            <div className="mt-16">
+                <Eyebrow>Specialty pages</Eyebrow>
+                <h2 className="font-display mt-4 max-w-2xl text-3xl font-bold uppercase md:text-4xl">Projects and cost guides</h2>
+                <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    {topicIndex.map((item) => (
+                        <li key={item.to} className="min-w-0">
+                            <Link to={item.to} className="block h-full min-w-0 border border-neutral-200 p-4 hover:border-[hsl(var(--brand))]">
+                                <p className="text-xs font-bold uppercase tracking-widest text-neutral-500">{item.group}</p>
+                                <h3 className="font-display mt-2 break-words text-lg font-bold uppercase">{item.label}</h3>
+                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{item.blurb}</p>
+                            </Link>
+                        </li>
+                    ))}
+                </ul>
+            </div>
         </Section>
         <CtaBand />
     </SiteLayout>
@@ -319,6 +336,8 @@ export const ServiceDetailPage = () => {
                                 </Link>
                             ))}
                         </div>
+
+                        <TopicHubLinks id={service.slug} />
 
                         {service.relatedServices && service.relatedServices.length > 0 && (
                             <>

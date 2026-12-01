@@ -7,6 +7,7 @@ import { Link } from 'react-router-dom';
 import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench, Home, Hammer } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
+import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company, brownstoneImage } from '@/data/site';
 
@@ -293,6 +294,8 @@ const HomeAdditionsPage = () => (
                     </div>
 
                     <BrandsSection slug="home-additions" title="Home addition" />
+
+                    <TopicHubLinks id="additions" />
 
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
                     <div className="mt-4 flex flex-wrap gap-2">

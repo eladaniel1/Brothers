@@ -21,7 +21,7 @@ const featured = [
 
 const rows = [
     { n: '03', title: 'Home Additions', text: 'Room additions and extensions, framed to engineered drawings and Florida wind code.', href: '/services/home-additions' },
-    { n: '04', title: 'Whole-Home Remodeling', text: 'Several rooms or the whole house, planned and sequenced as one project.', href: '/services/general-contracting' },
+    { n: '04', title: 'Whole-Home Remodeling', text: 'Several rooms or the whole house, planned and sequenced as one project.', href: '/services/whole-home-remodeling' },
     { n: '05', title: 'Concrete', text: 'Slabs, driveways, walkways, patios and pool decks.', href: '/services/concrete-foundations' },
     { n: '06', title: 'General Contracting', text: 'Permits, trades and scheduling run by a licensed general contractor.', href: '/services/general-contracting' },
 ];

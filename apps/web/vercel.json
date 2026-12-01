@@ -109,12 +109,12 @@
       "permanent": true
     },
     {
-      "source": "/services/:trade/venice",
+      "source": "/services/:trade((?!kitchen-remodeling|bathroom-remodeling)[^/]+)/venice",
       "destination": "/services/:trade/",
       "permanent": true
     },
     {
-      "source": "/services/:trade/venice/",
+      "source": "/services/:trade((?!kitchen-remodeling|bathroom-remodeling)[^/]+)/venice/",
       "destination": "/services/:trade/",
       "permanent": true
     },
