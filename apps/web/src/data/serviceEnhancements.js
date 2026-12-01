@@ -270,7 +270,7 @@ export const serviceEnhancements = {
         whyText: 'You get a repair price and, for older systems, a replacement price to compare.',
     },
     'garage-doors': {
-        timeline: 'Most garage door replacements take one day once the door arrives.',
+        timeline: 'A written schedule after the opening, the product approval, and the inspection path are known.',
         permitTypes: 'A permit is generally required for garage door replacement.',
         costDrivers: 'Door size, wind and impact rating, insulation, opener, reinforcement.',
         costFactors: [
@@ -300,7 +300,7 @@ export const serviceEnhancements = {
         whyText: 'Licensed electricians do the work, and every permitted job is inspected.',
     },
     'epoxy-flooring': {
-        timeline: 'Most two-car garages are coated in one to two days, plus cure time.',
+        timeline: 'A written schedule after the slab is tested. The manufacturer sets the cure for that system.',
         permitTypes: 'No permit is usually required for floor coatings.',
         costDrivers: 'Garage size, concrete condition, crack repair, moisture mitigation, coating system.',
         costFactors: [
@@ -315,7 +315,7 @@ export const serviceEnhancements = {
         whyText: 'Diamond grinding and moisture testing before any coating goes down.',
     },
     painting: {
-        timeline: 'Interiors take a few days; exteriors usually take about a week depending on prep and weather.',
+        timeline: 'A written schedule after the walls, the prep, and the weather are known.',
         permitTypes: 'Painting usually needs no permit; HOA approval may be required for exterior colors.',
         costDrivers: 'Square footage, prep and repairs, number of colors, height and access, coating type.',
         costFactors: [
@@ -330,7 +330,7 @@ export const serviceEnhancements = {
         whyText: 'Prep and coatings chosen for UV, rain and humidity.',
     },
     fencing: {
-        timeline: 'Most residential fences are installed in one to three days after permit approval.',
+        timeline: 'A written schedule after the permit, any HOA step, and the utility locate are known.',
         permitTypes: 'Most Tampa Bay cities and counties require a fence permit.',
         costDrivers: 'Linear footage, material, height, gates, removal of the old fence.',
         costFactors: [
@@ -345,7 +345,7 @@ export const serviceEnhancements = {
         whyText: 'Permits, pool barrier rules and HOA submissions handled for you.',
     },
     gutters: {
-        timeline: 'Most homes are done in one day.',
+        timeline: 'A written schedule after the eaves and any fascia repair are known.',
         permitTypes: 'No permit is usually required for gutters.',
         costDrivers: 'Linear footage, gutter size, number of downspouts, guards, fascia repair.',
         costFactors: [
