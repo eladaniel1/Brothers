@@ -534,48 +534,206 @@ export const AreaDetailPage = ({ slugOverride }) => {
     );
 };
 
+const founderRoles = [
+    'General contractor',
+    'Exterior & roofing background',
+    'Kitchen & bath specialist',
+];
+
+const CompactQuote = ({ heading, text }) => (
+    <section id="quote" className="bg-[var(--paper)]">
+        <div className="wrap py-6 lg:py-7">
+            <QuoteForm
+                variant="tight"
+                aside={(
+                    <>
+                        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Free estimate</p>
+                        <h2 className="font-display mt-1 break-words font-bold uppercase text-[#111]" style={{ fontSize: '1.7rem', lineHeight: 1.02 }}>{heading}</h2>
+                        <p className="mt-2 break-words text-sm leading-snug text-neutral-700">{text}</p>
+                        <dl className="mt-3 grid gap-2 border-y border-neutral-300 py-2.5 sm:grid-cols-3">
+                            <div>
+                                <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">License</dt>
+                                <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">{company.licenseNumber}</dd>
+                            </div>
+                            <div>
+                                <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Warranty</dt>
+                                <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">2-year workmanship</dd>
+                            </div>
+                            <div>
+                                <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Call</dt>
+                                <dd className="font-display text-lg font-bold leading-none">
+                                    <a className="text-[var(--navy)]" href={company.phoneHref}>{company.phone}</a>
+                                </dd>
+                            </div>
+                        </dl>
+                        <ul className="mt-2.5 space-y-1.5">
+                            {[
+                                'Measure on site, then a written scope',
+                                'Line-item written proposal',
+                                'Changes are written change orders before the work',
+                            ].map((item) => (
+                                <li key={item} className="flex items-start gap-2 text-sm leading-snug text-neutral-800">
+                                    <svg viewBox="0 0 16 16" className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true">
+                                        <rect width="16" height="16" fill="#0f223d" />
+                                        <path d="M3.5 8.2 6.4 11l6.1-6.2" fill="none" stroke="#F3EEE4" strokeWidth="1.8" />
+                                    </svg>
+                                    <span>{item}</span>
+                                </li>
+                            ))}
+                        </ul>
+                    </>
+                )}
+            />
+        </div>
+    </section>
+);
+
+const aboutDescription = 'Brothers Remodelers is three friends from three trades, remodeling Tampa Bay and Sarasota under license CGC1542451. Written proposals. Two-year workmanship warranty.';
+
 export const AboutPage = () => (
     <SiteLayout>
-        <Meta title="About | Brothers Remodelers" description="Brothers Remodelers is the name used by Republic Renovations Inc. License CGC1542451 is held by Daniel Alejandro Cardenas Romero, the qualifier." />
+        <Meta title="About | Brothers Remodelers" description={aboutDescription} />
         <Helmet>
+            <link rel="canonical" href={`${SITE}/about/`} />
+            <meta property="og:title" content="About | Brothers Remodelers" />
+            <meta property="og:description" content={aboutDescription} />
+            <meta property="og:url" content={`${SITE}/about/`} />
             <script type="application/ld+json">{JSON.stringify(pageGraph({
                 type: 'AboutPage',
                 url: `${SITE}/about/`,
                 name: 'About | Brothers Remodelers',
-                description: 'Brothers Remodelers is the name used by Republic Renovations Inc. License CGC1542451 is held by Daniel Alejandro Cardenas Romero, the qualifier.',
+                description: aboutDescription,
                 crumbs: [
                     { name: 'Home', item: `${SITE}/` },
                     { name: 'About', item: `${SITE}/about/` },
                 ],
             }))}</script>
         </Helmet>
-        <PageHero title="A licensed remodeling contractor out of Tampa." subtitle="Brothers Remodelers is the name we use for remodeling across five Gulf Coast counties. License CGC1542451 is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc." image="/images/construction-site.webp" crumbs={[{ label: 'About' }]} />
+        <PageHero
+            title="Three friends. Not three brothers."
+            subtitle="The company is Brothers Remodelers. The people who built it are three best friends, each from a different construction trade."
+            image="/images/construction-site.webp"
+            imageAlt="Remodeling work on a Florida house"
+            crumbs={[{ label: 'About' }]}
+        />
+
+        <section className="sec bg-paper about-story">
+            <img className="about-watermark" src="/images/three-friends-illustration.webp" alt="" aria-hidden="true" />
+            <div className="wrap">
+            <div className="about-origin">
+            <div className="friends-ring">
+                <figure className="friends-circle">
+                    <picture>
+                        <source type="image/avif" srcSet="/images/three-friends-illustration-circle.avif" />
+                        <source type="image/webp" srcSet="/images/three-friends-illustration-circle.webp" />
+                        <img src="/images/three-friends-illustration-circle.jpg" alt="Illustration of the three Brothers Remodelers founders laughing together" width="1000" height="1000" />
+                    </picture>
+                </figure>
+            </div>
+            <div className="about-origin-copy">
+            <Eyebrow>The name</Eyebrow>
+            <h2>The name stuck. The work is the point.</h2>
+            <p className="lead" style={{ marginTop: 16 }}>One of us is a general contractor. One came up as a roofer. One is a kitchen and bath specialist. Working together, we learned the rest of a remodel.</p>
+            <div className="prose">
+                <p>People hear the name and picture a family firm. It is a friendship. Each of us started in a different part of the building, and the gaps were obvious: a beautiful kitchen still needs a permit, a straight wall, and a house that stays dry. Over time we stopped handing those pieces to whoever was free. We learned them.</p>
+                <p>We work with top vendors and top installers. The finish you see is only as good as the person who sets it and the product they are given. We pick both. The promise is not that one person swings every hammer. The promise is that the scope, the price, and the sequence are clear, and the people on the job are the ones we trust with it.</p>
+            </div>
+            </div>
+            </div>
+            <p className="small mute" style={{ marginTop: 28, letterSpacing: '.12em', textTransform: 'uppercase', fontWeight: 700 }}>Names and photos to be added</p>
+            <div className="mt-4 grid gap-4 sm:grid-cols-3">
+                {founderRoles.map((role) => (
+                    <article key={role} data-founder-slot className="min-w-0 border-2 border-dashed border-[var(--navy)] bg-[var(--cream)]">
+                        <div className="flex aspect-[4/3] items-end bg-[var(--sand)] p-4">
+                            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--navy)]">Photo to be added</p>
+                        </div>
+                        <div className="p-4">
+                            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Name to be added</p>
+                            <h3 className="font-display mt-2 text-2xl font-bold uppercase leading-tight">{role}</h3>
+                        </div>
+                    </article>
+                ))}
+            </div>
+        </div></section>
+
+        <section className="sec bg-navy"><div className="wrap">
+            <div className="shead">
+                <div>
+                    <Eyebrow>One project</Eyebrow>
+                    <h2>Three backgrounds, one set of drawings.</h2>
+                </div>
+                <p className="lead">A remodel fails in the gaps between trades. We plan those gaps before demolition.</p>
+            </div>
+            <div className="steps three">
+                <div className="step"><div className="k">01</div><h3>Structure and permits</h3><p>The general contractor side: what the house can hold, which city or county reviews it, and the inspections that have to pass.</p></div>
+                <div className="step"><div className="k">02</div><h3>Exterior and weather</h3><p>The exterior background, including years in roofing: how water and wind get in, and how the shell stays tight while the inside is open.</p></div>
+                <div className="step"><div className="k">03</div><h3>Kitchens and baths</h3><p>The rooms you actually use. Layout, plumbing, tile, and the finishes, sequenced so the wet rooms are not an afterthought.</p></div>
+            </div>
+        </div></section>
+
+        <section className="sec"><div className="wrap">
+            <div className="shead">
+                <div>
+                    <Eyebrow>How a job runs</Eyebrow>
+                    <h2>Seven steps you can point to.</h2>
+                </div>
+                <p className="lead">Nothing extra starts until it is written down. That is the whole method.</p>
+            </div>
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                {[
+                    ['01', 'Site visit', 'We come to the house, measure, and talk through what you want. The price comes after we have seen it.'],
+                    ['02', 'Line-item proposal', 'A written scope and a price, line by line, so you can read it and compare it.'],
+                    ['03', 'Permits', 'We file with the city or county that owns the address and book the inspections that job needs.'],
+                    ['04', 'Schedule', 'You get the order of work before demolition. Top installers and trusted trade partners are booked to that order.'],
+                    ['05', 'Change orders', 'If the scope changes, it is a written change order before the extra work. Not a surprise on the last invoice.'],
+                    ['06', 'Final walkthrough', 'We walk the finished work with you, close the punch list, and hand over the papers.'],
+                    ['07', 'Two-year warranty', 'Workmanship is warranted for two years under license CGC1542451. Product warranties are the manufacturers’ and are in the closeout.'],
+                ].map(([n, title, text]) => (
+                    <div key={n} className="min-w-0 border-t-2 border-[var(--navy)] pt-4">
+                        <p className="font-display text-3xl font-bold text-[var(--bronze)]">{n}</p>
+                        <h3 className="font-display mt-2 text-xl font-bold uppercase">{title}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-neutral-700">{text}</p>
+                    </div>
+                ))}
+            </div>
+        </div></section>
+
+        <section className="sec bg-paper"><div className="wrap why">
+            <div className="why-img"><img src="/images/about-plans.webp" alt="Plans open on a table" /></div>
+            <div>
+                <Eyebrow>The stereotype</Eyebrow>
+                <h2 style={{ marginBottom: 28 }}>Florida contractors have a reputation. We wrote the opposite down.</h2>
+                <div className="why-grid">
+                    <div className="why-item"><h3>We show up</h3><p>The site visit is a real appointment. Someone comes, measures, and talks through the house. A no-show is the reputation we are done with.</p></div>
+                    <div className="why-item"><h3>The price is a document</h3><p>You get a line-item written proposal, not a number said in a driveway. If it is not on the page, it is not in the price.</p></div>
+                    <div className="why-item"><h3>No silent extras</h3><p>A change is a written change order before the work. You see the cost before it happens.</p></div>
+                    <div className="why-item"><h3>You can check us</h3><p>License {company.licenseNumber} is on the Florida DBPR search. The warranty is two years. Both are specific enough to verify.</p></div>
+                </div>
+            </div>
+        </div></section>
+
         <section className="sec"><div className="wrap">
             <dl className="lic">
                 <div><dt>Company</dt><dd>Republic Renovations Inc d/b/a Brothers Remodelers</dd></div>
-                <div><dt>License holder</dt><dd>Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers</dd></div>
+                <div><dt>License holder</dt><dd>Daniel Alejandro Cardenas Romero</dd></div>
                 <div><dt>Role</dt><dd>Qualifier for Republic Renovations Inc</dd></div>
-                <div><dt>FL license</dt><dd>CGC1542451, Certified General Contractor</dd></div>
+                <div><dt>FL license</dt><dd>CGC1542451</dd></div>
             </dl>
-            <p className="small mute" style={{ marginTop: 14 }}>Verify the license on the <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: 'var(--navy-900)', borderBottom: '1px solid var(--slate-300)' }}>Florida DBPR license search</a>. The Tampa office address is the business office, not the license address.</p>
-        </div></section>
-        <section className="sec bg-paper"><div className="wrap about-split">
-            <div className="about-img"><img src="/images/about-plans.webp" alt="Reviewing plans" /></div>
-            <div className="prose">
-                <Eyebrow>How we work</Eyebrow>
-                <h2>Plain contracts. Permits done right.</h2>
-                <p className="lead">We think remodeling should be predictable. That starts with a clear scope and a price on paper.</p>
-                <ul className="checks">
-                    <li>A site visit before any price is given</li>
-                    <li>A written, line-item proposal</li>
-                    <li>A written contract with a payment schedule</li>
-                    <li>Signed change orders before extra work is done</li>
-                    <li>Permits filed and inspections booked by us</li>
-                    <li>Financing available through Upgrade and Ygrene</li>
-                </ul>
+            <p className="small mute" style={{ marginTop: 14 }}>The license is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers. Verify it on the <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: 'var(--navy-900)', borderBottom: '1px solid var(--slate-300)' }}>Florida DBPR license search</a>. The office at {company.address} is the business office.</p>
+            <div className="shead" style={{ marginTop: 56 }}>
+                <div>
+                    <Eyebrow>Where we work</Eyebrow>
+                    <h2>Tampa Bay and Sarasota. Florida’s Gulf Coast.</h2>
+                </div>
+                <p className="lead">Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. That is the map. We do not take work in South Florida.</p>
             </div>
+            <p className="mt-2"><Link className="arrow-link" to="/areas-we-serve/">See the five counties</Link></p>
         </div></section>
-        <CtaBand heading="Talk to us about your project." />
+
+        <CompactQuote
+            heading="Tell us what you want done."
+            text="We will set a site visit, then send a line-item written proposal. The two-year workmanship warranty is on the work we contract."
+        />
     </SiteLayout>
 );
 
@@ -631,27 +789,135 @@ export const SafetyPage = () => (
     </SiteLayout>
 );
 
+const financingFaqs = [
+    ['Do you offer financing?', 'Yes. Financing is available through Upgrade and Ygrene, subject to credit approval. Terms vary. Ask during your estimate.'],
+    ['Who approves the application?', 'The lender does. Brothers Remodelers does not set the rate, the term, or the payment. The lender sets the details.'],
+    ['When should I ask about it?', 'At the free estimate. We visit the house and send a line-item written proposal first, so you know the project you would be financing.'],
+    ['What work can it cover?', 'The remodeling work in your written contract with us, in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. The lender decides what it will finance.'],
+    ['Are there monthly payments?', 'Monthly payment options are available through Upgrade and Ygrene, subject to credit approval. The payment amount is the lender’s number, not one we print here.'],
+    ['Do the terms stay the same for every job?', 'No. Terms vary. Two neighbors can be offered different terms. Ask at the estimate, and read what the lender sends you.'],
+    ['Does financing replace the contract?', 'No. You still get a written scope, a price, and a payment schedule. A change is still a written change order before the extra work.'],
+    ['What if I am not approved?', 'You can still get the proposal and decide how to pay. We do not guess who will be approved. That decision belongs to the lender.'],
+    ['Is this available outside Tampa Bay and Sarasota?', 'Financing is discussed for projects in the five counties we serve on Florida’s Gulf Coast. We do not take work in South Florida.'],
+    ['How do I start?', `Call ${company.phone} or send the form on this page. We set the site visit. You can ask about Upgrade or Ygrene when we are there.`],
+];
+
+const financingDescription = 'Financing for a Brothers Remodelers project is available through Upgrade and Ygrene, subject to credit approval. The lender sets the terms. Ask at your estimate.';
+
 export const FinancingPage = () => (
     <SiteLayout>
-        <Meta title="Financing | Brothers Remodelers" description="Financing is available through Upgrade and Ygrene, subject to credit approval. Ask at your estimate." />
-        <PageHero title="Remodel now. Pay over time." subtitle="Financing is available through Upgrade and Ygrene, subject to credit approval." image="/images/kitchen.webp" crumbs={[{ label: 'Financing' }]} />
+        <Meta title="Financing | Brothers Remodelers" description={financingDescription} />
+        <Helmet>
+            <link rel="canonical" href={`${SITE}/financing/`} />
+            <meta property="og:title" content="Financing | Brothers Remodelers" />
+            <meta property="og:description" content={financingDescription} />
+            <meta property="og:url" content={`${SITE}/financing/`} />
+            <script type="application/ld+json">{JSON.stringify(faqPageGraph({
+                url: `${SITE}/financing/`,
+                name: 'Financing | Brothers Remodelers',
+                description: financingDescription,
+                crumbs: [
+                    { name: 'Home', item: `${SITE}/` },
+                    { name: 'Financing', item: `${SITE}/financing/` },
+                ],
+                faqs: financingFaqs,
+            }))}</script>
+        </Helmet>
+        <PageHero
+            title="Remodel now. Pay over time."
+            subtitle="Financing is available through Upgrade and Ygrene, subject to credit approval. The lender sets the rate, the term, and the payment."
+            image="/images/kitchen.webp"
+            imageAlt="Remodeled kitchen"
+            crumbs={[{ label: 'Financing' }]}
+        />
+
         <section className="sec"><div className="wrap fin">
             <div className="fin-copy">
                 <Eyebrow>Pay over time</Eyebrow>
-                <h2>Ask about financing.</h2>
-                <p className="lead" style={{ marginTop: 22 }}>Financing is available through Upgrade and Ygrene, subject to credit approval. The lender sets the details. Ask at your free estimate.</p>
-                <div className="btns"><Link className="btn btn-primary" to="/contact/">Get a Free Estimate</Link></div>
+                <h2>Two ways to ask. The lender decides the rest.</h2>
+                <p className="lead" style={{ marginTop: 22 }}>Upgrade and Ygrene are the financing partners named on this site. Both are available when you want to pay over time. Monthly payment options are subject to credit approval. Terms vary.</p>
+                <p className="mt-4 text-sm leading-relaxed text-neutral-700">This page does not list a rate, a term length, or a sample payment. Those numbers come from the lender after they review an application. Ask at your free estimate.</p>
             </div>
             <div>
                 <div className="lender-card">
                     <p className="k">Financing partners</p>
                     <div className="lender-names"><b>Upgrade</b><b>Ygrene</b></div>
                     <p>Both partners are available when you want to pay over time. The lender sets the details.</p>
-                    <p className="fine">Subject to credit approval.</p>
+                    <p className="fine">Subject to credit approval. Terms vary.</p>
                 </div>
             </div>
         </div></section>
-        <CtaBand heading="Ask about financing at your estimate." />
+
+        <section className="sec bg-navy"><div className="wrap">
+            <div className="shead">
+                <div>
+                    <Eyebrow>How it works</Eyebrow>
+                    <h2>The project is priced first.</h2>
+                </div>
+                <p className="lead">Financing is a way to pay for a scope you have already read. It is not a substitute for the proposal.</p>
+            </div>
+            <div className="steps four">
+                {[
+                    ['See the house', 'We visit, measure, and talk through the work. No payment figure is guessed before that visit.'],
+                    ['Read the proposal', 'You get a line-item written proposal. That is the project you would be asking a lender to finance.'],
+                    ['Ask at the estimate', 'Tell us you want to look at Upgrade or Ygrene. We do not run the credit decision.'],
+                    ['The lender answers', 'If you apply, the lender sets the terms and whether you are approved. Then the remodel still follows the written contract.'],
+                ].map(([title, text], index) => (
+                    <div className="step" key={title}><div className="k">0{index + 1}</div><h3>{title}</h3><p>{text}</p></div>
+                ))}
+            </div>
+        </div></section>
+
+        <section className="sec"><div className="wrap">
+            <div className="shead">
+                <div>
+                    <Eyebrow>What it can cover</Eyebrow>
+                    <h2>The work in the contract.</h2>
+                </div>
+                <p className="lead">Financing is for a Brothers Remodelers project in Hillsborough, Pinellas, Pasco, Manatee, or Sarasota County. The lender decides what it will finance.</p>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                {[
+                    ['Kitchens', 'A full kitchen remodel or a smaller scope, once it is a written proposal.', '/services/kitchen-remodeling/'],
+                    ['Bathrooms', 'Showers, tubs, and the rest of a bathroom remodel under the same contract.', '/services/bathroom-remodeling/'],
+                    ['Additions', 'A room added to the house, permitted and priced before anyone talks about a payment.', '/services/home-additions/'],
+                    ['Whole home', 'Several rooms sequenced as one project, with one scope to finance.', '/services/whole-home-remodeling/'],
+                ].map(([title, text, to]) => (
+                    <Link key={title} to={to} className="min-w-0 border-t-2 border-[var(--navy)] pt-4 hover:border-[var(--sand-600)]">
+                        <h3 className="font-display text-xl font-bold uppercase">{title}</h3>
+                        <p className="mt-2 text-sm leading-relaxed text-neutral-700">{text}</p>
+                    </Link>
+                ))}
+            </div>
+            <p className="mt-6 max-w-3xl text-sm leading-relaxed text-neutral-600">A change after you start is still a written change order before the extra work. The two-year workmanship warranty on the construction is separate from whatever the lender’s agreement says.</p>
+        </div></section>
+
+        <section className="sec bg-paper"><div className="wrap faq">
+            <div className="faq-aside">
+                <Eyebrow>FAQ</Eyebrow>
+                <h2>Questions before you apply</h2>
+                <p className="lead">What this site actually says about paying over time.</p>
+                <div className="btns">
+                    <a className="btn btn-primary" href={company.phoneHref}>Call {company.phone}</a>
+                </div>
+            </div>
+            <div>
+                <h2 className="sr-only">Financing questions</h2>
+                <div className="divide-y divide-neutral-200 border-y border-neutral-200">
+                    {financingFaqs.map(([question, answer]) => (
+                        <div key={question} className="py-5">
+                            <h3 className="font-display text-lg font-bold uppercase">{question}</h3>
+                            <p className="mt-2 text-sm leading-relaxed text-neutral-700">{answer}</p>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </div></section>
+
+        <CompactQuote
+            heading="Ask about financing at the visit."
+            text="We will price the work in a line-item written proposal. Upgrade and Ygrene are available, subject to credit approval. The lender sets the terms."
+        />
     </SiteLayout>
 );
 
