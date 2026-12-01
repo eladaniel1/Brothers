@@ -10,6 +10,7 @@ import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company, brownstoneImage } from '@/data/site';
+import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
 
 const META_TITLE = 'Home Additions & Extensions in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -70,7 +71,7 @@ const costFactors = [
 const faqs = [
     [
         'How long does a home addition take?',
-        'A typical single-story rear addition runs 12 to 20 weeks of active construction after permits are approved and materials are on hand. A second-story build or a larger footprint addition can run longer because of structural reinforcement and additional inspections. You receive a written schedule before construction begins, with long-lead items ordered during pre-construction.',
+        'You receive a written schedule before construction, after the drawings, the permit path, and the material lead times are known. A second-story build adds structural work and inspections. We do not publish a generic duration.',
     ],
     [
         'Do I need a permit to build a home addition in Florida?',
@@ -78,7 +79,7 @@ const faqs = [
     ],
     [
         'How much does a home addition cost?',
-        'Cost depends on foundation and structure, finished square footage, whether it is one or two stories, the roof tie-in, mechanical scope, permit fees, finish selections and existing conditions. After a site visit and feasibility conversation, we return a line-item proposal with allowances stated plainly — usually within five business days — so you can see where the money goes and compare bids on equal terms.',
+        'Cost depends on foundation and structure, finished square footage, whether it is one or two stories, the roof tie-in, mechanical scope, permit fees, finish selections and existing conditions. After a site visit and feasibility conversation, we return a line-item proposal with allowances stated plainly — after the site visit, so you can see where the money goes and compare bids on equal terms.',
     ],
     [
         'Do I need an architect or engineer for an addition?',
@@ -102,8 +103,9 @@ const faqs = [
     ],
     [
         'What warranty do you offer on additions?',
-        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like windows, doors, roofing and mechanical equipment. Everything is documented in your closeout package at handover, not promised verbally.',
+        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like windows, doors, and mechanical equipment. Everything is documented in your closeout package at handover.',
     ],
+    ...hubExtraFaqs['home-additions'],
 ];
 
 const relatedServices = [
@@ -141,6 +143,7 @@ const HomeAdditionsPage = () => (
         />
 
         <Section width="wide">
+            <AnswerBlock slug="home-additions" />
             <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                 <div>
                     <Eyebrow>Overview</Eyebrow>
@@ -169,7 +172,7 @@ const HomeAdditionsPage = () => (
                         <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
                             <div>
                                 <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">12–20 weeks of active construction after permits and materials are in place.</dd>
+                                <dd className="text-neutral-600">A written schedule after the drawings, the permit path, and material lead times are known.</dd>
                             </div>
                             <div>
                                 <dt className="font-semibold text-neutral-800">Permits required</dt>
@@ -227,7 +230,7 @@ const HomeAdditionsPage = () => (
                     </dl>
                     <p className="mt-5 text-sm leading-relaxed text-neutral-600">
                         After a walkthrough and feasibility conversation, we return a written line-item proposal —
-                        usually within five business days. Allowances for owner-selected finishes are stated plainly, and
+                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
                         payments follow completed milestones. See how owners fund projects on our{' '}
                         <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
                            financing page
@@ -310,6 +313,7 @@ const HomeAdditionsPage = () => (
                         ))}
                     </div>
 
+                    <HubDepth slug="home-additions" />
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                         {faqs.map(([q, a]) => (
@@ -349,7 +353,7 @@ const HomeAdditionsPage = () => (
                 </div>
 
                 <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free, no-obligation line-item proposal for your addition within five business days." />
+                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your addition after a site visit." />
                 </div>
             </div>
         </Section>

@@ -172,7 +172,13 @@ fieldset.full legend{font-size:12px;font-weight:700;letter-spacing:.08em;text-tr
 .fin-start{margin-top:36px}
 .fin-start h3{font-size:32px;margin-bottom:18px}
 .fin-head{margin-bottom:32px;max-width:980px}
-.fin-head h2,.faq-aside h2{font-size:68px;line-height:1.02;font-weight:800;margin:0 0 16px}
+.quick-answer{margin:4px 0 56px;padding:28px 32px 30px;background:var(--cream);border:1px solid var(--sand-600);border-left:6px solid var(--navy)}
+.quick-answer .k{margin:0 0 12px;font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--bronze)}
+.quick-answer p:last-child{margin:0;max-width:46rem;font-size:18.5px;line-height:1.6;color:var(--ink)}
+.fin-head h2,.faq-aside h2,.hub-depth h2{font-size:68px;line-height:1.02;font-weight:800;margin:48px 0 16px;overflow-wrap:break-word}
+.hub-depth h2:first-child{margin-top:0}
+.hub-depth p,.hub-depth li,.hub-depth dd{font-size:16.5px;line-height:1.6}
+.hub-depth a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--sand-600);text-underline-offset:3px}
 .fin-head .lead{margin:0;max-width:40rem}
 .fin-options{display:grid;grid-template-columns:1fr;gap:18px;align-items:stretch}
 .fin-option{display:flex;flex-direction:column;height:100%;border:2px solid var(--navy);background:var(--paper);padding:26px 24px}
@@ -393,7 +399,7 @@ a:not([href]){color:inherit;text-decoration:none}
 @media (max-width:1100px){
   :root{--pad:32px;--gap:24px;--sec:88px}
   h1{font-size:80px} h2{font-size:56px}
-  .about-origin-copy h2,.fin-head h2,.faq-aside h2{font-size:56px}
+  .about-origin-copy h2,.fin-head h2,.faq-aside h2,.hub-depth h2{font-size:56px}
   .nav{gap:20px}.hdr-phone{display:none}
   .steps{grid-template-columns:repeat(3,1fr);row-gap:40px}
   .steps.four{grid-template-columns:repeat(2,1fr)}
@@ -404,7 +410,9 @@ a:not([href]){color:inherit;text-decoration:none}
   :root{--pad:20px;--gap:20px;--sec:64px}
   body{font-size:16px}
   h1{font-size:54px;line-height:.95} h2{font-size:42px} h3{font-size:26px}
-  .about-origin-copy h2,.fin-head h2,.faq-aside h2{font-size:42px}
+  .about-origin-copy h2,.fin-head h2,.faq-aside h2,.hub-depth h2{font-size:42px}
+  .quick-answer{margin:0 0 36px;padding:22px 18px 24px}
+  .quick-answer p:last-child{font-size:16.5px}
   .hold h3{font-size:32px}
   .hold li,.hold p{font-size:16.5px}
   .lead{font-size:17.5px}
