@@ -54,10 +54,10 @@ export const servicePhotos = {
         },
         strip: [
             {
-                src: '/images/glass-house.webp',
-                alt: 'A house with large glass doors and windows under a bright sky, openings that need a Florida product approval when they sit in a wind-borne debris region.',
+                src: '/images/stucco-arch.webp',
+                alt: 'An arched window in a stucco wall beside a palm, the kind of opening impact glass replaces on a Florida house.',
                 w: 1600,
-                h: 1068,
+                h: 1200,
             },
             {
                 src: '/images/hero-great-room.webp',
@@ -76,12 +76,6 @@ export const servicePhotos = {
         },
         strip: [
             {
-                src: '/images/hvac-house.webp',
-                alt: 'A pad-mounted air conditioner beside a house, with the electrical disconnect on the wall above it.',
-                w: 1600,
-                h: 1067,
-            },
-            {
                 src: '/images/hvac-minisplit.webp',
                 alt: 'A wall-mounted outdoor unit on stucco under a shuttered window, another way a condenser is set on a Florida house.',
                 w: 1600,
@@ -91,10 +85,10 @@ export const servicePhotos = {
     },
     'home-additions': {
         lead: {
-            src: '/images/service-additions.webp',
-            alt: 'A two-story wood and glass addition tied to an existing house, with new openings that have to meet the wind design at that address.',
+            src: '/images/garage-palms.webp',
+            alt: 'A low coastal house under palms, with a hip roof and a garage door, the kind of wall a Florida addition has to tie into.',
             w: 1600,
-            h: 900,
+            h: 1066,
         },
         strip: [
             {
@@ -244,10 +238,10 @@ export const servicePhotos = {
         },
         strip: [
             {
-                src: '/images/solar-roof.webp',
-                alt: 'A close view of solar panels on a tiled roof, where the flashing at each mount keeps rain out of the deck.',
+                src: '/images/solar-palms.webp',
+                alt: 'Solar panels on a barrel-tile roof, with palms and a stucco wall behind, the attachment a licensed contractor flashes into the roof.',
                 w: 1600,
-                h: 1067,
+                h: 1200,
             },
         ],
     },
@@ -285,23 +279,17 @@ export const servicePhotos = {
     },
     driveways: {
         lead: {
-            src: '/images/driveway-concrete.webp',
-            alt: 'A concrete driveway with control joints running to a garage, the joints and the slope that keep a driveway from cracking and holding water.',
+            src: '/images/palms-drive.webp',
+            alt: 'A paver driveway through palms to a low stucco house, the approach that has to drain and stay level in a Florida yard.',
             w: 1600,
-            h: 1066,
+            h: 901,
         },
         strip: [
             {
-                src: '/images/driveway-garage.webp',
-                alt: 'A wide concrete driveway beside a front walk, the garage approach a city or county may review separately from the yard.',
+                src: '/images/odessa-house.webp',
+                alt: 'A stucco house in Odessa, Pasco County, with a concrete drive to the garage, the surface a city or county may review at the street.',
                 w: 1600,
-                h: 1066,
-            },
-            {
-                src: '/images/driveway-pavers.webp',
-                alt: 'A driveway of small paving units set in a pattern, a surface that stays level only when the base under it is compacted.',
-                w: 1600,
-                h: 1068,
+                h: 1067,
             },
         ],
     },
@@ -318,12 +306,6 @@ export const servicePhotos = {
                 alt: 'A light wood-look floor in a hallway, a plank floor that has to be protected from moisture coming through a slab.',
                 w: 1600,
                 h: 900,
-            },
-            {
-                src: '/images/floor-transition.webp',
-                alt: 'Patterned tile meeting a wood floor at a doorway, the height change a transition has to cover.',
-                w: 1600,
-                h: 1068,
             },
         ],
     },
@@ -368,12 +350,6 @@ export const servicePhotos = {
         },
         strip: [
             {
-                src: '/images/hvac-house.webp',
-                alt: 'A pad-mounted air conditioner beside a house, with the disconnect on the wall, the outdoor half of a system a repair has to test.',
-                w: 1600,
-                h: 1067,
-            },
-            {
                 src: '/images/hvac-minisplit.webp',
                 alt: 'A wall-mounted outdoor unit under a shuttered window, another condenser a licensed contractor services.',
                 w: 1600,
@@ -383,24 +359,24 @@ export const servicePhotos = {
     },
     'garage-doors': {
         lead: {
-            src: '/images/garage-section.webp',
-            alt: 'A white sectional garage door on a house, the largest opening, which has to be wind-rated for the design pressure at the address.',
+            src: '/images/odessa-house.webp',
+            alt: 'A stucco house in Odessa, Pasco County, with a low hip roof, a palm, and two garage doors that have to be wind-rated for that address.',
             w: 1600,
-            h: 1068,
+            h: 1067,
         },
         strip: [
             {
-                src: '/images/odessa-house.webp',
-                alt: 'A stucco house in Odessa, Pasco County, with two garage doors, the openings a Florida product approval has to cover.',
+                src: '/images/garage-palms.webp',
+                alt: 'A garage door on a low house under palms, the opening a Florida product approval has to match.',
                 w: 1600,
-                h: 1067,
+                h: 1066,
             },
         ],
     },
     'epoxy-flooring': {
         lead: {
-            src: '/images/epoxy-coat.webp',
-            alt: 'A glossy coated concrete floor. A garage coating is that idea on a house slab, after the concrete is ground and tested for moisture.',
+            src: '/images/epoxy-garage.webp',
+            alt: 'A home garage with a smooth gray floor, shelves along the wall, and a stair into the house, the residential slab a coating is meant for.',
             w: 1600,
             h: 1066,
         },
@@ -438,12 +414,6 @@ export const servicePhotos = {
         },
         strip: [
             {
-                src: '/images/fence-yard.webp',
-                alt: 'A wood privacy fence around a backyard, posts and panels that have to be permitted for height and for the lot line.',
-                w: 1600,
-                h: 1067,
-            },
-            {
                 src: '/images/service-fencing.webp',
                 alt: 'A glass barrier at the edge of a pool, a barrier only when the product and the gate meet the rule the building department inspects.',
                 w: 1600,
@@ -453,15 +423,15 @@ export const servicePhotos = {
     },
     gutters: {
         lead: {
-            src: '/images/driveway-garage.webp',
-            alt: 'A house eave with a gutter and a downspout beside the garage, the path that carries rain off the roof and away from the wall.',
+            src: '/images/palms-drive.webp',
+            alt: 'A low stucco house under palms, the eave where a gutter has to carry rain off the roof before it hits the wall.',
             w: 1600,
-            h: 1066,
+            h: 901,
         },
         strip: [
             {
-                src: '/images/gutter-barn.webp',
-                alt: 'Downspouts ending at the ground beside a wood wall. On a house, that water has to be carried away from the foundation.',
+                src: '/images/garage-palms.webp',
+                alt: 'Palms in front of a low hip-roof house, the kind of eave a downspout has to move water away from.',
                 w: 1600,
                 h: 1066,
             },
