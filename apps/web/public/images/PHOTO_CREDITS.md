@@ -34,6 +34,11 @@ Body photos that were not already in this repo. Each file is a photograph from P
 | fence-tampa.webp | Chris Kim Creatives | https://www.pexels.com/photo/white-wooden-fence-with-green-plants-9735388/ |
 | fence-yard.webp | Curtis Adams | https://www.pexels.com/photo/modern-suburban-home-with-fenced-backyard-36777950/ |
 | gutter-barn.webp | Robert So | https://www.pexels.com/photo/rain-gutters-on-wall-of-wooden-barn-12343741/ |
+| palms-drive.webp | Christopher Moon | https://www.pexels.com/photo/facade-of-a-house-12559018/ |
+| garage-palms.webp | Tara Winstead | https://www.pexels.com/photo/a-white-and-beige-house-near-green-trees-under-blue-sky-8406999/ |
+| stucco-arch.webp | Hamza Loubaidi | https://www.pexels.com/photo/mansion-with-beige-walls-arch-windows-and-palm-trees-24645312/ |
+| solar-palms.webp | Kindel Media | https://www.pexels.com/photo/solar-panel-on-roof-of-house-in-california-usa-9875438/ |
+| epoxy-garage.webp | hi room | https://www.pexels.com/photo/garage-hall-in-house-17181949/ |
 | solar-roof.webp | Budget Bizar | https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/ |
 | pergola-wood.webp | Renan Lima | https://www.pexels.com/photo/small-pergola-with-tiled-roof-and-flowerpots-in-street-2637112/ |
 | pergola-shade.webp | kirpiklipencere | https://www.pexels.com/photo/tranquil-outdoor-pergola-with-sunlight-shadows-38268703/ |
