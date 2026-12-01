@@ -18,6 +18,7 @@ const loaders = {
     permits: () => import('./pages/RemodelingPermitsGuidePage.jsx'),
     cost: () => import('./pages/RemodelingCostGuidePage.jsx'),
     topic: () => import('./pages/TopicPage.jsx'),
+    mockup: () => import('./pages/QuoteSectionMockups.jsx'),
     sitemap: () => import('./pages/SitemapPage.jsx'),
     notfound: () => import('./pages/NotFoundPage.jsx'),
     bundle: () => import('./pages/Pages.jsx'),
@@ -38,6 +39,7 @@ const direct = {
     RemodelingPermitsGuidePage: 'permits',
     RemodelingCostGuidePage: 'cost',
     TopicPage: 'topic',
+    QuoteSectionMockups: 'mockup',
     SitemapPage: 'sitemap',
     NotFoundPage: 'notfound',
 };
@@ -87,6 +89,7 @@ export const pageKey = (pathname) => {
     if (path === '/guides/remodeling-permits-tampa-bay-sarasota') return 'permits';
     if (path === '/guides/remodeling-cost-tampa-bay') return 'cost';
     if (path === '/sitemap') return 'sitemap';
+    if (path === '/mockups/quote-section') return 'mockup';
     if (['/about', '/process', '/projects', '/reviews', '/safety', '/financing', '/careers', '/faq', '/contact', '/quote', '/privacy', '/terms'].includes(path)) return 'bundle';
     return 'notfound';
 };

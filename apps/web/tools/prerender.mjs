@@ -219,7 +219,7 @@ try {
             return new Date(max).toISOString().slice(0, 10);
         };
 
-        const sitemapEntries = routes.filter((route) => route !== '/sitemap').map((route) => {
+        const sitemapEntries = routes.filter((route) => route !== '/sitemap' && !route.startsWith('/mockups')).map((route) => {
             const url = route === '/' ? 'https://brothersremodelers.com/' : `https://brothersremodelers.com${route.endsWith('/') ? route : `${route}/`}`;
             const lastmod = lastmodFor(route);
             return `  <url><loc>${url}</loc><lastmod>${lastmod}</lastmod></url>`;

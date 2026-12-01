@@ -54,6 +54,7 @@ export const AppRoutes = ({ pages }) => {
         ServicesPage,
         TermsPage,
         TopicPage,
+        QuoteSectionMockups,
     } = pages;
     return (
     <SlashNormalizer>
@@ -94,6 +95,7 @@ export const AppRoutes = ({ pages }) => {
                 <Route path="/privacy" element={<PrivacyPage />} />
                 <Route path="/terms" element={<TermsPage />} />
                 <Route path="/sitemap" element={<SitemapPage />} />
+                <Route path="/mockups/quote-section" element={<QuoteSectionMockups />} />
                 <Route path="/guides/fema-50-percent-rule" element={<Fema50PercentRuleGuidePage />} />
                 <Route path="/guides/remodeling-permits-tampa-bay-sarasota" element={<RemodelingPermitsGuidePage />} />
                 <Route path="/guides/remodeling-cost-tampa-bay" element={<RemodelingCostGuidePage />} />
