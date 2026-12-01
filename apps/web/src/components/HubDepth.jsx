@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { batch2 } from '@/data/hubBatch2';
 
 const FBC = 'https://floridabuilding.org/';
 const PERMIT = 'https://www.flsenate.gov/Laws/Statutes/2026/553.79';
@@ -280,6 +281,19 @@ const links = {
     ],
 };
 
+Object.assign(answers, batch2.answers);
+Object.assign(extraFaqs, batch2.faqs);
+Object.assign(articles, batch2.articles);
+Object.assign(facts, batch2.facts);
+Object.assign(steps, batch2.steps);
+Object.assign(costs, batch2.costs);
+Object.assign(links, batch2.links);
+
+const openers = {
+    windows: ['What do impact windows change in Tampa Bay and Sarasota?', 'Laminated impact glass, an approved shutter, and a Florida product approval are the rules that decide a window job in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'],
+    ...batch2.openers,
+};
+
 const A = ({ href, children }) => <a href={href}>{children}</a>;
 
 export const hubAnswers = answers;
@@ -290,8 +304,8 @@ export const HubDepth = ({ slug }) => {
     if (!blocks) return null;
     return (
         <div className="hub-depth">
-            <h2 className="font-display">{slug === 'windows' ? 'What do impact windows change in Tampa Bay and Sarasota?' : 'What does Florida change about this work?'}</h2>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-600">{slug === 'windows' ? 'Laminated impact glass, an approved shutter, and a Florida product approval are the rules that decide a window job in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.' : 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
+            <h2 className="font-display">{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-600">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
             <div className="key-facts mt-6 border-2 border-[var(--navy)] bg-[var(--paper)] p-5">
                 <p className="text-xs font-bold uppercase tracking-widest text-[var(--bronze)]">Key facts</p>
                 <dl className="mt-3 grid gap-4 sm:grid-cols-2">

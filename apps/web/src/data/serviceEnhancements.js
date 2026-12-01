@@ -48,7 +48,7 @@ export const serviceEnhancements = {
         whyText: 'Laminated impact glass stays in the opening. An approved shutter protects it only when the shutter is in place.',
     },
     doors: {
-        timeline: 'A single entry door is usually a one-day installation; multiple doors or patio doors take longer.',
+        timeline: 'A written schedule after the openings are measured and the product lead time is known.',
         permitTypes: 'Building permit and inspection for exterior doors, filed with the city or county.',
         costDrivers: 'Impact-rated vs. standard, door material and style, frame prep, hardware, opening changes.',
         costFactors: [
@@ -80,7 +80,7 @@ export const serviceEnhancements = {
         whyText: 'Cooling load calculations instead of rule-of-thumb sizing that short-cycles and leaves a home clammy.',
     },
     plumbing: {
-        timeline: 'A whole-home repipe typically takes several days, depending on home size and wall and slab access.',
+        timeline: 'A written schedule after the access, the slab, and the inspection path are known.',
         permitTypes: 'Plumbing permit and inspection, filed with the city or county.',
         costDrivers: 'Scope (repipes vs. reroute vs. fixtures), slab trenching, pipe material, fixtures moved, water heater.',
         costFactors: [
@@ -176,7 +176,7 @@ export const serviceEnhancements = {
         whyText: 'Sub-base compaction and drainage that prevent cracking, not just a surface pour.',
     },
     'accessory-dwelling-units': {
-        timeline: 'A detached ADU typically takes several months from permit approval to closeout.',
+        timeline: 'A written schedule after zoning, the drawings, and the permit path are known.',
         permitTypes: 'Building, plumbing, electrical and mechanical permits, often with zoning review.',
         costDrivers: 'Zoning and setbacks, foundation and structure, size and layout, rough-in, utility connections.',
         costFactors: [
@@ -285,7 +285,7 @@ export const serviceEnhancements = {
         whyText: 'We match the door’s rating to the design wind pressure at your home.',
     },
     electrical: {
-        timeline: 'Most single-scope jobs take one to two days; panel upgrades may need a utility appointment.',
+        timeline: 'A written schedule after the panel, the load, and any utility appointment are known.',
         permitTypes: 'Most electrical work beyond replacing a device needs a permit and inspection.',
         costDrivers: 'Panel size, wire runs and access, fixtures and devices, utility coordination.',
         costFactors: [

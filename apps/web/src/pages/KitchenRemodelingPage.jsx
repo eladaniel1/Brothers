@@ -12,6 +12,7 @@ import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company, kitchenImage } from '@/data/site';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const META_TITLE = 'Kitchen Remodeling in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -155,6 +156,7 @@ const KitchenRemodelingPage = () => (
                             before demolition and priced change orders before anything changes.
                         </p>
                     </div>
+                    <LeadPhoto slug="kitchen-remodeling" />
 
                     <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
                         <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
@@ -301,6 +303,7 @@ const KitchenRemodelingPage = () => (
                         ))}
                     </div>
 
+                    <PhotoStrip slug="kitchen-remodeling" />
                     <HubDepth slug="kitchen-remodeling" />
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">

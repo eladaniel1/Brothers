@@ -172,6 +172,15 @@ fieldset.full legend{font-size:12px;font-weight:700;letter-spacing:.08em;text-tr
 .fin-start{margin-top:36px}
 .fin-start h3{font-size:32px;margin-bottom:18px}
 .fin-head{margin-bottom:32px;max-width:980px}
+.svc-lead,.svc-gallery{margin:22px 0 0}
+.svc-photo{margin:0;overflow:hidden;background:var(--sand);border-radius:2px;aspect-ratio:3/2}
+.svc-gallery .svc-photo{aspect-ratio:4/3}
+.svc-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.svc-gallery{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){
+  .svc-gallery{grid-template-columns:1fr 1fr}
+  .svc-gallery.count-3{grid-template-columns:1fr 1fr 1fr}
+}
 .quick-answer{margin:4px 0 56px;padding:28px 32px 30px;background:var(--cream);border:1px solid var(--sand-600);border-left:6px solid var(--navy)}
 .quick-answer .k{margin:0 0 12px;font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--bronze)}
 .quick-answer p:last-child{margin:0;max-width:46rem;font-size:18.5px;line-height:1.6;color:var(--ink)}

@@ -11,6 +11,7 @@ import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company, brownstoneImage } from '@/data/site';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const META_TITLE = 'Home Additions & Extensions in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -166,6 +167,7 @@ const HomeAdditionsPage = () => (
                             anything changes.
                         </p>
                     </div>
+                    <LeadPhoto slug="home-additions" />
 
                     <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
                         <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
@@ -313,6 +315,7 @@ const HomeAdditionsPage = () => (
                         ))}
                     </div>
 
+                    <PhotoStrip slug="home-additions" />
                     <HubDepth slug="home-additions" />
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">

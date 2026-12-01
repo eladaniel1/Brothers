@@ -10,6 +10,8 @@ import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company, heroImage } from '@/data/site';
+import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const META_TITLE = 'General Contracting in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -68,11 +70,11 @@ const faqs = [
     ],
     [
         'How long does a whole-home renovation take?',
-        'A typical 1,800–3,000 sq ft whole-home renovation runs 14 to 22 weeks of active construction after permits are approved, depending on the municipality, scope and any HOA or historic review. You receive a written schedule before demolition begins, with long-lead materials ordered during pre-construction.',
+        'You receive a written schedule before demolition, after the permit path and the material lead times are known. We do not publish a generic duration.',
     ],
     [
         'How much does a general contracting project cost?',
-        'Cost depends on square footage, structural and mechanical scope, permit fees, material selections and existing conditions. After a site visit and scope conversation, we return a line-item proposal with allowances stated plainly — usually within five business days — so you can see where the money goes and compare bids on equal terms.',
+        'Cost depends on square footage, structural and mechanical scope, permit fees, material selections and existing conditions. After a site visit you get the scope in writing, with allowances stated plainly, so you can see where the money goes.',
     ],
     [
         'Do you handle permits and inspections?',
@@ -92,8 +94,9 @@ const faqs = [
     ],
     [
         'What warranty do you offer?',
-        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like cabinetry, stone, windows and fixtures. Everything is documented in your closeout package at handover, not promised verbally.',
+        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like cabinetry, stone, windows and fixtures. Everything is documented in your closeout package at handover.',
     ],
+    ...hubExtraFaqs['general-contracting'],
 ];
 
 const relatedServices = [
@@ -130,6 +133,7 @@ const GeneralContractingPage = () => (
         />
 
         <Section width="wide">
+            <AnswerBlock slug="general-contracting" />
             <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                 <div>
                     <Eyebrow>Overview</Eyebrow>
@@ -151,13 +155,14 @@ const GeneralContractingPage = () => (
                             anything changes.
                         </p>
                     </div>
+                    <LeadPhoto slug="general-contracting" />
 
                     <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
                         <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
                         <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
                             <div>
                                 <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">14–22 weeks for a whole-home renovation after permits are approved.</dd>
+                                <dd className="text-neutral-600">A written schedule after the permit path and material lead times are known.</dd>
                             </div>
                             <div>
                                 <dt className="font-semibold text-neutral-800">Permits required</dt>
@@ -215,7 +220,7 @@ const GeneralContractingPage = () => (
                     </dl>
                     <p className="mt-5 text-sm leading-relaxed text-neutral-600">
                         After a walkthrough and scope conversation, we return a written line-item proposal — usually
-                        within five business days. Allowances for owner-selected finishes are stated plainly, and
+                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
                         payments follow completed milestones. See how owners fund projects on our{' '}
                         <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
                             financing page
@@ -296,6 +301,8 @@ const GeneralContractingPage = () => (
                         ))}
                     </div>
 
+                    <PhotoStrip slug="general-contracting" />
+                    <HubDepth slug="general-contracting" />
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                         {faqs.map(([q, a]) => (
@@ -310,7 +317,7 @@ const GeneralContractingPage = () => (
                     <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                         <p>
                             Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm
-                            scope and return a written line-item proposal within five business days.{' '}
+                            scope and return a written line-item proposal after the site visit.{' '}
                             <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
                             <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly. If you are still weighing how to fund the work, our{' '}
                             <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link> explains how owners typically phase scope to a budget.
@@ -334,7 +341,7 @@ const GeneralContractingPage = () => (
                 </div>
 
                 <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free, no-obligation line-item proposal for your project within five business days." />
+                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your project after a site visit." />
                 </div>
             </div>
         </Section>

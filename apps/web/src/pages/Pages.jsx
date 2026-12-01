@@ -17,6 +17,7 @@ import { topicIndex } from '@/data/topicRoutes';
 import { areas, company, concreteImage, faqs, heroImage, kitchenImage, officeImage, processSteps, services } from '@/data/site';
 import { serviceEnhancements, processStepIcons } from '@/data/serviceEnhancements';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 import { cityPageByNeighborhood } from '@/data/cities';
 import { neighborhoodToCity } from '@/data/allCities';
 
@@ -134,7 +135,7 @@ export const ServiceDetailPage = () => {
     const metaTitle = service.metaTitle || `${service.title} in the Tampa Bay & Sarasota Region | Brothers Remodelers`;
     const metaDescription = service.metaDescription || `${service.summary} Licensed and insured ${lowerTitle(service.title)} contractors serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties.`;
     const canonicalUrl = `https://brothersremodelers.com/services/${service.slug}/`;
-    const pageTitle = service.slug === 'windows' ? 'Impact Windows' : service.title;
+    const pageTitle = service.slug === 'windows' ? 'Impact Windows' : service.slug === 'doors' ? 'Impact Doors' : service.title;
     const enh = serviceEnhancements[service.slug];
     const hubSchema = serviceHubGraph({
         slug: service.slug,
@@ -160,10 +161,11 @@ export const ServiceDetailPage = () => {
                 <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                     <div>
                         <Eyebrow>Overview</Eyebrow>
-                        <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">{service.slug === 'windows' ? 'Impact windows for Tampa Bay and Sarasota' : `${service.title} done right the first time`}</h2>
+                        <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">{service.slug === 'windows' ? 'Impact windows for Tampa Bay and Sarasota' : service.slug === 'doors' ? 'Impact doors for Tampa Bay and Sarasota' : `${service.title} done right the first time`}</h2>
                         <Prose>
                             <p className="mt-4">{service.intro}</p>
                         </Prose>
+                        <LeadPhoto slug={service.slug} />
 
                         {enh && (
                             <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
@@ -355,6 +357,7 @@ export const ServiceDetailPage = () => {
                             </>
                         )}
 
+                        <PhotoStrip slug={service.slug} />
                         {hubExtraFaqs[service.slug] ? <HubDepth slug={service.slug} /> : null}
                         <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
                         <div className="mt-4"><FaqList items={hubExtraFaqs[service.slug] ? [...service.faqs, ...hubExtraFaqs[service.slug]] : service.faqs} /></div>
