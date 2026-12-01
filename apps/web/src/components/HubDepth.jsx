@@ -4,41 +4,10 @@ import { batch3 } from '@/data/hubBatch3';
 import { batch4 } from '@/data/hubBatch4';
 import { batch5 } from '@/data/hubBatch5';
 
-const FBC = 'https://floridabuilding.org/';
-const PERMIT = 'https://www.flsenate.gov/Laws/Statutes/2026/553.79';
-const DBPR = 'https://www.myfloridalicense.com/';
-const FEMA = 'https://www.fema.gov/glossary/substantial-improvement';
-const SAFE = 'https://mysafeflhome.com/';
-const HILLS = 'https://www.hillsboroughcounty.org/';
-const TAMPA = 'https://www.tampa.gov/';
-const PIN = 'https://pinellas.gov/';
-const STPETE = 'https://www.stpete.org/';
-const CLEAR = 'https://www.myclearwater.com/';
-const PASCO = 'https://www.pascocountyfl.net/';
-const MAN = 'https://www.mymanatee.org/';
-const SARGOV = 'https://www.scgov.net/';
-const SARCITY = 'https://www.sarasotafl.gov/';
 const COST = '/guides/remodeling-cost-tampa-bay/';
 const PERMITGUIDE = '/guides/remodeling-permits-tampa-bay-sarasota/';
 const FEMA_GUIDE = '/guides/fema-50-percent-rule/';
 const FIN = '/financing/';
-
-const sources = [
-    [FBC, 'Florida Building Commission', 'Publishes the Florida Building Code, including the wind-borne debris region and the product-approval program.'],
-    [PERMIT, 'Fla. Stat. § 553.79', 'Requires a permit to construct, enlarge, alter, or repair a building, and to alter electrical, plumbing, mechanical, or gas systems.'],
-    [DBPR, 'Florida DBPR', 'The license search for certified and registered contractors, including general and specialty categories.'],
-    [FEMA, 'FEMA, substantial improvement', 'Defines substantial improvement, the work that triggers floodplain rules when the cost meets the threshold in a mapped flood zone.'],
-    [SAFE, 'My Safe Florida Home', 'State program for wind-mitigation inspections and opening-protection grants, when funds are open.'],
-    [HILLS, 'Hillsborough County', 'Building services for unincorporated Hillsborough County.'],
-    [TAMPA, 'City of Tampa', 'Building permits inside the city limits.'],
-    [PIN, 'Pinellas County', 'Building services for unincorporated Pinellas County, including Palm Harbor.'],
-    [STPETE, 'City of St. Petersburg', 'Building permits inside St. Petersburg.'],
-    [CLEAR, 'City of Clearwater', 'Building permits inside Clearwater.'],
-    [PASCO, 'Pasco County', 'Building permits in unincorporated Pasco County.'],
-    [MAN, 'Manatee County', 'Building permits in unincorporated Manatee County.'],
-    [SARGOV, 'Sarasota County', 'Building permits in unincorporated Sarasota County.'],
-    [SARCITY, 'City of Sarasota', 'Building permits inside the City of Sarasota.'],
-];
 
 const answers = {
     'kitchen-remodeling': 'Brothers Remodelers rebuilds kitchens in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. In Florida, moving plumbing, wiring, or a gas line needs a permit from your city or county. We handle that filing, and you see the full scope before anyone opens a wall.',
@@ -308,8 +277,6 @@ const openers = {
     ...batch5.openers,
 };
 
-const A = ({ href, children }) => <a href={href}>{children}</a>;
-
 export const hubAnswers = answers;
 export const hubExtraFaqs = extraFaqs;
 
@@ -337,16 +304,6 @@ export const HubDepth = ({ slug }) => {
                     {paras.map((p) => <p key={p.slice(0, 40)} className="mt-4 text-sm leading-relaxed text-neutral-700">{p}</p>)}
                 </div>
             ))}
-            <h2 className="font-display">Who reviews the permit?</h2>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-700">Brothers Remodelers files with the building department that actually has your house. Inside a city, that office is the city. Out in the unincorporated county, it is the county. A mailing address is not the same thing as the city limits.</p>
-            <ul className="mt-4 space-y-2 text-sm leading-relaxed text-neutral-700">
-                <li><A href={TAMPA}>City of Tampa</A> or <A href={HILLS}>Hillsborough County</A>.</li>
-                <li><A href={STPETE}>City of St. Petersburg</A>, <A href={CLEAR}>City of Clearwater</A>, or <A href={PIN}>Pinellas County</A> for unincorporated Pinellas, including Palm Harbor.</li>
-                <li><A href={PASCO}>Pasco County</A> for unincorporated Pasco.</li>
-                <li><A href={MAN}>Manatee County</A> for unincorporated Manatee.</li>
-                <li><A href={SARCITY}>City of Sarasota</A> or <A href={SARGOV}>Sarasota County</A>. Venice Island and the inland communities are not automatically the same desk.</li>
-            </ul>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-700">The permit law is <A href={PERMIT}>Florida Statutes § 553.79</A>. Reviewers use the Florida Building Code published by the <A href={FBC}>Florida Building Commission</A>. Licensed trade partners do the mechanical, plumbing, and electrical work, and you can confirm those licenses on the <A href={DBPR}>DBPR license search</A>. Brothers Remodelers keeps the scope and the schedule together.</p>
             <h2 className="font-display">What are the steps?</h2>
             <ol className="mt-4 space-y-4">
                 {steps[slug].map(([title, text], i) => (
@@ -358,7 +315,6 @@ export const HubDepth = ({ slug }) => {
                 ))}
             </ol>
             <h2 className="font-display">What changes the cost?</h2>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-700">These are the things that move the cost. They are not a price list. After we walk the house, you get the scope in writing. If you want to finance the work, Service Finance, Ygrene, Renew Financial, and GreenSky are the partners, subject to credit approval, on the <Link to={FIN}>financing page</Link>.</p>
             <dl className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                 {costs[slug].map(([term, text]) => (
                     <div key={term} className="py-4">
@@ -371,12 +327,6 @@ export const HubDepth = ({ slug }) => {
             <ul className="mt-4 flex flex-wrap gap-2">
                 {links[slug].map(([to, label]) => (
                     <li key={to}><Link className="inline-block border border-neutral-300 px-3 py-2 text-xs font-bold uppercase tracking-widest" to={to}>{label}</Link></li>
-                ))}
-            </ul>
-            <h2 className="font-display">Which sources support this page?</h2>
-            <ul className="mt-4 space-y-2 text-sm leading-relaxed text-neutral-700">
-                {sources.map(([href, label, note]) => (
-                    <li key={href}><A href={href}>{label}</A> — {note}</li>
                 ))}
             </ul>
         </div>

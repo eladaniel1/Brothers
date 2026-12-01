@@ -6,7 +6,7 @@ import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
 import { SITE, areaGraph, faqPageGraph, pageGraph, serviceHubGraph } from '@/data/schema';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { Check, Clock, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
+import { Check, Mail, MapPin, Phone } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import QuoteForm from '@/components/QuoteForm';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
@@ -18,6 +18,7 @@ import { areas, company, concreteImage, faqs, heroImage, kitchenImage, officeIma
 import { serviceEnhancements, processStepIcons } from '@/data/serviceEnhancements';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
 import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
+import { TradeCopy } from '@/components/TradeCopy';
 import { cityPageByNeighborhood } from '@/data/cities';
 import { neighborhoodToCity } from '@/data/allCities';
 
@@ -185,7 +186,7 @@ export const ServiceDetailPage = () => {
                                     </div>
                                     <div>
                                         <dt className="font-semibold text-neutral-800">Warranty</dt>
-                                        <dd className="text-neutral-600">Two-year workmanship warranty plus manufacturer coverage on installed products.</dd>
+                                        <dd className="text-neutral-600">Two-year workmanship warranty on this {lowerTitle(service.title)} scope, plus manufacturer coverage on the products installed.</dd>
                                     </div>
                                 </dl>
                             </div>
@@ -247,7 +248,7 @@ export const ServiceDetailPage = () => {
                             <>
                                 <h3 className="font-display mt-12 text-2xl font-bold uppercase">Florida considerations</h3>
                                 <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    Building in the Tampa Bay and Sarasota region comes with conditions that affect scope, cost and permitting. These are the issues that most often affect {lowerTitle(service.title)} projects here.
+                                    {service.title} in this part of Florida has its own wind, moisture, and permit conditions. These are the issues that most often affect {lowerTitle(service.title)} projects here.
                                 </p>
                                 <div className="mt-6 grid gap-6 md:grid-cols-2">
                                     {service.floridaNotes.map(([title, text]) => (
@@ -264,7 +265,7 @@ export const ServiceDetailPage = () => {
                             <>
                                 <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of {lowerTitle(service.title)}</h3>
                                 <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    Every estimate is built from the same line items. Knowing what drives them helps you compare bids fairly and decide where to invest.
+                                    A {lowerTitle(service.title)} estimate is the lines below, and those lines are what a {lowerTitle(service.title)} bid should be compared on.
                                 </p>
                                 <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                                     {enh.costFactors.map(([term, desc]) => (
@@ -274,65 +275,15 @@ export const ServiceDetailPage = () => {
                                         </div>
                                     ))}
                                 </dl>
-                                <p className="mt-5 text-sm leading-relaxed text-neutral-600">
-                                    After a walkthrough and scope conversation, we return a written line-item proposal. Allowances for owner-selected finishes are stated plainly, and payments follow completed milestones. See how owners fund projects on our{' '}
-                                    <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link>.
-                                </p>
-
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Permits and inspections</h3>
-                                <div className="mt-3 space-y-4 leading-relaxed text-neutral-600">
-                                    <p>
-                                        {service.title} work in Florida is governed by the Florida Building Code. If you live inside city limits — Tampa, St. Petersburg, Clearwater, Sarasota, Bradenton — the permit runs through the city’s building department. In unincorporated areas it goes through the county. Each department sets its own review times and inspection windows, which is why we file early and order long-lead materials during pre-construction.
-                                    </p>
-                                    <p>
-                                        We schedule every required inspection and keep the records in your closeout package, alongside sign-offs and warranty documents. Read more about our{' '}
-                                        <Link to="/safety/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">licensing, insurance and site safety standards</Link>.
-                                    </p>
-                                </div>
-
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">How to choose a {lowerTitle(service.title)} contractor</h3>
-                                <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                                    <p>
-                                        The contractor you hire matters more than any single finish. Before signing, confirm the following:
-                                    </p>
-                                    <ul className="space-y-2">
-                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> {service.slug === 'hvac' || service.slug === 'ac-repair' || service.slug === 'electrical' || service.slug === 'plumbing' || service.slug === 'solar' || service.slug === 'pools' ? 'Specialty work is done by a licensed trade partner. Confirm that license on the DBPR search. Brothers Remodelers coordinates the scope and the schedule.' : <>A Florida Certified General Contractor number can be confirmed on the DBPR search. Ours is {company.licenseNumber}.</>}</span></li>
-                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for certificates of insurance.</strong> General liability and workers' compensation should be sent directly to your HOA, lender or landlord — not handed over as a photocopy.</span></li>
-                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require a line-item proposal.</strong> Fixed pricing with stated allowances lets you compare bids on equal terms and exposes where money is hidden in a single lump sum.</span></li>
-                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for the schedule in writing.</strong> A written schedule and weekly updates are what keep a project moving.</span></li>
-                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Get the warranty in writing.</strong> Workmanship coverage and manufacturer warranties should be documented in a closeout package at handover, not promised verbally.</span></li>
-                                    </ul>
-                                    <p>
-                                        See completed work in our{' '}
-                                        <Link to="/projects/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">project gallery</Link>, or read what other owners say on our{' '}
-                                        <Link to="/reviews/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">reviews page</Link>.
-                                    </p>
-                                </div>
-
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Why homeowners hire Brothers Remodelers</h3>
-                                <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                                    {[
-                                        [ShieldCheck, 'Licensed & insured', `${company.license}. Certificates issued to your HOA or lender on request.`],
-                                        [enh.whyIcon, enh.whyTitle, enh.whyText],
-                                        [Clock, 'On-schedule builds', 'A live schedule and weekly photo updates.'],
-                                        [Check, 'Two-year warranty', 'Workmanship warranty plus manufacturer warranties, documented at closeout.'],
-                                    ].map(([Icon, title, text]) => (
-                                        <div key={title} className="flex gap-3 border border-neutral-200 p-4">
-                                            <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                            <div>
-                                                <h4 className="font-semibold">{title}</h4>
-                                                <p className="mt-1 text-sm text-neutral-600">{text}</p>
-                                            </div>
-                                        </div>
-                                    ))}
-                                </div>
+                                {enh.whyText ? <p className="mt-4 text-sm leading-relaxed text-neutral-600">{enh.whyText}</p> : null}
                             </>
                         )}
+                        <TradeCopy slug={service.slug} />
 
                         <h3 className="font-display mt-12 text-2xl font-bold uppercase">Cities we serve</h3>
                         <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                            We provide {lowerTitle(service.title)} for homeowners and property owners across the Tampa Bay and Sarasota region. Select a county below to see the communities we serve, or browse the full{' '}
-                            <Link to="/areas-we-serve/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Areas We Serve</Link> page.
+                            {service.title} is offered in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Open a county for the {lowerTitle(service.title)} communities, or the full{' '}
+                            <Link to="/areas-we-serve/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">areas list</Link>.
                         </p>
                         <div className="mt-4 flex flex-wrap gap-2">
                             {areas.map((a) => (
@@ -365,9 +316,8 @@ export const ServiceDetailPage = () => {
                         <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your {lowerTitle(service.title)} project</h3>
                         <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                             <p>
-                                Ready to move forward? The path is a free site walkthrough. We measure, confirm scope, and return a written line-item proposal after that visit.{' '}
-                                <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
-                                <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly.
+                                A {lowerTitle(service.title)} visit measures this scope, then comes back as a written line-item proposal.{' '}
+                                <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for that {lowerTitle(service.title)} proposal</Link>.
                             </p>
                         </div>
 
@@ -381,9 +331,7 @@ export const ServiceDetailPage = () => {
                                     <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
                                     <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
                                     and{' '}
-                                    <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                                    See the full list on our{' '}
-                                    <Link to="/areas-we-serve/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">areas we serve page</Link>.
+                                    <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.
                                 </p>
                             </>
                         )}
@@ -394,7 +342,6 @@ export const ServiceDetailPage = () => {
                 </div>
             </Section>
             <CtaBand heading={`Get ${withArticle(lowerTitle(service.title))} estimate`} />
-            <CitiesWeServe />
         </SiteLayout>
     );
 };

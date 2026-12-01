@@ -485,7 +485,7 @@ const additionalServicesRaw = [
         ],
         faqs: [
             ['Do I need a permit to replace a driveway in Florida?', 'A full replacement or an extension often requires a permit, especially where it meets the right-of-way. We confirm what applies to your address and file where required.'],
-            ['What sets the schedule for a driveway?', 'The schedule follows the base, the surface, and any right-of-way review. Concrete also has to cure before it is driven on. We write that schedule after we see the driveway. We do not publish a number of days.'],
+            ['What sets the schedule for a driveway?', 'The schedule follows the base, the surface, and any right-of-way review. Concrete also has to cure before it is driven on. We write that schedule after we see the driveway, and we do not publish a day count.'],
             ['Concrete, pavers or asphalt \u2014 which is best?', 'Concrete is durable and low-maintenance, pavers offer a decorative look, and asphalt is cost-effective. The right choice depends on budget, look and how the driveway is used.'],
             ['Why do driveways crack in Florida?', 'Most cracking comes from a poorly prepared sub-base, inadequate drainage or missing control joints \u2014 not the surface itself. We address all three.'],
             ['Can you widen my driveway?', 'Yes, as a permitted project. Widening often meets municipal right-of-way standards, which we confirm for your address.'],
@@ -584,7 +584,7 @@ const additionalServicesRaw = [
         faqs: [
             ['Do I need a permit to replace flooring in Florida?', 'Flooring replacement usually does not require a permit on its own. When flooring is part of a larger permitted remodel, it is included in that permit.'],
             ['What flooring is best for a Florida home?', 'Tile and luxury vinyl plank are the most popular choices \u2014 durable, water-resistant and suited to a slab home. We help you choose based on the room, budget and how the space is used.'],
-            ['What sets the schedule for a floor?', 'The schedule follows the rooms, the prep, and whether a wood product has to sit in the house before it is installed. We write it after we see the slab. We do not publish a number of days.'],
+            ['What sets the schedule for a floor?', 'The schedule follows the rooms, the prep, and whether a wood product has to sit in the house before it is installed. We write it after we see the slab, and we do not publish a day count.'],
             ['Why does flooring buckle in Florida?', 'Most buckling comes from slab moisture or flooring that was not acclimated to Florida humidity before installation. We test for moisture and acclimate wood products before they go down.'],
             ['Can you install flooring as part of a remodel?', 'Yes. Flooring is usually one of the last steps of a kitchen, bath or whole-home remodel, and we sequence it after paint and trim.'],
             ['Do you remove the old flooring?', 'Yes. Removal and disposal of old flooring and adhesive is part of the scope and the estimate.'],
@@ -635,7 +635,7 @@ const additionalServicesRaw = [
             ['Why does stucco crack in Florida?', 'Stucco moves with temperature and humidity. Without proper control joints and the right mix, that movement shows up as cracks. Small cracks should be sealed before they let water behind the wall.'],
             ['What is a weep screed?', 'A weep screed is a metal trim at the bottom of a stucco wall that lets water trapped behind the stucco drain out. It is one of the most important details in a Florida stucco wall.'],
             ['Can you match the color and texture of my existing stucco?', 'We color-match repairs to the existing finish as closely as possible. A perfect match is not always possible on an older wall, and we set expectations at the estimate.'],
-            ['What sets the schedule for stucco?', 'A patch is a smaller job than a new wall. A new coat has to cure before the next one goes on. We write the schedule after we see the wall. We do not publish a number of days.'],
+            ['What sets the schedule for stucco?', 'A patch is a smaller job than a new wall. A new coat has to cure before the next one goes on. We write the schedule after we see the wall, and we do not publish a day count.'],
             ['Do you do stucco as part of a remodel?', 'Yes. Stucco repair or resurfacing is often part of a home addition, window or door replacement, or whole-home remodel, and we sequence it with the rest of the work.'],
         ],
         relatedServices: [
@@ -684,7 +684,7 @@ const additionalServicesRaw = [
             ['Can you match my existing wall texture?', 'Yes. We match common Florida textures such as knockdown and orange peel, and smooth finishes. A perfect match on an older wall is not always possible, and we set expectations at the estimate.'],
             ['Should water-damaged drywall be replaced or dried?', 'Drywall that has been soaked, or that sits in a wall with wet insulation, should usually be cut out so the cavity can dry and be checked for mold. We find and fix the cause of the water first.'],
             ['What drywall should go in a bathroom?', 'Moisture- and mold-resistant board for bathroom walls and ceilings outside the shower. Inside showers and tub surrounds, tile goes over cement board or a waterproofing system, not drywall.'],
-            ['What sets the schedule for drywall?', 'Each coat of joint compound has to dry before the next. Water damage adds the time to dry the cavity first. We write the schedule after we see the rooms. We do not publish a number of days.'],
+            ['What sets the schedule for drywall?', 'Each coat of joint compound has to dry before the next. Water damage adds the time to dry the cavity first. We write the schedule after we see the rooms, and we do not publish a day count.'],
             ['Do you do drywall as part of a remodel?', 'Yes. Drywall is part of most kitchen, bath, addition and whole-home remodels, and we sequence it after framing, plumbing, electrical and inspections.'],
         ],
         relatedServices: [
