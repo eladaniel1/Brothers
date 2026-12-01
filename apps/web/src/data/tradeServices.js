@@ -144,7 +144,7 @@ const tradeServicesRaw = [
             ['What is a wind-rated garage door?', 'A door tested to withstand a specific wind pressure. The rating your home needs depends on your wind zone, exposure and the size of the opening.'],
             ['Do I need an impact-rated garage door?', 'In wind-borne debris regions, openings must be impact-rated or protected. We confirm what applies to your address.'],
             ['Can you repair a broken spring?', 'Yes. Torsion springs are under high tension and should be replaced by a technician. We replace springs in pairs so the door stays balanced.'],
-            ['What sets the schedule for a garage door?', 'The schedule follows the measure, the product that matches the approval, and the inspection. We write it after the opening is known. We do not publish a number of days.'],
+            ['What sets the schedule for a garage door?', 'The schedule follows the measure, the product that matches the approval, and the inspection. We write it after the opening is known, and we do not publish a day count.'],
             ['Do you install openers?', 'Yes, including belt-drive and wall-mount openers with battery backup and smart-phone control.'],
         ],
         relatedServices: [
@@ -339,7 +339,7 @@ const tradeServicesRaw = [
             ['Do I need a permit for a fence in Florida?', 'Most cities and counties in the Tampa Bay area require a fence permit. We file it.'],
             ['What fence is best for a pool?', 'Aluminum is the most common choice because it meets barrier rules, resists rust and keeps the view open. Vinyl can also work.'],
             ['How tall can my fence be?', 'Height limits depend on your city or county and HOA, and front-yard limits are usually lower than back-yard limits. We check before you choose.'],
-            ['What sets the schedule for a fence?', 'The schedule follows the permit, any HOA step, the utility locate, and the length of the line. We write it after those are known. We do not publish a number of days.'],
+            ['What sets the schedule for a fence?', 'The schedule follows the permit, any HOA step, the utility locate, and the length of the line. We write it after those are known, and we do not publish a day count.'],
             ['Which fence lasts longest in Florida?', 'Vinyl and aluminum hold up best to Florida sun and moisture with little maintenance. Wood needs sealing and more upkeep.'],
             ['Do you remove the old fence?', 'Yes, removal and disposal of an old fence can be included in the estimate.'],
         ],
@@ -390,7 +390,7 @@ const tradeServicesRaw = [
             ['5-inch or 6-inch gutters?', 'Most homes use 5-inch. Large or steep roofs and areas under valleys often need 6-inch.'],
             ['Are gutter guards worth it?', 'Under oak and pine trees, guards reduce cleaning and clogs. We recommend them where debris is heavy.'],
             ['Is fascia repair part of the gutter job?', 'Yes, when the board is soft. A gutter cannot hang on rot. Roof replacement is not part of this job.'],
-            ['What sets the schedule for gutters?', 'The schedule follows the measure and any fascia repair. We write it after we see the eaves. We do not publish a number of days.'],
+            ['What sets the schedule for gutters?', 'The schedule follows the measure and any fascia repair. We write it after we see the eaves, and we do not publish a day count.'],
         ],
         relatedServices: [
             { slug: 'roof-repair', label: 'Roof Repair' },

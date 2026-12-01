@@ -9,9 +9,9 @@ import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench } from 'luc
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
-import { CitiesWeServe } from '@/pages/Pages';
 import { company, kitchenImage } from '@/data/site';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { TradeCopy } from '@/components/TradeCopy';
 import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const META_TITLE = 'Kitchen Remodeling in Tampa Bay & Sarasota | Brothers Remodelers';
@@ -63,20 +63,20 @@ const processSteps = [
 const costFactors = [
     ['Cabinetry', 'The largest single line on most kitchen budgets. Stock cabinets cost the least; semi-custom and custom cabinetry with soft-close hardware, pull-outs and integrated organization raises the price but extends the kitchen’s useful life.'],
     ['Countertops', 'Stone counters are templated after cabinetry is installed. Quartz and granite are common in Florida kitchens; the edge profile, thickness and number of slab seams all affect cost.'],
-    ['Plumbing and electrical moves', 'Relocating a sink or range means rerouting plumbing and gas lines, often through a concrete slab. The further the fixtures move, the more trenching and patching is required.'],
+    ['Plumbing and electrical moves', 'Relocating a sink or a range reroutes plumbing or gas through the slab. A sink that crosses the kitchen needs a longer trench than a sink that stays on its center.'],
     ['Appliances', 'Most owners buy appliances directly for warranty reasons. Switching to a pro-style range or panel-ready refrigerator can require upgraded electrical circuits or gas lines, which we price up front.'],
-    ['Permits and inspections', 'A permitted kitchen remodel in Florida requires plumbing, electrical and building inspections. Permit fees vary by city and county and are part of the written estimate.'],
+    ['Permits and inspections', 'A kitchen that moves water, gas, or a circuit is inspected at rough-in, before the cabinets cover the pipes and the wires. The fee is whatever that city or county charges, and it is a line in the proposal.'],
     ['Existing conditions', 'Water damage, outdated wiring or floor patching found during demolition are common in older homes. We flag and price any repair before the work continues, never as a surprise change order.'],
 ];
 
 const faqs = [
     [
         'How long does a kitchen remodel take?',
-        'You receive a written schedule before demolition, after the permit path and the material lead times are known. Cabinetry and stone are ordered during pre-construction so the start is not a guess. We do not publish a generic duration.',
+        'The kitchen schedule is written after the permit path and the cabinet lead time are known, and it is in your hands before demolition. Stone is templated after the boxes are set. We do not publish a generic duration.',
     ],
     [
         'Do I need a permit to remodel a kitchen in Florida?',
-        'Yes, when the work involves plumbing, electrical, gas or structural changes — which a full kitchen rebuild usually does. The permit is filed with your city’s building department if you live inside city limits, or with the county in unincorporated areas. We handle the filings and schedule every required inspection.',
+        'Yes when the sink, the gas, or a circuit moves. The city reviews that kitchen if the house is inside Tampa, St. Petersburg, Clearwater, or Sarasota. The county reviews it when the parcel is unincorporated. We file those kitchen permits and book the rough inspection before the cabinets go in.',
     ],
     [
         'How much does a kitchen remodel cost?',
@@ -92,11 +92,11 @@ const faqs = [
     ],
     [
         'Do you work in HOA communities?',
-        'Constantly. We carry the insurance certificates most associations require and work within HOA alteration agreements, approved vendor lists and work-hour restrictions. If your community needs architectural review, we help assemble the submission.',
+        'Yes. For a kitchen, the association usually wants the cabinet finish and any exterior change. We send the certificate the association asks for and work inside its hours.',
     ],
     [
         'What warranty do you offer on kitchen work?',
-        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like cabinetry, stone and fixtures. Everything is documented in your closeout package at handover.',
+        'Kitchen workmanship is warranted for two years. Cabinet, stone, and fixture warranties are the manufacturers’, and both sets are in the kitchen closeout.',
     ],
     ...hubExtraFaqs['kitchen-remodeling'],
 ];
@@ -208,8 +208,7 @@ const KitchenRemodelingPage = () => (
 
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a kitchen remodel</h3>
                     <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        Every kitchen estimate is built from the same line items. Knowing what drives them helps you
-                        compare bids fairly and decide where to invest.
+                        A kitchen estimate is the lines below: what moves, what stays, and what the slab has to give up.
                     </p>
                     <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                         {costFactors.map(([term, desc]) => (
@@ -219,70 +218,7 @@ const KitchenRemodelingPage = () => (
                             </div>
                         ))}
                     </dl>
-                    <p className="mt-5 text-sm leading-relaxed text-neutral-600">
-                        After a walkthrough and selections conversation, we return a written line-item proposal —
-                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
-                        payments follow completed milestones. See how owners fund projects on our{' '}
-                        <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                           financing page
-                        </Link>.
-                    </p>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Permits and inspections</h3>
-                    <div className="mt-3 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A full kitchen rebuild in Florida requires plumbing, electrical and building permits. If
-                            you live inside city limits — Tampa, St. Petersburg, Clearwater, Sarasota, Bradenton — the
-                            permit runs through the city’s building department. In unincorporated areas it goes through
-                            the county. Each department sets its own review times and inspection windows, which is why
-                            we file early and order long-lead materials during pre-construction.
-                        </p>
-                        <p>
-                            We schedule every required inspection and keep the records in your closeout package, alongside
-                            sign-offs and warranty documents. Read more about our{' '}
-                            <Link to="/safety/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                                licensing, insurance and site safety standards
-                            </Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">How to choose a kitchen remodeling contractor</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A kitchen remodel is a multi-trade project governed by Florida building code, so the contractor
-                            you hire matters more than the finish you pick. Before signing, confirm the following:
-                        </p>
-                        <ul className="space-y-2">
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> A Florida Certified General Contractor (CGC) number can be confirmed through the state DBPR online license check. Ours is {company.licenseNumber}.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for certificates of insurance.</strong> General liability and workers' compensation should be sent directly to your HOA, lender or landlord — not handed over as a photocopy.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require a line-item proposal.</strong> Fixed pricing with stated allowances lets you compare bids on equal terms and exposes where money is hidden in a single lump sum.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for the schedule in writing.</strong> A written schedule and weekly updates are what keep a kitchen moving.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Get the warranty in writing.</strong> Workmanship coverage and manufacturer warranties should be documented in a closeout package at handover, not promised verbally.</span></li>
-                        </ul>
-                        <p>
-                            See completed kitchens and full-home renovations in our{' '}
-                            <Link to="/projects/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">project gallery</Link>, or read what other owners say on our{' '}
-                            <Link to="/reviews/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">reviews page</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Why homeowners hire Brothers Remodelers</h3>
-                    <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                        {[
-                            [ShieldCheck, 'Licensed & insured', `${company.license}. Certificates issued to your HOA or lender on request.`],
-                            [Ruler, 'Line-item pricing', 'Fixed pricing with allowances stated plainly, so you can compare bids on equal terms.'],
-                            [Clock, 'On-schedule builds', 'A live schedule and weekly photo updates.'],
-                            [Check, 'Two-year warranty', 'Workmanship warranty plus manufacturer warranties, documented at closeout.'],
-                        ].map(([Icon, title, text]) => (
-                            <div key={title} className="flex gap-3 border border-neutral-200 p-4">
-                                <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                <div>
-                                    <h4 className="font-semibold">{title}</h4>
-                                    <p className="mt-1 text-sm text-neutral-600">{text}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+                    <TradeCopy slug="kitchen-remodeling" />
 
                     <LocalCityLinks slug="kitchen-remodeling" />
 
@@ -318,11 +254,8 @@ const KitchenRemodelingPage = () => (
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your kitchen project</h3>
                     <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                         <p>
-                            Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm
-                            scope and return a written line-item proposal after the site visit.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
-                            <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly. If you are still weighing how to fund the work, our{' '}
-                            <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link> explains how owners typically phase scope to a budget.
+                            A kitchen visit records the sink, the range, and the circuits, then comes back as a line-item proposal.{' '}
+                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the kitchen proposal</Link>.
                         </p>
                     </div>
 
@@ -334,11 +267,7 @@ const KitchenRemodelingPage = () => (
                         <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
                         <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
                         and{' '}
-                        <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                        See the full list on our{' '}
-                        <Link to="/areas-we-serve/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                            areas we serve page
-                        </Link>.
+                        <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.
                     </p>
                 </div>
 
@@ -349,7 +278,6 @@ const KitchenRemodelingPage = () => (
         </Section>
 
         <CtaBand heading="Get a kitchen remodeling estimate" />
-        <CitiesWeServe />
     </SiteLayout>
 );
 

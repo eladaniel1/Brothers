@@ -9,9 +9,9 @@ import { Check, Clock, Droplets, FileCheck, Layers, Ruler, ShieldCheck, Wrench }
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
-import { CitiesWeServe } from '@/pages/Pages';
 import { company } from '@/data/site';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { TradeCopy } from '@/components/TradeCopy';
 import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const bathroomImage = '/images/bathroom.webp';
@@ -63,23 +63,23 @@ const processSteps = [
 ];
 
 const costFactors = [
-    ['Plumbing moves', 'Relocating a toilet, shower or vanity means rerouting supply and drain lines, often through a concrete slab. The further the fixtures move, the more trenching and patching is required. Keeping fixtures in place is the single biggest way to control a bathroom budget.'],
+    ['Plumbing moves', 'Moving a toilet, a shower, or a vanity reroutes the supply and the drain through the slab. A bathroom that keeps the drains where they are avoids that trench. A bathroom that slides the shower across the room does not.'],
     ['Waterproofing assembly', 'A properly waterproofed shower uses a sheet or liquid membrane over a sloped pan. Skipping or under-specifying this layer is what causes leaks and mold years later. We never build a wet area without a documented waterproofing assembly.'],
     ['Tile and stone selection', 'Large-format porcelain, natural stone and handmade mosaics each carry different material and labor costs. Intricate patterns, niches and full-height wall tile take more setting time than a standard field tile install.'],
     ['Shower enclosure', 'A custom glass frameless enclosure is templated after tile is set and is a meaningful line item. Semi-frameless or framed options cost less while still meeting code.'],
     ['Vanity and cabinetry', 'A stock vanity costs the least; semi-custom and custom vanities with soft-close hardware, integrated storage and stone tops raise the price but extend the bathroom’s useful life.'],
-    ['Permits and inspections', 'A permitted bathroom remodel in Florida requires plumbing, electrical and building inspections. Permit fees vary by city and county and are part of the written estimate.'],
+    ['Permits and inspections', 'The bathroom inspection that cannot be skipped is the waterproofing, before tile. Plumbing and any new circuit are inspected while the wall is open. The fee is the city’s or the county’s, and it is a line in the proposal.'],
     ['Existing conditions', 'Water damage, rotted subfloor, outdated wiring or galvanized drain lines found during demolition are common in older homes. We flag and price any repair before the work continues, never as a surprise change order.'],
 ];
 
 const faqs = [
     [
         'How long does a bathroom remodel take?',
-        'You receive a written schedule before demolition, after the permit path and the material lead times are known. Glass and stone are ordered during pre-construction. We do not publish a generic duration.',
+        'The bathroom schedule is written after the valve, the pan, and the glass lead time are known, and you have it before the wet wall is opened. We do not publish a generic duration.',
     ],
     [
         'Do I need a permit to remodel a bathroom in Florida?',
-        'Yes, when the work involves plumbing, electrical or structural changes — which a full bathroom rebuild usually does. The permit is filed with your city’s building department if you live inside city limits, or with the county in unincorporated areas. We handle the filings and schedule every required inspection.',
+        'Yes when the valve, the pan, or a circuit changes. Inside a city the bathroom permit is the city’s. In unincorporated Pinellas, including Palm Harbor, it is the county. The waterproofing is inspected before tile.',
     ],
     [
         'How much does a bathroom remodel cost?',
@@ -99,11 +99,11 @@ const faqs = [
     ],
     [
         'Do you work in HOA communities?',
-        'Constantly. We carry the insurance certificates most associations require and work within HOA alteration agreements, approved vendor lists and work-hour restrictions. If your community needs architectural review, we help assemble the submission.',
+        'Yes. A bathroom association review is usually about the window or an exterior change, not the tile. We send the certificate they ask for and keep their work hours.',
     ],
     [
         'What warranty do you offer on bathroom work?',
-        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like tile, stone, plumbing fixtures and glass enclosures. Everything is documented in your closeout package at handover.',
+        'Bathroom workmanship is warranted for two years. Tile, fixture, and glass warranties belong to those manufacturers and travel with the bathroom closeout.',
     ],
     ...hubExtraFaqs['bathroom-remodeling'],
 ];
@@ -216,8 +216,7 @@ const BathroomRemodelingPage = () => (
 
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a bathroom remodel</h3>
                     <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        Every bathroom estimate is built from the same line items. Knowing what drives them helps you
-                        compare bids fairly and decide where to invest.
+                        A bathroom estimate is the pan, the valve, the slab, and the finish. Those lines are how you compare a bath bid.
                     </p>
                     <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                         {costFactors.map(([term, desc]) => (
@@ -227,70 +226,7 @@ const BathroomRemodelingPage = () => (
                             </div>
                         ))}
                     </dl>
-                    <p className="mt-5 text-sm leading-relaxed text-neutral-600">
-                        After a walkthrough and selections conversation, we return a written line-item proposal —
-                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
-                        payments follow completed milestones. See how owners fund projects on our{' '}
-                        <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                           financing page
-                        </Link>.
-                    </p>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Permits and inspections</h3>
-                    <div className="mt-3 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A full bathroom rebuild in Florida requires plumbing, electrical and building permits. If
-                            you live inside city limits — Tampa, St. Petersburg, Clearwater, Sarasota, Bradenton — the
-                            permit runs through the city’s building department. In unincorporated areas it goes through
-                            the county. Each department sets its own review times and inspection windows, which is why
-                            we file early and order long-lead materials during pre-construction.
-                        </p>
-                        <p>
-                            We schedule every required inspection and keep the records in your closeout package, alongside
-                            sign-offs and warranty documents. Read more about our{' '}
-                            <Link to="/safety/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                                licensing, insurance and site safety standards
-                            </Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">How to choose a bathroom remodeling contractor</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A bathroom remodel is a wet-area project governed by Florida building code, so the contractor
-                            you hire matters more than the tile you pick. Before signing, confirm the following:
-                        </p>
-                        <ul className="space-y-2">
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> A Florida Certified General Contractor (CGC) number can be confirmed through the state DBPR online license check. Ours is {company.licenseNumber}.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask about waterproofing.</strong> A reputable contractor will name the membrane assembly and confirm it is inspected before tile is set. If they cannot, the shower is being built to leak.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for certificates of insurance.</strong> General liability and workers' compensation should be sent directly to your HOA, lender or landlord — not handed over as a photocopy.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require a line-item proposal.</strong> Fixed pricing with stated allowances lets you compare bids on equal terms and exposes where money is hidden in a single lump sum.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Get the warranty in writing.</strong> Workmanship coverage and manufacturer warranties should be documented in a closeout package at handover, not promised verbally.</span></li>
-                        </ul>
-                        <p>
-                            See completed bathrooms and full-home renovations in our{' '}
-                            <Link to="/projects/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">project gallery</Link>, or read what other owners say on our{' '}
-                            <Link to="/reviews/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">reviews page</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Why homeowners hire Brothers Remodelers</h3>
-                    <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                        {[
-                            [ShieldCheck, 'Licensed & insured', `${company.license}. Certificates issued to your HOA or lender on request.`],
-                            [Droplets, 'Waterproofing first', 'Membrane assemblies inspected before tile is set, so showers stay dry for decades.'],
-                            [Clock, 'On-schedule builds', 'A live schedule and weekly photo updates.'],
-                            [Check, 'Two-year warranty', 'Workmanship warranty plus manufacturer warranties, documented at closeout.'],
-                        ].map(([Icon, title, text]) => (
-                            <div key={title} className="flex gap-3 border border-neutral-200 p-4">
-                                <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                <div>
-                                    <h4 className="font-semibold">{title}</h4>
-                                    <p className="mt-1 text-sm text-neutral-600">{text}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+                    <TradeCopy slug="bathroom-remodeling" />
 
                     <LocalCityLinks slug="bathroom-remodeling" />
 
@@ -326,11 +262,8 @@ const BathroomRemodelingPage = () => (
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your bathroom project</h3>
                     <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                         <p>
-                            Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm
-                            scope and return a written line-item proposal after the site visit.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
-                            <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly. If you are still weighing how to fund the work, our{' '}
-                            <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link> explains how owners typically phase scope to a budget.
+                            A bathroom visit records the pan, the valve, and the fan, then comes back as a line-item proposal.{' '}
+                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the bathroom proposal</Link>.
                         </p>
                     </div>
 
@@ -343,10 +276,6 @@ const BathroomRemodelingPage = () => (
                         <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
                         and{' '}
                         <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                        See the full list on our{' '}
-                        <Link to="/areas-we-serve/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                            areas we serve page
-                        </Link>.
                     </p>
                 </div>
 
@@ -357,7 +286,6 @@ const BathroomRemodelingPage = () => (
         </Section>
 
         <CtaBand heading="Get a bathroom remodeling estimate" />
-        <CitiesWeServe />
     </SiteLayout>
 );
 

@@ -8,9 +8,9 @@ import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench, Home, Hamm
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
-import { CitiesWeServe } from '@/pages/Pages';
 import { company, brownstoneImage } from '@/data/site';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { TradeCopy } from '@/components/TradeCopy';
 import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const META_TITLE = 'Home Additions & Extensions in Tampa Bay & Sarasota | Brothers Remodelers';
@@ -64,7 +64,7 @@ const costFactors = [
     ['Square footage and story', 'Cost scales with finished square footage. A single-story rear addition is the most economical per square foot; a second-story build carries structural reinforcement of the existing home, a new stair, and a second level of framing, mechanical and finish.'],
     ['Roof tie-in and envelope', 'Tying a new roof into an existing one is detail work — step flashing, valley flashing and a continuous weather barrier must keep water out for decades. High-wind-rated shingles or metal, impact-rated glazing and the building envelope all affect the line item.'],
     ['Mechanical, plumbing and electrical', 'New space needs heat, cooling, power, lighting and often plumbing. Extending the existing HVAC, upgrading an electrical panel, or adding a bathroom or wet bar all add trades and permit inspections, which we price up front from the engineered drawings.'],
-    ['Permit and inspection fees', 'A permitted addition in Florida requires building, electrical, plumbing and mechanical inspections, and often a zoning or site-plan review. Fees vary by city and county and are part of the written estimate. We file and schedule every inspection.'],
+    ['Permit and inspection fees', 'A permitted addition in Florida requires building, electrical, plumbing and mechanical inspections, and often a zoning or site-plan review, and that department’s fee is a line in the proposal. We file and schedule every inspection.'],
     ['Finish selections', 'Owner-selected finishes — flooring, cabinetry, trim, windows, fixtures — carry allowances in the proposal. Upgrading an allowance raises that line item only, with no hidden markups buried elsewhere.'],
     ['Existing conditions', 'Termite damage, outdated wiring, rotted framing or an undersized electrical panel found during construction are common in older homes. We flag and price any repair before the work continues, never as a surprise change order.'],
 ];
@@ -76,7 +76,7 @@ const faqs = [
     ],
     [
         'Do I need a permit to build a home addition in Florida?',
-        'Yes. An addition is structural work and always requires a building permit plus electrical, plumbing and mechanical permits, and often a zoning or site-plan review. The permit is filed with your city’s building department if you live inside city limits, or with the county in unincorporated areas. We handle the filings and schedule every required inspection.',
+        'Yes. An addition is new structure, so the city or the county that has the parcel reviews the drawings, and zoning is checked before a footing is formed. Electrical or plumbing permits are added only when the new room has those systems. We file that set and book the foundation inspection first.',
     ],
     [
         'How much does a home addition cost?',
@@ -100,11 +100,11 @@ const faqs = [
     ],
     [
         'Do you work in HOA communities?',
-        'Constantly. We carry the insurance certificates most associations require and work within HOA alteration agreements, approved vendor lists and work-hour restrictions. If your community needs architectural review, we help assemble the submission with the engineered drawings and site plan.',
+        'Yes. An addition is the project an association reviews most carefully, because it changes the outside of the house. We send the drawings they ask for and the certificate they name.',
     ],
     [
         'What warranty do you offer on additions?',
-        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like windows, doors, and mechanical equipment. Everything is documented in your closeout package at handover.',
+        'Addition workmanship is warranted for two years. Window, door, and equipment warranties stay with those manufacturers and are part of the addition closeout.',
     ],
     ...hubExtraFaqs['home-additions'],
 ];
@@ -219,8 +219,7 @@ const HomeAdditionsPage = () => (
 
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a home addition</h3>
                     <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        Every addition estimate is built from the same line items. Knowing what drives them helps you
-                        compare bids fairly and decide where to invest.
+                        An addition estimate is the foundation, the tie-in, and the openings. Those lines are how you compare an addition bid.
                     </p>
                     <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                         {costFactors.map(([term, desc]) => (
@@ -230,73 +229,7 @@ const HomeAdditionsPage = () => (
                             </div>
                         ))}
                     </dl>
-                    <p className="mt-5 text-sm leading-relaxed text-neutral-600">
-                        After a walkthrough and feasibility conversation, we return a written line-item proposal —
-                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
-                        payments follow completed milestones. See how owners fund projects on our{' '}
-                        <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                           financing page
-                        </Link>.
-                    </p>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Permits and inspections</h3>
-                    <div className="mt-3 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A permitted addition in Florida requires building, electrical, plumbing and mechanical
-                            inspections, and usually a zoning or site-plan review for setbacks, height and lot
-                            coverage. If you live inside city limits — Tampa, St. Petersburg, Clearwater, Sarasota,
-                            Bradenton — the permit runs through the city’s building department. In unincorporated areas
-                            it goes through the county. Each department sets its own review times and inspection
-                            windows, which is why we file early and order long-lead materials during pre-construction.
-                        </p>
-                        <p>
-                            We schedule every required inspection and keep the records in your closeout package,
-                            alongside sign-offs and warranty documents. Read more about our{' '}
-                            <Link to="/safety/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                                licensing, insurance and site safety standards
-                            </Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">How to choose a home addition contractor</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            An addition is structural work that your family will live inside for decades, so the
-                            contractor you hire matters more than any single finish. Before signing, confirm the
-                            following:
-                        </p>
-                        <ul className="space-y-2">
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> A Florida Certified General Contractor (CGC) number can be confirmed through the state DBPR online license check. Ours is {company.licenseNumber}.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require stamped engineering.</strong> A structural addition needs engineered foundation and framing drawings. A contractor who skips this is building without a permit path.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for certificates of insurance.</strong> General liability and workers' compensation should be sent directly to your HOA, lender or landlord — not handed over as a photocopy.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require a line-item proposal.</strong> Fixed pricing with stated allowances lets you compare bids on equal terms and exposes where money is hidden in a single lump sum.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for the schedule in writing.</strong> A written schedule and weekly updates are what keep an addition moving.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Get the warranty in writing.</strong> Workmanship coverage and manufacturer warranties should be documented in a closeout package at handover, not promised verbally.</span></li>
-                        </ul>
-                        <p>
-                            See completed additions and full-home renovations in our{' '}
-                            <Link to="/projects/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">project gallery</Link>, or read what other owners say on our{' '}
-                            <Link to="/reviews/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">reviews page</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Why homeowners hire Brothers Remodelers</h3>
-                    <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                        {[
-                            [ShieldCheck, 'Licensed & insured', `${company.license}. Certificates issued to your HOA or lender on request.`],
-                            [Hammer, 'Engineered to code', 'Stamped foundation and framing drawings, wind-load framing and impact-rated glazing.'],
-                            [Clock, 'On-schedule builds', 'A live schedule and weekly photo updates.'],
-                            [Check, 'Two-year warranty', 'Workmanship warranty plus manufacturer warranties, documented at closeout.'],
-                        ].map(([Icon, title, text]) => (
-                            <div key={title} className="flex gap-3 border border-neutral-200 p-4">
-                                <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                <div>
-                                    <h4 className="font-semibold">{title}</h4>
-                                    <p className="mt-1 text-sm text-neutral-600">{text}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+                    <TradeCopy slug="home-additions" />
 
                     <BrandsSection slug="home-additions" title="Home addition" />
 
@@ -330,12 +263,8 @@ const HomeAdditionsPage = () => (
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your addition</h3>
                     <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                         <p>
-                            Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm
-                            setbacks and feasibility, and return a written line-item proposal within five business
-                            days.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
-                            <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly. If you are still weighing how to fund the work, our{' '}
-                            <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link> explains how owners typically phase scope to a budget.
+                            An addition visit checks setbacks and the tie-in, then comes back as a line-item proposal.{' '}
+                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the addition proposal</Link>.
                         </p>
                     </div>
 
@@ -348,10 +277,6 @@ const HomeAdditionsPage = () => (
                         <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
                         and{' '}
                         <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                        See the full list on our{' '}
-                        <Link to="/areas-we-serve/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                            areas we serve page
-                        </Link>.
                     </p>
                 </div>
 
@@ -362,7 +287,6 @@ const HomeAdditionsPage = () => (
         </Section>
 
         <CtaBand heading="Get a home addition estimate" />
-        <CitiesWeServe />
     </SiteLayout>
 );
 

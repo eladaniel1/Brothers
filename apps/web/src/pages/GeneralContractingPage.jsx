@@ -8,9 +8,9 @@ import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench, Users } fr
 import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
-import { CitiesWeServe } from '@/pages/Pages';
 import { company, heroImage } from '@/data/site';
 import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
+import { TradeCopy } from '@/components/TradeCopy';
 import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
 
 const META_TITLE = 'General Contracting in Tampa Bay & Sarasota | Brothers Remodelers';
@@ -57,7 +57,7 @@ const processSteps = [
 const costFactors = [
     ['Scope and square footage', 'The single largest driver. A single-room renovation costs a fraction of a whole-home remodel. Square footage, number of trades involved, and whether the work is structural or cosmetic all set the baseline.'],
     ['Structural and mechanical work', 'Moving load-bearing walls, adding footings, rerouting plumbing stacks or upgrading an electrical panel are structural and mechanical costs that dwarf finish work. We price these from engineered drawings before construction begins.'],
-    ['Permit and inspection fees', 'Permitted work in Florida requires building, electrical, plumbing and mechanical inspections. Fees vary by city and county and are part of the written estimate. We file and schedule every inspection.'],
+    ['Permit and inspection fees', 'Permitted work in Florida requires building, electrical, plumbing and mechanical inspections, and that department’s fee is a line in the proposal. We file and schedule every inspection.'],
     ['Material selections', 'Owner-selected finishes — cabinetry, stone, tile, fixtures, windows — carry allowances in the proposal. Upgrading an allowance raises that line item only, with no hidden markups buried elsewhere.'],
     ['Existing conditions', 'Water damage, outdated wiring, termite repair or floor patching found during demolition are common in older homes. We flag and price any repair before the work continues, never as a surprise change order.'],
     ['Project duration and phasing', 'Longer schedules carry more supervision and overhead. When a budget cannot cover the full scope at once, we phase it: structural, mechanical and waterproofing first, cosmetic finishes second, so nothing built has to be reopened.'],
@@ -70,7 +70,7 @@ const faqs = [
     ],
     [
         'How long does a whole-home renovation take?',
-        'You receive a written schedule before demolition, after the permit path and the material lead times are known. We do not publish a generic duration.',
+        'The whole-house schedule is written after the permit set and the longest material lead time are known. You have that schedule before demolition. We do not publish a generic duration.',
     ],
     [
         'How much does a general contracting project cost?',
@@ -94,7 +94,7 @@ const faqs = [
     ],
     [
         'What warranty do you offer?',
-        'A two-year workmanship warranty, plus the manufacturer warranties on installed products like cabinetry, stone, windows and fixtures. Everything is documented in your closeout package at handover.',
+        'Whole-house workmanship is warranted for two years. Product warranties stay with the manufacturers and are gathered in the project closeout.',
     ],
     ...hubExtraFaqs['general-contracting'],
 ];
@@ -207,8 +207,7 @@ const GeneralContractingPage = () => (
 
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a general contracting project</h3>
                     <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        Every estimate is built from the same line items. Knowing what drives them helps you compare
-                        bids fairly and decide where to invest.
+                        A general-contracting estimate is the rooms, the systems, and the inspections. Those lines are how you compare a whole-house bid.
                     </p>
                     <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                         {costFactors.map(([term, desc]) => (
@@ -218,71 +217,7 @@ const GeneralContractingPage = () => (
                             </div>
                         ))}
                     </dl>
-                    <p className="mt-5 text-sm leading-relaxed text-neutral-600">
-                        After a walkthrough and scope conversation, we return a written line-item proposal — usually
-                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
-                        payments follow completed milestones. See how owners fund projects on our{' '}
-                        <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                            financing page
-                        </Link>.
-                    </p>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Permits and inspections</h3>
-                    <div className="mt-3 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A permitted renovation in Florida requires building, electrical, plumbing and mechanical
-                            inspections. If you live inside city limits — Tampa, St. Petersburg, Clearwater, Sarasota,
-                            Bradenton — the permit runs through the city’s building department. In unincorporated areas
-                            it goes through the county. Each department sets its own review times and inspection
-                            windows, which is why we file early and order long-lead materials during pre-construction.
-                        </p>
-                        <p>
-                            We schedule every required inspection and keep the records in your closeout package,
-                            alongside sign-offs and warranty documents. Read more about our{' '}
-                            <Link to="/safety/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                                licensing, insurance and site safety standards
-                            </Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">How to choose a general contractor</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A general contractor owns your schedule, your budget and your home for months, so the
-                            contractor you hire matters more than any single finish. Before signing, confirm the
-                            following:
-                        </p>
-                        <ul className="space-y-2">
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> A Florida Certified General Contractor (CGC) number can be confirmed through the state DBPR online license check. Ours is {company.licenseNumber}.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for certificates of insurance.</strong> General liability and workers' compensation should be sent directly to your HOA, lender or landlord — not handed over as a photocopy.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require a line-item proposal.</strong> Fixed pricing with stated allowances lets you compare bids on equal terms and exposes where money is hidden in a single lump sum.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for the schedule in writing.</strong> A written schedule and weekly updates are what keep a project moving.</span></li>
-                            <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Get the warranty in writing.</strong> Workmanship coverage and manufacturer warranties should be documented in a closeout package at handover, not promised verbally.</span></li>
-                        </ul>
-                        <p>
-                            See completed renovations and build-outs in our{' '}
-                            <Link to="/projects/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">project gallery</Link>, or read what other owners say on our{' '}
-                            <Link to="/reviews/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">reviews page</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Why homeowners hire Brothers Remodelers</h3>
-                    <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                        {[
-                            [ShieldCheck, 'Licensed & insured', `${company.license}. Certificates issued to your HOA or lender on request.`],
-                            [Ruler, 'Line-item pricing', 'Fixed pricing with allowances stated plainly, so you can compare bids on equal terms.'],
-                            [Clock, 'On-schedule builds', 'A live schedule and weekly photo updates.'],
-                            [Users, 'Single point of contact', 'One licensed contractor owns permits, trades, supervision and closeout end to end.'],
-                        ].map(([Icon, title, text]) => (
-                            <div key={title} className="flex gap-3 border border-neutral-200 p-4">
-                                <Icon className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                <div>
-                                    <h4 className="font-semibold">{title}</h4>
-                                    <p className="mt-1 text-sm text-neutral-600">{text}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+                    <TradeCopy slug="general-contracting" />
 
                     <BrandsSection slug="general-contracting" title="General contracting" />
 
@@ -316,11 +251,8 @@ const GeneralContractingPage = () => (
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your project</h3>
                     <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                         <p>
-                            Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm
-                            scope and return a written line-item proposal after the site visit.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
-                            <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly. If you are still weighing how to fund the work, our{' '}
-                            <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link> explains how owners typically phase scope to a budget.
+                            A whole-house visit walks every room in the scope, then comes back as one line-item proposal.{' '}
+                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the whole-house proposal</Link>.
                         </p>
                     </div>
 
@@ -333,10 +265,6 @@ const GeneralContractingPage = () => (
                         <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
                         and{' '}
                         <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                        See the full list on our{' '}
-                        <Link to="/areas-we-serve/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
-                            areas we serve page
-                        </Link>.
                     </p>
                 </div>
 
@@ -347,7 +275,6 @@ const GeneralContractingPage = () => (
         </Section>
 
         <CtaBand heading="Get a general contracting estimate" />
-        <CitiesWeServe />
     </SiteLayout>
 );
 
