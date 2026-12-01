@@ -203,4 +203,84 @@ export const servicePhotos = {
             },
         ],
     },
+    'commercial-construction': {
+        lead: {
+            src: '/images/construction-site.webp',
+            alt: 'A large concrete deck with reinforcement before a pour, the kind of structural work a commercial build-out can include.',
+            w: 1600,
+            h: 1000,
+        },
+        strip: [
+            {
+                src: '/images/founder-hardhat.webp',
+                alt: 'A builder in a hard hat at a workbench on a job site, marking lumber before it is cut.',
+                w: 1000,
+                h: 1184,
+            },
+        ],
+    },
+    'concrete-foundations': {
+        lead: {
+            src: '/images/concrete-footing.webp',
+            alt: 'Concrete filling a footing over steel reinforcement, with extra rebar waiting beside the excavation.',
+            w: 1600,
+            h: 2133,
+        },
+        strip: [
+            {
+                src: '/images/concrete-rebar.webp',
+                alt: 'Workers tying steel reinforcement before a concrete placement, the inspection stage a footing has to pass.',
+                w: 1600,
+                h: 1068,
+            },
+        ],
+    },
+    solar: {
+        lead: {
+            src: '/images/solar-house.webp',
+            alt: 'Solar panels on a clay-tile house roof, the residential array a licensed contractor mounts and connects.',
+            w: 1600,
+            h: 1067,
+        },
+        strip: [
+            {
+                src: '/images/solar-roof.webp',
+                alt: 'A close view of solar panels on a tiled roof, where the flashing at each mount keeps rain out of the deck.',
+                w: 1600,
+                h: 1067,
+            },
+        ],
+    },
+    pools: {
+        lead: {
+            src: '/images/pool-deck.webp',
+            alt: 'A residential pool with a wood deck, steps, and a fence beyond, the barrier and the walking surface a Florida pool permit looks at.',
+            w: 1600,
+            h: 1067,
+        },
+        strip: [
+            {
+                src: '/images/service-fencing.webp',
+                alt: 'A pool edged by a glass barrier and a deck, the kind of barrier the Florida Building Code has inspected before a pool is used.',
+                w: 1600,
+                h: 900,
+            },
+        ],
+    },
+    pergolas: {
+        lead: {
+            src: '/images/pergola-shade.webp',
+            alt: 'A wooden pergola with open rafters shading a paved patio, posts that have to be anchored for the wind at the address.',
+            w: 1600,
+            h: 1997,
+        },
+        strip: [
+            {
+                src: '/images/pergola-wood.webp',
+                alt: 'A small wood shade structure with posts set beside a house, the joint and the footings a pergola scope has to name.',
+                w: 1600,
+                h: 2416,
+            },
+        ],
+    },
 };

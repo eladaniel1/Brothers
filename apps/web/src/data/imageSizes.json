@@ -1,6 +1,8 @@
 {
   "/images/about-plans.webp": 1600,
   "/images/bathroom.webp": 1600,
+  "/images/concrete-footing.webp": 1600,
+  "/images/concrete-rebar.webp": 1600,
   "/images/construction-site.webp": 1600,
   "/images/courtyard-doors.webp": 1600,
   "/images/electrical-breakers.webp": 1600,
@@ -18,7 +20,10 @@
   "/images/palm-cottage.webp": 1600,
   "/images/palm-entry.webp": 1600,
   "/images/patio-sliders.webp": 1600,
+  "/images/pergola-shade.webp": 1600,
+  "/images/pergola-wood.webp": 1600,
   "/images/plumbing-valve.webp": 1600,
+  "/images/pool-deck.webp": 1600,
   "/images/project-bath.webp": 1280,
   "/images/project-kitchen-island.webp": 1280,
   "/images/project-kitchen-sink.webp": 1280,
@@ -50,6 +55,8 @@
   "/images/service-solar.webp": 1600,
   "/images/service-stucco.webp": 1600,
   "/images/service-windows.webp": 1600,
+  "/images/solar-house.webp": 1600,
+  "/images/solar-roof.webp": 1600,
   "/images/walk-in-shower.webp": 1600,
   "/images/whole-home.webp": 1600
 }
