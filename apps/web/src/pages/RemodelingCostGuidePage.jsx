@@ -55,7 +55,7 @@ const faqs = [
     },
     {
         q: 'Do you offer financing?',
-        a: 'Financing is available through Upgrade and Ygrene, subject to credit approval. Terms vary. Ask during your estimate.',
+        a: 'Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. Terms vary. Ask during your estimate.',
     },
 ];
 
@@ -218,7 +218,7 @@ const RemodelingCostGuidePage = () => (
                         <Link to="/quote/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">line-item proposal</Link>
                         {' '}with allowances stated in plain language, so you can compare bids on equal terms. Change orders are priced in writing before the work happens.{' '}
                         <Link to="/financing/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">Financing</Link>
-                        {' '}is available through Upgrade and Ygrene, subject to credit approval. Terms vary.
+                        {' '}is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. Terms vary.
                     </p>
                 </section>
 

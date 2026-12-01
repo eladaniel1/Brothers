@@ -760,19 +760,24 @@ export const SafetyPage = () => (
 );
 
 const financingFaqs = [
-    ['Do you offer financing?', 'Yes. Financing is available through Upgrade and Ygrene, subject to credit approval. Terms vary. Ask during your estimate.'],
-    ['Who approves the application?', 'The lender does. Brothers Remodelers does not set the rate, the term, or the payment. The lender sets the details.'],
-    ['When should I ask about it?', 'At the free estimate. We visit the house and send a line-item written proposal first, so you know the project you would be financing.'],
-    ['What work can it cover?', 'The remodeling work in your written contract with us, in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. The lender decides what it will finance.'],
-    ['Are there monthly payments?', 'Monthly payment options are available through Upgrade and Ygrene, subject to credit approval. The payment amount is the lender’s number, not one we print here.'],
-    ['Do the terms stay the same for every job?', 'No. Terms vary. Two neighbors can be offered different terms. Ask at the estimate, and read what the lender sends you.'],
+    ['Do you offer financing?', 'Yes. Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. Current promotions are 8.99% for 20 years, 12 months with no payments and no interest, and 6.99% for 10 years. Terms vary. Ask during your estimate.'],
+    ['What is PACE?', 'Property Assessed Clean Energy financing. Ygrene offers it to homeowners in Florida. Renew Financial offers it too, including RenewPACE for Florida customers. You repay an assessment on the property, with your property taxes. It is not a personal loan.'],
+    ['How is PACE repaid?', 'On the property tax bill, as a non-ad valorem assessment. Florida law allows an authorized program to collect it with the property taxes. You pay it when the tax bill comes, or through an escrow account if that is how you pay taxes now.'],
+    ['Does PACE put a lien on the house?', 'Yes. Florida law says the assessment is a lien from the date the financing agreement is recorded, of equal dignity with county taxes. Ygrene describes a first-priority lien, ahead of a mortgage, that stays until the balance is repaid and the county removes the lien.'],
+    ['What happens if I sell or refinance?', 'If you sell, you tell the buyer the property has this assessment. A mortgage lender may require the remaining balance paid off before a sale or a refinance. Ygrene and Renew Financial both treat that payoff as the usual case, and clearing the lien can take time.'],
+    ['What is an installment plan, and what is unsecured?', 'Service Finance offers promotional and standard installment plans: no interest, deferred interest, or a longer term. The amount and the term are fixed. It is not a credit card. A GreenSky loan is unsecured, with a fixed rate, so the regular monthly payment stays the same. Unsecured means it is not a mortgage on the house.'],
+    ['How does a “no interest if paid in full” promotion work?', 'On a GreenSky deferred-interest plan, interest is billed during the promotional period. It is waived if you pay the entire purchase balance before that period ends. If you do not, you owe the interest from the promotional period, plus interest after it. A Service Finance promotion is written into the contract. Ask us about the 12-month offer on this page, then read the agreement before you sign.'],
+    ['Will they check my credit?', 'Ygrene bases PACE approval on home equity and the ability to pay the assessment, not a minimum credit score. The credit check is a soft pull and does not change your score. Renew Financial does not base qualification on a credit score. For Service Finance and GreenSky, the credit check is in the application they send you.'],
+    ['How long does a decision take?', 'With Ygrene, an online application in a service area can come back in 30 minutes or less. Service Finance, Renew Financial, and GreenSky give their timing in the application.'],
+    ['Can I pay it off early?', 'On residential PACE, you can repay the remaining balance at any time, without a prepayment penalty other than nominal administrative costs. Ygrene has no prepayment penalty on residential property. Service Finance has no prepayment penalty.'],
+    ['What projects can PACE cover in Florida?', 'Florida law lists residential qualifying improvements: wind-resistant roof work, impact or hurricane windows and doors, efficient heating and cooling, insulation, efficient water heaters, a permanent generator, flood and sewer work, and renewable energy such as solar. What qualifies also depends on the local program. The work we do is the work in your written contract.'],
+    ['What are the three promotions?', '8.99% for 20 years, 12 months with no payments and no interest, and 6.99% for 10 years. They are subject to credit approval. Ask which offer fits the project. The monthly payment, if there is one, comes from the lender.'],
     ['Does financing replace the contract?', 'No. You still get a written scope, a price, and a payment schedule. A change is still a written change order before the extra work.'],
-    ['What if I am not approved?', 'You can still get the proposal and decide how to pay. We do not guess who will be approved. That decision belongs to the lender.'],
-    ['Is this available outside Tampa Bay and Sarasota?', 'Financing is discussed for projects in the five counties we serve on Florida’s Gulf Coast. We do not take work in South Florida.'],
-    ['How do I start?', `Call ${company.phone} or send the form on this page. We set the site visit. You can ask about Upgrade or Ygrene when we are there.`],
+    ['How do I apply through Brothers?', `Call ${company.phone} or send the form. We set the site visit and send the line-item written proposal. You then apply with Service Finance, Ygrene, Renew Financial, or GreenSky. Approval comes from the lender.`],
+    ['What if I am not approved?', 'You can still take the written proposal and decide how to pay. Approval is the lender’s decision.'],
 ];
 
-const financingDescription = 'Financing for a Brothers Remodelers project is available through Upgrade and Ygrene, subject to credit approval. The lender sets the terms. Ask at your estimate.';
+const financingDescription = 'Financing for a Brothers Remodelers project is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. The lender sets the terms. Ask at your estimate.';
 
 export const FinancingPage = () => (
     <SiteLayout>
@@ -795,42 +800,127 @@ export const FinancingPage = () => (
         </Helmet>
         <PageHero
             title="Remodel now. Pay over time."
-            subtitle="Financing is available through Upgrade and Ygrene, subject to credit approval. The lender sets the rate, the term, and the payment."
+            subtitle="Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval."
             image="/images/kitchen.webp"
             imageAlt="Remodeled kitchen"
             crumbs={[{ label: 'Financing' }]}
         />
 
-        <section className="sec"><div className="wrap fin">
-            <div className="fin-copy">
-                <Eyebrow>Pay over time</Eyebrow>
-                <h2>Two ways to ask. The lender decides the rest.</h2>
-                <p className="lead" style={{ marginTop: 22 }}>Upgrade and Ygrene are the financing partners named on this site. Both are available when you want to pay over time. Monthly payment options are subject to credit approval. Terms vary.</p>
-                <p className="mt-4 text-sm leading-relaxed text-neutral-700">This page does not list a rate, a term length, or a sample payment. Those numbers come from the lender after they review an application. Ask at your free estimate.</p>
+        <section className="sec"><div className="wrap">
+            <div className="fin-head">
+                <Eyebrow>Current promotions</Eyebrow>
+                <h2>Three offers. Ask which one fits.</h2>
+                <p className="lead">Service Finance, Ygrene, Renew Financial, and GreenSky. Approval and the program are set by the lender.</p>
             </div>
-            <div>
-                <div className="lender-card">
-                    <p className="k">Financing partners</p>
-                    <div className="lender-names"><b>Upgrade</b><b>Ygrene</b></div>
-                    <p>Both partners are available when you want to pay over time. The lender sets the details.</p>
-                    <p className="fine">Subject to credit approval. Terms vary.</p>
+            <div className="rates">
+                <div className="rate">
+                    <div className="big">8.99<sup>%</sup></div>
+                    <div className="term">For 20 years</div>
+                </div>
+                <div className="rate">
+                    <div className="big">12</div>
+                    <div className="term">Months</div>
+                    <p>No payments and no interest</p>
+                </div>
+                <div className="rate">
+                    <div className="big">6.99<sup>%</sup></div>
+                    <div className="term">For 10 years</div>
+                </div>
+            </div>
+            <p className="offer-note">Promotional offers are subject to credit approval and are offered through our third-party lending partners. Rates, terms and eligibility vary by lender and program. Ask us which offer fits your project.</p>
+            <ul className="lender-logos" aria-label="Financing partners">
+                <li><img src="/images/lenders/service-finance.png" alt="Service Finance" /></li>
+                <li><img src="/images/lenders/ygrene.svg" alt="Ygrene" /></li>
+                <li><img src="/images/lenders/renew-financial.png" alt="Renew Financial" /></li>
+                <li><img src="/images/lenders/greensky.png" alt="GreenSky" /></li>
+            </ul>
+        </div></section>
+
+        <section className="sec bg-paper" id="why-finance"><div className="wrap">
+            <div className="fin-head">
+                <Eyebrow>Why finance</Eyebrow>
+                <h2>Why homeowners finance their remodel</h2>
+                <p className="lead">Financing lets you do the remodel you actually need now, even if you do not have the full amount in cash. You do not have to wait years, or shrink the job to whatever is left in the account.</p>
+            </div>
+            <div className="fin-cards">
+                <article className="fin-card">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26V14l10-8 10 8v12" /><path d="M13 26v-7h6v7" /></svg>
+                    <h3>Do the remodel now</h3>
+                    <p>The bathroom, kitchen, or addition you need does not have to wait on a full savings balance. You price the real scope, then ask a lender whether a payment plan is available.</p>
+                </article>
+                <article className="fin-card">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="3.2" /><path d="M8 22v-6c0-1.8 3.6-3.2 8-3.2s8 1.4 8 3.2v6" /><ellipse cx="16" cy="16" rx="8" ry="3.2" /><path d="M8 16v-5c0-1.8 3.6-3.2 8-3.2s8 1.4 8 3.2v5" /></svg>
+                    <h3>Keep your savings</h3>
+                    <p>The whole price does not have to leave your account on the first day. Money set aside for an emergency can stay there.</p>
+                </article>
+                <article className="fin-card">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="8" width="20" height="16" /><path d="M6 14h20" /><path d="M11 6v4M21 6v4" /></svg>
+                    <h3>A payment that fits</h3>
+                    <p>The cost can be spread into a monthly payment. You read the lender’s offer and decide if it fits the budget.</p>
+                </article>
+                <article className="fin-card">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5c-4 6-8 9-8 14a8 8 0 0 0 16 0c0-5-4-8-8-14z" /></svg>
+                    <h3>Fix it before it grows</h3>
+                    <p>A leaking shower, an old bathroom, or a kitchen that no longer works gets bigger and more expensive when it sits. Doing the work means you live in the finished rooms while you pay.</p>
+                </article>
+            </div>
+            <div className="fin-start">
+                <h3>How it works</h3>
+                <div className="steps three">
+                    <div className="step"><div className="k">01</div><h3>Get your written quote</h3><p>We visit the house and send a line-item written proposal. That is the project.</p></div>
+                    <div className="step"><div className="k">02</div><h3>Apply with a partner</h3><p>You apply with Service Finance, Ygrene, Renew Financial, or GreenSky. The lender decides.</p></div>
+                    <div className="step"><div className="k">03</div><h3>Pick the offer</h3><p>If an offer fits, you choose it and we schedule the work in the written contract.</p></div>
+                </div>
+                <div className="btns" style={{ marginTop: 28 }}>
+                    <a className="btn btn-primary" href="#quote">Get a written quote</a>
+                    <a className="btn btn-line" href={company.phoneHref}>Call {company.phone}</a>
                 </div>
             </div>
         </div></section>
 
+        <section className="sec" id="financing-options"><div className="wrap">
+            <div className="fin-head">
+                <Eyebrow>Your financing options</Eyebrow>
+                <h2>PACE, or an installment plan.</h2>
+                <p className="lead">Two ways to pay for the work. Approval and terms are set by the lender.</p>
+            </div>
+            <div className="fin-options">
+                <article className="fin-option">
+                    <h3>PACE</h3>
+                    <p>Property Assessed Clean Energy financing from Ygrene, for homeowners in Florida, and from Renew Financial, including RenewPACE for Florida customers. You repay an assessment on the property, with your property taxes. It is not a personal loan.</p>
+                    <dl>
+                        <div><dt>How you repay</dt><dd>On the property tax bill. You pay it when the bill comes, or through escrow if that is how you pay property taxes now.</dd></div>
+                        <div><dt>What approval looks at</dt><dd>With Ygrene, home equity and whether you can pay the assessment. There is no minimum credit score, and the credit check is a soft pull. Renew Financial does not base qualification on a credit score.</dd></div>
+                        <div><dt>Lien</dt><dd>Yes. The assessment becomes a lien when the agreement is recorded, with the same standing as county taxes. With Ygrene it sits ahead of a mortgage until the balance is paid and the county removes it.</dd></div>
+                        <div><dt>Good for</dt><dd>Permanent improvements Florida law lists for a house: wind-resistant roof work, impact or hurricane windows and doors, efficient heating and cooling, insulation, efficient water heaters, a permanent generator, flood and sewer work, and renewable energy such as solar. The work we do is the work in your written contract.</dd></div>
+                    </dl>
+                    <p className="fin-note">The assessment stays on the property until it is paid. When you sell, you tell the buyer. A mortgage lender may require the balance paid off before a sale or a refinance. Ygrene and Renew Financial both treat that payoff as the usual case, and clearing the lien can take time.</p>
+                </article>
+                <article className="fin-option">
+                    <h3>Installment plans</h3>
+                    <p>Service Finance offers promotional and standard installment plans: no interest, deferred interest, or a longer term. The amount and the term are fixed. It is not a credit card. A GreenSky loan is unsecured, with a fixed rate, so the regular monthly payment stays the same.</p>
+                    <dl>
+                        <div><dt>How you repay</dt><dd>In payments to the lender. Service Finance sends a monthly statement. On a GreenSky plan, the regular payment stays the same.</dd></div>
+                        <div><dt>What approval looks at</dt><dd>The lender reviews the application and sets the terms. The credit details are in the application they send you.</dd></div>
+                        <div><dt>Lien</dt><dd>A GreenSky loan is unsecured. It is not a mortgage on the house. Service Finance is an installment contract for a set amount and term.</dd></div>
+                        <div><dt>Good for</dt><dd>The home-improvement work in your written contract. Service Finance finances products such as HVAC, windows, doors, flooring, plumbing, and insulation. A GreenSky account pays the contractor you apply with.</dd></div>
+                    </dl>
+                    <p className="fin-note">On a deferred-interest promotion, interest accrues during the promotional period. It is waived if you pay the purchase balance in full before the period ends. If you do not, that interest comes due. A Service Finance promotion is written into the contract. Read it before you sign, and ask which of the three offers fits the project.</p>
+                </article>
+            </div>
+        </div></section>
+
         <section className="sec bg-navy"><div className="wrap">
-            <div className="shead">
-                <div>
-                    <Eyebrow>How it works</Eyebrow>
-                    <h2>The project is priced first.</h2>
-                </div>
-                <p className="lead">Financing is a way to pay for a scope you have already read. It is not a substitute for the proposal.</p>
+            <div className="fin-head">
+                <Eyebrow>The sequence</Eyebrow>
+                <h2>The project is priced first.</h2>
+                <p className="lead">Financing pays for a scope you have already read. It does not replace the proposal.</p>
             </div>
             <div className="steps four">
                 {[
-                    ['See the house', 'We visit, measure, and talk through the work. No payment figure is guessed before that visit.'],
+                    ['See the house', 'We visit, measure, and talk through the work. The price comes after we have seen the house.'],
                     ['Read the proposal', 'You get a line-item written proposal. That is the project you would be asking a lender to finance.'],
-                    ['Ask at the estimate', 'Tell us you want to look at Upgrade or Ygrene. We do not run the credit decision.'],
+                    ['Ask at the estimate', 'Tell us you want to look at Service Finance, Ygrene, Renew Financial, or GreenSky. Approval comes from the lender.'],
                     ['The lender answers', 'If you apply, the lender sets the terms and whether you are approved. Then the remodel still follows the written contract.'],
                 ].map(([title, text], index) => (
                     <div className="step" key={title}><div className="k">0{index + 1}</div><h3>{title}</h3><p>{text}</p></div>
@@ -839,11 +929,9 @@ export const FinancingPage = () => (
         </div></section>
 
         <section className="sec"><div className="wrap">
-            <div className="shead">
-                <div>
-                    <Eyebrow>What it can cover</Eyebrow>
-                    <h2>The work in the contract.</h2>
-                </div>
+            <div className="fin-head">
+                <Eyebrow>What it can cover</Eyebrow>
+                <h2>The work in the contract.</h2>
                 <p className="lead">Financing is for a Brothers Remodelers project in Hillsborough, Pinellas, Pasco, Manatee, or Sarasota County. The lender decides what it will finance.</p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -866,7 +954,7 @@ export const FinancingPage = () => (
             <div className="faq-aside">
                 <Eyebrow>FAQ</Eyebrow>
                 <h2>Questions before you apply</h2>
-                <p className="lead">What this site actually says about paying over time.</p>
+                <p className="lead">The questions to settle before you apply.</p>
                 <div className="btns">
                     <a className="btn btn-primary" href={company.phoneHref}>Call {company.phone}</a>
                 </div>
@@ -884,9 +972,27 @@ export const FinancingPage = () => (
             </div>
         </div></section>
 
+        <section className="sec" id="financing-sources"><div className="wrap">
+            <div className="fin-head">
+                <Eyebrow>Sources</Eyebrow>
+                <h2>Where these facts come from</h2>
+            </div>
+            <ul className="fin-sources">
+                <li><a href="https://www.flsenate.gov/Laws/Statutes/2026/163.08">Florida Statutes § 163.08</a> — residential qualifying improvements, including wind resistance, efficient heating and cooling, insulation, water heaters, generators, flood and sewer work, and renewable energy.</li>
+                <li><a href="https://www.flsenate.gov/Laws/Statutes/2026/163.081">Florida Statutes § 163.081</a> — repayment as a non-ad valorem assessment with the property taxes, the recorded lien, the sale disclosure, a lender’s ability to require payoff on sale or refinance, and repayment of the balance without a prepayment penalty other than nominal administrative costs.</li>
+                <li><a href="https://ygrene.com/faq/">Ygrene FAQ</a> — PACE for Florida homeowners, equity-based approval, a soft credit pull, repayment on the tax bill, the lien, sale or refinance, no residential prepayment penalty, and a decision in 30 minutes or less in its service areas.</li>
+                <li><a href="https://renewfinancial.com/">Renew Financial</a> — PACE repaid as part of the property taxes, qualification not based on a credit score, a lien on the property, and repayment often required at refinance or sale. The homepage also has a path for RenewPACE Florida customers.</li>
+                <li><a href="https://www.svcfin.com/">Service Finance</a> — promotional and standard installment terms for home improvement.</li>
+                <li><a href="https://apps.svcfin.com/dealerportal/FAQS.aspx">Service Finance questions</a> — no-interest, deferred-interest, and long-term installment plans, a fixed amount and term rather than a credit card, and no prepayment penalty.</li>
+                <li><a href="https://www.greensky.com/docs/core/documentation/deferred-interest-leave-behind/">GreenSky, deferred interest</a> — interest billed during a “no interest if paid in full” period and waived only if the purchase balance is paid before the period ends.</li>
+                <li><a href="https://www.greensky.com/home-improvement/">GreenSky home improvement</a> — fixed-rate installment plans and promotional plans with no interest if the balance is paid in full during the promotional period.</li>
+                <li><a href="https://pages.greenskycredit.com/rs/066-SXM-034/images/GSCP_GFY_1Plan_2531.pdf">GreenSky plan sheet</a> — unsecured loans with a fixed rate, so the non-promotional monthly payment stays the same.</li>
+            </ul>
+        </div></section>
+
         <CompactQuote
             heading="Ask about financing at the visit."
-            text="We will price the work in a line-item written proposal. Upgrade and Ygrene are available, subject to credit approval. The lender sets the terms."
+            text="We will price the work in a line-item written proposal. Service Finance, Ygrene, Renew Financial, and GreenSky are available, subject to credit approval. The lender sets the terms."
         />
     </SiteLayout>
 );

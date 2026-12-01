@@ -64,7 +64,7 @@ export const localPagesC = [
                 blocks: [
                     { p: ['Where a homeowners association exists, ', { t: 'Fla. Stat. § 720.3035', href: S720 }, ' limits it to the recorded standards. An addition changes the outside of the house, so architectural review is common. A condominium addition that touches common elements follows ', { t: 'Fla. Stat. § 718.113', href: S718 }, '. Most of the additions on this page are single houses.'] },
                     { p: ['The 2025 Cost vs. Value Report\'s Sarasota market, not a St. Petersburg column, prices a midrange bathroom addition at $59,424 and a midrange primary-suite addition at $165,185. Those are defined projects on the ', { t: 'Sarasota table', href: CVV }, '. ', { t: 'What the numbers mean', href: CVV_MEAN }, ' says a defined project is not a prediction for one address. A St. Petersburg addition is the line-item proposal for the lot, the tie-in, and the flood rule.'] },
-                    { p: 'The workmanship warranty is two years under CGC1542451. Financing through Upgrade and Ygrene is available, subject to credit approval.' },
+                    { p: 'The workmanship warranty is two years under CGC1542451. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval.' },
                 ],
             },
             {

@@ -89,7 +89,7 @@ export const guidePages = [
                 h2: 'How Brothers Remodelers prices a kitchen',
                 blocks: [
                     { p: 'We measure the room, mark what stays and what moves, and send a line-item written proposal. Allowances cover finishes you have not chosen. A change is a written change order before the work. The workmanship warranty is two years, plus the manufacturer warranties on the products that are installed. License CGC1542451.' },
-                    { p: ['Financing is available through Upgrade and Ygrene, subject to credit approval. Read the ', { t: 'financing page', to: '/financing/' }, ' for how that is offered, and the ', { t: 'Tampa Bay cost guide', to: '/guides/remodeling-cost-tampa-bay/' }, ' for the rest of what moves a remodel price.'] },
+                    { p: ['Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. Read the ', { t: 'financing page', to: '/financing/' }, ' for how that is offered, and the ', { t: 'Tampa Bay cost guide', to: '/guides/remodeling-cost-tampa-bay/' }, ' for the rest of what moves a remodel price.'] },
                 ],
             },
             {
