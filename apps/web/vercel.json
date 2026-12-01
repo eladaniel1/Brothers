@@ -89,12 +89,12 @@
       "permanent": true
     },
     {
-      "source": "/services/:trade/palm-harbor",
+      "source": "/services/:trade((?!kitchen-remodeling)[^/]+)/palm-harbor",
       "destination": "/services/:trade/",
       "permanent": true
     },
     {
-      "source": "/services/:trade/palm-harbor/",
+      "source": "/services/:trade((?!kitchen-remodeling)[^/]+)/palm-harbor/",
       "destination": "/services/:trade/",
       "permanent": true
     },

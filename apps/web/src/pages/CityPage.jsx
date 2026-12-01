@@ -1,5 +1,6 @@
 import React from 'react';
 import LocalTradeLinks from '@/components/LocalTradeLinks';
+import { CityTopicLinks } from '@/components/TopicHubLinks';
 import { Helmet } from 'react-helmet';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { Check, Phone } from 'lucide-react';
@@ -118,6 +119,7 @@ const CityPage = () => {
                         </article>
                     ))}
                 </div>
+                <CityTopicLinks citySlug={city.slug} />
             </Section>
 
             {/* Why homeowners remodel */}

@@ -1,5 +1,6 @@
 import React from 'react';
 import LocalTradeLinks from '@/components/LocalTradeLinks';
+import { CityTopicLinks } from '@/components/TopicHubLinks';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { BadgeCheck, Calculator, CalendarClock, CalendarDays, Check, DraftingCompass, HardHat, Layers, MessagesSquare, Phone } from 'lucide-react';
@@ -209,6 +210,7 @@ const TampaPage = () => (
                     </article>
                 ))}
             </div>
+            <CityTopicLinks citySlug="tampa" />
         </Section>
 
         {/* Why Tampa homeowners remodel */}

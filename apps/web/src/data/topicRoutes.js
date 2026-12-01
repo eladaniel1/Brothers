@@ -14,6 +14,14 @@ export const topicRoutes = [
     '/services/home-additions/tampa',
     '/services/kitchen-remodeling/venice',
     '/services/bathroom-remodeling/venice',
+    '/services/cabinet-refacing/tampa',
+    '/services/accessory-dwelling-units/tampa',
+    '/services/outdoor-kitchens/sarasota',
+    '/services/kitchen-remodeling/palm-harbor',
+    '/services/home-additions/st-petersburg',
+    '/services/stucco/tampa',
+    '/services/flooring/tampa',
+    '/services/painting/tampa',
     '/guides/kitchen-remodel-cost',
     '/guides/bathroom-remodel-cost',
 ];
@@ -33,6 +41,14 @@ export const topicIndex = [
     { group: 'Cities', label: 'Home additions in Tampa', to: '/services/home-additions/tampa/', blurb: 'Additions permitted through the City of Tampa or Hillsborough County, depending on the parcel.' },
     { group: 'Cities', label: 'Kitchen remodeling in Venice', to: '/services/kitchen-remodeling/venice/', blurb: 'Kitchens on Venice Island and in the inland communities, permitted with the city or Sarasota County.' },
     { group: 'Cities', label: 'Bathroom remodeling in Venice', to: '/services/bathroom-remodeling/venice/', blurb: 'Bathrooms in Venice, including tub-to-shower work, permitted with the city or Sarasota County.' },
+    { group: 'Cities', label: 'Cabinet refacing in Tampa', to: '/services/cabinet-refacing/tampa/', blurb: 'New cabinet doors on Tampa houses, permitted with the city or Hillsborough County when the kitchen changes more than the faces.' },
+    { group: 'Cities', label: 'ADUs in Tampa', to: '/services/accessory-dwelling-units/tampa/', blurb: 'Accessory dwelling units inside the City of Tampa, checked against the city ADU map before a unit is drawn.' },
+    { group: 'Cities', label: 'Outdoor kitchens in Sarasota', to: '/services/outdoor-kitchens/sarasota/', blurb: 'Built-in outdoor kitchens in the City of Sarasota or unincorporated Sarasota County, with gas and power planned for the coast.' },
+    { group: 'Cities', label: 'Kitchen remodeling in Palm Harbor', to: '/services/kitchen-remodeling/palm-harbor/', blurb: 'Kitchens in unincorporated Palm Harbor, permitted by Pinellas County.' },
+    { group: 'Cities', label: 'Home additions in St. Petersburg', to: '/services/home-additions/st-petersburg/', blurb: 'Additions permitted by the City of St. Petersburg, including low-lying neighborhoods where flood rules apply.' },
+    { group: 'Cities', label: 'Stucco in Tampa', to: '/services/stucco/tampa/', blurb: 'Stucco repair and new stucco on Tampa houses, detailed for wind-driven rain.' },
+    { group: 'Cities', label: 'Flooring in Tampa', to: '/services/flooring/tampa/', blurb: 'Tile and plank floors on Tampa slabs, with moisture checked before the floor goes down.' },
+    { group: 'Cities', label: 'Painting in Tampa', to: '/services/painting/tampa/', blurb: 'Interior and exterior paint on Tampa houses, with prep matched to stucco, humidity, and sun.' },
     { group: 'Guides', label: 'Kitchen remodel cost', to: '/guides/kitchen-remodel-cost/', blurb: 'National cost benchmarks for a kitchen remodel, and what changes the price in Tampa Bay.' },
     { group: 'Guides', label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/', blurb: 'National cost benchmarks for a bathroom remodel, and what changes the price in Tampa.' },
 ];
@@ -44,7 +60,10 @@ export const hubLinks = {
             link('Cabinet refacing', '/services/cabinet-refacing/'),
             link('Kitchen remodel cost', '/guides/kitchen-remodel-cost/'),
             link('Kitchen remodeling in Venice, FL', '/services/kitchen-remodeling/venice/'),
+            link('Kitchen remodeling in Palm Harbor', '/services/kitchen-remodeling/palm-harbor/'),
             link('Outdoor kitchens', '/services/outdoor-kitchens/'),
+            link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
+            link('Cabinet refacing in Tampa', '/services/cabinet-refacing/tampa/'),
         ],
     },
     bathroom: {
@@ -61,6 +80,7 @@ export const hubLinks = {
         heading: 'Addition pages',
         links: [
             link('Home additions in Tampa', '/services/home-additions/tampa/'),
+            link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
             link('Whole-home remodeling', '/services/whole-home-remodeling/'),
             link('Garage conversions', '/services/garage-conversions/'),
@@ -78,6 +98,30 @@ export const hubLinks = {
         links: [
             link('Garage conversions', '/services/garage-conversions/'),
             link('Home additions', '/services/home-additions/'),
+            link('ADUs in Tampa', '/services/accessory-dwelling-units/tampa/'),
+        ],
+    },
+    painting: {
+        heading: 'Painting pages',
+        links: [
+            link('Painting in Tampa', '/services/painting/tampa/'),
+            link('Stucco in Tampa', '/services/stucco/tampa/'),
+        ],
+    },
+    stucco: {
+        heading: 'Stucco pages',
+        links: [
+            link('Stucco in Tampa', '/services/stucco/tampa/'),
+            link('Painting in Tampa', '/services/painting/tampa/'),
+            link('Home additions in Tampa', '/services/home-additions/tampa/'),
+        ],
+    },
+    flooring: {
+        heading: 'Flooring pages',
+        links: [
+            link('Flooring in Tampa', '/services/flooring/tampa/'),
+            link('Kitchen remodeling', '/services/kitchen-remodeling/'),
+            link('Bathroom remodeling', '/services/bathroom-remodeling/'),
         ],
     },
     'general-contracting': {
@@ -89,4 +133,24 @@ export const hubLinks = {
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
         ],
     },
+};
+
+export const cityHubLinks = {
+    tampa: [
+        link('Cabinet refacing in Tampa', '/services/cabinet-refacing/tampa/'),
+        link('ADUs in Tampa', '/services/accessory-dwelling-units/tampa/'),
+        link('Stucco in Tampa', '/services/stucco/tampa/'),
+        link('Flooring in Tampa', '/services/flooring/tampa/'),
+        link('Painting in Tampa', '/services/painting/tampa/'),
+        link('Home additions in Tampa', '/services/home-additions/tampa/'),
+    ],
+    'st-petersburg': [
+        link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
+    ],
+    sarasota: [
+        link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
+    ],
+    'palm-harbor': [
+        link('Kitchen remodeling in Palm Harbor', '/services/kitchen-remodeling/palm-harbor/'),
+    ],
 };
