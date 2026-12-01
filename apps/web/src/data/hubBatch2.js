@@ -25,7 +25,7 @@ export const batch2 = {
             ['Who does the plumbing, electrical, and air conditioning?', 'Licensed specialty contractors do those trades. Brothers Remodelers holds the general contractor scope, files the building permit, and coordinates the schedule. Their licenses stay theirs, and you can look them up on the DBPR search.'],
             ['When does the FEMA 50 percent rule show up?', 'When the house is in a mapped flood zone and the cost of the work, together with other improvements, meets FEMA’s substantial-improvement threshold. A small remodel often stays under it. An addition or a whole-house scope can cross it. The survey and the flood reviewer establish the elevation and the value.'],
             ['Can the project be financed?', 'Yes, through Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. You see the scope first. The lender sets the terms.'],
-            ['What warranty comes with the work?', 'A two-year workmanship warranty, plus the manufacturer warranties on the products that were installed. Both are in the closeout papers.'],
+            ['What changes for openings in a wind-borne debris region?', 'New windows and exterior doors may need impact products or an approved shutter, with a Florida product approval for that wall’s design pressure. These five counties are outside the high-velocity hurricane zone, and many addresses are still in the debris region.'],
             ['How is this different from hiring each trade yourself?', 'One scope, one permit path, and one schedule. The specialty licenses still belong to the trade partners. You are not asked to line those inspections up on your own.'],
         ],
         'accessory-dwelling-units': [

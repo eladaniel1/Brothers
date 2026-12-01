@@ -96,7 +96,7 @@ export const serviceEnhancements = {
         whyText: 'Trenching and patching planned and priced before demolition, never as a surprise change order.',
     },
     solar: {
-        timeline: 'Active installation is usually a few days; permitting, utility interconnection and inspection extend the timeline.',
+        timeline: 'A written schedule after the roof check, the permit, and the utility step are known.',
         permitTypes: 'Building and electrical permits, plus a utility interconnection agreement.',
         costDrivers: 'System size, roof condition, panel and inverter type, battery backup, panel upgrade, interconnection.',
         costFactors: [
@@ -128,7 +128,7 @@ export const serviceEnhancements = {
         whyText: 'Insulation brought to Florida energy code R-value, with air sealing done first.',
     },
     pools: {
-        timeline: 'A new pool typically takes several weeks to a few months from excavation to fill.',
+        timeline: 'A written schedule after engineering, inspections, and the deck are known.',
         permitTypes: 'Building, plumbing and electrical permits, plus a final barrier inspection before fill.',
         costDrivers: 'Pool size and shape, shell type, deck and coping, plumbing and electrical, safety barriers, enclosure.',
         costFactors: [
@@ -144,7 +144,7 @@ export const serviceEnhancements = {
         whyText: 'Safety barriers included and inspected before the pool is filled, as Florida code requires.',
     },
     pergolas: {
-        timeline: 'A typical residential pergola is built in 1–2 weeks after materials and permits are in place.',
+        timeline: 'A written schedule after the permit question and the footings are known.',
         permitTypes: 'Permit where required; larger or attached pergolas often need one.',
         costDrivers: 'Size and attachment, material, footings and anchoring, shade accessories, finish.',
         costFactors: [

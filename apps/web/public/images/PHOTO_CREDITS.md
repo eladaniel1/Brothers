@@ -17,5 +17,12 @@ Body photos that were not already in this repo. Each file is a photograph from P
 | courtyard-doors.webp | Pew Nguyen | https://www.pexels.com/photo/a-house-with-sliding-doors-13573495/ |
 | palm-cottage.webp | Uday Ahir | https://www.pexels.com/photo/charming-tropical-cottage-with-palm-trees-39656756/ |
 | walk-in-shower.webp | Max Vakhtbovych | https://www.pexels.com/photo/minimalist-styled-bathroom-with-tiled-walls-and-shower-cabin-6492399/ |
+| solar-house.webp | Robert So | https://www.pexels.com/photo/a-house-with-solar-panel-on-the-roof-12243093/ |
+| solar-roof.webp | Budget Bizar | https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/ |
+| pergola-wood.webp | Renan Lima | https://www.pexels.com/photo/small-pergola-with-tiled-roof-and-flowerpots-in-street-2637112/ |
+| pergola-shade.webp | kirpiklipencere | https://www.pexels.com/photo/tranquil-outdoor-pergola-with-sunlight-shadows-38268703/ |
+| concrete-rebar.webp | Lintang Samudera | https://www.pexels.com/photo/workers-making-a-steel-foundation-10932215/ |
+| concrete-footing.webp | Piotr Jachowicz | https://www.pexels.com/photo/a-builder-filling-a-hole-in-the-ground-with-concrete-26107203/ |
+| pool-deck.webp | Pexels | https://www.pexels.com/photo/261327/ |
 
 Every other image used on these pages was already in `apps/web/public/images/`.
