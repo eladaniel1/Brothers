@@ -237,10 +237,10 @@ export const servicePhotos = {
     },
     solar: {
         lead: {
-            src: '/images/solar-house.webp',
-            alt: 'Solar panels on a clay-tile house roof, the residential array a licensed contractor mounts and connects.',
+            src: '/images/solar-florida.webp',
+            alt: 'Solar panels on a single-story ranch beside a flat field, the low roof a licensed contractor mounts an array on in a Florida climate.',
             w: 1600,
-            h: 1067,
+            h: 1066,
         },
         strip: [
             {
@@ -280,6 +280,104 @@ export const servicePhotos = {
                 alt: 'A small wood shade structure with posts set beside a house, the joint and the footings a pergola scope has to name.',
                 w: 1600,
                 h: 2416,
+            },
+        ],
+    },
+    driveways: {
+        lead: {
+            src: '/images/driveway-concrete.webp',
+            alt: 'A concrete driveway with control joints running to a garage, the joints and the slope that keep a driveway from cracking and holding water.',
+            w: 1600,
+            h: 1066,
+        },
+        strip: [
+            {
+                src: '/images/driveway-garage.webp',
+                alt: 'A wide concrete driveway beside a front walk, the garage approach a city or county may review separately from the yard.',
+                w: 1600,
+                h: 1066,
+            },
+            {
+                src: '/images/driveway-pavers.webp',
+                alt: 'A driveway of small paving units set in a pattern, a surface that stays level only when the base under it is compacted.',
+                w: 1600,
+                h: 1068,
+            },
+        ],
+    },
+    flooring: {
+        lead: {
+            src: '/images/floor-tile.webp',
+            alt: 'Large floor tile in an open room, the kind of tile that needs a flat slab before it is set.',
+            w: 1600,
+            h: 1068,
+        },
+        strip: [
+            {
+                src: '/images/service-flooring.webp',
+                alt: 'A light wood-look floor in a hallway, a plank floor that has to be protected from moisture coming through a slab.',
+                w: 1600,
+                h: 900,
+            },
+            {
+                src: '/images/floor-transition.webp',
+                alt: 'Patterned tile meeting a wood floor at a doorway, the height change a transition has to cover.',
+                w: 1600,
+                h: 1068,
+            },
+        ],
+    },
+    stucco: {
+        lead: {
+            src: '/images/odessa-house.webp',
+            alt: 'A stucco house in Odessa, Pasco County, with a stone entry and a palm, the cement finish most Tampa Bay and Sarasota houses wear.',
+            w: 1600,
+            h: 1067,
+        },
+        strip: [
+            {
+                src: '/images/stucco-texture.webp',
+                alt: 'A close view of a textured stucco finish, the coat you see. The water control is in the layers behind it.',
+                w: 1600,
+                h: 2400,
+            },
+        ],
+    },
+    drywall: {
+        lead: {
+            src: '/images/drywall-bath.webp',
+            alt: 'Joint compound being finished on a bathroom wall, with the wet area still open below the board.',
+            w: 1600,
+            h: 2400,
+        },
+        strip: [
+            {
+                src: '/images/drywall-compound.webp',
+                alt: 'A worker smoothing joint compound on an interior wall, one coat of the finish that has to dry before the next.',
+                w: 1600,
+                h: 2400,
+            },
+        ],
+    },
+    'ac-repair': {
+        lead: {
+            src: '/images/hvac-outdoor.webp',
+            alt: 'An outdoor condenser on a stucco wall, the unit a licensed air-conditioning contractor diagnoses on a repair visit.',
+            w: 1600,
+            h: 1067,
+        },
+        strip: [
+            {
+                src: '/images/hvac-house.webp',
+                alt: 'A pad-mounted air conditioner beside a house, with the disconnect on the wall, the outdoor half of a system a repair has to test.',
+                w: 1600,
+                h: 1067,
+            },
+            {
+                src: '/images/hvac-minisplit.webp',
+                alt: 'A wall-mounted outdoor unit under a shuttered window, another condenser a licensed contractor services.',
+                w: 1600,
+                h: 2400,
             },
         ],
     },
