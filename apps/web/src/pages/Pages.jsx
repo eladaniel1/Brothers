@@ -665,7 +665,7 @@ export const AboutPage = () => (
             <FounderCards people={founders} />
         </div></section>
 
-        <section className="sec"><div className="wrap hold">
+        <section className="sec hold-sec"><div className="wrap hold">
             <h3>What you can hold us to</h3>
             <ul>
                 {[
@@ -673,6 +673,10 @@ export const AboutPage = () => (
                     'Permits and inspections handled by us.',
                     'Any change to scope or price put in writing and approved by you before the work happens.',
                     "A final walkthrough, and the job isn't done until you say it is.",
+                    'A schedule before work starts, and a heads-up right away if anything changes it.',
+                    'One person you can call or text with questions from start to finish.',
+                    'Your floors, furniture and the rest of the house protected while we work, and the job site cleaned up at the end of each day.',
+                    "Straight answers, including telling you when something isn't worth doing.",
                 ].map((item) => (
                     <li key={item}>
                         <svg viewBox="0 0 20 20" aria-hidden="true">
@@ -685,15 +689,8 @@ export const AboutPage = () => (
             <p>We work with top vendors and installers we trust, and you'll always know who's responsible for your job and how to reach them.</p>
         </div></section>
 
-        <section className="sec"><div className="wrap">
-            <dl className="lic">
-                <div><dt>Company</dt><dd>Republic Renovations Inc d/b/a Brothers Remodelers</dd></div>
-                <div><dt>License holder</dt><dd>Daniel Alejandro Cardenas Romero</dd></div>
-                <div><dt>Role</dt><dd>Qualifier for Republic Renovations Inc</dd></div>
-                <div><dt>FL license</dt><dd>CGC1542451</dd></div>
-            </dl>
-            <p className="small mute" style={{ marginTop: 14 }}>The license is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers. Verify it on the <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: 'var(--navy-900)', borderBottom: '1px solid var(--slate-300)' }}>Florida DBPR license search</a>. The office at {company.address} is the business office.</p>
-            <div className="shead" style={{ marginTop: 56 }}>
+        <section className="sec about-area"><div className="wrap">
+            <div className="shead">
                 <div>
                     <Eyebrow>Where we work</Eyebrow>
                     <h2>Tampa Bay and Sarasota. Florida’s Gulf Coast.</h2>
