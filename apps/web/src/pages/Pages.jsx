@@ -135,7 +135,7 @@ export const ServiceDetailPage = () => {
     const metaTitle = service.metaTitle || `${service.title} in the Tampa Bay & Sarasota Region | Brothers Remodelers`;
     const metaDescription = service.metaDescription || `${service.summary} Licensed and insured ${lowerTitle(service.title)} contractors serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties.`;
     const canonicalUrl = `https://brothersremodelers.com/services/${service.slug}/`;
-    const pageTitle = service.slug === 'windows' ? 'Impact Windows' : service.slug === 'doors' ? 'Impact Doors' : service.title;
+    const pageTitle = service.slug === 'windows' ? 'Impact Windows' : service.slug === 'doors' ? 'Impact Doors' : service.slug === 'garage-doors' ? 'Wind-Rated Garage Doors' : service.title;
     const enh = serviceEnhancements[service.slug];
     const hubSchema = serviceHubGraph({
         slug: service.slug,
@@ -161,7 +161,7 @@ export const ServiceDetailPage = () => {
                 <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                     <div>
                         <Eyebrow>Overview</Eyebrow>
-                        <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">{service.slug === 'windows' ? 'Impact windows for Tampa Bay and Sarasota' : service.slug === 'doors' ? 'Impact doors for Tampa Bay and Sarasota' : `${service.title} done right the first time`}</h2>
+                        <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">{service.slug === 'windows' ? 'Impact windows for Tampa Bay and Sarasota' : service.slug === 'doors' ? 'Impact doors for Tampa Bay and Sarasota' : service.slug === 'garage-doors' ? 'Impact and wind-rated garage doors for Tampa Bay and Sarasota' : `${service.title} done right the first time`}</h2>
                         <Prose>
                             <p className="mt-4">{service.intro}</p>
                         </Prose>

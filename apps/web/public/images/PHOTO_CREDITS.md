@@ -26,6 +26,14 @@ Body photos that were not already in this repo. Each file is a photograph from P
 | stucco-texture.webp | Nothing Ahead | https://www.pexels.com/photo/uneven-building-wall-with-white-stucco-5731049/ |
 | drywall-bath.webp | Dave Garcia | https://www.pexels.com/photo/home-renovation-man-installing-drywall-in-bathroom-38076239/ |
 | drywall-compound.webp | Tima Miroshnichenko | https://www.pexels.com/photo/a-man-in-white-shirt-painting-a-house-6474308/ |
+| garage-section.webp | Curtis Adams | https://www.pexels.com/photo/modern-suburban-home-with-white-garage-36777988/ |
+| epoxy-coat.webp | Craftsman Concrete Floors | https://www.pexels.com/photo/glossy-industrial-facility-interior-in-houston-36230779/ |
+| concrete-texture.webp | Carsten Busch | https://www.pexels.com/photo/close-up-of-textured-concrete-surface-30395714/ |
+| paint-spray.webp | Tima Miroshnichenko | https://www.pexels.com/photo/a-man-in-gray-suit-painting-a-house-6474196/ |
+| paint-roller.webp | Rajesh S Balouria | https://www.pexels.com/photo/man-painting-building-wall-using-ladder-outdoors-31608473/ |
+| fence-tampa.webp | Chris Kim Creatives | https://www.pexels.com/photo/white-wooden-fence-with-green-plants-9735388/ |
+| fence-yard.webp | Curtis Adams | https://www.pexels.com/photo/modern-suburban-home-with-fenced-backyard-36777950/ |
+| gutter-barn.webp | Robert So | https://www.pexels.com/photo/rain-gutters-on-wall-of-wooden-barn-12343741/ |
 | solar-roof.webp | Budget Bizar | https://www.pexels.com/photo/solar-panels-on-house-roof-17762230/ |
 | pergola-wood.webp | Renan Lima | https://www.pexels.com/photo/small-pergola-with-tiled-roof-and-flowerpots-in-street-2637112/ |
 | pergola-shade.webp | kirpiklipencere | https://www.pexels.com/photo/tranquil-outdoor-pergola-with-sunlight-shadows-38268703/ |

@@ -381,4 +381,90 @@ export const servicePhotos = {
             },
         ],
     },
+    'garage-doors': {
+        lead: {
+            src: '/images/garage-section.webp',
+            alt: 'A white sectional garage door on a house, the largest opening, which has to be wind-rated for the design pressure at the address.',
+            w: 1600,
+            h: 1068,
+        },
+        strip: [
+            {
+                src: '/images/odessa-house.webp',
+                alt: 'A stucco house in Odessa, Pasco County, with two garage doors, the openings a Florida product approval has to cover.',
+                w: 1600,
+                h: 1067,
+            },
+        ],
+    },
+    'epoxy-flooring': {
+        lead: {
+            src: '/images/epoxy-coat.webp',
+            alt: 'A glossy coated concrete floor. A garage coating is that idea on a house slab, after the concrete is ground and tested for moisture.',
+            w: 1600,
+            h: 1066,
+        },
+        strip: [
+            {
+                src: '/images/concrete-texture.webp',
+                alt: 'Bare concrete with aggregate and fine cracks, the slab surface a coating has to be ground into before it can bond.',
+                w: 1600,
+                h: 1066,
+            },
+        ],
+    },
+    painting: {
+        lead: {
+            src: '/images/paint-spray.webp',
+            alt: 'A painter in a respirator spraying an interior wall, the finish coat after the surface has been prepped.',
+            w: 1600,
+            h: 1066,
+        },
+        strip: [
+            {
+                src: '/images/paint-roller.webp',
+                alt: 'A roller on a tall exterior wall, the kind of height that is its own line in an exterior paint scope.',
+                w: 1600,
+                h: 1556,
+            },
+        ],
+    },
+    fencing: {
+        lead: {
+            src: '/images/fence-tampa.webp',
+            alt: 'A white privacy fence in a Tampa backyard, with flowering vines, the kind of panel wind and sandy soil have to hold.',
+            w: 1600,
+            h: 2222,
+        },
+        strip: [
+            {
+                src: '/images/fence-yard.webp',
+                alt: 'A wood privacy fence around a backyard, posts and panels that have to be permitted for height and for the lot line.',
+                w: 1600,
+                h: 1067,
+            },
+            {
+                src: '/images/service-fencing.webp',
+                alt: 'A glass barrier at the edge of a pool, a barrier only when the product and the gate meet the rule the building department inspects.',
+                w: 1600,
+                h: 900,
+            },
+        ],
+    },
+    gutters: {
+        lead: {
+            src: '/images/driveway-garage.webp',
+            alt: 'A house eave with a gutter and a downspout beside the garage, the path that carries rain off the roof and away from the wall.',
+            w: 1600,
+            h: 1066,
+        },
+        strip: [
+            {
+                src: '/images/gutter-barn.webp',
+                alt: 'Downspouts ending at the ground beside a wood wall. On a house, that water has to be carried away from the foundation.',
+                w: 1600,
+                h: 1066,
+            },
+        ],
+    },
 };

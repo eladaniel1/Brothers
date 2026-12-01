@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { batch2 } from '@/data/hubBatch2';
 import { batch3 } from '@/data/hubBatch3';
 import { batch4 } from '@/data/hubBatch4';
+import { batch5 } from '@/data/hubBatch5';
 
 const FBC = 'https://floridabuilding.org/';
 const PERMIT = 'https://www.flsenate.gov/Laws/Statutes/2026/553.79';
@@ -290,7 +291,7 @@ Object.assign(facts, batch2.facts);
 Object.assign(steps, batch2.steps);
 Object.assign(costs, batch2.costs);
 Object.assign(links, batch2.links);
-for (const batch of [batch3, batch4]) {
+for (const batch of [batch3, batch4, batch5]) {
     for (const key of ['answers', 'faqs', 'articles', 'facts', 'steps', 'costs', 'links']) {
         Object.assign(
             { answers, faqs: extraFaqs, articles, facts, steps, costs, links }[key],
@@ -304,6 +305,7 @@ const openers = {
     ...batch2.openers,
     ...batch3.openers,
     ...batch4.openers,
+    ...batch5.openers,
 };
 
 const A = ({ href, children }) => <a href={href}>{children}</a>;
