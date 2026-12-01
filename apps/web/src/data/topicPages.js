@@ -1,9 +1,14 @@
 import { cityPages } from './topicCities';
+import { localPages } from './topicLocal';
+import { localPagesB } from './topicLocalB';
+import { localPagesC } from './topicLocalC';
 import { depthByPath } from './topicDepth';
 import { depthB } from './topicDepthB';
 import { depthC } from './topicDepthC';
 import { depthD } from './topicDepthD';
 import { depthExtra } from './topicDepthExtra';
+import { localDepth } from './topicLocalDepth';
+import { localDepthB } from './topicLocalDepthB';
 import { guidePages } from './topicGuides';
 import { servicePages } from './topicServices';
 
@@ -25,7 +30,7 @@ const mergeDepth = (...maps) => {
     return out;
 };
 
-const depth = mergeDepth(depthByPath, depthB, depthC, depthD, depthExtra);
+const depth = mergeDepth(depthByPath, depthB, depthC, depthD, depthExtra, localDepth, localDepthB);
 
 const withDepth = (page) => {
     const extra = depth[page.path];
@@ -37,7 +42,7 @@ const withDepth = (page) => {
     };
 };
 
-const pages = [...servicePages, ...cityPages, ...guidePages].map(withDepth);
+const pages = [...servicePages, ...cityPages, ...guidePages, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];
