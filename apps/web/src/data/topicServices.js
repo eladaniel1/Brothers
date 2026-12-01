@@ -391,7 +391,7 @@ export const servicePages = [
             { label: 'Home additions', to: '/services/home-additions/' },
             { label: 'Home additions in Tampa', to: '/services/home-additions/tampa/' },
             { label: 'Outdoor kitchens', to: '/services/outdoor-kitchens/' },
-            { label: 'Impact windows', to: '/services/windows/impact-windows/' },
+            { label: 'Hurricane impact window installation', to: '/services/windows/impact-windows/' },
         ],
     },
     {
@@ -520,8 +520,8 @@ export const servicePages = [
         path: '/services/windows/impact-windows/',
         kind: 'service',
         date: DATE,
-        h1: 'Impact Windows',
-        metaTitle: 'Impact Windows in Tampa Bay & Sarasota | Brothers Remodelers',
+        h1: 'Hurricane Impact Window Installation',
+        metaTitle: 'Hurricane Impact Window Installation in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Impact windows and hurricane windows in Tampa Bay, where Florida code requires opening protection. Measured, permitted, and flashed. CGC1542451. Estimates.',
         serviceType: 'Impact window installation',
         serviceName: 'Impact windows',
@@ -531,7 +531,7 @@ export const servicePages = [
         crumbs: [
             { label: 'Services', to: '/services' },
             { label: 'Windows', to: '/services/windows' },
-            { label: 'Impact windows' },
+            { label: 'Hurricane Impact Window Installation' },
         ],
         hero: 'Impact-rated windows where the Florida Building Code requires the opening to be protected, specified for the address rather than for the whole county.',
         byline,
