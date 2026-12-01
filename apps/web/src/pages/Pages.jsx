@@ -654,71 +654,35 @@ export const AboutPage = () => (
             </div>
             <div className="about-origin-copy">
             <Eyebrow>The name</Eyebrow>
-            <h2>The name stuck. The work is the point.</h2>
-            <p className="lead">One of us is a general contractor. One came up as a roofer. One is a kitchen and bath specialist. Working together, we learned the rest of a remodel.</p>
+            <h2>Three friends. One standard.</h2>
+            <p className="lead">We're not actually brothers. We're three friends who came up in different trades: one a general contractor, one a roofer, one a kitchen and bath specialist. Somewhere along the way we realized we do better work together than apart.</p>
             <div className="prose">
-                <p>People hear the name and picture a family firm. It is a friendship. Each of us started in a different part of the building, and the gaps were obvious: a beautiful kitchen still needs a permit, a straight wall, and a house that stays dry. Over time we stopped handing those pieces to whoever was free. We learned them.</p>
-                <p>We work with top vendors and top installers. The finish you see is only as good as the person who sets it and the product they are given. We pick both. The promise is not that one person swings every hammer. The promise is that the scope, the price, and the sequence are clear, and the people on the job are the ones we trust with it.</p>
+                <p>Between the three of us, we've done every part of a remodel: the permit and the structure, the outside of the house that has to keep Florida weather out, and the kitchens and baths you actually live in. Nobody on your project is guessing, and nothing falls through the gap between one contractor and the next.</p>
+                <p>We started Brothers because we kept seeing the same thing happen to homeowners: a vague quote, a contractor who stops answering, a final bill that doesn't match the first one. We'd rather earn the next referral than squeeze the last dollar out of this job.</p>
             </div>
             </div>
             </div>
             <FounderCards people={founders} />
         </div></section>
 
-        <section className="sec bg-navy"><div className="wrap">
-            <div className="shead">
-                <div>
-                    <Eyebrow>One project</Eyebrow>
-                    <h2>Three backgrounds, one set of drawings.</h2>
-                </div>
-                <p className="lead">A remodel fails in the gaps between trades. We plan those gaps before demolition.</p>
-            </div>
-            <div className="steps three">
-                <div className="step"><div className="k">01</div><h3>Structure and permits</h3><p>The general contractor side: what the house can hold, which city or county reviews it, and the inspections that have to pass.</p></div>
-                <div className="step"><div className="k">02</div><h3>Exterior and weather</h3><p>The exterior background, including years in roofing: how water and wind get in, and how the shell stays tight while the inside is open.</p></div>
-                <div className="step"><div className="k">03</div><h3>Kitchens and baths</h3><p>The rooms you actually use. Layout, plumbing, tile, and the finishes, sequenced so the wet rooms are not an afterthought.</p></div>
-            </div>
-        </div></section>
-
-        <section className="sec"><div className="wrap">
-            <div className="shead">
-                <div>
-                    <Eyebrow>How a job runs</Eyebrow>
-                    <h2>Seven steps you can point to.</h2>
-                </div>
-                <p className="lead">Nothing extra starts until it is written down. That is the whole method.</p>
-            </div>
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <section className="sec"><div className="wrap hold">
+            <h3>What you can hold us to</h3>
+            <ul>
                 {[
-                    ['01', 'Site visit', 'We come to the house, measure, and talk through what you want. The price comes after we have seen it.'],
-                    ['02', 'Line-item proposal', 'A written scope and a price, line by line, so you can read it and compare it.'],
-                    ['03', 'Permits', 'We file with the city or county that owns the address and book the inspections that job needs.'],
-                    ['04', 'Schedule', 'You get the order of work before demolition. Top installers and trusted trade partners are booked to that order.'],
-                    ['05', 'Change orders', 'If the scope changes, it is a written change order before the extra work. Not a surprise on the last invoice.'],
-                    ['06', 'Final walkthrough', 'We walk the finished work with you, close the punch list, and hand over the papers.'],
-                    ['07', 'Two-year warranty', 'Workmanship is warranted for two years under license CGC1542451. Product warranties are the manufacturers’ and are in the closeout.'],
-                ].map(([n, title, text]) => (
-                    <div key={n} className="min-w-0 border-t-2 border-[var(--navy)] pt-4">
-                        <p className="font-display text-3xl font-bold text-[var(--bronze)]">{n}</p>
-                        <h3 className="font-display mt-2 text-xl font-bold uppercase">{title}</h3>
-                        <p className="mt-2 text-sm leading-relaxed text-neutral-700">{text}</p>
-                    </div>
+                    'A written, line-item proposal before you sign anything.',
+                    'Permits and inspections handled by us.',
+                    'Any change to scope or price put in writing and approved by you before the work happens.',
+                    "A final walkthrough, and the job isn't done until you say it is.",
+                ].map((item) => (
+                    <li key={item}>
+                        <svg viewBox="0 0 20 20" aria-hidden="true">
+                            <path d="M4 10.2 8.1 14.2 16 6" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                        </svg>
+                        <span>{item}</span>
+                    </li>
                 ))}
-            </div>
-        </div></section>
-
-        <section className="sec bg-paper"><div className="wrap why">
-            <div className="why-img"><img src="/images/about-plans.webp" alt="Plans open on a table" /></div>
-            <div>
-                <Eyebrow>The stereotype</Eyebrow>
-                <h2 style={{ marginBottom: 28 }}>Florida contractors have a reputation. We wrote the opposite down.</h2>
-                <div className="why-grid">
-                    <div className="why-item"><h3>We show up</h3><p>The site visit is a real appointment. Someone comes, measures, and talks through the house. A no-show is the reputation we are done with.</p></div>
-                    <div className="why-item"><h3>The price is a document</h3><p>You get a line-item written proposal, not a number said in a driveway. If it is not on the page, it is not in the price.</p></div>
-                    <div className="why-item"><h3>No silent extras</h3><p>A change is a written change order before the work. You see the cost before it happens.</p></div>
-                    <div className="why-item"><h3>You can check us</h3><p>License {company.licenseNumber} is on the Florida DBPR search. The warranty is two years. Both are specific enough to verify.</p></div>
-                </div>
-            </div>
+            </ul>
+            <p>We work with top vendors and installers we trust, and you'll always know who's responsible for your job and how to reach them.</p>
         </div></section>
 
         <section className="sec"><div className="wrap">
@@ -741,7 +705,7 @@ export const AboutPage = () => (
 
         <CompactQuote
             heading="Tell us what you want done."
-            text="We will set a site visit, then send a line-item written proposal. The two-year workmanship warranty is on the work we contract."
+            text="Tell us about the house. We will set a time to come see it."
         />
     </SiteLayout>
 );
