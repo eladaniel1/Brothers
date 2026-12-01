@@ -1,0 +1,360 @@
+import { Link } from 'react-router-dom';
+
+const FBC = 'https://floridabuilding.org/';
+const PERMIT = 'https://www.flsenate.gov/Laws/Statutes/2026/553.79';
+const DBPR = 'https://www.myfloridalicense.com/';
+const FEMA = 'https://www.fema.gov/glossary/substantial-improvement';
+const SAFE = 'https://mysafeflhome.com/';
+const HILLS = 'https://www.hillsboroughcounty.org/';
+const TAMPA = 'https://www.tampa.gov/';
+const PIN = 'https://pinellas.gov/';
+const STPETE = 'https://www.stpete.org/';
+const CLEAR = 'https://www.myclearwater.com/';
+const PASCO = 'https://www.pascocountyfl.net/';
+const MAN = 'https://www.mymanatee.org/';
+const SARGOV = 'https://www.scgov.net/';
+const SARCITY = 'https://www.sarasotafl.gov/';
+const COST = '/guides/remodeling-cost-tampa-bay/';
+const PERMITGUIDE = '/guides/remodeling-permits-tampa-bay-sarasota/';
+const FEMA_GUIDE = '/guides/fema-50-percent-rule/';
+const FIN = '/financing/';
+
+const sources = [
+    [FBC, 'Florida Building Commission', 'Publishes the Florida Building Code, including the wind-borne debris region and the product-approval program.'],
+    [PERMIT, 'Fla. Stat. § 553.79', 'Requires a permit to construct, enlarge, alter, or repair a building, and to alter electrical, plumbing, mechanical, or gas systems.'],
+    [DBPR, 'Florida DBPR', 'The license search for certified and registered contractors, including general and specialty categories.'],
+    [FEMA, 'FEMA, substantial improvement', 'Defines substantial improvement, the work that triggers floodplain rules when the cost meets the threshold in a mapped flood zone.'],
+    [SAFE, 'My Safe Florida Home', 'State program for wind-mitigation inspections and opening-protection grants, when funds are open.'],
+    [HILLS, 'Hillsborough County', 'Building services for unincorporated Hillsborough County.'],
+    [TAMPA, 'City of Tampa', 'Building permits inside the city limits.'],
+    [PIN, 'Pinellas County', 'Building services for unincorporated Pinellas County, including Palm Harbor.'],
+    [STPETE, 'City of St. Petersburg', 'Building permits inside St. Petersburg.'],
+    [CLEAR, 'City of Clearwater', 'Building permits inside Clearwater.'],
+    [PASCO, 'Pasco County', 'Building permits in unincorporated Pasco County.'],
+    [MAN, 'Manatee County', 'Building permits in unincorporated Manatee County.'],
+    [SARGOV, 'Sarasota County', 'Building permits in unincorporated Sarasota County.'],
+    [SARCITY, 'City of Sarasota', 'Building permits inside the City of Sarasota.'],
+];
+
+const answers = {
+    'kitchen-remodeling': 'Brothers Remodelers rebuilds kitchens in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. Plumbing, electrical, and gas changes need a Florida permit under § 553.79. We file it with the city or the county that owns the address, then send a line-item proposal before demolition.',
+    'bathroom-remodeling': 'Brothers Remodelers rebuilds bathrooms in Tampa Bay and Sarasota. A new shower pan, valve, or circuit is a permit under Florida Statutes § 553.79. The wet wall is waterproofed before tile, and the written proposal lists the scope before demolition.',
+    'windows': 'Brothers Remodelers replaces windows in Tampa Bay and Sarasota, outside the high-velocity hurricane zone. Where the Florida Building Code puts the house in a wind-borne debris region, new glazing needs opening protection with a Florida product approval. The permit is filed with the city or county for that address.',
+    hvac: 'Brothers Remodelers coordinates air-conditioning replacement in Tampa Bay and Sarasota. The mechanical work is done by a licensed air-conditioning contractor, not under a general contractor credential alone. A system change needs a mechanical permit with the city or county, after a written proposal.',
+    'home-additions': 'Brothers Remodelers builds room additions in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. An addition is structural work under the Florida Building Code, permitted by the city or county that has the parcel, with wind design for that address and flood rules where the map requires them.',
+};
+
+const extraFaqs = {
+    'kitchen-remodeling': [
+        ['What does the Florida Building Code change in a kitchen?', 'The Florida Building Code is the code the city or county enforces. Moving a sink, a gas range, or a circuit is an alteration of plumbing, gas, or electrical work, so it is permitted. Cabinets and a counter that stay on the same centers, with no system change, are a different scope. We write which one you are buying.'],
+        ['Are Tampa Bay and Sarasota in the high-velocity hurricane zone?', 'No. The high-velocity hurricane zone is Miami-Dade and Broward. Hillsborough, Pinellas, Pasco, Manatee, and Sarasota are outside it. Many addresses here are still in a wind-borne debris region, so a new window over the sink has to meet opening protection. We design to the address and the debris region that applies there.'],
+        ['Who permits a kitchen in Tampa versus unincorporated Hillsborough?', 'Inside the City of Tampa the building department is the city. A Tampa mailing address in unincorporated Hillsborough County is the county. The same split exists for St. Petersburg, Clearwater, and the City of Sarasota versus their counties. We file with the authority that has the parcel.'],
+        ['Does a kitchen remodel trigger the FEMA 50 percent rule?', 'Only if the house is in a mapped flood hazard area and the cost of the improvement, together with other improvements, meets FEMA’s substantial-improvement threshold. A kitchen alone often does not. We do not guess the elevation. The survey and the flood reviewer do. Read our FEMA guide for how that test works.'],
+        ['Do new kitchen windows need Florida product approval?', 'When the opening is replaced in a wind-borne debris region, the window needs an approval the Florida Building Code accepts for that wall’s design pressure. A similar size from a different approval is not a substitution. We specify the product in the permit set.'],
+        ['Who does the plumbing and electrical in the kitchen?', 'Licensed plumbing and electrical trade partners do that work. Brothers Remodelers coordinates the permit, the schedule, and the written scope. We do not describe their specialty licenses as our own.'],
+        ['Can I finance a kitchen remodel?', 'Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. The written proposal comes first. The lender sets the terms.'],
+        ['Which kitchen pages already exist for a city?', 'There are city pages for Venice and for Palm Harbor, plus the hub you are on. Cabinet refacing is a separate page when the boxes stay.'],
+    ],
+    'bathroom-remodeling': [
+        ['What does the Florida Building Code require in a shower?', 'The code and the permit require a waterproofed wet wall and a pan that slopes to the drain before tile. A valve change, a new circuit, or a fan that is being upgraded is a plumbing, electrical, or mechanical change and is permitted under § 553.79.'],
+        ['Is a tub-to-shower conversion a permit?', 'When the valve, the pan, or the circuits change, yes. The tub-to-shower, walk-in shower, and walk-in tub pages describe those scopes. The city or county that has the address reviews the permit.'],
+        ['Are these counties in the high-velocity hurricane zone?', 'No. Miami-Dade and Broward are the high-velocity hurricane zone. Tampa Bay and Sarasota are outside it. A new bathroom window can still fall in a wind-borne debris region and need opening protection. We check the address.'],
+        ['How does humidity affect a Florida bathroom?', 'The air conditioner and the bath fan are what keep a wet room dry after a shower. A fan that is below the airflow the code expects, or a shower with no membrane, is how tile fails in this climate. We specify both before tile is ordered.'],
+        ['Does a bathroom remodel hit the 50 percent flood rule?', 'Only in a mapped flood hazard area, and only when the cost of improvements reaches FEMA’s substantial-improvement threshold. One bathroom usually does not. We do not invent the building’s value. The flood reviewer uses the local rule.'],
+        ['Who is licensed for the wet-wall plumbing?', 'A licensed plumbing trade partner does the plumbing. Brothers Remodelers holds the general contractor scope, files the permit, and coordinates the inspections. We do not print a specialty license number as if it were ours.'],
+        ['Can I finance a bathroom remodel?', 'Yes, through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. You get the line-item proposal before you talk about a payment.'],
+    ],
+    windows: [
+        ['When does a replacement window need opening protection?', 'When the wall is in a wind-borne debris region under the Florida Building Code. That region is not the same thing as the high-velocity hurricane zone. Tampa Bay and Sarasota are outside the high-velocity zone, and many sites here are still in the debris region. The design pressure of that wall decides the product.'],
+        ['What is a Florida product approval?', 'It is the approval the Florida Building Code uses for a window, door, or shutter. The product has to be approved for the design pressure of the wall it goes in. A Miami-Dade notice of acceptance is the high-velocity hurricane zone path. Outside that zone we use a Florida product approval that matches the site.'],
+        ['Do impact windows qualify for My Safe Florida Home?', 'Opening protection is one of the items the program and wind-mitigation inspections look at, when the program is funded. The grant and any insurance credit are the state’s and the insurer’s. We do not quote a premium cut.'],
+        ['Who permits window replacement?', 'The city if the house is inside Tampa, St. Petersburg, Clearwater, Sarasota, or another city, and the county if it is unincorporated. § 553.79 is why a replacement opening is a permit. We file it and book the inspection.'],
+        ['Are Tampa Bay windows the same specification as Miami?', 'No. Miami-Dade and Broward are the high-velocity hurricane zone, with their own test protocols. We do not specify a Miami detail for a Tampa or Sarasota wall. We specify the approval that wall’s design pressure requires.'],
+        ['What drives the cost of new windows, without a price list?', 'The number of openings, the design pressure, impact glass versus an approved shutter, the frame material in salt air, and whether the opening size changes. After a site visit you get a line-item proposal. We do not print a statewide price.'],
+        ['Is there a page just for impact windows?', 'Yes. The impact-windows page sits under this hub and covers opening protection where the code requires it.'],
+        ['Can windows be financed?', 'Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. The proposal is written first.'],
+    ],
+    hvac: [
+        ['Who is licensed to change an air conditioner in Florida?', 'An air-conditioning contractor licensed with the Department of Business and Professional Regulation. Brothers Remodelers coordinates the project. The mechanical work is done by that licensed specialty trade partner. We do not claim their license as a general contractor license.'],
+        ['Does a full system replacement need a permit?', 'Yes. Changing the mechanical system is permit work under § 553.79. Repairs are a different scope. The city or county mechanical reviewer inspects a replacement. We file with the authority that has the address.'],
+        ['Why does Florida care about the size of the system?', 'The Florida Building Code energy provisions and the load of a humid house decide the capacity. An oversized system can cool the air and leave the moisture. The trade partner runs the load for the house you have, including insulation and windows, not a rule of thumb from another climate.'],
+        ['What does salt air do to an outdoor unit?', 'Condenser coils and fasteners corrode faster near the Gulf. Coastal Pinellas, Manatee, and Sarasota sites need a coil and a coating specified for that exposure. Inland Hillsborough and Pasco houses still run long hours, but the corrosion load is lower.'],
+        ['Does a new air conditioner trigger flood rules?', 'Equipment in a mapped flood hazard area has to sit at the elevation that zone requires. FEMA’s substantial-improvement rule is a separate test for the whole improvement, not an automatic result of a condenser swap. We do not guess the flood elevation.'],
+        ['How is this different from AC repair?', 'Repair diagnoses a failed part. Replacement changes the system and is the permitted mechanical job. The AC repair page covers the service call. This page is the replacement.'],
+        ['Will a new system lower my power bill by a set percent?', 'We do not state a percent. Efficiency depends on the load, the ducts, and how the house is sealed. The proposal names the equipment. It does not promise a utility credit.'],
+        ['Can the replacement be financed?', 'Yes, through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval, after the written scope.'],
+    ],
+    'home-additions': [
+        ['What code applies to an addition?', 'The Florida Building Code edition the application date requires, including wind design for that address. An addition is new structure tied to an existing house. It is not a finish upgrade. The city or county reviews the drawings.'],
+        ['Are additions in Tampa Bay designed like Miami additions?', 'No. The high-velocity hurricane zone is Miami-Dade and Broward. We design the addition for the wind speed at the parcel in Hillsborough, Pinellas, Pasco, Manatee, or Sarasota, including wind-borne debris protection where that region applies.'],
+        ['Which department permits an addition?', 'City of Tampa, St. Petersburg, Clearwater, or Sarasota when the parcel is inside the city. Hillsborough, Pinellas, Pasco, Manatee, or Sarasota County when it is unincorporated. A Venice Island house and a Venice mailing address outside the city are not the same desk. There is already a St. Petersburg additions page and a Tampa additions page.'],
+        ['When does the FEMA 50 percent rule apply to an addition?', 'When the house is in a mapped Special Flood Hazard Area and the cost of the addition, with other improvements, meets the substantial-improvement threshold. That can require the existing house to be brought into compliance, not only the new room. We do not guess market value. See the FEMA guide.'],
+        ['Do new windows in the addition need product approval?', 'Yes, when the opening is in a wind-borne debris region. The product approval has to match the design pressure. We do not carry a Miami-Dade notice of acceptance onto a non-HVHZ wall unless that approval is also valid for the site.'],
+        ['Who signs the structural drawings?', 'A Florida design professional, as the code and the building department require for that structure. Brothers Remodelers builds to those drawings and coordinates the inspections.'],
+    ],
+};
+
+const articles = {
+    'kitchen-remodeling': [
+        ['What does the Florida Building Code mean in a kitchen?', 'A kitchen remodel in Hillsborough, Pinellas, Pasco, Manatee, or Sarasota is reviewed under the Florida Building Code, the code the local building department adopts. The Florida Building Commission publishes that code. Keeping a sink, a range, and a refrigerator on their current centers is a different project from moving them. Moving water, gas, or a circuit is an alteration of those systems. Florida Statutes § 553.79 is why that work needs a permit. New cabinets on the same footprint, with no system change, can be a smaller scope. We say which one is in the proposal so the permit matches the work.', 'Humidity is the other code fact. A Florida kitchen is a wet, warm room next to an air conditioner that has to pull moisture all year. Dishwashers, ice makers, and a range hood that dumps air outside change the load on that system. We do not treat a Gulf Coast kitchen like a dry-climate remodel. Ventilation, the hood discharge, and the electrical load are in the same set of drawings as the cabinets.'],
+        ['Wind, debris, and a window over the sink', 'Tampa Bay and Sarasota are outside the high-velocity hurricane zone. That zone is Miami-Dade and Broward. It has its own test protocols, and we do not design a Tampa or Sarasota opening as if it were there. The wind-borne debris region is separate. Where the Florida Building Code puts the site in that region, a new window or sliding door needs opening protection: impact-rated glazing or an approved shutter, with a Florida product approval for the design pressure of that wall. A kitchen remodel that replaces the window over the sink picks up that rule. A kitchen that leaves the window alone does not.', 'Salt air on coastal Pinellas, the Sarasota keys, and Anna Maria is a materials problem, not a slogan. Hardware and a window frame that are fine inland corrode on the water. We specify the frame and the finish for the exposure of the address. Inland Brandon, Wesley Chapel, and east Manatee are a different corrosion load, and the proposal says so.'],
+        ['Flood zones and the 50 percent rule', 'FEMA maps Special Flood Hazard Areas along the bay, the rivers, and the coast. A kitchen remodel is not automatically a substantial improvement. Substantial improvement is FEMA’s term for work whose cost, compared with the building’s market value, crosses the threshold that makes the whole building meet the flood rules for its zone. One kitchen often stays under that line. A kitchen plus an addition, or a kitchen in a repetitive-loss house, might not. We do not invent the value or the elevation. The survey and the flood reviewer at the city or county do. Our FEMA guide explains the test in plain language.', 'Inside the City of Tampa, Shore Acres and other low lots are a different review from a South Tampa ridge. In St. Petersburg, a house near a tidal canal is not reviewed like an inland Pinellas lot. We file with the flood reviewer the parcel actually has.'],
+    ],
+    'bathroom-remodeling': [
+        ['What the code is really checking in a bathroom', 'The failure in a Florida bathroom is water behind the tile, then humidity that never leaves. The Florida Building Code, enforced by the local building department, expects a wet wall that is waterproofed before the finish. A valve, a pan, or a new circuit is also a change to plumbing or electrical work. § 553.79 requires the permit for that alteration. A paint-and-vanity refresh that does not open the wall is a different scope, and we do not call it a gut remodel.', 'The bath fan and the house air conditioner are part of the same moisture problem. A fan that moves too little air, or a duct that dumps into an attic, leaves the room wet in July. We specify the fan and where it discharges before the tile is ordered. That is a Florida condition. It is not a generic bathroom note.'],
+        ['Wind-borne debris at a bathroom window', 'These five counties are outside the high-velocity hurricane zone. A new bathroom window can still be in the wind-borne debris region. If it is, the unit needs a Florida product approval for that wall, impact-rated or protected by an approved shutter. We do not pull a Miami-Dade notice of acceptance onto a non-HVHZ wall unless that approval also covers the design pressure here. The impact-windows page is the longer explanation of opening protection.'],
+        ['Slab floors, salt, and floods', 'Most houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota are slab-on-grade. Moving a shower drain means cutting that slab, not fishing a wood floor from another region. We locate the drain with the pan layout before demolition, because a missed drain is a second cut. Coastal bathrooms also take salt air on metal trim and on a window frame. Flood-zone bathrooms follow the same FEMA substantial-improvement test as any other room. A single bath usually does not cross it. We still ask whether the house is in a mapped flood zone before we price a gut.'],
+    ],
+    windows: [
+        ['Opening protection is the code question', 'A window replacement on this coast is a wind question first. The Florida Building Commission’s code separates the high-velocity hurricane zone, Miami-Dade and Broward, from the rest of the state. Brothers Remodelers works in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Those counties are outside the high-velocity zone. They are not outside wind design. Where the site is in a wind-borne debris region, the new opening needs protection. That is impact glazing or an approved shutter, tested for the design pressure of that wall.', 'The product has to carry a Florida product approval that matches that pressure. A label from a different approval, or a unit that was fine on a lower-pressure wall, is not a substitute. We write the product into the permit set. The impact-windows page under this hub is the page for projects whose scope is opening protection.'],
+        ['What a permit is actually for', 'Replacing the glazing in an existing opening is still an alteration. § 553.79 is the permit statute. The city reviews it inside Tampa, St. Petersburg, Clearwater, and the City of Sarasota. The county reviews it in unincorporated Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Palm Harbor is unincorporated Pinellas, so that desk is the county. We do not file a city application for a county parcel.', 'My Safe Florida Home is the state program that has funded wind-mitigation inspections and opening-protection grants when the legislature funds it. An inspection can record opening protection. Any insurance credit is the insurer’s, after that inspection. We install the specified product. We do not promise a premium.'],
+        ['Salt, water, and the frame', 'A vinyl or aluminum frame that survives inland heat can pit on the Intracoastal or the Gulf. Coastal St. Petersburg, Clearwater, Sarasota, and the barrier islands need a finish specified for salt. The same house in Wesley Chapel or east Manatee needs wind design and heat, with less salt. The proposal names the frame for the exposure. Flood-zone houses add another check: a changed opening does not, by itself, decide substantial improvement. FEMA’s threshold is about the cost of the work against the building value. We do not guess that number.'],
+    ],
+    hvac: [
+        ['A general contractor does not replace the refrigerant system', 'Florida licenses air-conditioning work as a specialty. The Department of Business and Professional Regulation license search is where a homeowner confirms that the mechanical contractor is licensed. Brothers Remodelers coordinates the replacement: the scope, the permit path, the schedule, and the written proposal. The mechanical work is performed by a licensed air-conditioning trade partner. We do not describe that partner’s license as ours, and we do not print a license number in this article.', 'Changing the system is a mechanical alteration. § 553.79 requires the permit. The local mechanical inspector, city or county, inspects it. A repair of a failed part is the AC repair page. This page is a replacement.'],
+        ['Humidity is the design load', 'The Florida Building Code energy rules and the hours an air conditioner runs here are why the system is sized from a load, not from the tonnage of the unit that failed. An oversized machine can drop the temperature and leave the house wet. Ducts in a hot attic, a leaky return, and single-pane windows all change the load. The trade partner calculates the house you have. We do not publish a percent off the power bill. Efficiency is an outcome of that load, the ducts, and the equipment, not a promise.'],
+        ['Salt, flood, and where the equipment sits', 'Outdoor condensers on the Gulf corrode. Coils, fasteners, and electrical lugs are specified for coastal Pinellas, Manatee, and Sarasota when the house is on the water, and differently for inland Pasco and east Hillsborough. In a mapped flood hazard area the equipment has to sit at the elevation that zone requires. A condenser swap is not automatically a substantial improvement under FEMA’s rule. If the replacement is part of a larger remodel, the costs are looked at together. We do not guess the flood elevation.'],
+    ],
+    'home-additions': [
+        ['What is an addition under the Florida Building Code?', 'A room addition in these five counties is designed under the Florida Building Code edition the application date requires. The Florida Building Commission publishes the code. Wind speed is a property of the parcel. Tampa Bay and Sarasota are outside the high-velocity hurricane zone, so we do not copy a Miami detail. We still design for the wind speed at the site, and for wind-borne debris protection where that region applies to the new openings. The structural drawings are prepared by the Florida design professional the department requires. We build to those drawings.', 'The tie-in to the existing roof and wall is the leak. Florida rain is wind-driven. A flashing detail that is casual will show up the first tropical system. The proposal includes the tie-in, the underlayment at the connection, and the openings, not only the new drywall.'],
+        ['Zoning, flood, and the 50 percent rule', 'Setbacks, lot coverage, and height are the zoning check before a footing is formed. An addition that is really a second dwelling is an accessory dwelling, and only where that city or county allows it. The Tampa ADU page is that check inside the City of Tampa. FEMA’s substantial-improvement rule matters when the existing house is in a Special Flood Hazard Area. An addition whose cost, with other work, crosses the threshold can pull the existing house into the flood requirements, not only the new room. We stop and say so before the drawings pretend otherwise. The survey is the elevation. We do not invent it.', 'There are already city pages for additions in Tampa and in St. Petersburg. This hub is the five-county explanation. Those pages are the local permit desks.'],
+        ['Product approval on the new openings', 'Every new window and exterior door in a wind-borne debris region needs a Florida product approval for the design pressure of that wall. Garage doors, when the addition includes one, are the largest opening and the same rule. We specify one product and install that product. Substituting a unit because it is in stock, with a different approval, is how a final inspection fails.'],
+    ],
+};
+
+const facts = {
+    'kitchen-remodeling': [
+        ['Where', 'Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties.'],
+        ['Code', 'Florida Building Code, enforced by the city or county that has the parcel.'],
+        ['Permit', 'Required when plumbing, gas, electrical, or the building is altered (§ 553.79).'],
+        ['Wind', 'Outside the HVHZ. Wind-borne debris rules still apply where the code says so.'],
+        ['Who builds it', 'Brothers Remodelers coordinates. Licensed plumbing and electrical partners do those trades.'],
+    ],
+    'bathroom-remodeling': [
+        ['Where', 'Tampa Bay and Sarasota: five counties, city or unincorporated as the parcel requires.'],
+        ['Wet wall', 'Waterproofed before tile. A valve or pan change is permit work.'],
+        ['Wind', 'Outside the high-velocity hurricane zone. New glazing still follows the debris region.'],
+        ['Flood', 'The 50 percent rule applies only in a mapped flood zone, and only at FEMA’s threshold.'],
+        ['Related pages', 'Tub-to-shower, walk-in showers, walk-in tubs, and Venice bathrooms.'],
+    ],
+    windows: [
+        ['Zone', 'Outside the HVHZ. Wind-borne debris region is a separate map test.'],
+        ['Approval', 'Florida product approval matched to the wall’s design pressure.'],
+        ['Permit', 'City or county building department for that address.'],
+        ['Insurance', 'My Safe Florida Home may inspect opening protection. We do not quote a premium.'],
+        ['Deeper page', 'Impact windows, linked under this hub.'],
+    ],
+    hvac: [
+        ['License', 'Mechanical work is a licensed air-conditioning contractor. Brothers coordinates.'],
+        ['Permit', 'A system change is a mechanical permit. A repair is a different scope.'],
+        ['Load', 'Sized for a humid Florida house, not a rule of thumb from a dry climate.'],
+        ['Coast', 'Salt air changes the outdoor unit. Flood zones change the equipment height.'],
+        ['Related', 'AC repair is the service-call page. This page is replacement.'],
+    ],
+    'home-additions': [
+        ['Structure', 'New framed or block work tied into an existing house, under the Florida Building Code.'],
+        ['Wind', 'Designed for the parcel. Not a Miami-Dade detail.'],
+        ['Flood', 'Substantial improvement can apply in a mapped flood zone. We check before we draw.'],
+        ['Zoning', 'Setbacks and lot coverage first. A separate dwelling is an ADU question.'],
+        ['City pages', 'Tampa and St. Petersburg already have their own addition pages.'],
+    ],
+};
+
+const steps = {
+    'kitchen-remodeling': [
+        ['Measure the room', 'We record the existing centers of the sink, the range, and the refrigerator, and say what moves.'],
+        ['Write the scope', 'A line-item proposal separates cabinets, stone, slab cuts, circuits, and what is not included.'],
+        ['File the permit', 'Plumbing, electrical, gas, and building, with the city or county that has the address.'],
+        ['Build in order', 'Demolition, rough-in, inspection, then cabinets. Stone is templated after the boxes are set.'],
+        ['Close the permit', 'Final inspections, a walkthrough, and the paperwork for the products that were installed.'],
+    ],
+    'bathroom-remodeling': [
+        ['Open the wall on paper first', 'The pan, the valve, and the fan are drawn before demolition, including any slab cut.'],
+        ['Price the waterproofing', 'The membrane and the slope are line items, not a note under the tile.'],
+        ['Permit the system changes', 'Plumbing and electrical filings go to the correct building department.'],
+        ['Inspect before tile', 'The wet wall is ready for inspection before the finish covers it.'],
+        ['Walk the room', 'You see the finished bath against the written scope, including the fan and the drain.'],
+    ],
+    windows: [
+        ['List every opening', 'We measure each unit and note which walls are in the wind-borne debris region.'],
+        ['Match an approval', 'The product approval has to cover the design pressure. We do not substitute at delivery.'],
+        ['Permit the replacement', 'One application to the city or county, with the product data attached.'],
+        ['Install and inspect', 'The opening is flashed for wind-driven rain, then inspected.'],
+        ['Leave the paperwork', 'You keep the product approvals for a wind-mitigation inspection if you want one.'],
+    ],
+    hvac: [
+        ['See the house', 'The trade partner looks at the equipment, the ducts, and the exposure, coastal or inland.'],
+        ['Run the load', 'Capacity comes from the house, not from the nameplate of the failed unit.'],
+        ['Compare repair and replacement', 'When the system is old enough that both are real options, the proposal shows both scopes. It does not promise a utility savings.'],
+        ['Permit the change-out', 'Mechanical permit, city or county, inspected before the system is left in service.'],
+        ['Show you the drain and the charge', 'The condensate path and the startup readings are part of the closeout.'],
+    ],
+    'home-additions': [
+        ['Check zoning and flood', 'Setbacks, lot coverage, and whether the parcel is in a mapped flood zone, before a footing is promised.'],
+        ['Design the structure', 'Drawings for the wind speed at the address, with product approvals on the new openings.'],
+        ['Permit the addition', 'The city or county that has the parcel. Tampa and St. Petersburg each have their own page.'],
+        ['Build the tie-in', 'Foundation, frame or block, then the roof connection and the water barrier.'],
+        ['Inspect in order', 'Foundation, framing, rough trades, insulation, and final. Then the walkthrough.'],
+    ],
+};
+
+const costs = {
+    'kitchen-remodeling': [
+        ['Whether the sink moves', 'A sink that stays on its center is a different plumbing scope from a sink that crosses a slab.'],
+        ['Cabinets and the counter', 'The boxes, the hardware, and the stone are the large lines. They are allowances in the proposal, not a guess in an ad.'],
+        ['Circuits and gas', 'A new range or a heavier microwave can add a circuit. A gas move is its own line.'],
+        ['The window', 'Replacing the opening adds product approval and flashing. Leaving it does not.'],
+        ['What demolition finds', 'Wet subfloor or old wiring is priced when it is seen, as a written change, not as a surprise.'],
+    ],
+    'bathroom-remodeling': [
+        ['The pan and the valve', 'A curbless pan, a moved drain, and a new valve are the scope. Tile is the finish on top of that.'],
+        ['The slab', 'Cutting a slab-on-grade floor costs more than a tub that stays on the same drain.'],
+        ['Glass and the niche', 'Steam, a bench, and frameless glass are lines of their own.'],
+        ['The fan', 'A fan that actually discharges outside is specified, not assumed.'],
+        ['Access', 'A hall bath on the second floor is a different carry path from a master on a slab.'],
+    ],
+    windows: [
+        ['Design pressure', 'A higher pressure means a different product. The approval is matched to the wall.'],
+        ['Impact glass or shutters', 'Both can be code-compliant. They are not the same price and not the same daily use.'],
+        ['Count and size', 'The number of openings, and whether any opening gets larger, drives the job.'],
+        ['Frame and salt', 'Coastal hardware and finish are specified for the exposure.'],
+        ['The opening itself', 'Rotted buck or stucco repair around the frame is written when it is found.'],
+    ],
+    hvac: [
+        ['Capacity and the ducts', 'The load and the duct condition decide the equipment. A condenser-only swap is not always the job.'],
+        ['Refrigerant and age', 'An older system can be a poor repair. We price the replacement beside it when that is the honest comparison.'],
+        ['Coastal coating', 'Salt exposure changes the outdoor specification.'],
+        ['Electrical', 'A new air handler can need a circuit change, done by a licensed electrical partner.'],
+        ['Access', 'An attic air handler in July is a different job from a closet unit on a slab.'],
+    ],
+    'home-additions': [
+        ['Size and structure', 'Foundation, wall, and roof structure are the cost, before finishes.'],
+        ['The tie-in', 'Connecting to the existing roof and wall is its own scope, because that is where Florida rain gets in.'],
+        ['Wind and openings', 'Product-approved windows and doors for the design pressure.'],
+        ['Flood compliance', 'If the project is a substantial improvement, the existing house can be part of the cost. We say so before you commit.'],
+        ['Interior finish', 'A finished room is a different proposal from a dried-in shell.'],
+    ],
+};
+
+const links = {
+    'kitchen-remodeling': [
+        ['/services/kitchen-remodeling/venice/', 'Kitchen remodeling in Venice'],
+        ['/services/kitchen-remodeling/palm-harbor/', 'Kitchen remodeling in Palm Harbor'],
+        ['/services/cabinet-refacing/', 'Cabinet refacing'],
+        ['/services/bathroom-remodeling/', 'Bathroom remodeling'],
+        [COST, 'Tampa Bay remodeling costs'],
+        [FIN, 'Financing'],
+    ],
+    'bathroom-remodeling': [
+        ['/services/bathroom-remodeling/venice/', 'Bathroom remodeling in Venice'],
+        ['/services/bathroom-remodeling/tub-to-shower-conversion/', 'Tub to shower'],
+        ['/services/bathroom-remodeling/walk-in-showers/', 'Walk-in showers'],
+        ['/services/bathroom-remodeling/walk-in-tubs/', 'Walk-in tubs'],
+        [PERMITGUIDE, 'Permit guide'],
+        [FIN, 'Financing'],
+    ],
+    windows: [
+        ['/services/windows/impact-windows/', 'Impact windows'],
+        ['/services/windows/tampa/', 'Windows in Tampa'],
+        ['/services/windows/sarasota/', 'Windows in Sarasota'],
+        ['/services/doors/', 'Doors'],
+        [PERMITGUIDE, 'Permit guide'],
+        [FIN, 'Financing'],
+    ],
+    hvac: [
+        ['/services/ac-repair/', 'AC repair'],
+        ['/services/hvac/tampa/', 'HVAC in Tampa'],
+        ['/services/hvac/sarasota/', 'HVAC in Sarasota'],
+        ['/services/electrical/', 'Electrical'],
+        [PERMITGUIDE, 'Permit guide'],
+        [FEMA_GUIDE, 'FEMA 50 percent rule'],
+        [FIN, 'Financing'],
+    ],
+    'home-additions': [
+        ['/services/home-additions/tampa/', 'Additions in Tampa'],
+        ['/services/home-additions/st-petersburg/', 'Additions in St. Petersburg'],
+        ['/services/accessory-dwelling-units/tampa/', 'ADUs in Tampa'],
+        ['/services/windows/', 'Windows'],
+        [FEMA_GUIDE, 'FEMA 50 percent rule'],
+        [FIN, 'Financing'],
+    ],
+};
+
+const A = ({ href, children }) => <a href={href}>{children}</a>;
+
+export const hubAnswers = answers;
+export const hubExtraFaqs = extraFaqs;
+
+export const HubDepth = ({ slug }) => {
+    const blocks = articles[slug];
+    if (!blocks) return null;
+    return (
+        <div className="hub-depth">
+            <h2 className="font-display">What does Florida change about this work?</h2>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-600">{answers[slug]}</p>
+            <div className="mt-6 border-2 border-[var(--navy)] bg-[var(--paper)] p-5">
+                <p className="text-xs font-bold uppercase tracking-widest text-[var(--bronze)]">Key facts</p>
+                <dl className="mt-3 grid gap-4 sm:grid-cols-2">
+                    {facts[slug].map(([term, text]) => (
+                        <div key={term}>
+                            <dt className="font-display text-sm font-bold uppercase">{term}</dt>
+                            <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</dd>
+                        </div>
+                    ))}
+                </dl>
+            </div>
+            {blocks.map(([title, ...paras]) => (
+                <div key={title}>
+                    <h2 className="font-display">{title.endsWith('?') ? title : `${title}?`}</h2>
+                    {paras.map((p) => <p key={p.slice(0, 40)} className="mt-4 text-sm leading-relaxed text-neutral-700">{p}</p>)}
+                </div>
+            ))}
+            <h2 className="font-display">Who reviews the permit?</h2>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-700">Brothers Remodelers files with the building department that has the parcel. Inside a city, that is the city. In the unincorporated county, that is the county. A mailing city is not the same fact as the city limits.</p>
+            <ul className="mt-4 space-y-2 text-sm leading-relaxed text-neutral-700">
+                <li><A href={TAMPA}>City of Tampa</A> or <A href={HILLS}>Hillsborough County</A>.</li>
+                <li><A href={STPETE}>City of St. Petersburg</A>, <A href={CLEAR}>City of Clearwater</A>, or <A href={PIN}>Pinellas County</A> for unincorporated Pinellas, including Palm Harbor.</li>
+                <li><A href={PASCO}>Pasco County</A> for unincorporated Pasco.</li>
+                <li><A href={MAN}>Manatee County</A> for unincorporated Manatee.</li>
+                <li><A href={SARCITY}>City of Sarasota</A> or <A href={SARGOV}>Sarasota County</A>. Venice Island and the inland communities are not automatically the same desk.</li>
+            </ul>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-700">The permit statute is <A href={PERMIT}>§ 553.79</A>. The code those reviewers use is the Florida Building Code published by the <A href={FBC}>Florida Building Commission</A>. Specialty mechanical, plumbing, and electrical work is performed by licensed trade partners. Their licenses are checked on the <A href={DBPR}>DBPR license search</A>. Brothers Remodelers coordinates the scope and the schedule.</p>
+            <h2 className="font-display">What are the steps?</h2>
+            <ol className="mt-4 space-y-4">
+                {steps[slug].map(([title, text], i) => (
+                    <li key={title} className="border-t-2 border-[var(--navy)] pt-3">
+                        <p className="font-display text-sm font-bold uppercase tracking-widest text-[var(--bronze)]">0{i + 1}</p>
+                        <h3 className="font-display mt-1 text-xl font-bold uppercase">{title}</h3>
+                        <p className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</p>
+                    </li>
+                ))}
+            </ol>
+            <h2 className="font-display">What changes the cost?</h2>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-700">These are the drivers. They are not a price list. After a site visit you get a line-item written proposal. Financing, if you want it, is through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval, on the <Link to={FIN}>financing page</Link>.</p>
+            <dl className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
+                {costs[slug].map(([term, text]) => (
+                    <div key={term} className="py-4">
+                        <dt className="font-display text-lg font-bold uppercase">{term}</dt>
+                        <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</dd>
+                    </div>
+                ))}
+            </dl>
+            <h2 className="font-display">Which pages are related?</h2>
+            <ul className="mt-4 flex flex-wrap gap-2">
+                {links[slug].map(([to, label]) => (
+                    <li key={to}><Link className="inline-block border border-neutral-300 px-3 py-2 text-xs font-bold uppercase tracking-widest" to={to}>{label}</Link></li>
+                ))}
+            </ul>
+            <h2 className="font-display">Which sources support this page?</h2>
+            <ul className="mt-4 space-y-2 text-sm leading-relaxed text-neutral-700">
+                {sources.map(([href, label, note]) => (
+                    <li key={href}><A href={href}>{label}</A> — {note}</li>
+                ))}
+            </ul>
+        </div>
+    );
+};
+
+export const AnswerBlock = ({ slug }) => answers[slug] ? (
+    <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-neutral-800">{answers[slug]}</p>
+) : null;

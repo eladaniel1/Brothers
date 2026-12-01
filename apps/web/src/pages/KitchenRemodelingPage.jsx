@@ -11,6 +11,7 @@ import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
 import { CitiesWeServe } from '@/pages/Pages';
 import { company, kitchenImage } from '@/data/site';
+import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
 
 const META_TITLE = 'Kitchen Remodeling in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -70,7 +71,7 @@ const costFactors = [
 const faqs = [
     [
         'How long does a kitchen remodel take?',
-        'A full kitchen rebuild typically runs 6 to 10 weeks of active construction after permits are approved and materials are on hand. Cabinetry and stone lead times can shift the start date, which is why we order long-lead items during pre-construction. You receive a written schedule before demolition begins.',
+        'You receive a written schedule before demolition, after the permit path and the material lead times are known. Cabinetry and stone are ordered during pre-construction so the start is not a guess. We do not publish a generic duration.',
     ],
     [
         'Do I need a permit to remodel a kitchen in Florida?',
@@ -96,6 +97,7 @@ const faqs = [
         'What warranty do you offer on kitchen work?',
         'A two-year workmanship warranty, plus the manufacturer warranties on installed products like cabinetry, stone and fixtures. Everything is documented in your closeout package at handover.',
     ],
+    ...hubExtraFaqs['kitchen-remodeling'],
 ];
 
 const relatedServices = [
@@ -132,6 +134,7 @@ const KitchenRemodelingPage = () => (
         />
 
         <Section width="wide">
+            <AnswerBlock slug="kitchen-remodeling" />
             <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                 <div>
                     <Eyebrow>Overview</Eyebrow>
@@ -158,7 +161,7 @@ const KitchenRemodelingPage = () => (
                         <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
                             <div>
                                 <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">6–10 weeks of active construction after permits and materials are in place.</dd>
+                                <dd className="text-neutral-600">A written schedule after the permit path and material lead times are known.</dd>
                             </div>
                             <div>
                                 <dt className="font-semibold text-neutral-800">Permits required</dt>
@@ -216,7 +219,7 @@ const KitchenRemodelingPage = () => (
                     </dl>
                     <p className="mt-5 text-sm leading-relaxed text-neutral-600">
                         After a walkthrough and selections conversation, we return a written line-item proposal —
-                        usually within five business days. Allowances for owner-selected finishes are stated plainly, and
+                        after the site visit. Allowances for owner-selected finishes are stated plainly, and
                         payments follow completed milestones. See how owners fund projects on our{' '}
                         <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">
                            financing page
@@ -298,6 +301,7 @@ const KitchenRemodelingPage = () => (
                         ))}
                     </div>
 
+                    <HubDepth slug="kitchen-remodeling" />
                     <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                         {faqs.map(([q, a]) => (
@@ -312,7 +316,7 @@ const KitchenRemodelingPage = () => (
                     <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                         <p>
                             Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm
-                            scope and return a written line-item proposal within five business days.{' '}
+                            scope and return a written line-item proposal after the site visit.{' '}
                             <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
                             <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly. If you are still weighing how to fund the work, our{' '}
                             <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link> explains how owners typically phase scope to a budget.
@@ -336,7 +340,7 @@ const KitchenRemodelingPage = () => (
                 </div>
 
                 <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free, no-obligation line-item proposal for your kitchen remodel within five business days." />
+                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your kitchen remodel after a site visit." />
                 </div>
             </div>
         </Section>

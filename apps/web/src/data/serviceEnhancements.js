@@ -32,7 +32,7 @@ export const serviceEnhancements = {
         whyText: 'Roofing assemblies engineered for your wind zone, with documented deck and flashing prep.',
     },
     windows: {
-        timeline: 'Most residential window replacements are completed in 1–3 days of active work after windows are delivered.',
+        timeline: 'A written schedule after the openings are measured and the product lead time is known.',
         permitTypes: 'Window/building permit and inspection, filed with the city or county.',
         costDrivers: 'Number of windows, impact-rated vs. standard glazing, frame prep and flashing, energy-code glass.',
         costFactors: [
@@ -40,7 +40,7 @@ export const serviceEnhancements = {
             ['Impact-rated vs. standard glazing', 'Impact-rated laminated glass costs more than standard glass but is required in wind-borne debris regions unless other approved storm protection is in place. Whether your address is in that region drives the glazing and the cost.'],
             ['Window style and material', 'Single-hung, double-hung, casement, sliding and fixed windows each carry different costs, as do vinyl, aluminum and composite frames. Style and frame are chosen against the look of the home and the budget.'],
             ['Frame prep and flashing', 'Removing the old window and prepping the rough opening — repairing rot, installing flashing and sealing the threshold — is the labor that prevents leaks. Skipping it is what causes most window failures.'],
-            ['Energy-code glazing', 'Low-E coatings and insulated glass reduce heat gain and must meet Florida energy code. Higher-performance glass costs more but can lower cooling load.'],
+            ['Energy-code glazing', 'Low-E coatings and insulated glass are specified to the Florida energy code for that opening. Higher-performance glass is a different line in the proposal.'],
             ['Permits and inspections', 'Window replacement generally requires a permit and inspection. Permit fees vary by city and county and are part of the written estimate.'],
         ],
         whyIcon: Droplets,
@@ -64,7 +64,7 @@ export const serviceEnhancements = {
         whyText: 'Thresholds and frames flashed so wind-driven rain stays outside.',
     },
     hvac: {
-        timeline: 'A straightforward HVAC change-out is usually 1–2 days; ductwork modification adds time.',
+        timeline: 'A written schedule after the load, the ducts, and the equipment lead time are known.',
         permitTypes: 'Mechanical permit and inspection, filed with the city or county.',
         costDrivers: 'System size and efficiency, ductwork modification, equipment features, zoning, coastal protection.',
         costFactors: [

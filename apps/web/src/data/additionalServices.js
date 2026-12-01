@@ -97,14 +97,13 @@ const additionalServicesRaw = [
         faqs: [
             ['Do I need a permit to replace windows in Florida?', 'Yes, window replacement generally requires a permit and inspection, filed with your city or county building department. We handle the filing and schedule the inspection.'],
             ['Do I need impact windows?', 'If your home is in a wind-borne debris region, building code requires either impact-rated windows or approved storm protection for each opening. We confirm whether your address is in that region at the estimate.'],
-            ['How long does window replacement take?', 'Installation time depends on the number of windows, but most residential projects are completed in one to three days of active work after the windows are delivered.'],
-            ['Will new windows lower my energy bill?', 'Energy-efficient glazing with Low-E coatings reduces heat gain, which can lower cooling load. The actual savings depend on the home, the existing windows, and how the new glass is specified.'],
+            ['How long does window replacement take?', 'The written schedule follows the opening count, the product lead time, and the inspection. We do not publish a generic duration.'],
+            ['Will new windows lower my energy bill?', 'We do not state a bill cut. Low-E glass is specified to the Florida energy code for that opening. Any later difference is the utility’s to measure.'],
             ['Can you replace windows in a stucco or block home?', 'Yes. Most Florida homes are concrete block with stucco, and we flash and seal the new window into that wall assembly so it stays watertight.'],
             ['Do you work in HOA communities?', 'Yes. We carry the insurance certificates most associations require and work within HOA alteration agreements and approved-product rules.'],
         ],
         relatedServices: [
             { slug: 'doors', label: 'Doors' },
-            { slug: 'roofing', label: 'Roofing' },
             { slug: 'stucco', label: 'Stucco' },
             { slug: 'general-contracting', label: 'General Contracting' },
         ],
@@ -165,7 +164,7 @@ const additionalServicesRaw = [
         image: '/images/service-hvac.webp',
         metaTitle: 'HVAC & Air Conditioning in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'HVAC and air conditioning replacement serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Coordinated with licensed mechanical subcontractors to Florida energy code. Free estimates.',
-        intro: 'A Florida HVAC system runs hard for most of the year, and humidity control matters as much as temperature. Brothers Remodelers coordinates air conditioning and ductwork replacement under one Florida Certified General Contractor license, bringing in licensed mechanical subcontractors for the equipment, sizing the system to a proper load calculation, and tying the work into your remodel so mechanical, electrical and permitting land in the right sequence.',
+        intro: 'A Florida HVAC system runs hard for most of the year, and humidity control matters as much as temperature. Brothers Remodelers coordinates air conditioning and ductwork replacement. A licensed air-conditioning contractor does the mechanical work. Brothers coordinates the written scope, the permit path, and the schedule so the mechanical and electrical work land in the right sequence.',
         scope: [
             'Cooling load calculation and system sizing',
             'Air handler and condenser replacement',
@@ -193,18 +192,18 @@ const additionalServicesRaw = [
             ['Corrosion and coastal exposure', 'Coastal homes in Pinellas, Manatee and Sarasota see salt exposure that shortens outdoor equipment life; coated coils and placement matter on the coast.'],
         ],
         faqs: [
-            ['Do you install the HVAC equipment yourselves?', 'HVAC equipment is installed by licensed mechanical subcontractors we coordinate under our general contractor license, so the mechanical, electrical and permitting all line up.'],
+            ['Do you install the HVAC equipment yourselves?', 'No. A licensed air-conditioning contractor does the mechanical work. Brothers Remodelers coordinates the scope, the permit path, and the schedule. We do not claim that specialty license.'],
             ['Do I need a permit to replace an AC in Florida?', 'Yes, HVAC replacement requires a mechanical permit and inspection, filed with your city or county. We handle the filing and schedule the inspection.'],
             ['How do you size a new system?', 'A licensed mechanical subcontractor runs a cooling load calculation (Manual J) based on the home\u2019s size, insulation, windows and exposure. Sizing to the load \u2014 not a rule of thumb \u2014 is what controls humidity in Florida.'],
-            ['How long does an HVAC replacement take?', 'A straightforward change-out is usually one to two days. Ductwork modification or a larger system adds time, which we put in the written schedule.'],
+            ['How long does an HVAC replacement take?', 'The written schedule follows the equipment, the ductwork, and the mechanical inspection. We do not publish a generic duration.'],
             ['Will a new system lower my energy bill?', 'A properly sized high-efficiency system with sealed ducts typically reduces cooling run time. Actual savings depend on the home, the existing system and how the new one is specified.'],
             ['Can you replace ductwork at the same time?', 'Yes. Duct sealing and right-sizing are often the highest-value part of an HVAC project, and we coordinate it with the equipment change-out.'],
         ],
         relatedServices: [
             { slug: 'plumbing', label: 'Plumbing' },
-            { slug: 'roof-insulation', label: 'Roof Insulation' },
             { slug: 'general-contracting', label: 'General Contracting' },
             { slug: 'home-additions', label: 'Home Additions' },
+            { slug: 'ac-repair', label: 'AC Repair' },
         ],
     },
     {

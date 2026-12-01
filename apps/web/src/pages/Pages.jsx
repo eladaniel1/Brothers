@@ -16,6 +16,7 @@ import TopicHubLinks from '@/components/TopicHubLinks';
 import { topicIndex } from '@/data/topicRoutes';
 import { areas, company, concreteImage, faqs, heroImage, kitchenImage, officeImage, processSteps, services } from '@/data/site';
 import { serviceEnhancements, processStepIcons } from '@/data/serviceEnhancements';
+import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
 import { cityPageByNeighborhood } from '@/data/cities';
 import { neighborhoodToCity } from '@/data/allCities';
 
@@ -141,7 +142,7 @@ export const ServiceDetailPage = () => {
         description: metaDescription,
         summary: service.summary,
         brand: brandSchemaFor(service.slug),
-        faqs: service.faqs,
+        faqs: hubExtraFaqs[service.slug] ? [...service.faqs, ...hubExtraFaqs[service.slug]] : service.faqs,
     });
 
     return (
@@ -154,6 +155,7 @@ export const ServiceDetailPage = () => {
             </Helmet>
             <PageHero title={service.title} subtitle={service.summary} image={service.image} crumbs={[{ label: 'Services', to: '/services' }, { label: service.title }]} />
             <Section width="wide">
+                <AnswerBlock slug={service.slug} />
                 <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                     <div>
                         <Eyebrow>Overview</Eyebrow>
@@ -270,7 +272,7 @@ export const ServiceDetailPage = () => {
                                     ))}
                                 </dl>
                                 <p className="mt-5 text-sm leading-relaxed text-neutral-600">
-                                    After a walkthrough and scope conversation, we return a written line-item proposal — usually within five business days. Allowances for owner-selected finishes are stated plainly, and payments follow completed milestones. See how owners fund projects on our{' '}
+                                    After a walkthrough and scope conversation, we return a written line-item proposal. Allowances for owner-selected finishes are stated plainly, and payments follow completed milestones. See how owners fund projects on our{' '}
                                     <Link to="/financing/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">financing page</Link>.
                                 </p>
 
@@ -291,7 +293,7 @@ export const ServiceDetailPage = () => {
                                         The contractor you hire matters more than any single finish. Before signing, confirm the following:
                                     </p>
                                     <ul className="space-y-2">
-                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> A Florida Certified General Contractor (CGC) number can be confirmed through the state DBPR online license check. Ours is {company.licenseNumber}.</span></li>
+                                        <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Verify the license.</strong> {service.slug === 'hvac' || service.slug === 'ac-repair' || service.slug === 'electrical' || service.slug === 'plumbing' || service.slug === 'solar' || service.slug === 'pools' ? 'Specialty work is done by a licensed trade partner. Confirm that license on the DBPR search. Brothers Remodelers coordinates the scope and the schedule.' : <>A Florida Certified General Contractor number can be confirmed on the DBPR search. Ours is {company.licenseNumber}.</>}</span></li>
                                         <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for certificates of insurance.</strong> General liability and workers' compensation should be sent directly to your HOA, lender or landlord — not handed over as a photocopy.</span></li>
                                         <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Require a line-item proposal.</strong> Fixed pricing with stated allowances lets you compare bids on equal terms and exposes where money is hidden in a single lump sum.</span></li>
                                         <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" /><span><strong className="text-neutral-800">Ask for the schedule in writing.</strong> A written schedule and weekly updates are what keep a project moving.</span></li>
@@ -352,13 +354,14 @@ export const ServiceDetailPage = () => {
                             </>
                         )}
 
+                        {hubExtraFaqs[service.slug] ? <HubDepth slug={service.slug} /> : null}
                         <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
-                        <div className="mt-4"><FaqList items={service.faqs} /></div>
+                        <div className="mt-4"><FaqList items={hubExtraFaqs[service.slug] ? [...service.faqs, ...hubExtraFaqs[service.slug]] : service.faqs} /></div>
 
                         <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your {lowerTitle(service.title)} project</h3>
                         <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
                             <p>
-                                Ready to move forward? The fastest path is a free site walkthrough — we measure, confirm scope and return a written line-item proposal within five business days.{' '}
+                                Ready to move forward? The path is a free site walkthrough. We measure, confirm scope, and return a written line-item proposal after that visit.{' '}
                                 <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Request a free quote</Link> or{' '}
                                 <Link to="/contact/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">contact our office</Link> directly.
                             </p>
@@ -382,7 +385,7 @@ export const ServiceDetailPage = () => {
                         )}
                     </div>
                     <div className="lg:sticky lg:top-32 lg:self-start">
-                        <GetEstimateCTA heading="Get an Estimate" text={`Request a free, no-obligation line-item proposal for your ${lowerTitle(service.title)} project within five business days.`} />
+                        <GetEstimateCTA heading="Get an Estimate" text={`Request a free line-item proposal for your ${lowerTitle(service.title)} project after a site visit.`} />
                     </div>
                 </div>
             </Section>
