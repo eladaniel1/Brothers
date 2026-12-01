@@ -78,7 +78,7 @@ export const localPagesB = [
                 h2: 'What a published ADU cost is, and what it is not',
                 blocks: [
                     { p: ['The 2025 Cost vs. Value Report prices an accessory dwelling unit at $160,428 in the Sarasota, Florida market. That is one defined project in that report, explained on the ', { t: 'Sarasota table', href: CVV }, ' and in ', { t: 'what the numbers mean', href: CVV_MEAN }, '. It is not a Tampa ordinance, and it is not a bid for a 950-square-foot unit on your lot. Utility extensions, a flood-zone floor, and a garage conversion are different scopes.'] },
-                    { p: 'The workmanship warranty on the construction is two years under CGC1542451. Manufacturer warranties on equipment are separate. Financing through Upgrade and Ygrene is available, subject to credit approval. Zoning approval is not a building permit, and a building permit is not a promise that the association will allow a second kitchen.' },
+                    { p: 'The workmanship warranty on the construction is two years under CGC1542451. Manufacturer warranties on equipment are separate. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval. Zoning approval is not a building permit, and a building permit is not a promise that the association will allow a second kitchen.' },
                 ],
             },
             {
@@ -175,7 +175,7 @@ export const localPagesB = [
                 h2: 'There is no Sarasota outdoor-kitchen price on this page',
                 blocks: [
                     { p: 'The 2025 Cost vs. Value Report\'s Sarasota table does not publish a row we will treat as an outdoor kitchen. Gas, electric, a sink, the counter material, and whether a new cover is required are the drivers. You get a line-item proposal after the visit. A number borrowed from an indoor kitchen would be the wrong project.' },
-                    { p: 'The workmanship warranty is two years under CGC1542451. Manufacturer warranties on the grill and the other equipment are separate and are in the closeout. Financing through Upgrade and Ygrene is available, subject to credit approval.' },
+                    { p: 'The workmanship warranty is two years under CGC1542451. Manufacturer warranties on the grill and the other equipment are separate and are in the closeout. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval.' },
                 ],
             },
             {
@@ -268,7 +268,7 @@ export const localPagesB = [
                 h2: 'Sarasota market figures, labeled as Sarasota',
                 blocks: [
                     { p: ['The 2025 Cost vs. Value Report publishes a Sarasota, Florida column, not a Palm Harbor column. In that Sarasota market, a minor kitchen that keeps 30 linear feet of boxes is $28,579, a midrange major kitchen is $81,115, and an upscale major kitchen is $161,192. Those are defined projects on the ', { t: 'Sarasota table', href: CVV }, '. The report says a defined project does not predict one address. Read ', { t: 'what the numbers mean', href: CVV_MEAN }, '. A Palm Harbor kitchen is the line-item proposal after the visit.'] },
-                    { p: 'The workmanship warranty is two years under CGC1542451. Financing through Upgrade and Ygrene is available, subject to credit approval.' },
+                    { p: 'The workmanship warranty is two years under CGC1542451. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval.' },
                 ],
             },
             {

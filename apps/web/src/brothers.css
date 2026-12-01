@@ -157,9 +157,15 @@ fieldset.full legend{font-size:12px;font-weight:700;letter-spacing:.08em;text-tr
 .lender-card{height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:36px 32px;background:var(--navy-900);color:#F3EEE4;border-radius:2px;min-height:100%}
 .lender-card .k{margin:0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sand)}
 .lender-card .lender-names{display:flex;flex-wrap:wrap;gap:12px 28px}
-.lender-card b{font:800 42px/1 var(--display);color:#fff;text-transform:uppercase;letter-spacing:.02em}
+.lender-card b{font:800 28px/1.05 var(--display);color:#fff;text-transform:uppercase;letter-spacing:.02em}
 .lender-card p{margin:0;font-size:16px;line-height:1.5;color:#d5dce6}
 .lender-card .fine{margin-top:auto;padding-top:18px;border-top:1px solid rgba(255,255,255,.22);font-size:13px;color:#c9d2df}
+.offer-note{max-width:860px;margin-top:22px;font-size:15px;line-height:1.55;color:var(--slate)}
+.lender-logos{display:grid;grid-template-columns:1fr;gap:12px;list-style:none;margin:28px 0 0;padding:0}
+.lender-logos li{display:flex;align-items:center;justify-content:center;min-height:84px;padding:16px 20px;background:var(--paper);border:1px solid var(--line)}
+.lender-logos li.on-navy{background:var(--navy)}
+.lender-logos img{display:block;height:40px;max-width:100%;width:auto;object-fit:contain}
+@media (min-width:761px){.lender-logos{grid-template-columns:repeat(4,1fr);gap:16px}}
 
 /* why */
 .why{display:grid;grid-template-columns:5fr 7fr;gap:var(--gap)}

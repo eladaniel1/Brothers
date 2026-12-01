@@ -1,5 +1,5 @@
-// Financing figures are not shown here. The financing page uses general
-// wording only: Upgrade and Ygrene, subject to credit approval, terms vary.
+// The financing page names Service Finance, Ygrene, Renew Financial, and GreenSky.
+// Promotional figures live only on that page.
 const FinancingSection = () => null;
 
 export default FinancingSection;

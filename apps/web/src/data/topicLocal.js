@@ -80,7 +80,7 @@ export const localPages = [
                 h2: 'What the Sarasota market figure is not',
                 blocks: [
                     { p: ['The 2025 Cost vs. Value Report prices a minor kitchen remodel at $28,579 in the Sarasota, Florida market. That defined project keeps 30 linear feet of boxes and also replaces the range, the refrigerator, the sink, the laminate, the paint, and the resilient floor. It is not a price for doors alone. The table is the ', { t: 'Sarasota market report', href: CVV }, ', and the report\'s own warning is in ', { t: 'what the numbers mean', href: CVV_MEAN }, '. A Tampa reface is the count of openings on the boxes we measure.'] },
-                    { p: 'The workmanship warranty is two years under CGC1542451. The door manufacturer\'s warranty is separate and is in the closeout. Financing through Upgrade and Ygrene is available, subject to credit approval. The wider kitchen scope, when the boxes have to go, is on the kitchen remodeling page.' },
+                    { p: 'The workmanship warranty is two years under CGC1542451. The door manufacturer\'s warranty is separate and is in the closeout. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval. The wider kitchen scope, when the boxes have to go, is on the kitchen remodeling page.' },
                 ],
             },
             {

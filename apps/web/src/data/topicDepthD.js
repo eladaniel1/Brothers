@@ -193,7 +193,7 @@ export const depthD = {
                 h2: 'Associations and the island houses',
                 blocks: [
                     { p: ['Inland communities around Venice often have architectural committees. ', { t: 'Fla. Stat. § 720.3035', href: S720 }, ' limits them to the recorded standards. Interior cabinet work is usually a scheduling rule, not a design denial. An exterior opening is a design review. Condominiums on the island follow ', { t: '§ 718.113', href: S718 }, ' if the work touches common elements. We do not core a post-tensioned slab for an island sink.'] },
-                    { p: 'The workmanship warranty is two years under CGC1542451. Manufacturer warranties on cabinets and counters are in the closeout. Financing through Upgrade and Ygrene is available, subject to credit approval. The proposal is a line-item written proposal.' },
+                    { p: 'The workmanship warranty is two years under CGC1542451. Manufacturer warranties on cabinets and counters are in the closeout. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval. The proposal is a line-item written proposal.' },
                 ],
             },
             {

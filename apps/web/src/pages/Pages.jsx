@@ -763,19 +763,19 @@ export const SafetyPage = () => (
 );
 
 const financingFaqs = [
-    ['Do you offer financing?', 'Yes. Financing is available through Upgrade and Ygrene, subject to credit approval. Terms vary. Ask during your estimate.'],
-    ['Who approves the application?', 'The lender does. Brothers Remodelers does not set the rate, the term, or the payment. The lender sets the details.'],
+    ['Do you offer financing?', 'Yes. Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. Current promotions are 8.99% for 20 years, 12 months with no payments and no interest, and 6.99% for 10 years. Terms vary. Ask during your estimate.'],
+    ['Who approves the application?', 'The lender does. The promotions on this page are offered through our lending partners. Approval and the final terms are the lender’s decision.'],
     ['When should I ask about it?', 'At the free estimate. We visit the house and send a line-item written proposal first, so you know the project you would be financing.'],
     ['What work can it cover?', 'The remodeling work in your written contract with us, in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. The lender decides what it will finance.'],
-    ['Are there monthly payments?', 'Monthly payment options are available through Upgrade and Ygrene, subject to credit approval. The payment amount is the lender’s number, not one we print here.'],
+    ['Are there monthly payments?', 'Some programs include monthly payments. One current promotion is 12 months with no payments and no interest. Any monthly payment is set by the lender. We do not print a sample payment.'],
     ['Do the terms stay the same for every job?', 'No. Terms vary. Two neighbors can be offered different terms. Ask at the estimate, and read what the lender sends you.'],
     ['Does financing replace the contract?', 'No. You still get a written scope, a price, and a payment schedule. A change is still a written change order before the extra work.'],
     ['What if I am not approved?', 'You can still get the proposal and decide how to pay. We do not guess who will be approved. That decision belongs to the lender.'],
     ['Is this available outside Tampa Bay and Sarasota?', 'Financing is discussed for projects in the five counties we serve on Florida’s Gulf Coast. We do not take work in South Florida.'],
-    ['How do I start?', `Call ${company.phone} or send the form on this page. We set the site visit. You can ask about Upgrade or Ygrene when we are there.`],
+    ['How do I start?', `Call ${company.phone} or send the form on this page. We set the site visit. You can ask about Service Finance, Ygrene, Renew Financial, or GreenSky when we are there.`],
 ];
 
-const financingDescription = 'Financing for a Brothers Remodelers project is available through Upgrade and Ygrene, subject to credit approval. The lender sets the terms. Ask at your estimate.';
+const financingDescription = 'Financing for a Brothers Remodelers project is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. The lender sets the terms. Ask at your estimate.';
 
 export const FinancingPage = () => (
     <SiteLayout>
@@ -798,27 +798,42 @@ export const FinancingPage = () => (
         </Helmet>
         <PageHero
             title="Remodel now. Pay over time."
-            subtitle="Financing is available through Upgrade and Ygrene, subject to credit approval. The lender sets the rate, the term, and the payment."
+            subtitle="Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval."
             image="/images/kitchen.webp"
             imageAlt="Remodeled kitchen"
             crumbs={[{ label: 'Financing' }]}
         />
 
-        <section className="sec"><div className="wrap fin">
-            <div className="fin-copy">
-                <Eyebrow>Pay over time</Eyebrow>
-                <h2>Two ways to ask. The lender decides the rest.</h2>
-                <p className="lead" style={{ marginTop: 22 }}>Upgrade and Ygrene are the financing partners named on this site. Both are available when you want to pay over time. Monthly payment options are subject to credit approval. Terms vary.</p>
-                <p className="mt-4 text-sm leading-relaxed text-neutral-700">This page does not list a rate, a term length, or a sample payment. Those numbers come from the lender after they review an application. Ask at your free estimate.</p>
+        <section className="sec"><div className="wrap">
+            <div className="shead">
+                <div>
+                    <Eyebrow>Current promotions</Eyebrow>
+                    <h2>Three offers. Ask which one fits.</h2>
+                </div>
+                <p className="lead">Service Finance, Ygrene, Renew Financial, and GreenSky. The lender decides which program you qualify for.</p>
             </div>
-            <div>
-                <div className="lender-card">
-                    <p className="k">Financing partners</p>
-                    <div className="lender-names"><b>Upgrade</b><b>Ygrene</b></div>
-                    <p>Both partners are available when you want to pay over time. The lender sets the details.</p>
-                    <p className="fine">Subject to credit approval. Terms vary.</p>
+            <div className="rates">
+                <div className="rate">
+                    <div className="big">8.99<sup>%</sup></div>
+                    <div className="term">For 20 years</div>
+                </div>
+                <div className="rate">
+                    <div className="big">12</div>
+                    <div className="term">Months</div>
+                    <p>No payments and no interest</p>
+                </div>
+                <div className="rate">
+                    <div className="big">6.99<sup>%</sup></div>
+                    <div className="term">For 10 years</div>
                 </div>
             </div>
+            <p className="offer-note">Promotional offers are subject to credit approval and are offered through our third-party lending partners. Rates, terms and eligibility vary by lender and program. Ask us which offer fits your project.</p>
+            <ul className="lender-logos" aria-label="Financing partners">
+                <li><img src="/images/lenders/service-finance.png" alt="Service Finance" /></li>
+                <li><img src="/images/lenders/ygrene.svg" alt="Ygrene" /></li>
+                <li className="on-navy"><img src="/images/lenders/renew-financial.png" alt="Renew Financial" /></li>
+                <li><img src="/images/lenders/greensky.png" alt="GreenSky" /></li>
+            </ul>
         </div></section>
 
         <section className="sec bg-navy"><div className="wrap">
@@ -833,7 +848,7 @@ export const FinancingPage = () => (
                 {[
                     ['See the house', 'We visit, measure, and talk through the work. No payment figure is guessed before that visit.'],
                     ['Read the proposal', 'You get a line-item written proposal. That is the project you would be asking a lender to finance.'],
-                    ['Ask at the estimate', 'Tell us you want to look at Upgrade or Ygrene. We do not run the credit decision.'],
+                    ['Ask at the estimate', 'Tell us you want to look at Service Finance, Ygrene, Renew Financial, or GreenSky. We do not run the credit decision.'],
                     ['The lender answers', 'If you apply, the lender sets the terms and whether you are approved. Then the remodel still follows the written contract.'],
                 ].map(([title, text], index) => (
                     <div className="step" key={title}><div className="k">0{index + 1}</div><h3>{title}</h3><p>{text}</p></div>
@@ -889,7 +904,7 @@ export const FinancingPage = () => (
 
         <CompactQuote
             heading="Ask about financing at the visit."
-            text="We will price the work in a line-item written proposal. Upgrade and Ygrene are available, subject to credit approval. The lender sets the terms."
+            text="We will price the work in a line-item written proposal. Service Finance, Ygrene, Renew Financial, and GreenSky are available, subject to credit approval. The lender sets the terms."
         />
     </SiteLayout>
 );
