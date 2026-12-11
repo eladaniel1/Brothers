@@ -1,170 +1,266 @@
-import {
-    CVV,
-    DATE,
-    DBPR,
-    FBC,
-    HILLS,
-    MANATEE,
-    PASCO,
-    PINELLAS,
-    S553,
-    S553_79,
-    SARASOTA_CITY,
-    SARASOTA_CO,
-    TAMPA,
-    TAMPA_INSPECT,
-    byline,
-} from './sources.js';
-
-const sources = [
-    { href: CVV, label: '2025 Cost vs. Value Report, Sarasota market, Journal of Light Construction' },
-    { href: TAMPA_INSPECT, label: 'City of Tampa residential inspection list, tub set and plumbing rough-in' },
-    { href: S553_79, label: 'Florida Statutes section 553.79, building permits' },
-    { href: S553, label: 'Florida Statutes section 553.73, code edition by permit-application date' },
-    { href: FBC, label: 'Florida Building Commission' },
-    { href: DBPR, label: 'Florida DBPR license detail for CGC1542451' },
-    { href: TAMPA, label: 'City of Tampa' },
-    { href: HILLS, label: 'Hillsborough County' },
-    { href: PINELLAS, label: 'Pinellas County' },
-    { href: PASCO, label: 'Pasco County' },
-    { href: MANATEE, label: 'Manatee County' },
-    { href: SARASOTA_CO, label: 'Sarasota County' },
-    { href: SARASOTA_CITY, label: 'City of Sarasota' },
-];
-
+import { CVV, DATE, DBPR, FBC, HILLS, MANATEE, PASCO, PINELLAS, S553, S553_79, SARASOTA_CITY, SARASOTA_CO, TAMPA, TAMPA_INSPECT, byline } from './sources.js';
+const sources = [{
+  href: CVV,
+  label: '2025 Cost vs. Value Report, Sarasota market, Journal of Light Construction'
+}, {
+  href: TAMPA_INSPECT,
+  label: 'City of Tampa residential inspection list, tub set and plumbing rough-in'
+}, {
+  href: S553_79,
+  label: 'Florida Statutes section 553.79, building permits'
+}, {
+  href: S553,
+  label: 'Florida Statutes section 553.73, code edition by permit-application date'
+}, {
+  href: FBC,
+  label: 'Florida Building Commission'
+}, {
+  href: DBPR,
+  label: 'Florida DBPR license detail for CGC1542451'
+}, {
+  href: TAMPA,
+  label: 'City of Tampa'
+}, {
+  href: HILLS,
+  label: 'Hillsborough County'
+}, {
+  href: PINELLAS,
+  label: 'Pinellas County'
+}, {
+  href: PASCO,
+  label: 'Pasco County'
+}, {
+  href: MANATEE,
+  label: 'Manatee County'
+}, {
+  href: SARASOTA_CO,
+  label: 'Sarasota County'
+}, {
+  href: SARASOTA_CITY,
+  label: 'City of Sarasota'
+}, {
+  href: "https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/",
+  label: "2025 Cost vs. Value Report, Sarasota, Florida, Journal of Light Construction"
+}];
 export const walkInTubCostPage = {
-    path: '/guides/walk-in-tub-cost-florida/',
-    kind: 'guide',
-    date: DATE,
-    h1: 'Walk-In Tub Cost in Florida: Installed Prices for Tampa Bay & Sarasota Homes',
-    metaTitle: 'Walk-In Tub Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Walk-in tub cost drivers in Tampa Bay and Sarasota versus a curbless shower: fill, drain, and power. The written proposal is the price.',
-    serviceType: 'Walk-in tub',
-    serviceName: 'Bathroom Remodeling',
-    defaultCity: 'Hillsborough County',
-    image: '/images/bathroom.webp',
-    imageAlt: 'Bathroom with a bathtub and a glass shower side by side',
-    photo: '/images/walk-in-shower.webp',
-    photoAlt: 'Walk-in shower with a seat, the bathing option that is not a tub',
-    crumbs: [
-        { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
-        { label: 'Walk-in tub cost' },
-    ],
-    hero: 'A pricing guide for a walk-in tub in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota, and for the moment a curbless shower is the bathing fixture that actually fits the room.',
-    byline,
-    bylineNote: 'This page is the cost and the decision. The fixture service is the walk-in tub page. Advertised tub prices leave out the drain, the door path, and the water heater. The written proposal is the installed price. Plumbing and electrical work are licensed specialty trade partners, coordinated under CGC1542451.',
-    answerHeading: 'How much does a walk-in tub cost in Tampa Bay and Sarasota?',
-    answer: 'The installed price is the line-item proposal after the alcove, the door path, and the water heater are seen. A walk-in tub is a bath with a watertight door: you step through, you sit, you fill, you soak, and you wait for the tub to drain before the door opens. In Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Sun City Center, Lakewood Ranch, or Sarasota, that sequence is the cost. A deep fill asks more of the water heater than a quick shower. The drain has to empty the well fast enough that the wait is tolerable, and a pump or a heater in the shell needs its own GFCI circuit. The shell also has to fit through the doors between the driveway and the alcove. The 2025 Cost vs. Value Report prices a universal-design bathroom in the Sarasota market at a job cost of $41,630, with a reported resale value of $23,387, 56.2 percent recouped. That row is a whole room, not a tub. A curbless shower is often the better fit, and it is a different floor. Brothers Remodelers coordinates the bathroom under CGC1542451. The workmanship warranty is two years.',
-    stats: [
-        { num: '$41,630', label: '2025 Sarasota universal-design bathroom job cost, a whole room, not a tub' },
-        { num: '56.2%', label: 'Cost recouped on that Sarasota universal-design bathroom, a whole room' },
-        { num: 'Door last', label: 'The watertight door opens after the well has drained, not before' },
-        { num: 'Written bid', label: 'The only installed price. A catalog tub is not this job' },
-    ],
-    sections: [
-        {
-            h2: 'A walk-in tub and a curbless shower are different baths',
-            blocks: [
-                { p: 'The search is often “walk-in,” and the household means “I do not want to climb.” A walk-in tub and a curbless shower both lower the step. They do not use the room the same way, and they should not be priced as if one were a finish option on the other.' },
-                {
-                    table: {
-                        caption: 'Walk-in tub versus a curbless roll-in shower in a Tampa Bay or Sarasota bath',
-                        columns: ['Choice', 'How you bathe', 'What the house has to provide', 'When it is the wrong tool'],
-                        rows: [
-                            ['Walk-in tub', 'Sit in a filled well. Open the door only after it drains', 'A drain that empties the well, hot water for the fill, a path for the shell', 'Someone who will not wait to get out, or a water heater that cannot refill'],
-                            ['Curbless shower', 'Stand or sit and rinse. Water leaves while you bathe', 'A floor that can slope to a linear drain, and waterproofing that turns up the walls', 'A slab that cannot be recessed and a household that refuses a low curb'],
-                            ['Standard alcove tub', 'Climb the rim', 'The opening you already have', 'A person who cannot make that climb. That is a different page'],
-                            ['Tub with jets', 'The walk-in shell plus a pump', 'A dedicated GFCI circuit, and a service panel that has room', 'A panel that is already full, unless the electrical scope is in the price'],
-                        ],
-                    },
-                },
-                { p: ['The fixture, the door, and the grab-bar blocking are the ', { t: 'walk-in tub', to: '/services/bathroom-remodeling/walk-in-tubs/' }, ' service. This guide does not reuse that page’s title. A zero-threshold shower, including the slab recess, is the ', { t: 'curbless and roll-in shower', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' }, ' page. Keeping a conventional tub and only changing the shell is ', { t: 'bathtub replacement', to: '/services/bathroom-remodeling/bathtub-replacement/' }, '. If the person can shower and the floor can take a slope, we will say the shower is the simpler daily bath. You will see both scopes. A soaking well is a choice, not a default for every aging-in-place remodel.'] },
-                { p: 'The wait is the part catalogs skip. The door seals while the tub is full. You do not step out through a wall of water. The well has to drain first. A slow drain turns a soak into a long sit, which is hard on someone who wanted the tub because standing is difficult. Fast-drain plumbing is a real line: the waste size, the trap, and a vent that lets the water leave. A licensed plumbing specialty trade partner designs that waste. We do not neck a deep well into a tired 1-1/2-inch line and call the door “quick.”' },
-                {
-                    figure: {
-                        src: '/images/project-bath.webp',
-                        alt: 'Soaking tub without a side door, in a finished bathroom',
-                        caption: 'A soaking tub you climb into is not a walk-in tub. The door, the drain time, and the path into the room are the difference. Not a documented Brothers Remodelers project.',
-                    },
-                },
-            ],
-        },
-        {
-            h2: 'Hot water, the fill, and the heater you already own',
-            blocks: [
-                { p: ['A shower uses hot water as it falls. A tub holds it. A deep walk-in well can ask the heater for a large share of what it has stored, and then ask again if a second person bathes before the tank recovers. We do not publish a gallon rating for “a” walk-in tub, because the shells are not one size. We do look at the heater that is in the house. A small electric tank in a 1970s Largo bath may cover a shallow alcove and fail a deep well. A tankless unit has its own limit, which is flow and temperature rise, not a stored volume. That choice is written on the ', { t: 'water heater replacement cost', to: '/guides/water-heater-replacement-cost-florida/' }, ' guide and, if you already know you want tankless, on the ', { t: 'tankless cost', to: '/guides/tankless-water-heater-cost-florida/' }, ' guide. The tub proposal names whether the heater stays.'] },
-                { p: 'Recovery time is part of the household, not a footnote. If two people bathe in sequence every night, a heater that needs an hour between fills is the wrong heater for that tub, even if the first bath is perfect. We will say so. Adding a larger tank, or a different heater, is plumbing and sometimes electrical or gas. A licensed plumbing specialty trade partner does the water heater work. If the heater needs a new circuit, a licensed electrical specialty trade partner does that circuit. Those licenses are not CGC1542451.' },
-                { p: 'Cold-water supply matters on the same visit. A well that fills slowly because the old stops are crusted is a valve problem, not a tub problem. We do not set a new shell on stops that barely flow and then blame the fixture. The mixing valve has to be one the person can reach from the seat, with the door closed, because the fill happens after they are in. A valve on the far wall that they cannot reach from the seat is a valve in the wrong place. That reach is measured, not assumed from a brochure photo.' },
-            ],
-        },
-        {
-            h2: 'The drain, the slab, and the tub set inspection',
-            blocks: [
-                { p: ['City of Tampa’s residential inspection list includes a tub set inspection for one- and two-family houses. The tub is in place, the drain is connected, and the fixture is filled to overflow before the walls are covered. Water piping and the diverter are tested at the same time. Underground piping is inspected before the slab is closed, on the under-slab plumbing list. The page is the ', { t: 'city inspection list', href: TAMPA_INSPECT }, '. A walk-in tub in the City of Tampa is still a tub on that list. Hillsborough County outside the city, and Pinellas, Pasco, Manatee, and Sarasota, use their own lists. We file where the parcel sits. Sun City Center is in Hillsborough County. Lakewood Ranch can fall in Manatee or Sarasota depending on the lot. The mailing address is not the permit.'] },
-                { p: 'On a slab, the existing tub drain is a pipe in the concrete. A walk-in shell often wants that drain in a slightly different place, or it wants a larger waste. Moving it means opening the slab. We do not promise a “drop-in replacement” until we have seen whether the new shoe lands on the old riser. A second-floor bath in St. Petersburg is a joist and a ceiling below, not a slab. The waste has to run without cutting a joist the floor needs. If it cannot, the model changes or the floor framing is engineered. We say which one before the shell is ordered.' },
-                { p: ['Altering the piping is a permit under Florida Statutes section 553.79. The statute is ', { t: 'section 553.79', href: S553_79 }, '. A licensed plumbing specialty trade partner pulls the plumbing scope. Brothers Remodelers coordinates the bathroom under CGC1542451 and does not perform that piping under the general contractor number. Condo stacks in downtown Tampa and on the Pinellas coast also need the association’s shutoff window. We do not open a shared stack on a verbal okay from a neighbor.'] },
-            ],
-        },
-        {
-            h2: 'Jets, heaters, and a circuit that is not the bathroom lights',
-            blocks: [
-                { p: 'A plain soaker with a door is a plumbing fixture. A model with a pump, jets, or an inline heater is also an appliance. The pump does not belong on the same circuit as the vanity lights and the fan. The proposal, when the shell has a pump or a heater, includes a dedicated circuit landed on a GFCI device, sized for that model’s nameplate. A licensed electrical specialty trade partner runs it. If the panel is full, the electrical scope includes what has to move to make a space, or we pick a shell with no pump. We do not hide a panel change inside a “tub installed” price.' },
-                { p: 'The electrical permit is separate from the plumbing permit in the jurisdictions that split them, and it is the same building permit in the ones that do not. Either way the inspector has to see the device. We do not bury a junction behind the skirt and hope. The skirt, on most of these shells, is the access panel for the pump. It has to stay reachable after the bathroom is finished. A built-in skirt that cannot come off is a pump you cannot service. We specify the access in the proposal.' },
-                { p: 'A heated seat or a whirlpool that the household will not use is money. We ask. If the person wants to sit in still water, the pump is a cost and a circuit you can decline. If they want the massage, the circuit is not optional. The data sheet for the model is attached. A showroom amperage that does not match the sheet is not the number we wire.' },
-            ],
-        },
-        {
-            h2: 'The doorway, the turn, and what resale figures actually measure',
-            blocks: [
-                { p: 'The shell arrives whole. Tempered soaking wells do not fold. We measure every door and every turn from where the truck can stop to the alcove: the front door or the garage, the hall, the bedroom, the bath door, and the swing of that bath door. A 28-inch hall door in a Clearwater ranch has stopped more tubs than the alcove width has. If the jamb has to come off, or a door has to be taken down for an hour, that is written before the order. We do not discover it on delivery day with the crate in the driveway.' },
-                { p: ['Inside the room, the door of the tub swings or slides into a clear spot. It cannot hit the toilet, the vanity, or a grab bar. The person has to reach the seat, the valve, and a bar from that seat. Blocking for the bars goes in while the wall is open, even if the bars wait. A private house is not automatically reviewed as a public bathing room. We still do not put the tub door where the bar has to land. The parent bathroom, if the whole room is being rebuilt, is the ', { t: 'bathroom remodeling', to: '/services/bathroom-remodeling/' }, ' page.'] },
-                { p: ['Resale is the question people attach to a specialty tub. The 2025 Cost vs. Value Report, Sarasota market, lists a universal-design bathroom at a job cost of $41,630 and a resale value of $23,387, which the report shows as 56.2 percent of the cost recouped. The midrange bathroom on the same table is $26,113. Both are whole rooms of a defined scope. The table is here: ', { t: 'Sarasota Cost vs. Value', href: CVV }, '. A walk-in tub is not that universal-design row. That row is not a promise that a door on a tub returns 56 percent at sale in Riverview or Sarasota. It is a published benchmark for one specified bathroom, and it is the closest aging-in-place figure that report gives this market. Your tub is priced from the drain, the path, the heater, and the circuit. More of those room figures are on the ', { t: 'bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' }, ' page.'] },
-                {
-                    cards: [
-                        { tag: 'Path', name: 'Measure before you order', fact: 'Every door and turn from the truck to the alcove.', note: 'A shell that does not fit is a shell we do not buy.' },
-                        { tag: 'Fill', name: 'Heater capacity', fact: 'A deep well can outrun a small tank.', note: 'The water heater guide is where that equipment is chosen.' },
-                        { tag: 'Drain', name: 'Door opens last', fact: 'The well empties before the seal releases.', note: 'A slow waste is a plumbing line, not a surprise.' },
-                        { tag: 'Power', name: 'GFCI for a pump', fact: 'A dedicated circuit when the shell has a pump or a heater.', note: 'A full panel is its own scope.' },
-                    ],
-                },
-            ],
-        },
-        {
-            h2: 'Associations, financing, and the edition of the code',
-            blocks: [
-                { p: 'Fifty-five-and-over communities in Sun City Center and parts of Lakewood Ranch often ask for this fixture, and they also have alteration rules the city permit does not replace. A color, a skirt, or a shutoff window can be theirs to approve. We wait for that writing. A ground-floor villa and a second-floor condo are not the same structural problem. We do not set a heavy shell on an upper floor until the path and the structure have been checked.' },
-                { p: ['Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. We do not describe the tub as a medical device, and we do not bill an insurer for it. The license on the coordination is CGC1542451, on the ', { t: 'DBPR record', href: DBPR }, '. The Florida Building Code edition is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026, which the ', { t: 'Florida Building Commission', href: FBC }, ' and ', { t: 'section 553.73', href: S553 }, ' both set out. A tub set is still plumbing, and electrical when there is a pump, under whichever edition that application date selects.'] },
-                { p: 'The schedule we write after the visit includes the order lead time, the shutoff, the inspection before the walls close, and the day the door can be used. We do not publish one duration for a soaker in a dry alcove and a jet model that needs a panel change. The catalog “installed in a day” line leaves out the permit and the path. Our proposal does not.' },
-                { sources },
-            ],
-        },
-    ],
-    quoteHeading: 'Get a walk-in tub price',
-    quoteText: 'Tell us the city and whether you are comparing a tub to a curbless shower. We measure the alcove and the door path, look at the water heater, and send a line-item proposal that names the shell, the drain, and any new circuit.',
-    cta: 'Request a bathroom estimate',
-    faqs: [
-        { q: 'How much does a walk-in tub cost installed in Florida?', a: 'The installed price is the written proposal after the alcove, the door path, and the water heater are seen. The shell, a drain that may have to move, a water heater that cannot fill the well, a GFCI circuit if there is a pump, and the surround are the lines. A catalog price is the fixture. The 2025 Sarasota universal-design bathroom at $41,630 is a whole room, not this tub. We do not publish one installed dollar for every bath in the five counties.' },
-        { q: 'Is a walk-in tub cheaper than a curbless shower?', a: 'Not as a rule. A tub can avoid cutting a slab for a linear drain, and it can add a pump circuit and a deep-fill heater the shower would not need. A curbless shower can avoid a specialty shell, and it can require a floor recess the tub would not. We price both when both are buildable. The cheaper one on a brochure is not the cheaper one in your room.' },
-        { q: 'Why can’t I open the door while the tub is full?', a: 'The door is a seal. It holds the water in. You open it after the well has drained. That wait is how the fixture is built. A drain that is too small makes the wait longer, which matters if standing back up is the hard part. The plumbing scope sizes the waste for the well. We do not hide that minute in the brochure.' },
-        { q: 'Will my water heater fill a walk-in tub?', a: 'Maybe. A deep well can take more stored hot water than a standard alcove bath, and a second bath before the tank recovers can run cool. We do not publish one gallon size for every shell. We look at the heater you have. If it cannot do the job, the water heater replacement guide is where a larger tank or a tankless unit is compared, and that work is a licensed plumbing specialty trade partner.' },
-        { q: 'Does a walk-in tub need its own circuit?', a: 'A soaker with no pump is a plumbing fixture. A shell with a pump, jets, or an inline heater gets a dedicated circuit on a GFCI device, on the nameplate amperage, run by a licensed electrical specialty trade partner. We do not land that load on the bathroom lights. A full panel is its own line in the proposal, not a surprise after the shell arrives.' },
-        { q: 'Who does the plumbing and the electrical?', a: 'A licensed plumbing specialty trade partner does the drain, the valve, and any water heater change. A licensed electrical specialty trade partner does the circuit. Brothers Remodelers coordinates the bathroom under CGC1542451 and does not perform those trades under the general contractor license. The DBPR record is where you read that general contractor license.' },
-        { q: 'Do I need a permit?', a: 'Connecting a new drain and valve alters the building. Section 553.79 is the permit statute. City of Tampa’s list includes a tub set inspection that fills the fixture to overflow before the walls close, and an under-slab inspection if the pipe in the concrete is open. Other jurisdictions in the five counties use their own lists. A pump adds the electrical inspection. We file both scopes.' },
-        { q: 'Can the tub fit through my doors?', a: 'We measure the path before we order: garage or front door, hall, bedroom, and the bath door, including the turns. A shell that cannot pass is a different model or a jamb that comes off for the delivery, written first. We do not take delivery of a crate that cannot enter the house.' },
-        { q: 'Can you install one in a condo or a 55-and-over community?', a: 'Often on the ground floor, when the association approves the alteration and the shutoff. Upper floors also have to accept the weight and the path. Sun City Center and Lakewood Ranch have community rules on top of the county permit. Lakewood Ranch lots can sit in Manatee or Sarasota. We wait for the written approval. We do not order the shell on a hallway rumor.' },
-        { q: 'Does a walk-in tub raise the home’s resale value?', a: 'We do not claim a dollar of resale for the tub. The 2025 Cost vs. Value Report shows the Sarasota universal-design bathroom, a whole defined room, at a $41,630 job cost and a $23,387 resale value, 56.2 percent recouped. That row is not a walk-in tub, and it is not a promise for your house. Buy the tub because someone will use it. The report is a benchmark, not an appraisal.' },
-        { q: 'Will insurance or a medical plan pay for the tub?', a: 'We do not bill an insurer, and we do not describe the fixture as a medical device. The proposal is a bathroom price. Financing, if you want it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. Those are lenders, not an insurance claim.' },
-        { q: 'How is this different from replacing a regular bathtub?', a: 'A regular replacement can keep the same drain and the same alcove. A walk-in shell adds a door, a seat, a drain-before-you-exit sequence, a path wide enough for the crate, and often a pump circuit. The bathtub replacement page is the conventional shell. This page is the door and the fill. If all you need is a new alcove tub, do not pay for a walk-in.' },
-        { q: 'What if a shower would be easier to live with?', a: 'We will say that. A curbless shower with a seat lets you bathe without waiting for a well to drain, when the floor can take the slope. Some people still want to soak. You will see both proposals. We do not talk you into the shell we already felt like ordering.' },
-        { q: 'How long does installation take?', a: 'The lead time is often the shell, then the permit, the shutoff, and the inspection before the surround closes. A pump and a panel change add electrical days. We write the calendar after the measure. We do not publish “one day” for a Sarasota villa and a St. Petersburg condo.' },
-        { q: 'What warranty covers a walk-in tub?', a: 'Two years on workmanship under CGC1542451. The shell, the door seal, and the pump follow the manufacturer warranties in the closeout. A seal is a wearing part. We show you how it seats, and we do not warrant a door that was forced open against a full well. That is not how the fixture works.' },
-    ],
-    related: [
-        { label: 'Walk-in tubs', to: '/services/bathroom-remodeling/walk-in-tubs/' },
-        { label: 'Curbless and roll-in showers', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' },
-        { label: 'Bathroom remodeling', to: '/services/bathroom-remodeling/' },
-        { label: 'Bathtub replacement', to: '/services/bathroom-remodeling/bathtub-replacement/' },
-        { label: 'Water heater replacement cost', to: '/guides/water-heater-replacement-cost-florida/' },
-        { label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' },
-    ],
+  path: '/guides/walk-in-tub-cost-florida/',
+  kind: 'guide',
+  date: DATE,
+  h1: 'Walk-In Tub Cost in Florida: Installed Prices for Tampa Bay & Sarasota Homes',
+  metaTitle: 'Walk-In Tub Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaDescription: 'Walk-in tub cost drivers in Tampa Bay and Sarasota versus a curbless shower: fill, drain, and power. The on-site visit sets the scope.',
+  serviceType: 'Walk-in tub',
+  serviceName: 'Bathroom Remodeling',
+  defaultCity: 'Hillsborough County',
+  image: '/images/bathroom.webp',
+  imageAlt: 'Bathroom with a bathtub and a glass shower side by side',
+  photo: '/images/walk-in-shower.webp',
+  photoAlt: 'Walk-in shower with a seat, the bathing option that is not a tub',
+  crumbs: [{
+    label: 'Remodeling costs',
+    to: '/guides/remodeling-cost-tampa-bay'
+  }, {
+    label: 'Walk-in tub cost'
+  }],
+  hero: "",
+  byline,
+  bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
+  answerHeading: 'How much does a walk-in tub cost in Tampa Bay and Sarasota?',
+  answer: "The 2025 Cost vs. Value Sarasota market prices a midrange bath that still includes a standard tub at $26,113 and a universal-design bath that removes the tub for a curbless shower at $41,630. A walk-in tub is neither project. The written on-site proposal sets the exact price for your house.",
+  stats: [{
+    num: '$41,630',
+    label: '2025 Sarasota universal-design bathroom job cost, a whole room, not a tub'
+  }, {
+    num: '56.2%',
+    label: 'Cost recouped on that Sarasota universal-design bathroom, a whole room'
+  }, {
+    num: 'Door last',
+    label: 'The watertight door opens after the well has drained, not before'
+  }, {
+    num: 'Written bid',
+    label: 'The only installed price. A catalog tub is not this job'
+  }],
+  sections: [{
+    h2: 'A walk-in tub and a curbless shower are different baths',
+    blocks: [{
+      p: "The search is often “walk-in,” and the household means “I do not want to climb. ” A walk-in tub and a curbless shower both lower the step."
+    }, {
+      table: {
+        caption: 'Walk-in tub versus a curbless roll-in shower in a Tampa Bay or Sarasota bath',
+        columns: ['Choice', 'How you bathe', 'What the house has to provide', 'When it is the wrong tool'],
+        rows: [['Walk-in tub', 'Sit in a filled well. Open the door only after it drains', 'A drain that empties the well, hot water for the fill, a path for the shell', 'Someone who will not wait to get out, or a water heater that cannot refill'], ['Curbless shower', 'Stand or sit and rinse. Water leaves while you bathe', 'A floor that can slope to a linear drain, and waterproofing that turns up the walls', 'A slab that cannot be recessed and a household that refuses a low curb'], ['Standard alcove tub', 'Climb the rim', 'The opening you already have', 'A person who cannot make that climb. That is a different page'], ['Tub with jets', 'The walk-in shell plus a pump', 'A dedicated GFCI circuit, and a service panel that has room', 'A panel that is already full, unless the electrical scope is in the price']]
+      }
+    }, {
+      p: ['The fixture, the door, and the grab-bar blocking are the ', {
+        t: 'walk-in tub',
+        to: '/services/bathroom-remodeling/walk-in-tubs/'
+      }, ' service. This guide does not reuse that page’s title. A zero-threshold shower, including the slab recess, is the ', {
+        t: 'curbless and roll-in shower',
+        to: '/services/bathroom-remodeling/curbless-roll-in-showers/'
+      }, ' page. Keeping a conventional tub and only changing the shell is ', {
+        t: 'bathtub replacement',
+        to: '/services/bathroom-remodeling/bathtub-replacement/'
+      }, '. If the person can shower and the floor can take a slope, we will say the shower is the simpler daily bath. You will see both scopes. A soaking well is a choice, not a default for every aging-in-place remodel.']
+    }, {
+      p: "The wait is the part catalogs skip. The door seals while the tub is full."
+    }, {
+      figure: {
+        src: '/images/project-bath.webp',
+        alt: 'Soaking tub without a side door, in a finished bathroom',
+        caption: 'A soaking tub you climb into is not a walk-in tub. The door, the drain time, and the path into the room are the difference.'
+      }
+    }]
+  }, {
+    h2: 'The drain, the slab, and the tub set inspection',
+    blocks: [{
+      p: ["City of Tampa’s residential inspection list includes a tub set inspection for one- and two-family houses. The tub is in place, the drain is connected, and the fixture is filled to overflow before the walls are covered.", {
+        t: 'city inspection list',
+        href: TAMPA_INSPECT
+      }, "A walk-in tub in the City of Tampa is still a tub on that list. Hillsborough County outside the city, and Pinellas, Pasco, Manatee, and Sarasota, use their own lists."]
+    }, {
+      p: "On a slab, the existing tub drain is a pipe in the concrete. A walk-in shell often wants that drain in a slightly different place, or it wants a larger waste."
+    }, {
+      p: ['Altering the piping is a permit under Florida Statutes section 553.79. The statute is ', {
+        t: 'section 553.79',
+        href: S553_79
+      }, "A licensed plumbing specialty trade partner pulls the plumbing scope. Brothers Remodelers coordinates the bathroom under CGC1542451 and does not perform that piping under the general contractor number."]
+    }]
+  }, {
+    h2: 'Jets, heaters, and a circuit that is not the bathroom lights',
+    blocks: [{
+      p: "A plain soaker with a door is a plumbing fixture. A model with a pump, jets, or an inline heater is also an appliance."
+    }, {
+      p: "The electrical permit is separate from the plumbing permit in the jurisdictions that split them, and it is the same building permit in the ones that do not. Either way the inspector has to see the device."
+    }, {
+      p: "A heated seat or a whirlpool that the household will not use is money. We ask."
+    }]
+  }, {
+    h2: 'The doorway, the turn, and what resale figures actually measure',
+    blocks: [{
+      p: "The shell arrives whole. Tempered soaking wells do not fold."
+    }, {
+      p: ["Inside the room, the door of the tub swings or slides into a clear spot. It cannot hit the toilet, the vanity, or a grab bar.", {
+        t: 'bathroom remodeling',
+        to: '/services/bathroom-remodeling/'
+      }, ' page.']
+    }, {
+      p: ["Resale is the question people attach to a specialty tub. The 2025 Cost vs. Value Report, Sarasota market, lists a universal-design bathroom at a job cost of $41,630 and a resale value of $23,387, which the report shows as 56.2 percent of the cost recouped.", {
+        t: 'Sarasota Cost vs. Value',
+        href: CVV
+      }, "A walk-in tub is not that universal-design row. That row is not a promise that a door on a tub returns 56 percent at sale in Riverview or Sarasota.", {
+        t: 'bathroom remodel cost',
+        to: '/guides/bathroom-remodel-cost/'
+      }, ' page.']
+    }, {
+      cards: [{
+        tag: 'Path',
+        name: 'Measure before you order',
+        fact: "Every door and turn from the truck to the alcove.",
+        note: ""
+      }, {
+        tag: 'Fill',
+        name: 'Heater capacity',
+        fact: "A deep well can outrun a small tank.",
+        note: "The water heater guide is where that equipment is chosen."
+      }, {
+        tag: 'Drain',
+        name: 'Door opens last',
+        fact: "The well empties before the seal releases.",
+        note: "A slow waste is a plumbing line, not a surprise."
+      }, {
+        tag: 'Power',
+        name: 'GFCI for a pump',
+        fact: "A dedicated circuit when the shell has a pump or a heater.",
+        note: "A full panel is its own scope."
+      }]
+    }]
+  }, {
+    h2: 'Associations, financing, and the edition of the code',
+    blocks: [{
+      p: "Fifty-five-and-over communities in Sun City Center and parts of Lakewood Ranch often ask for this fixture, and they also have alteration rules the city permit does not replace. A color, a skirt, or a shutoff window can be theirs to approve."
+    }, {
+      p: ['Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. We do not describe the tub as a medical device, and we do not bill an insurer for it. The license on the coordination is CGC1542451, on the ', {
+        t: 'DBPR record',
+        href: DBPR
+      }, '. The Florida Building Code edition is the one in force on the permit-application date. The 9th Edition (2026) has been in effect since Dec 31, 2026, which the ', {
+        t: 'Florida Building Commission',
+        href: FBC
+      }, ' and ', {
+        t: 'section 553.73',
+        href: S553
+      }, ' both set out. A tub set is still plumbing, and electrical when there is a pump, under whichever edition that application date selects.']
+    }, {
+      p: "The schedule we write after the visit includes the order lead time, the shutoff, the inspection before the walls close, and the day the door can be used. The catalog “installed in a day” line leaves out the permit and the path. Our proposal does not."
+    }, {
+      sources
+    }]
+  }],
+  quoteHeading: 'Get a walk-in tub price',
+  quoteText: 'Tell us the city and whether you are comparing a tub to a curbless shower. We measure the alcove and the door path, look at the water heater, and send a line-item proposal that names the shell, the drain, and any new circuit.',
+  cta: 'Request a bathroom estimate',
+  faqs: [{
+    q: 'How much does a walk-in tub cost installed in Florida?',
+    a: "The installed price is the written proposal after the alcove, the door path, and the water heater are seen."
+  }, {
+    q: 'Is a walk-in tub cheaper than a curbless shower?',
+    a: "Not as a rule. A tub can avoid cutting a slab for a linear drain, and it can add a pump circuit and a deep-fill heater the shower would not need."
+  }, {
+    q: 'Why can’t I open the door while the tub is full?',
+    a: "The door is a seal. It holds the water in."
+  }, {
+    q: 'Will my water heater fill a walk-in tub?',
+    a: "Maybe. A deep well can take more stored hot water than a standard alcove bath, and a second bath before the tank recovers can run cool."
+  }, {
+    q: 'Does a walk-in tub need its own circuit?',
+    a: "A soaker with no pump is a plumbing fixture. A shell with a pump, jets, or an inline heater gets a dedicated circuit on a GFCI device, on the nameplate amperage, run by a licensed electrical specialty trade partner."
+  }, {
+    q: 'Who does the plumbing and the electrical?',
+    a: "A licensed plumbing specialty trade partner does the drain, the valve, and any water heater change. A licensed electrical specialty trade partner does the circuit."
+  }, {
+    q: 'Do I need a permit?',
+    a: "Connecting a new drain and valve alters the building. Section 553.79 is the permit statute."
+  }, {
+    q: 'Can the tub fit through my doors?',
+    a: "We measure the path before we order: garage or front door, hall, bedroom, and the bath door, including the turns. A shell that cannot pass is a different model or a jamb that comes off for the delivery, written first."
+  }, {
+    q: 'Can you install one in a condo or a 55-and-over community?',
+    a: "Often on the ground floor, when the association approves the alteration and the shutoff. Upper floors also have to accept the weight and the path."
+  }, {
+    q: 'Does a walk-in tub raise the home’s resale value?',
+    a: "The 2025 Cost vs. Value Report shows the Sarasota universal-design bathroom, a whole defined room, at a $41,630 job cost and a $23,387 resale value, 56.2 percent recouped."
+  }, {
+    q: 'Will insurance or a medical plan pay for the tub?',
+    a: "The proposal is a bathroom price. Financing, if you want it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. Those are lenders, not an insurance claim."
+  }, {
+    q: 'How is this different from replacing a regular bathtub?',
+    a: "A regular replacement can keep the same drain and the same alcove. A walk-in shell adds a door, a seat, a drain-before-you-exit sequence, a path wide enough for the crate, and often a pump circuit."
+  }, {
+    q: 'What if a shower would be easier to live with?',
+    a: "We will say that. A curbless shower with a seat lets you bathe without waiting for a well to drain, when the floor can take the slope. Some people still want to soak. You will see both proposals."
+  }, {
+    q: 'How long does installation take?',
+    a: "The lead time is often the shell, then the permit, the shutoff, and the inspection before the surround closes. A pump and a panel change add electrical days. We write the calendar after the measure."
+  }, {
+    q: 'What warranty covers a walk-in tub?',
+    a: "Two years on workmanship under CGC1542451. The shell, the door seal, and the pump follow the manufacturer warranties in the closeout. A seal is a wearing part. That is not how the fixture works."
+  }],
+  related: [{
+    label: 'Walk-in tubs',
+    to: '/services/bathroom-remodeling/walk-in-tubs/'
+  }, {
+    label: 'Curbless and roll-in showers',
+    to: '/services/bathroom-remodeling/curbless-roll-in-showers/'
+  }, {
+    label: 'Bathroom remodeling',
+    to: '/services/bathroom-remodeling/'
+  }, {
+    label: 'Bathtub replacement',
+    to: '/services/bathroom-remodeling/bathtub-replacement/'
+  }, {
+    label: 'Water heater replacement cost',
+    to: '/guides/water-heater-replacement-cost-florida/'
+  }, {
+    label: 'Bathroom remodel cost',
+    to: '/guides/bathroom-remodel-cost/'
+  }]
 };

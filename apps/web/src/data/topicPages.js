@@ -31,6 +31,26 @@ import { drivewayCostPage } from './batch4/drivewayCost.js';
 import { epoxyCostPage } from './batch4/epoxyCost.js';
 import { acCostPage } from './batch4/acCost.js';
 import { walkInTubCostPage } from './batch4/walkInTubCost.js';
+import { sewerPage } from './batch5/sewer.js';
+import { cabinetPage } from './batch5/cabinets.js';
+import { sunroomCostPage } from './batch5/sunroom.js';
+import { additionCostPage } from './batch5/addition.js';
+import { tubShowerCostPage } from './batch5/tubShower.js';
+import { enclosurePage } from './batch6/enclosure.js';
+import { paintingSarasotaPage } from './batch6/painting.js';
+import { sliderPage } from './batch6/sliders.js';
+import { wholeHomeTampaPage } from './batch6/wholeHome.js';
+import { drywallTampaPage } from './batch6/drywall.js';
+import { refacingSarasotaPage } from './batch7/refacingSarasota.js';
+import { gcTampaPage } from './batch7/gcTampa.js';
+import { concreteTampaPage } from './batch7/concreteTampa.js';
+import { concreteSarasotaPage } from './batch7/concreteSarasota.js';
+import { drywallBrandonPage } from './batch7/drywallBrandon.js';
+import { stuccoBradentonPage } from './batch8/stuccoBradenton.js';
+import { stuccoSarasotaPage } from './batch8/stuccoSarasota.js';
+import { wholeHomeLwrPage } from './batch8/wholeHomeLwr.js';
+import { wholeHomeClearwaterPage } from './batch8/wholeHomeClearwater.js';
+import { doorsSarasotaPage } from './batch8/doorsSarasota.js';
 
 const mergeDepth = (...maps) => {
     const out = {};
@@ -62,7 +82,7 @@ const withDepth = (page) => {
     };
 };
 
-const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
+const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, sewerPage, cabinetPage, sunroomCostPage, additionCostPage, tubShowerCostPage, enclosurePage, paintingSarasotaPage, sliderPage, wholeHomeTampaPage, drywallTampaPage, refacingSarasotaPage, gcTampaPage, concreteTampaPage, concreteSarasotaPage, drywallBrandonPage, stuccoBradentonPage, stuccoSarasotaPage, wholeHomeLwrPage, wholeHomeClearwaterPage, doorsSarasotaPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];

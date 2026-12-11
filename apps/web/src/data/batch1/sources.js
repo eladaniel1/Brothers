@@ -33,4 +33,5 @@ export const BRADENTON = 'https://www.cityofbradenton.com/';
 export const LARGO = 'https://www.largo.com/';
 
 export const DATE = '2026-12-11';
-export const byline = 'By Brothers Remodelers · Updated December 2026 · Florida CGC1542451';
+export const byline = 'Technically Reviewed by Daniel Alejandro Cardenas Romero, Florida Certified General Contractor (CGC1542451)';
+export const credentialNote = 'Active Florida DBPR license CGC1542451. Daniel Alejandro Cardenas Romero qualifies Republic Renovations Inc, doing business as Brothers Remodelers.';
