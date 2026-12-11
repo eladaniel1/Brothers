@@ -1,0 +1,120 @@
+import { DATE, DBPR, FBC, S720, SARASOTA_CITY, SARASOTA_CO, byline } from '../batch5/sources.js';
+
+const sources = [
+    { href: SARASOTA_CITY, label: 'City of Sarasota' },
+    { href: SARASOTA_CO, label: 'Sarasota County' },
+    { href: S720, label: 'Florida Statutes section 720.3035' },
+    { href: FBC, label: 'Florida Building Commission' },
+    { href: DBPR, label: 'Florida DBPR license detail for CGC1542451' },
+];
+
+export const stuccoSarasotaPage = {
+    path: '/services/stucco/sarasota/',
+    kind: 'city',
+    date: DATE,
+    h1: 'Stucco Repair in Sarasota, FL',
+    metaTitle: 'Stucco Repair in Sarasota, FL | Brothers Remodelers',
+    metaDescription: 'Stucco repair in Sarasota for salt-air spalling, band cracks, and parapet cracks. HOA color match on Siesta Key and Palmer Ranch. CGC1542451.',
+    serviceType: 'Stucco repair',
+    serviceName: 'Stucco',
+    defaultCity: 'Sarasota County',
+    image: '/images/stucco-arch.webp',
+    imageAlt: 'A stucco band and arch on a coastal house',
+    photo: '/images/stucco-texture.webp',
+    photoAlt: 'Close view of a stucco finish after repair',
+    crumbs: [
+        { label: 'Stucco', to: '/services/stucco' },
+        { label: 'Sarasota' },
+    ],
+    hero: '',
+    byline,
+    bylineNote: '',
+    answerHeading: 'Who repairs stucco in Sarasota?',
+    answer: 'Brothers Remodelers repairs stucco in Sarasota under CGC1542451, including salt-air spalling, cracks in decorative bands, and parapet cracks. Siesta Key, Bird Key, and Palmer Ranch associations can require a color match that is separate from the building permit. Elastomeric coatings are used where the product sheet allows them. The written proposal after the walk-through is the price.',
+    stats: [
+        { num: 'Salt air', label: 'Spalling is cut back to sound material before a new coat' },
+        { num: 'Bands', label: 'Decorative bands and parapets crack for different reasons' },
+        { num: 'HOA color', label: 'Association review is not the building permit' },
+        { num: 'CGC1542451', label: 'Florida certified general contractor' },
+    ],
+    sections: [
+        {
+            h2: 'Salt air, spalls, and a wall that is still sound',
+            blocks: [
+                { p: ['The parent service is ', { t: 'stucco', to: '/services/stucco/' }, '. A full repaint after the wall is sound is ', { t: 'painters in Sarasota', to: '/services/painting/sarasota/' }, '. This page is the repair: loose stucco, exposed steel, and cracks that a coating alone will not bridge honestly. Salt air drives moisture to metal lath, to accessories, and to reinforcing in a bond beam. The steel expands and the stucco pops off. The repair cuts back to sound coat, treats or replaces the metal the detail calls for, and builds the coats back. A skim over a pop that is still rusting returns as a larger pop.'] },
+                { p: 'Decorative bands and foam shapes are where water sits. A crack along the top of a band is often a joint that was never tooled to shed water. Parapet cracks are the top of the wall, exposed on both sides, and they wet the rooms below when the coping and the roof side are open. Those are different patches from a hairline in the field of a mainland wall. The proposal separates them.' },
+                { p: 'Hairline shrinkage can be sealed and coated when the body of the wall is hard. An elastomeric masonry coating is used when the manufacturer lists that use. It is a thick film and the wrong product where the sheet says the wall must breathe or where the crack is structural. Acrylic coatings are the other path. The product name is in the proposal, with the number of coats.' },
+            ],
+        },
+        {
+            h2: 'Associations, the city, and the county',
+            blocks: [
+                { p: ['Siesta Key, Bird Key, and many mainland streets inside the city are ', { t: 'City of Sarasota', href: SARASOTA_CITY }, ' when a permit exists. Palmer Ranch and much of the area south and east of the city limits are ', { t: 'Sarasota County', href: SARASOTA_CO }, '. A color change alone usually needs no building permit. Rebuilding a field, replacing lath, or opening a parapet can. The code edition on a filed permit is the one in effect on the application date.'] },
+                { p: ['An association applies its recorded architectural standards under ', { t: 'section 720.3035', href: S720 }, '. On Bird Key, Siesta Key, and Palmer Ranch that review can require a color match to the existing wall or to an approved book. The approval is in hand before the finish is ordered. It is not a substitute for a building permit, and a building permit is not a substitute for the association. We track both when both apply.'] },
+                { p: 'Access on the key is part of the price when the association limits hours, elevators, or where a mixer can sit. A mainland ranch in the county usually does not carry that line. Mixing those logistics is how a stucco bid looks cheap and then slips. Plants, pavers, and a pool cage that we have to work around are noted on the walk-through.' },
+                {
+                    table: {
+                        caption: 'Sarasota stucco conditions and who else reviews them',
+                        columns: ['Condition', 'Typical repair', 'Building desk', 'Association'],
+                        rows: [
+                            ['Spall with rust', 'Cut back, treat metal, new coats', 'City or county if the wall is rebuilt', 'Color match if the elevation is visible'],
+                            ['Band or foam crack', 'Shed water, then patch and coat', 'Often no permit for a surface repair', 'Sample on the wall'],
+                            ['Parapet crack', 'Coping and both faces', 'Permit if the wall is opened', 'Roof-side access rules'],
+                            ['Hairline in a sound field', 'Seal and the named coating', 'Usually none', 'Book color before the order'],
+                        ],
+                    },
+                },
+            ],
+        },
+        {
+            h2: 'How the Sarasota price is written',
+            blocks: [
+                { p: 'Elevations, the spalls, whether bands and parapets are included, the coating, and whether the whole wall is recoated so a patch does not flash in coastal light. Scaffolding on a three-story key house is a line. Painting the field after the repair can stay on this proposal or move to the Sarasota painting page. The documents say which.' },
+                { p: 'Workmanship is warranted for two years under CGC1542451. The coating warranty is the manufacturer sheet. Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. A new pop from steel that was left in the wall is our repair. A new leak from a coping the scope excluded is not. The proposal draws that line before the work.' },
+                { sources },
+            ],
+        },
+        {
+            h2: 'Coastal light, cure, and a match you can stand next to',
+            blocks: [
+                { p: 'We mark every spall on the elevation before the price is final. A wall that looks fine from the sidewalk can be a field of hollow spots when it is tapped. The price is for the spots we found, with a unit price for any that appear once the loose coat is off. That unit price is written. It is not a blank check, and it is not a surprise.' },
+                { p: 'Metal accessories that are gone are replaced with accessories meant for a coastal wall. A new corner bead of the wrong metal repeats the pop. Fasteners and lath, where the wall is frame, are the ones the detail names. Block walls get a bond coat to sound masonry, not to dust.' },
+                { p: 'Bands are rebuilt so the top sheds. A flat band that holds water will crack the new finish on the same line. Parapets are looked at from the roof side. If the coping is open, the stucco face is only half the leak. The proposal says whether the coping is in this contract.' },
+                { p: 'New stucco cures before an elastomeric coating. Coastal sun does not replace the manufacturer wait, and a green coat under a thick film traps water. The schedule includes the cure. Owners who need a house coated before a listing date see that date in the proposal, not as a promise that chemistry will hurry.' },
+                { p: 'Color is sampled on the wall in Sarasota daylight. Salt and sun fade the field, so a factory match to the original chip is often darker than the wall next to it. If the association requires a book color, that chip governs. If the owner wants the patch to disappear, the field is recoated. Both choices are legitimate. They are different prices.' },
+                { p: 'Caulk at windows and at penetrations is cut out and replaced where the repair is supposed to keep water out. A bead over a failed joint fails again, faster on a key house than inland. Primer goes on bare patches. The finish is continuous.' },
+                { p: 'Closeout is the product sheet, the association approval if there was one, and the warranty note. Two years of workmanship covers the patches and the coating we applied. You can confirm the license on the DBPR record below. Bradenton stucco is the Manatee page. This page is Sarasota salt air, bands, parapets, and the associations that watch the color.' },
+                { p: 'Bird Key and Siesta Key access is not a Palmer Ranch driveway. A mixer, a scaffold, and the hour the association allows work are written before the start. A mainland county wall can be coated on a normal weekday without an elevator reservation. The repair itself, cut back to sound coat and a named product, does not change. What changes is the day it can happen and who has to approve the color. If the parapet coping is excluded, that exclusion is on the first page of the proposal, because a dry face over a wet top is a callback we would rather not schedule. The license on the contract is still CGC1542451 either side of the city limit.' },
+                { p: 'We also look at the bottom of the wall, where irrigation and a planted bed hold moisture against the stucco. A spall at chair height on the Gulf side is salt and steel. A spall at the soil line can be the bed. Cutting the plantings back is sometimes the owner, sometimes us, and the proposal says which. Recoating a wall and leaving the sprinkler aimed at it spends the warranty in one season. The same walk notes window heads, where a hairline often starts, and whether the crack is in the finish only. Finish-only cracks are a coating. Cracks that offset the block are a different conversation, and they are not priced as paint.' },
+            ],
+        },
+    ],
+    quoteHeading: 'Get a Sarasota stucco price',
+    quoteText: 'Tell us the neighborhood and whether you are seeing spalls, band cracks, or a parapet. We tap the wall and send a line-item proposal.',
+    cta: 'Request a stucco estimate',
+    faqs: [
+        { q: 'Do you repair stucco in Sarasota?', a: 'Yes, under CGC1542451, in the city and in unincorporated Sarasota County, including the islands and Palmer Ranch.' },
+        { q: 'What is spalling?', a: 'Stucco that has popped off because metal behind it rusted and expanded. The repair cuts back to sound material and deals with the metal. A skim over active rust comes back.' },
+        { q: 'Why do bands crack?', a: 'Water sits on a flat decorative band. The joint opens. The repair has to shed water, not only fill the line.' },
+        { q: 'What about parapet cracks?', a: 'The top of the wall is wet from both sides. Coping and the roof face are part of the leak. The proposal says whether coping is included.' },
+        { q: 'Is elastomeric the same as paint?', a: 'It is a thick masonry coating that can bridge hairline cracks when the sheet allows it. It is not the right film for every wall. The product is named.' },
+        { q: 'Do Siesta Key and Bird Key need HOA approval?', a: 'When the association has recorded standards, yes. Section 720.3035 is how those standards are applied. That review is separate from a building permit.' },
+        { q: 'Does Palmer Ranch use the city permit desk?', a: 'Palmer Ranch is largely unincorporated Sarasota County. The association is an additional reviewer. We confirm the parcel.' },
+        { q: 'Will a patch match faded stucco?', a: 'A spot repair on a sun-faded wall usually flashes. Recoating the field is how a patch disappears. The proposal says which you are buying.' },
+        { q: 'Is a color change a permit?', a: 'Usually no. Rebuilding a field, replacing lath, or opening a parapet can be. We separate those scopes.' },
+        { q: 'Do you paint the house too?', a: 'When the line says so. The Sarasota painting page is the full repaint. This page can stop at a sound, coated repair.' },
+        { q: 'How do you price hidden spalls?', a: 'The walk-through price covers what we tapped. A written unit price covers spots that appear once loose stucco is off.' },
+        { q: 'Can you work around a pool cage?', a: 'Yes. Access, plants, and the cage are on the walk-through. Key-house hour rules are a line when they exist.' },
+        { q: 'How soon can you coat new stucco?', a: 'After the cure the coating manufacturer requires. Sun on the key does not replace that wait.' },
+        { q: 'What warranty covers the repair?', a: 'Two years on workmanship under CGC1542451, plus the coating sheet. Steel left in the wall is our repair. An excluded coping leak is not.' },
+        { q: 'Can the repair be financed?', a: 'Yes, through Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval.' },
+    ],
+    related: [
+        { label: 'Stucco', to: '/services/stucco/' },
+        { label: 'Painters in Sarasota', to: '/services/painting/sarasota/' },
+        { label: 'Stucco repair in Bradenton', to: '/services/stucco/bradenton/' },
+        { label: 'Stucco in Tampa', to: '/services/stucco/tampa/' },
+        { label: 'Painting', to: '/services/painting/' },
+        { label: 'Home additions', to: '/services/home-additions/' },
+    ],
+};

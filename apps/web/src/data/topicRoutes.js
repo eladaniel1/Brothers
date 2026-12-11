@@ -54,6 +54,16 @@ export const topicRoutes = [
     '/services/doors/impact-sliding-glass-doors',
     '/services/whole-home-remodeling/tampa',
     '/services/drywall/tampa',
+    '/services/cabinet-refacing/sarasota',
+    '/services/general-contracting/tampa',
+    '/services/concrete-foundations/tampa',
+    '/services/concrete-foundations/sarasota',
+    '/services/drywall/brandon',
+    '/services/stucco/bradenton',
+    '/services/stucco/sarasota',
+    '/services/whole-home-remodeling/lakewood-ranch',
+    '/services/whole-home-remodeling/clearwater',
+    '/services/doors/sarasota',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -111,6 +121,16 @@ export const topicIndex = [
     { group: 'Services', label: 'Impact sliding glass doors', to: '/services/doors/impact-sliding-glass-doors/', blurb: 'Florida Product Approval for sliders outside the High Velocity Hurricane Zone.' },
     { group: 'Cities', label: 'Whole-home remodel in Tampa', to: '/services/whole-home-remodeling/tampa/', blurb: 'City Accela or Hillsborough County, depending on the parcel, in one sequence.' },
     { group: 'Cities', label: 'Drywall repair in Tampa', to: '/services/drywall/tampa/', blurb: 'Water damage, texture, and a named finish level in the city or the county.' },
+    { group: 'Cities', label: 'Cabinet refacing in Sarasota', to: '/services/cabinet-refacing/sarasota/', blurb: 'New doors on sound Sarasota boxes. Soft boxes are replaced. Condo and HOA rules included.' },
+    { group: 'Cities', label: 'General contractor in Tampa', to: '/services/general-contracting/tampa/', blurb: 'City Accela or Hillsborough County, with licensed specialty trade partners in one sequence.' },
+    { group: 'Cities', label: 'Concrete contractors in Tampa', to: '/services/concrete-foundations/tampa/', blurb: 'Slabs, stem walls, aprons, and patios. Sandy soils, vapor barrier, city or county inspection.' },
+    { group: 'Cities', label: 'Concrete contractors in Sarasota', to: '/services/concrete-foundations/sarasota/', blurb: 'High-water-table slabs, lanai pours, and pool decks. City or county permits.' },
+    { group: 'Cities', label: 'Drywall repair in Brandon', to: '/services/drywall/brandon/', blurb: 'Brandon, Valrico, and Riverview. County permits, moisture-resistant board, texture match.' },
+    { group: 'Cities', label: 'Stucco repair in Bradenton', to: '/services/stucco/bradenton/', blurb: 'Three-coat on block, hairline versus structural cracks, city or Manatee County.' },
+    { group: 'Cities', label: 'Stucco repair in Sarasota', to: '/services/stucco/sarasota/', blurb: 'Salt-air spalling, bands, parapets, and association color match.' },
+    { group: 'Cities', label: 'Home remodeling in Lakewood Ranch', to: '/services/whole-home-remodeling/lakewood-ranch/', blurb: 'Manatee or Sarasota County permit, plus HOA and CDD review, in one sequence.' },
+    { group: 'Cities', label: 'Home remodeling in Clearwater', to: '/services/whole-home-remodeling/clearwater/', blurb: 'Coastal ranches and split-levels, wind-borne debris, and the FEMA 50 percent rule.' },
+    { group: 'Cities', label: 'Door installation in Sarasota', to: '/services/doors/sarasota/', blurb: 'Impact entry, French, and sliding doors with a Florida Product Approval for the opening.' },
 ];
 
 export const hubLinks = {
@@ -124,6 +144,7 @@ export const hubLinks = {
             link('Outdoor kitchens', '/services/outdoor-kitchens/'),
             link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
             link('Cabinet refacing in Tampa', '/services/cabinet-refacing/tampa/'),
+            link('Cabinet refacing in Sarasota', '/services/cabinet-refacing/sarasota/'),
             link('Countertop installation', '/services/kitchen-remodeling/countertop-installation/'),
             link('Cabinet installation', '/services/kitchen-remodeling/cabinet-installation/'),
         ],
@@ -221,6 +242,8 @@ export const hubLinks = {
         heading: 'Stucco pages',
         links: [
             link('Stucco in Tampa', '/services/stucco/tampa/'),
+            link('Stucco repair in Bradenton', '/services/stucco/bradenton/'),
+            link('Stucco repair in Sarasota', '/services/stucco/sarasota/'),
             link('Painting in Tampa', '/services/painting/tampa/'),
             link('Home additions in Tampa', '/services/home-additions/tampa/'),
         ],
@@ -257,6 +280,8 @@ export const hubLinks = {
     'concrete-foundations': {
         heading: 'Concrete pages',
         links: [
+            link('Concrete in Tampa', '/services/concrete-foundations/tampa/'),
+            link('Concrete in Sarasota', '/services/concrete-foundations/sarasota/'),
             link('Foundation repair cost', '/guides/foundation-repair-cost-florida/'),
             link('FEMA 50 percent rule', '/guides/fema-50-percent-rule/'),
             link('Driveways', '/services/driveways/'),
@@ -277,6 +302,7 @@ export const hubLinks = {
         heading: 'Door pages',
         links: [
             link('Impact sliding glass doors', '/services/doors/impact-sliding-glass-doors/'),
+            link('Door installation in Sarasota', '/services/doors/sarasota/'),
             link('Windows', '/services/windows/'),
             link('Impact windows', '/services/windows/impact-windows/'),
             link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
@@ -286,6 +312,7 @@ export const hubLinks = {
         heading: 'Drywall pages',
         links: [
             link('Drywall repair in Tampa', '/services/drywall/tampa/'),
+            link('Drywall repair in Brandon', '/services/drywall/brandon/'),
             link('Painting in Tampa', '/services/painting/tampa/'),
             link('Whole-home remodel in Tampa', '/services/whole-home-remodeling/tampa/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
@@ -304,7 +331,10 @@ export const hubLinks = {
         heading: 'Whole-home pages',
         links: [
             link('Whole-home remodeling', '/services/whole-home-remodeling/'),
+            link('General contractor in Tampa', '/services/general-contracting/tampa/'),
             link('Whole-home remodel in Tampa', '/services/whole-home-remodeling/tampa/'),
+            link('Home remodeling in Lakewood Ranch', '/services/whole-home-remodeling/lakewood-ranch/'),
+            link('Home remodeling in Clearwater', '/services/whole-home-remodeling/clearwater/'),
             link('Home addition cost', '/guides/home-addition-cost-florida/'),
             link('Remodeling costs in Tampa Bay', '/guides/remodeling-cost-tampa-bay/'),
             link('Kitchen remodel cost', '/guides/kitchen-remodel-cost/'),
@@ -323,13 +353,31 @@ export const cityHubLinks = {
         link('Home additions in Tampa', '/services/home-additions/tampa/'),
         link('Whole-home remodel in Tampa', '/services/whole-home-remodeling/tampa/'),
         link('Drywall repair in Tampa', '/services/drywall/tampa/'),
-    ],
-    'st-petersburg': [
-        link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
+        link('General contractor in Tampa', '/services/general-contracting/tampa/'),
+        link('Concrete in Tampa', '/services/concrete-foundations/tampa/'),
     ],
     sarasota: [
         link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
         link('Painters in Sarasota', '/services/painting/sarasota/'),
+        link('Cabinet refacing in Sarasota', '/services/cabinet-refacing/sarasota/'),
+        link('Concrete in Sarasota', '/services/concrete-foundations/sarasota/'),
+        link('Stucco repair in Sarasota', '/services/stucco/sarasota/'),
+        link('Door installation in Sarasota', '/services/doors/sarasota/'),
+    ],
+    bradenton: [
+        link('Stucco repair in Bradenton', '/services/stucco/bradenton/'),
+    ],
+    brandon: [
+        link('Drywall repair in Brandon', '/services/drywall/brandon/'),
+    ],
+    clearwater: [
+        link('Home remodeling in Clearwater', '/services/whole-home-remodeling/clearwater/'),
+    ],
+    'lakewood-ranch': [
+        link('Home remodeling in Lakewood Ranch', '/services/whole-home-remodeling/lakewood-ranch/'),
+    ],
+    'st-petersburg': [
+        link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
     ],
     'palm-harbor': [
         link('Kitchen remodeling in Palm Harbor', '/services/kitchen-remodeling/palm-harbor/'),

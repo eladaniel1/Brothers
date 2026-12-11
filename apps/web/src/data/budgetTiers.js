@@ -33,6 +33,16 @@ const byPath = {
     '/services/doors/impact-sliding-glass-doors/': mid,
     '/services/whole-home-remodeling/tampa/': major,
     '/services/drywall/tampa/': small,
+    '/services/cabinet-refacing/sarasota/': mid,
+    '/services/general-contracting/tampa/': major,
+    '/services/concrete-foundations/tampa/': mid,
+    '/services/concrete-foundations/sarasota/': mid,
+    '/services/drywall/brandon/': small,
+    '/services/stucco/bradenton/': small,
+    '/services/stucco/sarasota/': small,
+    '/services/whole-home-remodeling/lakewood-ranch/': major,
+    '/services/whole-home-remodeling/clearwater/': major,
+    '/services/doors/sarasota/': mid,
 };
 
 export const budgetForPath = (path) => {
