@@ -35,7 +35,7 @@ export const sunroomCostPage = {
     byline,
     bylineNote: NOTE,
     answerHeading: 'How much does a sunroom addition cost in Tampa Bay?',
-    answer: 'The June 20, 2025 Cost vs. Value specification is a 200-square-foot sunroom on a slab, with footings, post-and-beam framing, and glazed walls and roof. The 2014 report listed that project at $72,034 in Des Moines, not in Sarasota. The written on-site proposal sets the price for this house.',
+    answer: 'The June 20, 2025 Cost vs. Value specification is a 200-square-foot sunroom on a slab, with footings, post-and-beam framing, and glazed walls and roof. The 2014 report listed that project at $72,034 in Des Moines, not in Sarasota. The written on-site proposal sets the exact price for your house.',
     stats: [
         { num: '$72,034', label: '2014 Cost vs. Value sunroom job cost, Des Moines market, not Sarasota' },
         { num: '200 sq ft', label: 'The June 20, 2025 published specification size' },

@@ -36,7 +36,7 @@ export const additionCostPage = {
     byline,
     bylineNote: NOTE,
     answerHeading: 'How much does a home addition cost in Tampa Bay?',
-    answer: 'The 2025 Cost vs. Value Sarasota market prices a midrange primary-suite addition at $165,185 and an upscale suite at $339,565. The June 20, 2025 midrange spec is a 24-by-16-foot suite over a crawlspace. A Tampa Bay slab is a different foundation. The written proposal sets the price for this house.',
+    answer: 'The 2025 Cost vs. Value Sarasota market prices a midrange primary-suite addition at $165,185 and an upscale suite at $339,565. The June 20, 2025 midrange spec is a 24-by-16-foot suite over a crawlspace. A Tampa Bay slab is a different foundation. The written on-site proposal sets the exact price for your house.',
     stats: [
         { num: '$165,185', label: 'Midrange primary suite, Sarasota market, Cost vs. Value 2025' },
         { num: '$339,565', label: 'Upscale primary suite, same Sarasota market and year' },

@@ -31,7 +31,7 @@ export const cabinetPage = {
     byline,
     bylineNote: '',
     answerHeading: 'What is cabinet installation, as distinct from refacing?',
-    answer: 'Cabinet installation in Tampa Bay and Sarasota means new boxes, stock, semi-custom, or custom, set level on walls checked for moisture. Brothers Remodelers installs those boxes under CGC1542451. Refacing keeps the old boxes and is a different page. The written proposal after the layout is measured is the price.',
+    answer: 'Cabinet installation in Tampa Bay and Sarasota means new boxes, stock, semi-custom, or custom, set level on walls checked for moisture. Refacing keeps the old boxes and is a different page. Boxes are leveled before the counters are templated, so the slab matches the run that is standing.',
     stats: [
         { num: 'New boxes', label: 'This page is installation, not door replacement on old boxes' },
         { num: 'Level first', label: 'Walls and floors are checked before the first box is hung' },

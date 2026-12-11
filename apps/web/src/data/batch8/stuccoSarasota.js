@@ -30,7 +30,7 @@ export const stuccoSarasotaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who repairs stucco in Sarasota?',
-    answer: 'Brothers Remodelers repairs stucco in Sarasota under CGC1542451, including salt-air spalling, cracks in decorative bands, and parapet cracks. Siesta Key, Bird Key, and Palmer Ranch associations can require a color match that is separate from the building permit. Elastomeric coatings are used where the product sheet allows them. The written proposal after the walk-through is the price.',
+    answer: 'Stucco repair in Sarasota covers salt-air spalling, cracks in decorative bands, and parapet cracks. Siesta Key, Bird Key, and Palmer Ranch associations can require a color match that is separate from the building permit. Elastomeric coatings are used only where the product sheet allows them.',
     stats: [
         { num: 'Salt air', label: 'Spalling is cut back to sound material before a new coat' },
         { num: 'Bands', label: 'Decorative bands and parapets crack for different reasons' },

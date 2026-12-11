@@ -84,7 +84,7 @@ export const acCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does AC replacement cost in Tampa Bay and Sarasota?',
-  answer: "The 2025 Cost vs. Value Sarasota market prices HVAC electrification at $19,382. The June 22, 2025 specification removes a fossil-fuel furnace and metal ducts and installs a 48,000 Btu heat pump with five indoor units for a 2,000-square-foot house. It is not a condenser-only swap. The written proposal sets this house's price.",
+  answer: "The 2025 Cost vs. Value Sarasota market prices HVAC electrification at $19,382. The June 22, 2025 specification removes a fossil-fuel furnace and metal ducts and installs a 48,000 Btu heat pump with five indoor units for a 2,000-square-foot house. It is not a condenser-only swap. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '14.3',
     label: 'Southeast SEER2 for a split air conditioner under 45,000 Btu/h, installed since 2023'

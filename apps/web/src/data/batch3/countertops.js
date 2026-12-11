@@ -60,7 +60,7 @@ export const countertopPage = {
   byline,
   bylineNote: "",
   answerHeading: 'Which countertop makes sense in a humid Gulf Coast kitchen?',
-  answer: "Countertop installation in Tampa Bay and Sarasota is a templated slab of quartz, granite, quartzite, or porcelain, cut after the cabinets are set. Brothers Remodelers coordinates the template and the set under CGC1542451. A licensed plumbing specialty trade partner reconnects the sink. The written proposal after we measure the cabinets is the price.",
+  answer: "Countertop installation in Tampa Bay and Sarasota is a templated slab of quartz, granite, quartzite, or porcelain, cut after the cabinets are set. A licensed plumbing specialty trade partner reconnects the sink. The template is taken from the finished cabinet run, including an island overhang that may need support.",
   stats: [{
     num: '4 slabs',
     label: 'Quartz, granite, quartzite, and porcelain, compared on this page'

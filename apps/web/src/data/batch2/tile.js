@@ -44,8 +44,8 @@ export const tilePage = {
   hero: "",
   byline,
   bylineNote: "",
-  answerHeading: 'What does tile installation cost in a Tampa Bay or Sarasota house?',
-  answer: "Tile installation on a Tampa Bay or Sarasota slab starts with flatness, a crack-isolation plan, and the mortar the tile needs, not with the carton. Brothers Remodelers sets the floor under CGC1542451. Wet rooms get a waterproofing layer before the tile. The written proposal after the walk-through is the price.",
+  answerHeading: 'What goes into a lasting tile installation in Tampa Bay?',
+  answer: "Tile installation on a Tampa Bay or Sarasota slab starts with flatness, a crack-isolation plan, and the mortar the tile needs, not with the carton. Wet rooms get a waterproofing layer before the tile. Large-format tile needs a flatter slab than a small mosaic, and that prep is part of the install.",
   stats: [{
     num: 'CGC1542451',
     label: 'Florida certified general contractor on the contract'

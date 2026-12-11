@@ -78,7 +78,7 @@ export const showerDoorPage = {
   byline,
   bylineNote: "",
   answerHeading: 'What kind of shower door belongs on a Tampa Bay or Sarasota bath?',
-  answer: "A shower door in Tampa Bay and Sarasota is tempered safety glass, templated after the tile is finished, in a frameless, semi-frameless, or bypass style. Brothers Remodelers installs the door under CGC1542451. The curb or the curbless pan decides the bottom detail. The written proposal after the opening is measured is the price.",
+  answer: "A shower door in Tampa Bay and Sarasota is tempered safety glass, templated after the tile is finished, in a frameless, semi-frameless, or bypass style. The curb or the curbless pan decides the bottom detail. Hinges land on blocking, so the glass is ordered only after the tile is set.",
   stats: [{
     num: '60 in',
     label: 'Height in the residential code that makes shower glazing a hazardous location'
@@ -222,7 +222,7 @@ export const showerDoorPage = {
       p: ["We do not publish a dollar per door. Width, height, thickness, coating, and whether the wall has to be opened for blocking are the lines.", {
         t: 'DBPR record',
         href: DBPR
-      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026. That date and the application-date rule are on the ', {
+      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) has been in effect since Dec 31, 2026. That date and the application-date rule are on the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' site and in ', {

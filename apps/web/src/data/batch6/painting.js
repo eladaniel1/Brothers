@@ -29,7 +29,7 @@ export const paintingSarasotaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who paints houses in Sarasota?',
-    answer: 'Brothers Remodelers paints Sarasota houses under CGC1542451, on the island and inland. The work is wash, stucco repair, primer, and a coating meant for salt air and sun. An HOA color approval is separate from any building permit. The written proposal after the walk-through is the price.',
+    answer: 'Sarasota painting is a wash, stucco repair, primer, and a coating meant for salt air and sun, on the island and inland. An HOA color approval is separate from any building permit. The City of Sarasota and unincorporated Sarasota County are different desks when a permit exists.',
     stats: [
         { num: 'Stucco', label: 'Most exteriors here are masonry, not wood lap siding' },
         { num: 'Salt and sun', label: 'Barrier-island walls and inland walls are not the same exposure' },

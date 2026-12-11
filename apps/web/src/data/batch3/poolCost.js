@@ -63,7 +63,7 @@ export const poolCostPage = {
   date: DATE,
   h1: 'Inground Pool Cost in Florida: Construction Prices for Tampa Bay & Sarasota',
   metaTitle: 'Inground Pool Cost in Tampa Bay & Sarasota (Florida) | Brothers Remodelers',
-  metaDescription: 'Inground pool cost drivers in Tampa Bay and Sarasota: shell, water table, barrier rules, and deck. The written proposal is the price.',
+  metaDescription: 'Inground pool cost drivers in Tampa Bay and Sarasota: shell, water table, barrier rules, and deck. The on-site visit sets the scope.',
   serviceType: 'Inground pool',
   serviceName: 'Pools',
   defaultCity: 'Hillsborough County',
@@ -81,7 +81,7 @@ export const poolCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does an inground pool cost in Tampa Bay and Sarasota?',
-  answer: "No 2025 Cost vs. Value Sarasota project prices an inground pool. That report's backyard patio, a different project, is $49,259 in the Sarasota market, and it is not a shell, a barrier, or dewatering. The written on-site proposal sets this pool's price.",
+  answer: "No 2025 Cost vs. Value Sarasota project prices an inground pool. That report's backyard patio, a different project, is $49,259 in the Sarasota market, and it is not a shell, a barrier, or dewatering. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '4 ft',
     label: 'Minimum outside height of a residential pool barrier in section 515.29'
@@ -89,8 +89,8 @@ export const poolCostPage = {
     num: '1 of 5',
     label: 'Safety features, at least one required by section 515.27 before final inspection'
   }, {
-    num: 'Dec 31, 2026',
-    label: 'Florida Building Code 9th Edition effective date'
+    num: 'Patio row',
+    label: 'The $49,259 Sarasota figure is a backyard patio, not a pool shell'
   }, {
     num: 'Written bid',
     label: 'The only local price. This page does not invent a shell dollar'
@@ -148,7 +148,7 @@ export const poolCostPage = {
       p: ["The building code the inspector enforces is more specific than the statute’s four-foot sentence.", {
         t: 'Chapter 45',
         href: POOL_CH
-      }, ' for the edition it prints. The 9th Edition (2026) takes effect December 31, 2026, and section 553.73 makes the permit-application date the switch. We design to the edition that application will be judged under, and we cite the ', {
+      }, ' for the edition it prints. The 9th Edition (2026) has been in effect since Dec 31, 2026, and section 553.73 makes the permit-application date the switch. We design to the edition that application will be judged under, and we cite the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' rather than assume the 8th Edition sentences are frozen forever.']

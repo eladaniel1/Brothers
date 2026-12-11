@@ -66,7 +66,7 @@ export const epoxyCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does an epoxy garage floor cost in Tampa Bay and Sarasota?',
-  answer: "Journal of Light Construction reported a one-car Quikrete epoxy kit at about 28 cents a square foot on April 14, 2014, and a 250-square-foot DaiHard kit retailing for under $130 on October 12, 2022. Those are shelf kits, not an installed Tampa Bay floor. The written on-site proposal sets this house's price.",
+  answer: "Journal of Light Construction reported a one-car Quikrete epoxy kit at about 28 cents a square foot on April 14, 2014, and a 250-square-foot DaiHard kit retailing for under $130 on October 12, 2022. Those are shelf kits, not an installed Tampa Bay floor. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: 'F2170',
     label: 'In-slab relative humidity test Building Science names for concrete moisture'
@@ -124,6 +124,7 @@ export const epoxyCostPage = {
       figure: {
         src: '/images/garage-section.webp',
         alt: 'House with a garage door and a concrete driveway',
+        // TODO: swap for CompanyCam job photo
         caption: 'The sunny garage door is where ultraviolet light and a hot tire meet the slab inside. This photo shows the outside of that kind of garage, not a finished coating.'
       }
     }]
@@ -189,7 +190,7 @@ export const epoxyCostPage = {
       p: ["An association in Lakewood Ranch or a condominium garage in St. Petersburg can restrict color, odor during cure, and the hours a grinder may run. We read that rule before we book the machine.", {
         t: 'DBPR record',
         href: DBPR
-      }, '. When a permit is actually required, the Florida Building Code edition is the one in force on the application date. The 9th Edition (2026) takes effect December 31, 2026, on the ', {
+      }, '. When a permit is actually required, the Florida Building Code edition is the one in force on the application date. The 9th Edition (2026) has been in effect since Dec 31, 2026, on the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' calendar and in ', {

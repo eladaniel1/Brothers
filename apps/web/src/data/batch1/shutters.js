@@ -13,7 +13,7 @@ const sources = [{
   label: 'Florida Building Commission annual report, FY 2025–2026'
 }, {
   href: ICC_FBC,
-  label: '2026 Florida Building Code, Building, Ninth Edition, effective date notice'
+  label: '2026 Florida Building Code, Building, Ninth Edition, in effect since Dec 31, 2026'
 }, {
   href: S553,
   label: 'Florida Statutes § 553.73'
@@ -50,8 +50,8 @@ export const shutterPage = {
   hero: "",
   byline,
   bylineNote: "",
-  answerHeading: 'Are hurricane shutters or impact windows the better buy in Tampa Bay?',
-  answer: "Hurricane shutters and impact windows are two code paths for opening protection in Tampa Bay and Sarasota, and they are not the same product or the same price. Brothers Remodelers installs impact windows under CGC1542451 and does not install shutters. Insurance credits are set by the insurer. The written proposal prices the openings we measure.",
+  answerHeading: 'How do hurricane shutters and impact windows differ in Tampa Bay?',
+  answer: "Hurricane shutters and impact windows are two code paths for opening protection in Tampa Bay and Sarasota, and they are not the same product. Brothers Remodelers installs impact windows and does not install shutters. Insurance credits are set by the insurer. The Florida Building Code, 9th Edition, has been in effect since Dec 31, 2026.",
   stats: [{
     num: 'Two paths',
     label: 'Impact glazing or an approved shutter, where the code requires opening protection'
@@ -59,8 +59,8 @@ export const shutterPage = {
     num: 'No percent',
     label: 'Statute requires insurer credits. It does not print your discount'
   }, {
-    num: 'Dec 31, 2026',
-    label: 'Effective date of the Florida Building Code, 9th Edition (2026)'
+    num: 'Outside HVHZ',
+    label: 'Miami-Dade and Broward are the High Velocity Hurricane Zone. These counties are not'
   }, {
     num: 'Impact glass',
     label: 'What Brothers Remodelers installs. Not shutters'
@@ -92,7 +92,7 @@ export const shutterPage = {
         href: FBC
       }, '.']
     }, {
-      p: ["The 9th Edition (2026) becomes effective December 31, 2026. The International Code Council listing for the 9th Edition building volume states that effective date, and the Florida Building Commission annual report for fiscal year 2025–2026 says the approved changes take effect that day.", {
+      p: ["The 9th Edition (2026) has been in effect since Dec 31, 2026. The International Code Council listing for the 9th Edition building volume records that date, and the Florida Building Commission annual report for fiscal year 2025–2026 says the approved changes have been in effect since Dec 31, 2026.", {
         t: 'section 553.73',
         href: S553
       }, '. Code notice: ', {
@@ -179,6 +179,7 @@ export const shutterPage = {
       figure: {
         src: '/images/patio-sliders.webp',
         alt: 'White stucco building with a sliding glass door and a small patio',
+        // TODO: swap for CompanyCam job photo
         caption: 'A sliding glass door is often the largest opening on the house. This photo is a door and a patio, not a rated shutter and not a product approval.'
       }
     }, {
@@ -211,7 +212,7 @@ export const shutterPage = {
     a: "It is the approval the building department looks for on a window, a door, or a shutter, matched to the design pressure of the wall. A famous label from a different pressure is not a substitute."
   }, {
     q: 'Will the 2026 code change this choice?',
-    a: "The 9th Edition takes effect December 31, 2026. The edition on the permit application date governs that permit."
+    a: "The 9th Edition has been in effect since Dec 31, 2026. The edition on the permit application date governs that permit."
   }, {
     q: 'What is My Safe Florida Home right now?',
     a: "It is the state program for wind-mitigation help, and the applicant portal was open when this page was updated. Grants and rules change. Check mysafeflhome. com before you subtract a grant from a bid. We will not print a grant amount."

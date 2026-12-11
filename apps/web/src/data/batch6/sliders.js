@@ -30,7 +30,7 @@ export const sliderPage = {
     byline,
     bylineNote: '',
     answerHeading: 'What is an impact sliding glass door here?',
-    answer: 'An impact sliding glass door in Tampa Bay and Sarasota is a tested panel and frame with a Florida Product Approval for the design pressure of that wall. Brothers Remodelers installs it under CGC1542451. Miami-Dade and Broward are the High Velocity Hurricane Zone. Our counties are outside it. The written proposal after the opening is measured is the price.',
+    answer: 'An impact sliding glass door in Tampa Bay and Sarasota is a tested panel and frame with a Florida Product Approval for the design pressure of that wall. Miami-Dade and Broward are the High Velocity Hurricane Zone. These five counties are outside it. A sill pan and end dams are part of the opening.',
     stats: [
         { num: 'Outside HVHZ', label: 'Hillsborough, Pinellas, Pasco, Manatee, and Sarasota are not the High Velocity Hurricane Zone' },
         { num: 'FL#', label: 'Florida Product Approval for the design pressure, named in the proposal' },

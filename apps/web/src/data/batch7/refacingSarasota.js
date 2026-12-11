@@ -29,7 +29,7 @@ export const refacingSarasotaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Can Sarasota kitchen cabinets be refaced?',
-    answer: 'Cabinet refacing in Sarasota keeps boxes that are still square and dry, and replaces the doors, drawer fronts, and hardware. Brothers Remodelers does that work under CGC1542451. Soft or swollen boxes are a new-box installation, not a reface. The written proposal after we open the sink base is the price.',
+    answer: 'Cabinet refacing in Sarasota keeps boxes that are still square and dry, and replaces the doors, drawer fronts, and hardware. Soft or swollen boxes are a new-box installation, not a reface. Thermofoil that is already peeling at the dishwasher or the range is replaced, not glued back down.',
     stats: [
         { num: 'Doors only', label: 'Refacing when the boxes pass a moisture and square check' },
         { num: 'Sink base', label: 'The first place Gulf humidity shows up in a kitchen' },

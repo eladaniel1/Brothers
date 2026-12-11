@@ -63,7 +63,7 @@ export const generatorCostPage = {
   date: DATE,
   h1: 'Whole-House Generator Cost in Florida: Installed Prices for Tampa Bay & Sarasota',
   metaTitle: 'Whole-House Generator Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-  metaDescription: 'Whole-house generator cost in Tampa Bay and Sarasota: fuel, transfer switch, flood elevation, and permits. The written proposal is the price.',
+  metaDescription: 'Whole-house generator cost in Tampa Bay and Sarasota: fuel, transfer switch, flood elevation, and permits. The on-site visit sets the scope.',
   serviceType: 'Whole-house generator',
   serviceName: 'Electrical',
   defaultCity: 'Hillsborough County',
@@ -81,7 +81,7 @@ export const generatorCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does a whole-house generator cost in Tampa Bay and Sarasota?',
-  answer: "The 2025 Cost vs. Value Sarasota market prices its backup-power project at $13,516. The June 20, 2025 specification is a 70-amp propane backup with an automatic transfer switch, assuming gas is already there, not every circuit in the house. The written on-site proposal sets this generator's price.",
+  answer: "The 2025 Cost vs. Value Sarasota market prices its backup-power project at $13,516. The June 20, 2025 specification is a 70-amp propane backup with an automatic transfer switch, assuming gas is already there, not every circuit in the house. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '5 ft',
     label: 'NFPA 37 clearance from wall openings and from combustible walls, with the exceptions in the standard'
@@ -89,8 +89,8 @@ export const generatorCostPage = {
     num: 'ATS',
     label: 'Automatic transfer switch, the DOE description of how the house stays off the utility lines'
   }, {
-    num: 'Dec 31, 2026',
-    label: 'Florida Building Code 9th Edition effective date'
+    num: '70 amp',
+    label: 'June 20, 2025 propane backup spec, not every circuit in the house'
   }, {
     num: 'Written bid',
     label: 'The only local price. A wattage sticker is not an installed cost'
@@ -144,6 +144,7 @@ export const generatorCostPage = {
       figure: {
         src: '/images/hvac-house.webp',
         alt: 'A one-story house with an outdoor air conditioner, the motor load a generator calculation has to include',
+        // TODO: swap for CompanyCam job photo
         caption: 'The air conditioner is usually the load that decides whether “whole house” is true. Photo already in the Brothers Remodelers library. Not labeled here as a specific job address.'
       }
     }]
@@ -186,7 +187,7 @@ export const generatorCostPage = {
       }, ', and the ', {
         t: 'City of Sarasota',
         href: SARASOTA_CITY
-      }, '. The Florida Building Code edition is the one in force on the application date. The 9th Edition (2026) takes effect December 31, 2026. That is the ', {
+      }, '. The Florida Building Code edition is the one in force on the application date. The 9th Edition (2026) has been in effect since Dec 31, 2026. That is the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' date, under ', {

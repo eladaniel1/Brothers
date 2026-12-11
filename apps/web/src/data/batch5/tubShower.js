@@ -32,7 +32,7 @@ export const tubShowerCostPage = {
     byline,
     bylineNote: NOTE,
     answerHeading: 'How much does a tub to shower conversion cost?',
-    answer: 'The 2025 Cost vs. Value Sarasota market prices a universal-design bath at $41,630. That project updates a small bath and includes a zero-threshold shower in place of a tub. It is not a conversion price by itself. The written on-site proposal sets the price for this house.',
+    answer: 'The 2025 Cost vs. Value Sarasota market prices a universal-design bath at $41,630. That project updates a small bath and includes a zero-threshold shower in place of a tub. It is not a conversion price by itself. The written on-site proposal sets the exact price for your house.',
     stats: [
         { num: '$41,630', label: 'Universal-design bath, Sarasota market, Cost vs. Value 2025' },
         { num: '$26,113', label: 'Midrange bath in the same table, which still includes a tub' },
@@ -45,7 +45,7 @@ export const tubShowerCostPage = {
             blocks: [
                 { p: ['The 2025 Sarasota market prices a universal-design bathroom remodel at $41,630 and a midrange bathroom remodel at $26,113. Both numbers are on the ', { t: '2025 Sarasota Cost vs. Value page', href: CVV }, '. The midrange project is a small bath that still includes a tub. The universal-design project is a wheelchair-accessible update of a 5-by-7-foot bath that includes a zero-threshold shower. It also includes the rest of that room, not a tub swap alone. Using $41,630 as the price of every alcove conversion in Clearwater or Bradenton would misread the row.'] },
                 { p: ['The install page for the work, without the cost comparison, is ', { t: 'tub to shower conversion', to: '/services/bathroom-remodeling/tub-to-shower-conversion/' }, '. A zero-threshold pan has its own page, ', { t: 'curbless and roll-in showers', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' }, '. Glass is ', { t: 'shower door installation', to: '/services/bathroom-remodeling/shower-door-installation/' }, '. Keeping a tub is ', { t: 'bathtub replacement', to: '/services/bathroom-remodeling/bathtub-replacement/' }, '.'] },
-                { p: 'Brothers Remodelers coordinates the bathroom under CGC1542451. A licensed plumbing specialty trade partner sets the drain and the valve. The written proposal is the price after the alcove and the slab are seen.' },
+                { p: 'Brothers Remodelers coordinates the bathroom under CGC1542451. A licensed plumbing specialty trade partner sets the drain and the valve. The price is set after the alcove and the slab are seen.' },
             ],
         },
         {

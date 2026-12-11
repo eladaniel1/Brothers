@@ -31,7 +31,7 @@ export const stuccoBradentonPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who repairs stucco in Bradenton?',
-    answer: 'Brothers Remodelers repairs stucco in Bradenton and Manatee County under CGC1542451. Hairline shrinkage and structural cracks differ on three-coat block and on wood-frame lath. Weeping screeds and elastomeric coatings go where the wall calls for them. City of Bradenton and Manatee County are different permit desks. The written proposal after the walk-through is the price.',
+    answer: 'Stucco repair in Bradenton and Manatee County treats hairline shrinkage and structural cracks as different scopes on three-coat block and on wood-frame lath. Weeping screeds and elastomeric coatings go where the wall calls for them. The City of Bradenton and Manatee County are different permit desks.',
     stats: [
         { num: 'Block or frame', label: 'The repair matches the wall that is actually there' },
         { num: 'Crack type', label: 'Hairline shrinkage is not a structural crack' },

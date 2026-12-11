@@ -48,7 +48,7 @@ export const walkInTubCostPage = {
   date: DATE,
   h1: 'Walk-In Tub Cost in Florida: Installed Prices for Tampa Bay & Sarasota Homes',
   metaTitle: 'Walk-In Tub Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-  metaDescription: 'Walk-in tub cost drivers in Tampa Bay and Sarasota versus a curbless shower: fill, drain, and power. The written proposal is the price.',
+  metaDescription: 'Walk-in tub cost drivers in Tampa Bay and Sarasota versus a curbless shower: fill, drain, and power. The on-site visit sets the scope.',
   serviceType: 'Walk-in tub',
   serviceName: 'Bathroom Remodeling',
   defaultCity: 'Hillsborough County',
@@ -66,7 +66,7 @@ export const walkInTubCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does a walk-in tub cost in Tampa Bay and Sarasota?',
-  answer: "The 2025 Cost vs. Value Sarasota market prices a midrange bath that still includes a standard tub at $26,113 and a universal-design bath that removes the tub for a curbless shower at $41,630. A walk-in tub is neither project. The written on-site proposal sets this install's price.",
+  answer: "The 2025 Cost vs. Value Sarasota market prices a midrange bath that still includes a standard tub at $26,113 and a universal-design bath that removes the tub for a curbless shower at $41,630. A walk-in tub is neither project. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '$41,630',
     label: '2025 Sarasota universal-design bathroom job cost, a whole room, not a tub'
@@ -182,7 +182,7 @@ export const walkInTubCostPage = {
       p: ['Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. We do not describe the tub as a medical device, and we do not bill an insurer for it. The license on the coordination is CGC1542451, on the ', {
         t: 'DBPR record',
         href: DBPR
-      }, '. The Florida Building Code edition is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026, which the ', {
+      }, '. The Florida Building Code edition is the one in force on the permit-application date. The 9th Edition (2026) has been in effect since Dec 31, 2026, which the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' and ', {

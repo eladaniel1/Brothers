@@ -33,7 +33,7 @@ export const wholeHomeTampaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who remodels a whole house in Tampa?',
-    answer: 'Brothers Remodelers remodels whole houses in Tampa under CGC1542451, in one permitted sequence. City lots go through Accela. A Tampa mailing address in unincorporated Hillsborough goes through the county. Licensed specialty trade partners do plumbing, electrical, and HVAC. The written proposal after the walk-through is the price.',
+    answer: 'A whole-house remodel in Tampa runs as one permitted sequence. City lots go through Accela. A Tampa mailing address in unincorporated Hillsborough goes through the county. Licensed specialty trade partners do plumbing, electrical, and HVAC. Rough inspections have to pass before insulation and drywall.',
     stats: [
         { num: 'Accela', label: 'City of Tampa permit portal when the lot is inside the city' },
         { num: 'County', label: 'Unincorporated Hillsborough, even with a Tampa mailing address' },

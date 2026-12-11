@@ -72,7 +72,7 @@ export const foundationCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does foundation repair cost in Tampa Bay and Sarasota?',
-  answer: "NAHB's Let's Talk Dirt white paper says nationwide it costs an average of over $50,000 to investigate and repair a structural failure caused by fill dirt, and that in some states the average exceeds $100,000. That is a national fill-failure figure, not a Tampa Bay crack price. The engineer-sealed proposal sets this house.",
+  answer: "NAHB's Let's Talk Dirt white paper says nationwide it costs an average of over $50,000 to investigate and repair a structural failure caused by fill dirt, and that in some states the average exceeds $100,000. That is a national fill-failure figure, not a Tampa Bay crack price. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: 'Karst',
     label: 'The limestone geology USGS describes under west-central Florida'
@@ -102,6 +102,7 @@ export const foundationCostPage = {
       figure: {
         src: '/images/concrete-rebar.webp',
         alt: 'Steel reinforcement being placed before a concrete pour',
+        // TODO: swap for CompanyCam job photo
         caption: 'Reinforcement belongs in new structural concrete. A repair uses the steel the sealed plan calls for. Photo: Lintang Samudera / Pexels.'
       }
     }]

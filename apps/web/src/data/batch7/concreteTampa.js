@@ -37,7 +37,7 @@ export const concreteTampaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who places concrete in Tampa?',
-    answer: 'Brothers Remodelers places concrete in Tampa under CGC1542451: monolithic slabs, stem walls, driveway aprons, and patios. Sandy soils and karst pockets are why the subgrade and the vapor barrier are specified before the truck is ordered. City inspections apply inside the city. The written proposal after the site visit is the price.',
+    answer: 'Concrete in Tampa includes monolithic slabs, stem walls, driveway aprons, and patios. Sandy soils and karst pockets are why the subgrade and the vapor barrier are specified before the truck is ordered. City inspections apply inside the city. Unincorporated Hillsborough is a county inspection even with a Tampa mailing address.',
     stats: [
         { num: 'Slab or stem', label: 'The foundation type is named from the soil and the drawing' },
         { num: 'Vapor barrier', label: 'Under-slab moisture is a detail, not a finish coat' },

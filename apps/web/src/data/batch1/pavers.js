@@ -44,8 +44,8 @@ export const paverPage = {
   hero: "",
   byline,
   bylineNote: "",
-  answerHeading: 'What does a paver patio cost in Tampa Bay?',
-  answer: "A paver patio or pool deck in Tampa Bay and Sarasota is the base, the edge restraint, and the drainage, not the carton price of the paver. Brothers Remodelers builds the hardscape under CGC1542451. A licensed pool specialty trade partner does the shell and the bond. The written proposal after we see the yard is the price.",
+  answerHeading: 'What goes into a paver patio that lasts in Tampa Bay?',
+  answer: "A paver patio or pool deck in Tampa Bay and Sarasota is the base, the edge restraint, and the drainage, not the carton of the paver. A licensed pool specialty trade partner does the shell and the bond. The field sits on compacted base and bedding sand, held by an edge restraint.",
   stats: [{
     num: 'Base first',
     label: 'Sand without compaction is why pavers settle'
@@ -69,6 +69,7 @@ export const paverPage = {
       figure: {
         src: '/images/stock/brick-patio.webp',
         alt: 'Covered patio with square clay tiles, columns, and a metal roof',
+        // TODO: swap for CompanyCam job photo
         caption: 'Clay tile under a cover. This is a different surface from interlocking concrete pavers Photo: Alexander F Ungerer / Pexels.'
       }
     }, {

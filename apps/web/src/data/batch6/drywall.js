@@ -29,7 +29,7 @@ export const drywallTampaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who repairs drywall in Tampa?',
-    answer: 'Brothers Remodelers repairs drywall in Tampa under CGC1542451, including water damage, texture match, and Level 4 or Level 5 finishes. Greenboard and purple board are for wet rooms, not a slogan. The city or the county is confirmed from the parcel. The written proposal after we see the stain is the price.',
+    answer: 'Drywall repair in Tampa covers water damage, texture match, and Level 4 or Level 5 finishes. Greenboard and purple board are for wet rooms, not a slogan. The city or the county is confirmed from the parcel. A stain is not painted until the water source is stopped.',
     stats: [
         { num: 'Level 4 or 5', label: 'The finish level is named before the board is hung' },
         { num: 'Wet rooms', label: 'Greenboard or glass-mat board where the assembly calls for it' },

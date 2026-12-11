@@ -33,7 +33,7 @@ export const wholeHomeLwrPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who remodels a Lakewood Ranch house?',
-    answer: 'Brothers Remodelers remodels Lakewood Ranch houses under CGC1542451 as one whole-home sequence. The community spans Manatee County and Sarasota County, so the parcel picks the building department. HOA and CDD architectural review is a separate approval. Open walls, kitchens, baths, and floors are one scope. The written proposal after the walk-through is the price.',
+    answer: 'Home remodeling in Lakewood Ranch is one whole-home sequence. The community spans Manatee County and Sarasota County, so the parcel picks the building department. HOA and CDD architectural review is a separate approval from that permit. Open walls, kitchens, baths, and floors are one scope.',
     stats: [
         { num: 'Two counties', label: 'The parcel is Manatee or Sarasota, and that county permits it' },
         { num: 'HOA and CDD', label: 'Architectural review is not the building permit' },

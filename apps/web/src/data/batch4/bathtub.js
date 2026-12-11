@@ -69,7 +69,7 @@ export const bathtubPage = {
   byline,
   bylineNote: "",
   answerHeading: 'What does a bathtub replacement involve in a Tampa Bay or Sarasota house?',
-  answer: "Bathtub replacement in Tampa Bay and Sarasota puts a new alcove, drop-in, or freestanding tub on a drain that can take it, after the wall behind the surround is checked. Brothers Remodelers coordinates the bath under CGC1542451. A licensed plumbing specialty trade partner sets the drain and the valve. The written proposal is the price.",
+  answer: "Bathtub replacement in Tampa Bay and Sarasota puts a new alcove, drop-in, or freestanding tub on a drain that can take it, after the wall behind the surround is checked. A licensed plumbing specialty trade partner sets the drain and the valve. The valve is tested before the surround closes.",
   stats: [{
     num: 'Tub set',
     label: 'City of Tampa inspection that fills the tub to overflow before the walls close'
@@ -149,7 +149,7 @@ export const bathtubPage = {
       }, ' page. Financing, when the bath is larger than the tub, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. The license on the job is CGC1542451, which you can read on the ', {
         t: 'DBPR record',
         href: DBPR
-      }, '. The Florida Building Code edition is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026. That date is on the ', {
+      }, '. The Florida Building Code edition is the one in force on the permit-application date. The 9th Edition (2026) has been in effect since Dec 31, 2026. That date is on the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' site and in ', {
@@ -206,7 +206,7 @@ export const bathtubPage = {
     a: "A same-place alcove with a dry wall is a short sequence: demo, set, inspection, surround. A drain move, a wet wall, a freestanding tub, or an association shutoff changes the calendar. We write the days after the visit."
   }, {
     q: 'Does the Florida Building Code edition change the tub?',
-    a: "The edition in force on the permit-application date is the one that applies. The 9th Edition (2026) takes effect December 31, 2026. A tub set in a house is still a plumbing and waterproofing job under whichever edition the application date selects."
+    a: "The edition in force on the permit-application date is the one that applies. The 9th Edition (2026) has been in effect since Dec 31, 2026. A tub set in a house is still a plumbing and waterproofing job under whichever edition the application date selects."
   }, {
     q: 'What warranty covers the new tub?',
     a: "Two years on workmanship under CGC1542451. The tub shell carries the manufacturer warranty we hand you at closeout. Financing on a larger bathroom, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval."

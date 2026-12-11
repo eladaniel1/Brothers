@@ -66,7 +66,7 @@ export const windowsCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does window replacement cost in Tampa Bay and Sarasota?',
-  answer: "The 2025 Cost vs. Value Report prices Sarasota vinyl window replacement at $20,688 and wood replacement at $25,754. Each row is ten 3-by-5-foot insulated double-hung windows, with exterior trim wrapped and interior trim left in place, not impact glass. The written on-site proposal sets this house's price.",
+  answer: "The 2025 Cost vs. Value Report prices Sarasota vinyl window replacement at $20,688 and wood replacement at $25,754. Each row is ten 3-by-5-foot insulated double-hung windows, with exterior trim wrapped and interior trim left in place, not impact glass. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '$20,688',
     label: 'Vinyl window row, Sarasota market, Cost vs. Value 2025'
@@ -77,8 +77,8 @@ export const windowsCostPage = {
     num: '$25,754',
     label: 'Wood window row, same Sarasota market and year'
   }, {
-    num: 'Dec 31, 2026',
-    label: 'Florida Building Code 9th Edition effective date'
+    num: 'Ten windows',
+    label: 'The 2025 vinyl and wood rows are ten 3-by-5 windows, not impact glass'
   }],
   sections: [{
     h2: 'What the Sarasota benchmark actually prices',
@@ -141,7 +141,7 @@ export const windowsCostPage = {
         href: SARASOTA_CITY
       }, ' portal is only for lots inside that city.']
     }, {
-      p: ["The Florida Building Commission annual report for fiscal year 2025–2026 states that the approved changes for the Florida Building Code, 9th Edition (2026), become effective December 31, 2026.", {
+      p: ["The Florida Building Commission annual report for fiscal year 2025–2026 states that the approved changes for the Florida Building Code, 9th Edition (2026), have been in effect since Dec 31, 2026.", {
         t: 'section 553.73(7)(d)',
         href: S553
       }, '. The commission report is on ', {
@@ -228,7 +228,7 @@ export const windowsCostPage = {
     a: "Yes. It is an alteration. The city or the county that owns the parcel reviews it. We file it. A Tampa mailing address is not automatically the City of Tampa. Unincorporated Hillsborough, Pinellas, Pasco, Manatee, and Sarasota use the county."
   }, {
     q: 'Which Florida Building Code edition applies?',
-    a: "The edition in effect on the permit-application date, under section 553.73(7)(d). The 9th Edition (2026) becomes effective December 31, 2026, according to the Florida Building Commission annual report. A permit filed before that date stays on the edition in force that day."
+    a: "The edition in effect on the permit-application date, under section 553.73(7)(d). The 9th Edition (2026) has been in effect since Dec 31, 2026, according to the Florida Building Commission annual report. The edition on the application date is the one that governs."
   }, {
     q: 'How long does window replacement take?',
     a: "The schedule follows the opening count, the lead time of an approved unit in the right size, the stucco or buck repairs, and the inspection. We write it after the measure."

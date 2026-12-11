@@ -32,7 +32,7 @@ export const enclosurePage = {
     byline,
     bylineNote: '',
     answerHeading: 'What is a pool enclosure in Tampa Bay?',
-    answer: 'A pool enclosure in Tampa Bay and Sarasota is an engineered aluminum screen cage over the water and the deck, permitted for wind. It is not a conditioned sunroom. Brothers Remodelers coordinates the cage under CGC1542451. The written proposal after the lot is measured is the price.',
+    answer: 'A pool enclosure in Tampa Bay and Sarasota is an engineered aluminum screen cage over the water and the deck, permitted for wind. It is not a conditioned sunroom. Screen is not an impact-rated wall. Conditioning that space later is a sunroom permit, not a cage repair.',
     stats: [
         { num: 'Screen', label: 'A cage sheds rain and insects. It is not air-conditioned space' },
         { num: 'Engineered', label: 'Wind design is stamped for the address' },

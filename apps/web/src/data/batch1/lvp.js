@@ -30,7 +30,7 @@ export const lvpPage = {
   date: DATE,
   h1: 'Luxury Vinyl Plank (LVP) Flooring in Tampa Bay & Sarasota',
   metaTitle: 'Luxury Vinyl Plank Flooring in Tampa Bay & Sarasota | Brothers Remodelers',
-  metaDescription: 'Luxury vinyl plank on Tampa Bay and Sarasota slabs: moisture tests, waterproof cores, heat at sliders, and condo sound rules. Written proposal. CGC1542451.',
+  metaDescription: 'Luxury vinyl plank on Tampa Bay and Sarasota slabs: moisture tests, waterproof cores, heat at sliders, and condo sound rules. CGC1542451.',
   serviceType: 'Luxury vinyl plank flooring',
   serviceName: 'Flooring',
   defaultCity: 'Hillsborough County',
@@ -51,7 +51,7 @@ export const lvpPage = {
   byline,
   bylineNote: "",
   answerHeading: 'Is luxury vinyl plank a good floor in Florida?',
-  answer: "Luxury vinyl plank is a waterproof-style floor for slab houses in Tampa Bay and Sarasota, installed only after a moisture test and a flatness check. Brothers Remodelers coordinates the floor under license CGC1542451. The line-item proposal after the walk-through is the price, including transitions, baseboards, and any slab repair the test shows.",
+  answer: "Luxury vinyl plank is a waterproof-style floor for slab houses in Tampa Bay and Sarasota, installed only after a moisture test and a flatness check. Transitions, baseboards, and slab repair the test shows are part of the same install. Heat at a slider can soften a thin wear layer, so the product is chosen for that exposure.",
   stats: [{
     num: 'ASTM F2170',
     label: 'In-slab relative humidity test named by flooring practice'

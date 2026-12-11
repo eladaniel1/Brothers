@@ -35,7 +35,7 @@ export const sewerPage = {
     byline,
     bylineNote: NOTE,
     answerHeading: 'How much does sewer line replacement cost in Tampa Bay?',
-    answer: 'A June 2024 EPA plan for Chaparral, New Mexico, put a private sewer lateral plus septic decommission at about $2,500 to $5,000. That is a New Mexico connection figure, not a cast-iron replacement under a Tampa Bay slab. The written on-site proposal sets the price for this house.',
+    answer: 'A June 2024 EPA plan for Chaparral, New Mexico, put a private sewer lateral plus septic decommission at about $2,500 to $5,000. That is a New Mexico connection figure, not a cast-iron replacement under a Tampa Bay slab. The written on-site proposal sets the exact price for your house.',
     stats: [
         { num: '$2,500–$5,000', label: 'EPA June 2024 private lateral and septic decommission figure, New Mexico, not a local bid' },
         { num: 'Camera first', label: 'The video decides liner, burst, or open trench' },
@@ -47,7 +47,7 @@ export const sewerPage = {
             h2: 'What the published range is, and what it is not',
             blocks: [
                 { p: ['The opening range is from a June 2024 U.S. EPA community plan, EPA-830-R-24-004, written for Chaparral, New Mexico. In that plan, constructing a private sewer lateral and decommissioning a septic tank can cost approximately $2,500 to $5,000, and the same document also says the cost can run from $2,500 to more than $5,000 depending on the property. Read it here: ', { t: 'Chaparral solutions plan', href: EPA_LATERAL }, '. It is a connection-and-abandonment figure for that community. It is not a price to line or replace cast iron under a slab in Tampa, St. Petersburg, or Sarasota.'] },
-                { p: 'A building sewer on a Gulf Coast lot adds facts that New Mexico connection estimate does not carry. The pipe may run under a monolithic slab, through sandy soil, under a driveway apron, and into a public main that the city or the county owns. A right-of-way tap is a separate permit from the plumbing permit inside the lot. The written proposal lists those lines after a camera survey, not before.' },
+                { p: 'A building sewer on a Gulf Coast lot adds facts that New Mexico connection estimate does not carry. The pipe may run under a monolithic slab, through sandy soil, under a driveway apron, and into a public main that the city or the county owns. A right-of-way tap is a separate permit from the plumbing permit inside the lot. The scope lists those lines after a camera survey, not before.' },
                 { p: ['The coordinating service is ', { t: 'plumbing', to: '/services/plumbing/' }, '. Brothers Remodelers schedules the visit under CGC1542451. A licensed plumbing specialty trade partner runs the camera, pulls the plumbing permit, and does the pipe. You can verify the contractor license on the ', { t: 'DBPR record', href: DBPR }, '.'] },
             ],
         },

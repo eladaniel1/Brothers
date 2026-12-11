@@ -78,7 +78,7 @@ export const garageCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does a garage door replacement cost in Tampa Bay?',
-  answer: "The 2025 Cost vs. Value Report prices a Sarasota garage-door replacement at $5,302. That June 20, 2025 specification is a 16-by-7-foot four-section steel door, foam insulated to at least R-12, on new tracks, reusing the opener. It is not a wind-rated Florida door. The written on-site proposal sets this house's price.",
+  answer: "The 2025 Cost vs. Value Report prices a Sarasota garage-door replacement at $5,302. That June 20, 2025 specification is a 16-by-7-foot four-section steel door, foam insulated to at least R-12, on new tracks, reusing the opener. It is not a wind-rated Florida door. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '$5,302',
     label: 'Garage door row, Sarasota market, Cost vs. Value 2025'
@@ -150,7 +150,7 @@ export const garageCostPage = {
         href: SARASOTA_CO
       }, '. The parcel decides. A Tampa mailing address does not.']
     }, {
-      p: ["The 9th Edition of the Florida Building Code (2026) becomes effective December 31, 2026, according to the commission annual report. Section 553.73(7)(d) makes the edition in effect on the permit-application date the edition that governs that permit.", {
+      p: ["The 9th Edition of the Florida Building Code (2026) has been in effect since Dec 31, 2026, according to the commission annual report. Section 553.73(7)(d) makes the edition in effect on the permit-application date the edition that governs that permit.", {
         t: 'floridabuilding.org',
         href: FBC_REPORT
       }, '. The statute is ', {
@@ -216,7 +216,7 @@ export const garageCostPage = {
     a: "Yes. The door is part of the wind resistance of the house."
   }, {
     q: 'Which building code edition applies in 2026?',
-    a: "The edition in effect on the permit-application date, under section 553.73(7)(d). The 9th Edition (2026) becomes effective December 31, 2026. A permit filed before that date stays on the edition in force that day."
+    a: "The edition in effect on the permit-application date, under section 553.73(7)(d). The 9th Edition (2026) has been in effect since Dec 31, 2026. The edition on the application date is the one that governs."
   }, {
     q: 'Will a new garage door lower my insurance?',
     a: "Section 627.0629 requires insurers to offer discounts for windstorm mitigation, and opening protection is part of that. The discount is the carrier filing."

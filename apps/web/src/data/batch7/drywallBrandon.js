@@ -30,7 +30,7 @@ export const drywallBrandonPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who repairs drywall in Brandon?',
-    answer: 'Brothers Remodelers repairs drywall in Brandon, Valrico, and Riverview under CGC1542451. Those places are unincorporated Hillsborough County. Water is stopped before new board goes up. Mold-resistant board, Level 4 or Level 5, and a texture match are named in the scope. The written proposal after we see the wall is the price.',
+    answer: 'Drywall repair in Brandon, Valrico, and Riverview covers humidity and water damage. Those places are unincorporated Hillsborough County. Water is stopped before new board goes up. Mold-resistant board, Level 4 or Level 5, and a texture match are named before the mud starts.',
     stats: [
         { num: 'County', label: 'Brandon, Valrico, and Riverview are unincorporated Hillsborough' },
         { num: 'Leak first', label: 'New board waits until the water source is stopped' },

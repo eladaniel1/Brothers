@@ -51,7 +51,7 @@ export const tanklessPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does a tankless water heater cost installed in Tampa Bay?',
-  answer: "A September 2012 Department of Energy Building America guideline put new-construction initial cost at $1,160 for a conventional gas tankless heater and $1,760 for a condensing gas unit. Those are national industry averages for the equipment, not a Tampa Bay install. The written on-site proposal sets this house's price.",
+  answer: "A September 2012 Department of Energy Building America guideline put new-construction initial cost at $1,160 for a conventional gas tankless heater and $1,760 for a condensing gas unit. Those are national industry averages for the equipment, not a Tampa Bay install. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '0.82–0.94',
     label: 'Gas tankless energy factor in a 2012 DOE guide, not a 2026 bid'
@@ -88,6 +88,7 @@ export const tanklessPage = {
         alt: 'White storage water heater standing beside a washing machine in a laundry closet',
         width: 1600,
         height: 960,
+        // TODO: swap for CompanyCam job photo
         caption: 'A storage tank in a laundry closet. A tankless unit does not look like this and does not store 40 gallons. Photo: Alex Tyson / Pexels.'
       }
     }]
@@ -139,7 +140,7 @@ export const tanklessPage = {
         href: DBPR
       }, '.']
     }, {
-      p: ["The Florida Building Commission annual report for fiscal year 2025–2026 states that the approved changes for the Florida Building Code, 9th Edition (2026), become effective December 31, 2026.", {
+      p: ["The Florida Building Commission annual report for fiscal year 2025–2026 states that the approved changes for the Florida Building Code, 9th Edition (2026), have been in effect since Dec 31, 2026.", {
         t: 'section 553.73',
         href: S553
       }, ', and the commission report is on ', {
@@ -212,7 +213,7 @@ export const tanklessPage = {
     a: "Yes. It is plumbing work, and gas or new circuits add their own inspections. The city or the county that owns the parcel reviews it. We coordinate the filing. The plumbing specialty trade partner is the one licensed to do the piping."
   }, {
     q: 'Which Florida Building Code edition applies?',
-    a: "The edition in effect on the permit application date governs that permit, under Florida Statutes section 553.73(7)(d). The Florida Building Commission set the 9th Edition (2026) to become effective December 31, 2026."
+    a: "The edition in effect on the permit application date governs that permit, under Florida Statutes section 553.73(7)(d). The 9th Edition (2026) has been in effect since Dec 31, 2026."
   }, {
     q: 'How long does a tankless installation take?',
     a: "A straight swap with a usable gas line and vent is a shorter day than a line that has to be upsized across the house. We write the schedule after the measure."

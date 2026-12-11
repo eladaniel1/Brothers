@@ -70,7 +70,7 @@ export const waterHeaterPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does it cost to replace a water heater in Tampa Bay?',
-  answer: "A September 2012 Department of Energy Building America table put new-construction initial cost at $500 for an electric tank, $700 for a gas tank, $1,400 for a heat-pump tank, and $1,160 to $1,760 for gas tankless units. Those are national equipment averages, not a Tampa Bay install. The written proposal sets this house's price.",
+  answer: "A September 2012 Department of Energy Building America table put new-construction initial cost at $500 for an electric tank, $700 for a gas tank, $1,400 for a heat-pump tank, and $1,160 to $1,760 for gas tankless units. Those are national equipment averages, not a Tampa Bay install. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '0.63–0.95',
     label: 'Uniform Energy Factor range ENERGY STAR gives for most traditional heaters'
@@ -124,7 +124,7 @@ export const waterHeaterPage = {
   }, {
     h2: 'Pan, relief valve, and expansion on a Florida permit',
     blocks: [{
-      p: ["The 9th Edition (2026) Florida Building Code, Residential, Chapter 28, is the water-heater text we are quoting here. It takes effect December 31, 2026, according to the Florida Building Commission annual report."]
+      p: ["The 9th Edition (2026) Florida Building Code, Residential, Chapter 28, is the water-heater text we are quoting here. It has been in effect since Dec 31, 2026, according to the Florida Building Commission annual report."]
     }, {
       p: ["Where a storage tank sits in a place where a leak would cause damage, Chapter 28 requires a pan.", {
         t: 'Chapter 28, Water Heaters',
@@ -243,7 +243,7 @@ export const waterHeaterPage = {
     a: "Yes. It is plumbing work. The city or the county for the parcel reviews it. Clearwater, Bradenton, Tampa, St. Petersburg, and the unincorporated counties are not interchangeable. We coordinate the permit. A licensed plumbing specialty trade partner does the installation."
   }, {
     q: 'Which code edition will the inspector use?',
-    a: "The edition in effect on the day the permit application is filed, under section 553.73. The 9th Edition (2026) is effective December 31, 2026."
+    a: "The edition in effect on the day the permit application is filed, under section 553.73. The 9th Edition (2026) has been in effect since Dec 31, 2026."
   }, {
     q: 'How long does water heater replacement take?',
     a: "A same-location tank with parts on hand is a shorter visit than a heat pump that waits on a circuit, or a condo that waits on the association shutoff. The schedule is written after the visit."

@@ -96,7 +96,7 @@ export const inLawPage = {
   byline,
   bylineNote: "",
   answerHeading: 'Can you add a mother-in-law suite on a Tampa Bay or Sarasota lot?',
-  answer: "An in-law suite in Tampa Bay and Sarasota is an attached room, a detached cottage, or a garage conversion, and it is permitted living space when the jurisdiction allows it. Brothers Remodelers builds it under CGC1542451. Plumbing and electrical work are done by licensed specialty trade partners. The written proposal after we see the lot is the price.",
+  answer: "An in-law suite in Tampa Bay and Sarasota is an attached room, a detached cottage, or a garage conversion, and it is permitted living space when the jurisdiction allows it. Plumbing and electrical work are done by licensed specialty trade partners. A suite with its own kitchen and entrance is the ADU case, not an interior bedroom.",
   stats: [{
     num: '950 sq ft',
     label: 'Maximum size in the City of Tampa ADU standards guide'

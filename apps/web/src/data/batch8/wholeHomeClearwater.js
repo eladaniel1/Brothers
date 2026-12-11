@@ -33,7 +33,7 @@ export const wholeHomeClearwaterPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who remodels a Clearwater house?',
-    answer: 'Brothers Remodelers remodels Clearwater houses under CGC1542451, including Clearwater Beach, Island Estates, and Countryside. The usual house is a 1960s to 1980s ranch or split-level. Wind-borne debris protection and the FEMA 50 percent rule are checked before demolition is final. The City of Clearwater permits the work. The written proposal after the walk-through is the price.',
+    answer: 'Home remodeling in Clearwater includes Clearwater Beach, Island Estates, and Countryside. The usual house is a 1960s to 1980s ranch or split-level. Wind-borne debris protection and the FEMA 50 percent rule are checked before demolition is final. The City of Clearwater permits the work.',
     stats: [
         { num: '1960s–1980s', label: 'Ranch and split-level houses are the common starting point' },
         { num: 'Wind-borne debris', label: 'Opening protection is confirmed for the wall, outside the HVHZ' },

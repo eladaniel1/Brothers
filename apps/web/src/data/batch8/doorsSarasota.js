@@ -32,7 +32,7 @@ export const doorsSarasotaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who installs doors in Sarasota?',
-    answer: 'Brothers Remodelers installs doors in Sarasota under CGC1542451: impact entry doors, French doors, and impact sliding glass doors. Each unit needs a Florida Product Approval for that opening. Fiberglass, aluminum, and steel behave differently in salt air. The City of Sarasota and Sarasota County are different permit desks. The written proposal after the openings are measured is the price.',
+    answer: 'Door installation in Sarasota covers impact entry doors, French doors, and impact sliding glass doors. Each unit needs a Florida Product Approval for that opening. Fiberglass, aluminum, and steel behave differently in salt air. The City of Sarasota and Sarasota County are different permit desks.',
     stats: [
         { num: 'FL#', label: 'Florida Product Approval matched to the design pressure' },
         { num: 'Outside HVHZ', label: 'Sarasota is not Miami-Dade or Broward' },

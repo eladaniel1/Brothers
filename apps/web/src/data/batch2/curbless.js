@@ -54,7 +54,7 @@ export const curblessPage = {
   byline,
   bylineNote: "",
   answerHeading: 'Can a Florida slab take a curbless roll-in shower?',
-  answer: "A curbless roll-in shower in Tampa Bay and Sarasota is a recessed pan with a linear drain and a waterproof membrane, not a low curb with a new name. Brothers Remodelers builds that pan under CGC1542451. A licensed plumbing specialty trade partner sets the valve and the drain. The written proposal after we see the slab is the price.",
+  answer: "A curbless roll-in shower in Tampa Bay and Sarasota is a recessed pan with a linear drain and a waterproof membrane, not a low curb with a new name. A licensed plumbing specialty trade partner sets the valve and the drain. The slab is cut only when the existing tub drain cannot serve the new slope.",
   stats: [{
     num: '30 by 60',
     label: 'Minimum clear inches for a standard roll-in in the ADA Standards'

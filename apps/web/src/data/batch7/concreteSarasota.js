@@ -34,7 +34,7 @@ export const concreteSarasotaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who places concrete in Sarasota?',
-    answer: 'Brothers Remodelers places concrete in Sarasota under CGC1542451, including slabs where the water table is high, lanai pours, and pool-deck flatwork. Salt air is why reinforcing cover follows the drawing for that exposure. The City of Sarasota and unincorporated Sarasota County are different permit desks. The written proposal after the site visit is the price.',
+    answer: 'Concrete in Sarasota includes slabs where the water table is high, lanai pours, and pool-deck flatwork. Salt air is why reinforcing cover follows the drawing for that exposure. The City of Sarasota and unincorporated Sarasota County are different permit desks. A pool shell stays with a licensed pool contractor.',
     stats: [
         { num: 'High water', label: 'Dewatering and the slab section are decided before the truck' },
         { num: 'Cover', label: 'Salt air is why the steel stays inside the concrete the drawing requires' },

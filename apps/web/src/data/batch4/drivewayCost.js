@@ -57,7 +57,7 @@ export const drivewayCostPage = {
   date: DATE,
   h1: 'Driveway Cost in Florida: Concrete vs Pavers for Tampa Bay & Sarasota',
   metaTitle: 'Driveway Cost in Tampa Bay & Sarasota: Concrete vs Pavers | Brothers Remodelers',
-  metaDescription: 'Concrete, paver, and asphalt driveway cost drivers in Tampa Bay and Sarasota, including right-of-way aprons. The written proposal is the price.',
+  metaDescription: 'Concrete, paver, and asphalt driveway cost drivers in Tampa Bay and Sarasota, including right-of-way aprons. The on-site visit sets the scope.',
   serviceType: 'Driveway replacement',
   serviceName: 'Driveways',
   defaultCity: 'Hillsborough County',
@@ -75,7 +75,7 @@ export const drivewayCostPage = {
   byline,
   bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
   answerHeading: 'How much does a driveway cost in Tampa Bay and Sarasota?',
-  answer: "Consumer Reports, on May 31, 2006, put professional sealcoating of a 30-by-14-foot asphalt driveway that needs no patching at $100 to $200. That is a national sealcoat figure, not a new concrete or paver driveway in Tampa Bay. The written on-site proposal sets this replacement's price.",
+  answer: "Consumer Reports, on May 31, 2006, put professional sealcoating of a 30-by-14-foot asphalt driveway that needs no patching at $100 to $200. That is a national sealcoat figure, not a new concrete or paver driveway in Tampa Bay. The written on-site proposal sets the exact price for your house.",
   stats: [{
     num: '6 in',
     label: 'Minimum City of Tampa driveway apron thickness at the pre-pour inspection'
@@ -217,7 +217,7 @@ export const drivewayCostPage = {
       p: ['Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. The license is CGC1542451 on the ', {
         t: 'DBPR record',
         href: DBPR
-      }, '. The Florida Building Code edition, when a building permit is part of the job, is the one in force on the application date. The 9th Edition (2026) takes effect December 31, 2026, which the ', {
+      }, '. The Florida Building Code edition, when a building permit is part of the job, is the one in force on the application date. The 9th Edition (2026) has been in effect since Dec 31, 2026, which the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' and ', {

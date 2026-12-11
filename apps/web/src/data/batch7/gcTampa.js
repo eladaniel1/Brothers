@@ -33,7 +33,7 @@ export const gcTampaPage = {
     byline,
     bylineNote: '',
     answerHeading: 'Who is the general contractor for a Tampa remodel?',
-    answer: 'Brothers Remodelers is the general contractor for Tampa remodels under CGC1542451. City lots are permitted on Accela. A Tampa mailing address in unincorporated Hillsborough is a county permit. Plumbing, electrical, and HVAC are licensed specialty trade partners in one sequence. The written proposal after the walk-through is the price.',
+    answer: 'Brothers Remodelers is the general contractor for Tampa remodels. City lots are permitted on Accela. A Tampa mailing address in unincorporated Hillsborough is a county permit. Plumbing, electrical, and HVAC are licensed specialty trade partners in one sequence. Rough inspections pass before finishes.',
     stats: [
         { num: 'Accela', label: 'City of Tampa portal when the parcel is inside the city' },
         { num: 'County', label: 'Unincorporated Hillsborough even when the mail says Tampa' },
