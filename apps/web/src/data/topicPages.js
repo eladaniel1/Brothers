@@ -26,6 +26,11 @@ import { countertopPage } from './batch3/countertops.js';
 import { poolCostPage } from './batch3/poolCost.js';
 import { inLawPage } from './batch3/inLaw.js';
 import { generatorCostPage } from './batch3/generatorCost.js';
+import { bathtubPage } from './batch4/bathtub.js';
+import { drivewayCostPage } from './batch4/drivewayCost.js';
+import { epoxyCostPage } from './batch4/epoxyCost.js';
+import { acCostPage } from './batch4/acCost.js';
+import { walkInTubCostPage } from './batch4/walkInTubCost.js';
 
 const mergeDepth = (...maps) => {
     const out = {};
@@ -57,7 +62,7 @@ const withDepth = (page) => {
     };
 };
 
-const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
+const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];

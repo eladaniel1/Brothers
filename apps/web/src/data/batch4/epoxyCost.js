@@ -1,0 +1,168 @@
+import {
+    BSC_SLAB,
+    BSC_WATER,
+    DATE,
+    DBPR,
+    FBC,
+    HILLS,
+    MANATEE,
+    PASCO,
+    PINELLAS,
+    S553,
+    SARASOTA_CITY,
+    SARASOTA_CO,
+    TAMPA,
+    byline,
+} from './sources.js';
+
+const sources = [
+    { href: BSC_WATER, label: 'Building Science Corporation, slab moisture tests including ASTM F1869 and ASTM F2170' },
+    { href: BSC_SLAB, label: 'Building Science Corporation, BSI-003, concrete floor problems' },
+    { href: FBC, label: 'Florida Building Commission' },
+    { href: S553, label: 'Florida Statutes section 553.73, code edition by permit-application date' },
+    { href: DBPR, label: 'Florida DBPR license detail for CGC1542451' },
+    { href: TAMPA, label: 'City of Tampa' },
+    { href: HILLS, label: 'Hillsborough County' },
+    { href: PINELLAS, label: 'Pinellas County' },
+    { href: PASCO, label: 'Pasco County' },
+    { href: MANATEE, label: 'Manatee County' },
+    { href: SARASOTA_CO, label: 'Sarasota County' },
+    { href: SARASOTA_CITY, label: 'City of Sarasota' },
+];
+
+export const epoxyCostPage = {
+    path: '/guides/epoxy-garage-floor-cost-florida/',
+    kind: 'guide',
+    date: DATE,
+    h1: 'Epoxy Garage Floor Cost in Florida: Prices for Tampa Bay & Sarasota Garages',
+    metaTitle: 'Epoxy Garage Floor Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaDescription: 'Epoxy versus polyaspartic garage floor cost drivers on Tampa Bay slabs: moisture, grinding, and hot tires. The proposal is the price.',
+    serviceType: 'Garage floor coating',
+    serviceName: 'Epoxy Garage Floors',
+    defaultCity: 'Hillsborough County',
+    image: '/images/epoxy-garage.webp',
+    imageAlt: 'Residential garage interior with a concrete slab',
+    photo: '/images/concrete-texture.webp',
+    photoAlt: 'Close view of a cured concrete surface',
+    crumbs: [
+        { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
+        { label: 'Epoxy garage floor cost' },
+    ],
+    hero: 'A pricing guide for coating a garage slab in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. The kit price on a shelf is not the cost of a floor that stays stuck in August.',
+    byline,
+    bylineNote: 'This page does not publish a price per square foot. A two-car garage in Brandon and a three-car garage on a damp Sarasota slab are not the same job. The written proposal is the price. The coating service is the epoxy flooring page.',
+    answerHeading: 'How much does an epoxy garage floor cost in Tampa Bay and Sarasota?',
+    answer: 'The price is the line-item proposal after the slab is tested, not the price on a box kit. A garage in Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota sits on a concrete slab that can still be giving off moisture years after it was poured. Building Science Corporation describes two tests the flooring trade uses: a calcium-chloride dome test, ASTM F1869, which can swing with temperature and old coatings, and an in-slab relative-humidity test, ASTM F2170. A coating that ignores that moisture peels. The rest of the price is the prep the product sheet actually requires, usually diamond grinding rather than an acid etch on a hard-troweled slab, then the film itself: a 100-percent-solids epoxy, a polyaspartic, or a system that uses both. Hot tires and a west-facing door decide whether a soft or sun-sensitive film survives. Brothers Remodelers coordinates the work under CGC1542451. The workmanship warranty is two years.',
+    stats: [
+        { num: 'F2170', label: 'In-slab relative humidity test Building Science names for concrete moisture' },
+        { num: 'F1869', label: 'Calcium-chloride vapor test, which the same article calls erratic' },
+        { num: '100% solids', label: 'A product-sheet claim we require in writing, not a slogan on a kit' },
+        { num: 'Written bid', label: 'The only local price. This page does not invent a square-foot rate' },
+    ],
+    sections: [
+        {
+            h2: 'Polyaspartic, 100-percent-solids epoxy, and a box kit',
+            blocks: [
+                { p: 'Three products get called “epoxy” in a garage. Only one of them is a 100-percent-solids epoxy. The other two are a faster polyaspartic chemistry, and a waterborne or solvent kit sold by the can. They do not build the same film, they do not forgive the same slab, and they should not be priced as if the labor were identical.' },
+                {
+                    table: {
+                        caption: 'Garage floor coatings compared for Florida slabs',
+                        columns: ['System', 'What the film is', 'What it asks of the slab', 'Where it struggles in these garages'],
+                        rows: [
+                            ['100-percent-solids epoxy', 'A high-build resin the data sheet says has little or no carrier to evaporate', 'A clean, profiled surface and a moisture number the sheet accepts', 'A long cure in a closed garage, and ambering if the resin is left in direct sun'],
+                            ['Polyaspartic', 'A faster aliphatic chemistry, often used as the body or as the topcoat', 'The same profile, plus a crew that can place it before it sets', 'A short working time on a hot slab. Rushing it shows as roller marks'],
+                            ['Epoxy body, polyaspartic top', 'Build from the epoxy, sunlight resistance from the topcoat', 'Two products that the sheets say can be stacked', 'A topcoat applied before the body is ready, which wrinkles'],
+                            ['DIY kit', 'Whatever solids the can lists, often a thin film', 'The same moisture truth, which the can may mention in small type', 'Hot-tire pickup and peeling where the etch never opened the paste'],
+                        ],
+                    },
+                },
+                { p: 'A 100-percent-solids claim is a line on a technical data sheet, not a word on a store display. We attach the sheet to the proposal. If the sheet says 40 percent solids, or it will not say, we do not describe it as a high-build floor. Solids matter because the carrier that leaves the film is thickness you do not get to keep. A thin film over a Florida slab is the one that prints a tire and then lifts.' },
+                { p: 'Polyaspartic is the resin people choose when the car has to be back in the garage sooner, and when the door faces west and the afternoon sun sits on the floor. Many epoxy resins amber under ultraviolet light. An aliphatic topcoat is the usual product-sheet answer, and polyaspartic is one of those topcoats. It is also a body coat on its own. The tradeoff is working time. On a slab that has been sitting in a Tampa garage at ninety degrees, a fast resin can set before it is back-rolled. We schedule the placement for the temperature the sheet allows. We do not start a fast system at the hottest hour because the homeowner is leaving town.' },
+                { p: ['The coating work itself is ', { t: 'epoxy garage floors', to: '/services/epoxy-flooring/' }, '. Interior floors, tile, and plank are ', { t: 'flooring', to: '/services/flooring/' }, '. A garage coating is not luxury vinyl, and it is not a kitchen tile. If the concrete itself is cracked, settled, or heaved, read ', { t: 'concrete and foundations', to: '/services/concrete-foundations/' }, ' before you price a decorative film over a slab that is still moving.'] },
+            ],
+        },
+        {
+            h2: 'Moisture vapor, and why a pretty floor peels',
+            blocks: [
+                { p: ['Concrete holds water from the day it is cast, and a slab on grade can keep taking vapor from the ground. Building Science Corporation’s article on reading a house for water walks through the two tests finish-floor people argue about. The calcium-chloride dome, ASTM F1869, tapes a dish to the surface and weighs what the slab emits. The article says old coverings and temperature swings make that number erratic. The in-slab relative-humidity test, ASTM F2170, drills into the concrete and reads the humidity inside it. On one slab they describe, the lower part of the concrete was still near 95 percent relative humidity. The article is here: ', { t: 'water in the house', href: BSC_WATER }, '.'] },
+                { p: ['The same organization, in BSI-003, explains why a plastic sheet under a slab is there: to stop vapor rising from the soil into the concrete. When that sheet is missing, punctured, or the sand above it is wet, the slab is a wick. The insight is ', { t: 'BSI-003', href: BSC_SLAB }, '. A garage in a 1970s house in Clearwater or a 1990s slab in Wesley Chapel may or may not have that sheet. We do not guess from the year. We test. A coating maker’s data sheet then says what relative humidity or what emission rate that product will accept. A number over the sheet’s limit is not a floor we coat with the standard film. It is a moisture-control primer the sheet names, or it is a floor we do not coat.'] },
+                { p: 'A test on a Tuesday does not describe July. The Building Science article says these tests are a reading at the time they are taken, not a forecast. We still take them, because coating a slab that is already too wet is how the film blisters. We also look at the obvious sources: a gutter that dumps at the garage stem wall, a irrigation head aimed at the slab edge, a door that has been letting wind-driven rain sit on the concrete. Fixing the water is cheaper than recoating a blister. We will say so in the proposal when the stain on the slab is really a drainage problem outside.' },
+                {
+                    figure: {
+                        src: '/images/garage-section.webp',
+                        alt: 'House with a garage door and a concrete driveway',
+                        caption: 'The sunny garage door is where ultraviolet light and a hot tire meet the slab inside. This photo shows the outside of that kind of garage, not a finished coating. Not a documented Brothers Remodelers project.',
+                    },
+                },
+            ],
+        },
+        {
+            h2: 'Diamond grinding versus an acid etch',
+            blocks: [
+                { p: 'A coating sticks to a profile, a texture you can feel, not to a slick paste left by a power trowel. Florida garage slabs are often that slick. They were finished to look smooth, which is the opposite of what a resin wants. Acid etching is the method a kit’s instructions still print, because a homeowner can buy the acid. On a hard, tight, or previously sealed slab, acid sits on the surface, fumes, and does not open the paste. The floor looks clean and then the film peels in sheets the first hot month.' },
+                { p: 'Diamond grinding cuts a profile the data sheet can name, usually as a concrete surface profile number. It also removes the tire shine, the old sealer, and the loose cream that acid would have polished. Grinding makes dust. We contain it. We do not grind an attached garage into the house air and call that prep. The cost of grinding is a real line: the machine, the diamonds, the time, and the repair of cracks and spalls the grinder exposes. A quote that says “prep included” without saying grind or etch is a quote you cannot compare to one that names the profile.' },
+                { p: 'Cracks and spalls are not hidden by flake. A moving crack will telegraph. We fill what is stable and we honor what is still moving with a joint the system allows. A spall at the garage door track is a place the film will chip if the concrete edge is already gone. Patching that edge is part of a honest coat. Painting over it is how the door threshold looks tired in a year. If the slab has heaved, or a corner has dropped, the coating is the wrong first trade. The foundation conversation comes first.' },
+                {
+                    cards: [
+                        { tag: 'Grind', name: 'Profile the sheet names', fact: 'Diamonds open a hard-troweled Florida slab.', note: 'Dust control is part of the line, not an extra we invent later.' },
+                        { tag: 'Etch', name: 'Only if the sheet allows it', fact: 'Acid on a sealed or tight slab often does not open the paste.', note: 'A kit instruction is not a pass on a slab the resin maker rejects.' },
+                        { tag: 'Patch', name: 'Spalls before flake', fact: 'Flake does not rebuild a broken edge at the door track.', note: 'A moving crack is honored, not buried.' },
+                        { tag: 'Test', name: 'Moisture before resin', fact: 'F2170 or the method the sheet requires.', note: 'Over the limit means a different primer, or no coat.' },
+                    ],
+                },
+            ],
+        },
+        {
+            h2: 'Hot-tire pickup, UV, and the door that faces the sun',
+            blocks: [
+                { p: 'A car that just drove across a Tampa summer brings a hot tire onto the film. Some films soften enough that the tire’s plasticizers print into them or lift them. That mark is called hot-tire pickup. It is not a mystery stain. It is a film that was too thin, not fully cured, or not rated for that contact. A data sheet that is silent on hot tires is a sheet we do not treat as a garage floor. We name the product that addresses it. We do not promise a specific tire brand will never mark a floor, because a drag of a power-steering tire on a fresh coat can still scuff a surface that is otherwise sound.' },
+                { p: 'Ultraviolet light is the other Florida test. A garage door that stays open, a west wall of glass block, or a carport that is really a coated slab in the sun will amber many epoxy resins. You see it as a yellow path where the sun sat, next to a gray path where a box was stored. Polyaspartic and other aliphatic topcoats are how the system stays the color you picked. If you want the epoxy color with no topcoat in a sunny carport, we will tell you it can amber. That is a choice you make in writing, not a surprise in October.' },
+                { p: 'Flake and quartz are texture, not waterproofing. They hide a small roller mark and they add grip when the topcoat is specified for a wet shoe. They also add material cost and they lock you into a color that is hard to change without grinding again. A solid color is easier to refresh and less forgiving of a wavy body coat. We sample both in the actual garage light. A flake card under a store lamp is not the floor at 4 p.m. in Sarasota.' },
+                {
+                    figure: {
+                        src: '/images/garage-palms.webp',
+                        alt: 'Garage of a house with palms nearby',
+                        caption: 'A garage that stays open in the afternoon is the one where an epoxy resin can amber. Not a documented Brothers Remodelers project.',
+                    },
+                },
+            ],
+        },
+        {
+            h2: 'What a fair coating quote includes',
+            blocks: [
+                { p: 'Compare these lines, not a single square-foot brag. The measured area, including the stem walls if the coat turns up them. The moisture test and the number the product will accept. Grind or etch, named. Crack and spall repair, as an allowance or as a measured patch. The body resin, the flake or quartz if any, and the topcoat, each with a product name. The cure before a car returns, written as a duration for that product and that season. A quote that is only “epoxy installed” can be a thin kit or a full system. You cannot tell from the word.' },
+                { p: ['A coating is usually not a building-permit project by itself. If we are also cutting the slab, adding a drain, or changing the door, the permit question changes. The door, including a wind-rated replacement, is the ', { t: 'garage door replacement cost', to: '/guides/garage-door-replacement-cost-florida/' }, ' guide and the garage-door service, not a line to hide in the floor. The approach outside the door is the ', { t: 'driveway cost', to: '/guides/driveway-cost-florida/' }, ' guide. We do not coat the public sidewalk.'] },
+                { p: ['An association in Lakewood Ranch or a condominium garage in St. Petersburg can restrict color, odor during cure, and the hours a grinder may run. We read that rule before we book the machine. Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. The license is CGC1542451 on the ', { t: 'DBPR record', href: DBPR }, '. When a permit is actually required, the Florida Building Code edition is the one in force on the application date. The 9th Edition (2026) takes effect December 31, 2026, on the ', { t: 'Florida Building Commission', href: FBC }, ' calendar and in ', { t: 'section 553.73', href: S553 }, '. A coating-only day often never opens that question. We do not invent a code edition to decorate a data sheet.'] },
+                { sources },
+            ],
+        },
+    ],
+    quoteHeading: 'Get a garage floor coating price',
+    quoteText: 'Tell us the city and how many bays. We look at the slab, test moisture, and send a line-item proposal that names the prep, the resin, and when a car can return.',
+    cta: 'Request a garage floor estimate',
+    faqs: [
+        { q: 'How much does an epoxy garage floor cost in Florida?', a: 'The local price is the written proposal after the slab is measured and the moisture is tested. Area, grinding, patches, a 100-percent-solids body, flake or a solid color, and a polyaspartic topcoat are the lines. A box-kit price is material in a can. It is not this job. We do not publish one square-foot rate for a Brandon two-car and a Sarasota three-car.' },
+        { q: 'Is polyaspartic better than epoxy?', a: 'It is different. A 100-percent-solids epoxy builds film and can amber in direct sun if it is the resin that ambers. A polyaspartic is faster and is often the UV-stable topcoat, or the whole system. On a hot slab the faster resin has less working time. The proposal names which product is the body and which is the top. “Better” is the one whose data sheet matches the sun, the tires, and the cure you can live with.' },
+        { q: 'What does 100 percent solids mean?', a: 'The data sheet says the resin you spread is the film you keep, without a large share of water or solvent leaving as it cures. A kit that will not state solids is not described as a high-build floor. Thickness is why a thin film prints a hot tire. We attach the sheet. We do not take the percentage from a sales card.' },
+        { q: 'Can I use a DIY epoxy kit on a Florida slab?', a: 'You can buy one. The slab still has to be dry enough and profiled enough for whatever is in the can. Acid on a hard-troweled garage slab often does not open the surface, and a thin film is the one that peels or picks up under a hot tire. If you want us to coat it, we price the system on the proposal, not the kit you already opened.' },
+        { q: 'What is ASTM F2170?', a: 'It is the in-slab relative-humidity test Building Science Corporation describes: a hole into the concrete and a reading of the humidity inside, not just at the surface. They contrast it with ASTM F1869, the calcium-chloride dome, which they say can swing with temperature and old coverings. The coating data sheet says which result it will accept. We follow the sheet.' },
+        { q: 'Why do epoxy floors peel in Florida?', a: 'Moisture moving out of the slab, a surface that was never profiled, or a film that was too thin for hot tires. Grinding and a moisture test are how those three are faced before the resin goes down. A blister after the fact is usually one of those three, not a mystery in the pigment. If the test is over the sheet’s limit, we change the primer or we do not coat.' },
+        { q: 'Is acid etching enough prep?', a: 'Only when the product sheet allows it and the slab actually opens. Power-troweled and previously sealed garage slabs in these counties often do not. Diamond grinding cuts a profile the sheet can name and removes the cream acid would have skated on. A quote should say which one you are buying.' },
+        { q: 'What is hot-tire pickup?', a: 'A hot tire softening or lifting a film that is thin, uncured, or not rated for that contact. It shows up as a print or a peeled patch where the car parks. We specify a system whose sheet addresses it. We do not promise that a spinning tire on a brand-new coat can never scuff.' },
+        { q: 'Will the floor turn yellow in the sun?', a: 'Many epoxy resins amber where ultraviolet light sits on them, which in these garages is the slab in front of an open door. An aliphatic or polyaspartic topcoat is the usual way the color stays. A sunny carport coated with epoxy and no topcoat can yellow. We say that before you pick the color, not after the first summer.' },
+        { q: 'How long before I can park on it?', a: 'The data sheet and the season set it, and the proposal writes the hours for foot traffic and the hours for a car. A polyaspartic system is often sooner than a heavy epoxy. August heat changes the working time and the cure. We do not publish one clock for every resin and every month.' },
+        { q: 'Do flakes make the floor less slippery?', a: 'Flake and the topcoat together can add texture. The topcoat sheet is what says so. Flake is also color and a way to hide a small roller mark. It is not waterproofing, and it is harder to recolor later. A solid color is simpler to refresh and less forgiving of a wavy body coat. We sample both in the garage, not under a store lamp.' },
+        { q: 'Does a garage floor coating need a permit?', a: 'A coating on an existing slab, with no plumbing, no electrical, and no structural cut, is often outside the building permit. Cutting the slab, adding a drain, or replacing the door can pull a permit in. We ask the desk that owns the parcel when the scope is more than the film. We do not coat the city sidewalk.' },
+        { q: 'Can you coat a cracked or settled slab?', a: 'Stable cracks can be filled. A crack that is still moving will telegraph. A heaved or dropped slab is a concrete problem first, on the concrete and foundations page, not a decorative coat. Flake will not level a corner that has sunk. We will say which one we are looking at.' },
+        { q: 'What about moisture from irrigation or a bad gutter?', a: 'A test can fail because water is still being added at the edge of the slab. A gutter that dumps on the stem wall, or a sprinkler aimed at the garage, will keep feeding a slab that a coating cannot hold. We point at that water in the proposal. Stopping it is cheaper than recoating a blister.' },
+        { q: 'What warranty covers the coating?', a: 'Two years on workmanship under CGC1542451. The resin maker’s warranty is the one on the data sheet we hand you, and it assumes the prep and the moisture limits on that sheet. Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval.' },
+    ],
+    related: [
+        { label: 'Epoxy garage floors', to: '/services/epoxy-flooring/' },
+        { label: 'Flooring', to: '/services/flooring/' },
+        { label: 'Concrete and foundations', to: '/services/concrete-foundations/' },
+        { label: 'Driveway cost', to: '/guides/driveway-cost-florida/' },
+        { label: 'Garage door replacement cost', to: '/guides/garage-door-replacement-cost-florida/' },
+        { label: 'Remodeling costs in Tampa Bay', to: '/guides/remodeling-cost-tampa-bay/' },
+    ],
+};
