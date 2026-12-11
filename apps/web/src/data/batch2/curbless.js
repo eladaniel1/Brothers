@@ -110,7 +110,7 @@ export const curblessPage = {
             h2: 'Tile, DCOF, and a floor that can get wet on purpose',
             blocks: [
                 { p: 'The shower floor wants a small tile or a mosaic that can follow the slope. A large rectangle facets the slope into puddles and rocks at the edges. Wall tile can be larger. The floor tile has to be one the manufacturer rates for a wet interior under ANSI A326.3, which is the DCOF test the tile trade uses. We read the sheet. We do not put a glossy wall tile on the floor because it matched the niche. The number and the use category are the values the manufacturer publishes. We do not invent a pass-fail for your house, and we put the product name on the proposal so the wet-floor tile cannot be swapped.' },
-                { p: 'Grout on a slope is cement or epoxy, named in the proposal, with the movement joints the system wants at changes of plane. A glass panel, if you want one, is templated after the tile, not before. A curtain is the simpler close on a true roll-in, because a door track can become the curb you just removed. If a panel is used, the bottom detail has to let water back to the linear drain instead of out onto the bathroom floor. We draw that detail. We do not set a framed door on a zero-threshold pan and call the problem solved.' },
+                { p: ['Grout on a slope is cement or epoxy, named in the proposal, with the movement joints the system wants at changes of plane. A glass panel, if you want one, is templated after the tile, not before. The hardware choices, and why a track can recreate a curb, are on the ', { t: 'shower door installation', to: '/services/bathroom-remodeling/shower-door-installation/' }, ' page. A curtain is the simpler close on a true roll-in. If a panel is used, the bottom detail has to let water back to the linear drain instead of out onto the bathroom floor. We draw that detail. We do not set a framed door on a zero-threshold pan and call the problem solved.'] },
             ],
         },
         {
@@ -179,5 +179,6 @@ export const curblessPage = {
         { label: 'Walk-in tubs', to: '/services/bathroom-remodeling/walk-in-tubs/' },
         { label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' },
         { label: 'Tile floor installation', to: '/services/flooring/tile-installation/' },
+        { label: 'Shower door installation', to: '/services/bathroom-remodeling/shower-door-installation/' },
     ],
 };

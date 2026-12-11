@@ -34,6 +34,11 @@ export const topicRoutes = [
     '/guides/window-replacement-cost-florida',
     '/guides/garage-door-replacement-cost-florida',
     '/guides/foundation-repair-cost-florida',
+    '/services/bathroom-remodeling/shower-door-installation',
+    '/services/kitchen-remodeling/countertop-installation',
+    '/services/accessory-dwelling-units/in-law-suites',
+    '/guides/inground-pool-cost-florida',
+    '/guides/whole-house-generator-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -71,6 +76,11 @@ export const topicIndex = [
     { group: 'Guides', label: 'Window replacement cost', to: '/guides/window-replacement-cost-florida/', blurb: 'Why a Sarasota vinyl benchmark is not an impact-window price in Tampa Bay.' },
     { group: 'Guides', label: 'Garage door replacement cost', to: '/guides/garage-door-replacement-cost-florida/', blurb: 'Why an insulated-door benchmark is not a wind-rated Florida garage door price.' },
     { group: 'Guides', label: 'Foundation repair cost', to: '/guides/foundation-repair-cost-florida/', blurb: 'Sandy soil, karst, sinkhole testing, and engineer-sealed repair pricing.' },
+    { group: 'Services', label: 'Shower door installation', to: '/services/bathroom-remodeling/shower-door-installation/', blurb: 'Frameless, semi-frameless, and bypass doors in tempered safety glass, templated after the tile.' },
+    { group: 'Services', label: 'Countertop installation', to: '/services/kitchen-remodeling/countertop-installation/', blurb: 'Quartz, granite, quartzite, and porcelain, templated after the cabinets are level.' },
+    { group: 'Services', label: 'In-law suites', to: '/services/accessory-dwelling-units/in-law-suites/', blurb: 'A family suite, attached or detached, drawn only after the kitchen rules for that parcel are read.' },
+    { group: 'Guides', label: 'Inground pool cost', to: '/guides/inground-pool-cost-florida/', blurb: 'Shell, water table, barrier rules, and deck. The written proposal is the local price.' },
+    { group: 'Guides', label: 'Whole-house generator cost', to: '/guides/whole-house-generator-cost-florida/', blurb: 'Fuel, transfer switch, flood elevation, and permits. The written proposal is the local price.' },
 ];
 
 export const hubLinks = {
@@ -84,6 +94,7 @@ export const hubLinks = {
             link('Outdoor kitchens', '/services/outdoor-kitchens/'),
             link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
             link('Cabinet refacing in Tampa', '/services/cabinet-refacing/tampa/'),
+            link('Countertop installation', '/services/kitchen-remodeling/countertop-installation/'),
         ],
     },
     bathroom: {
@@ -92,6 +103,7 @@ export const hubLinks = {
             link('Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'),
             link('Walk-in showers', '/services/bathroom-remodeling/walk-in-showers/'),
             link('Curbless and roll-in showers', '/services/bathroom-remodeling/curbless-roll-in-showers/'),
+            link('Shower door installation', '/services/bathroom-remodeling/shower-door-installation/'),
             link('Walk-in tubs', '/services/bathroom-remodeling/walk-in-tubs/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
@@ -122,6 +134,24 @@ export const hubLinks = {
             link('Garage conversions', '/services/garage-conversions/'),
             link('Home additions', '/services/home-additions/'),
             link('ADUs in Tampa', '/services/accessory-dwelling-units/tampa/'),
+            link('In-law suites', '/services/accessory-dwelling-units/in-law-suites/'),
+        ],
+    },
+    pools: {
+        heading: 'Pool pages',
+        links: [
+            link('Inground pool cost', '/guides/inground-pool-cost-florida/'),
+            link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
+            link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
+            link('Fencing', '/services/fencing/'),
+        ],
+    },
+    electrical: {
+        heading: 'Electrical pages',
+        links: [
+            link('Whole-house generator cost', '/guides/whole-house-generator-cost-florida/'),
+            link('HVAC', '/services/hvac/'),
+            link('Plumbing', '/services/plumbing/'),
         ],
     },
     painting: {

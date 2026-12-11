@@ -164,6 +164,8 @@ const Footer = () => (
                     <li><Link to="/guides/window-replacement-cost-florida/">Window Replacement Cost</Link></li>
                     <li><Link to="/guides/garage-door-replacement-cost-florida/">Garage Door Replacement Cost</Link></li>
                     <li><Link to="/guides/foundation-repair-cost-florida/">Foundation Repair Cost</Link></li>
+                    <li><Link to="/guides/inground-pool-cost-florida/">Inground Pool Cost</Link></li>
+                    <li><Link to="/guides/whole-house-generator-cost-florida/">Whole-House Generator Cost</Link></li>
                 </ul>
             </div>
             <div>
