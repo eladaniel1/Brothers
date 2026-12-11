@@ -159,6 +159,8 @@ const Footer = () => (
                     <li><Link to="/quote/">Request a Quote</Link></li>
                     <li><Link to="/guides/kitchen-remodel-cost/">Kitchen Remodel Cost</Link></li>
                     <li><Link to="/guides/bathroom-remodel-cost/">Bathroom Remodel Cost</Link></li>
+                    <li><Link to="/guides/tankless-water-heater-cost-florida/">Tankless Water Heater Cost</Link></li>
+                    <li><Link to="/guides/water-heater-replacement-cost-florida/">Water Heater Replacement Cost</Link></li>
                 </ul>
             </div>
             <div>

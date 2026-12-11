@@ -127,6 +127,22 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
         );
     }
     if (block.table) return <DataTable key={index} table={block.table} />;
+    if (block.figure) {
+        const fig = block.figure;
+        return (
+            <figure key={index} className="mt-6 min-w-0">
+                <img
+                    src={fig.src}
+                    alt={fig.alt}
+                    width={fig.width || 1200}
+                    height={fig.height || 800}
+                    loading="lazy"
+                    className="aspect-[3/2] w-full max-w-full object-cover"
+                />
+                {fig.caption ? <figcaption className="mt-2 break-words text-sm leading-relaxed text-neutral-600">{fig.caption}</figcaption> : null}
+            </figure>
+        );
+    }
     if (block.sources) {
         return (
             <ul key={index} className="mt-4 space-y-2">

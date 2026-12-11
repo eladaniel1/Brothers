@@ -229,7 +229,11 @@ const RemodelingCostGuidePage = () => (
                         <Link to="/guides/kitchen-remodel-cost/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">kitchen remodel cost</Link>
                         {' '}and{' '}
                         <Link to="/guides/bathroom-remodel-cost/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">bathroom remodel cost</Link>
-                        {' '}pages. Both link back here.
+                        {' '}pages. Water heaters are a separate scope: the{' '}
+                        <Link to="/guides/tankless-water-heater-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">tankless water heater cost</Link>
+                        {' '}guide is only tankless equipment, and the{' '}
+                        <Link to="/guides/water-heater-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">water heater replacement cost</Link>
+                        {' '}guide compares a tank, a heat pump, and tankless. The kitchen and bathroom guides link back here.
                     </p>
                 </section>
 
