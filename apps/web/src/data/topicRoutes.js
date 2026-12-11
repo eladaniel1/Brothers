@@ -44,6 +44,16 @@ export const topicRoutes = [
     '/guides/epoxy-garage-floor-cost-florida',
     '/guides/ac-replacement-cost-florida',
     '/guides/walk-in-tub-cost-florida',
+    '/guides/sewer-line-replacement-cost-florida',
+    '/services/kitchen-remodeling/cabinet-installation',
+    '/guides/sunroom-lanai-addition-cost-florida',
+    '/guides/home-addition-cost-florida',
+    '/guides/tub-to-shower-conversion-cost-florida',
+    '/services/sunrooms-lanais/pool-enclosures-screen-rooms',
+    '/services/painting/sarasota',
+    '/services/doors/impact-sliding-glass-doors',
+    '/services/whole-home-remodeling/tampa',
+    '/services/drywall/tampa',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -91,6 +101,16 @@ export const topicIndex = [
     { group: 'Guides', label: 'Epoxy garage floor cost', to: '/guides/epoxy-garage-floor-cost-florida/', blurb: 'Moisture, grinding, and the difference between a solids epoxy and a polyaspartic.' },
     { group: 'Guides', label: 'AC replacement cost', to: '/guides/ac-replacement-cost-florida/', blurb: 'Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.' },
     { group: 'Guides', label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/', blurb: 'Fill, drain, and power versus a curbless shower. The proposal is the installed price.' },
+    { group: 'Guides', label: 'Sewer line replacement cost', to: '/guides/sewer-line-replacement-cost-florida/', blurb: 'Camera first, then liner, burst, or trench. A published New Mexico lateral figure is labeled as such.' },
+    { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
+    { group: 'Guides', label: 'Sunroom addition cost', to: '/guides/sunroom-lanai-addition-cost-florida/', blurb: 'The 2025 slab sunroom specification, and a 2014 published job cost that is not Sarasota.' },
+    { group: 'Guides', label: 'Home addition cost', to: '/guides/home-addition-cost-florida/', blurb: '2025 Sarasota suite and bath-addition rows, and why a slab house is a different foundation.' },
+    { group: 'Guides', label: 'Tub to shower conversion cost', to: '/guides/tub-to-shower-conversion-cost-florida/', blurb: 'The 2025 universal-design bath row, and what a narrower alcove conversion changes.' },
+    { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
+    { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
+    { group: 'Services', label: 'Impact sliding glass doors', to: '/services/doors/impact-sliding-glass-doors/', blurb: 'Florida Product Approval for sliders outside the High Velocity Hurricane Zone.' },
+    { group: 'Cities', label: 'Whole-home remodel in Tampa', to: '/services/whole-home-remodeling/tampa/', blurb: 'City Accela or Hillsborough County, depending on the parcel, in one sequence.' },
+    { group: 'Cities', label: 'Drywall repair in Tampa', to: '/services/drywall/tampa/', blurb: 'Water damage, texture, and a named finish level in the city or the county.' },
 ];
 
 export const hubLinks = {
@@ -105,6 +125,7 @@ export const hubLinks = {
             link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
             link('Cabinet refacing in Tampa', '/services/cabinet-refacing/tampa/'),
             link('Countertop installation', '/services/kitchen-remodeling/countertop-installation/'),
+            link('Cabinet installation', '/services/kitchen-remodeling/cabinet-installation/'),
         ],
     },
     bathroom: {
@@ -118,6 +139,7 @@ export const hubLinks = {
             link('Bathtub replacement', '/services/bathroom-remodeling/bathtub-replacement/'),
             link('Walk-in tub cost', '/guides/walk-in-tub-cost-florida/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
+            link('Tub to shower conversion cost', '/guides/tub-to-shower-conversion-cost-florida/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
         ],
     },
@@ -127,6 +149,8 @@ export const hubLinks = {
             link('Home additions in Tampa', '/services/home-additions/tampa/'),
             link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
+            link('Home addition cost', '/guides/home-addition-cost-florida/'),
             link('Whole-home remodeling', '/services/whole-home-remodeling/'),
             link('Garage conversions', '/services/garage-conversions/'),
         ],
@@ -138,6 +162,7 @@ export const hubLinks = {
             link('Hurricane shutters vs impact windows', '/services/windows/hurricane-shutters-vs-impact-windows/'),
             link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
             link('Window replacement', '/services/windows/'),
+            link('Impact sliding glass doors', '/services/doors/impact-sliding-glass-doors/'),
         ],
     },
     'accessory-dwelling-units': {
@@ -155,6 +180,7 @@ export const hubLinks = {
             link('Inground pool cost', '/guides/inground-pool-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
+            link('Pool enclosures', '/services/sunrooms-lanais/pool-enclosures-screen-rooms/'),
             link('Fencing', '/services/fencing/'),
         ],
     },
@@ -187,6 +213,7 @@ export const hubLinks = {
         heading: 'Painting pages',
         links: [
             link('Painting in Tampa', '/services/painting/tampa/'),
+            link('Painters in Sarasota', '/services/painting/sarasota/'),
             link('Stucco in Tampa', '/services/stucco/tampa/'),
         ],
     },
@@ -215,6 +242,7 @@ export const hubLinks = {
             link('Tankless water heater cost', '/guides/tankless-water-heater-cost-florida/'),
             link('Water heater replacement cost', '/guides/water-heater-replacement-cost-florida/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
+            link('Sewer line replacement cost', '/guides/sewer-line-replacement-cost-florida/'),
             link('Kitchen remodeling', '/services/kitchen-remodeling/'),
         ],
     },
@@ -245,10 +273,39 @@ export const hubLinks = {
             link('Concrete and foundations', '/services/concrete-foundations/'),
         ],
     },
+    doors: {
+        heading: 'Door pages',
+        links: [
+            link('Impact sliding glass doors', '/services/doors/impact-sliding-glass-doors/'),
+            link('Windows', '/services/windows/'),
+            link('Impact windows', '/services/windows/impact-windows/'),
+            link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
+        ],
+    },
+    drywall: {
+        heading: 'Drywall pages',
+        links: [
+            link('Drywall repair in Tampa', '/services/drywall/tampa/'),
+            link('Painting in Tampa', '/services/painting/tampa/'),
+            link('Whole-home remodel in Tampa', '/services/whole-home-remodeling/tampa/'),
+            link('Bathroom remodeling', '/services/bathroom-remodeling/'),
+        ],
+    },
+    'sunrooms-lanais': {
+        heading: 'Sunroom and lanai pages',
+        links: [
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
+            link('Pool enclosures', '/services/sunrooms-lanais/pool-enclosures-screen-rooms/'),
+            link('Home additions', '/services/home-additions/'),
+            link('Pools', '/services/pools/'),
+        ],
+    },
     'general-contracting': {
         heading: 'Whole-home pages',
         links: [
             link('Whole-home remodeling', '/services/whole-home-remodeling/'),
+            link('Whole-home remodel in Tampa', '/services/whole-home-remodeling/tampa/'),
+            link('Home addition cost', '/guides/home-addition-cost-florida/'),
             link('Remodeling costs in Tampa Bay', '/guides/remodeling-cost-tampa-bay/'),
             link('Kitchen remodel cost', '/guides/kitchen-remodel-cost/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
@@ -264,12 +321,15 @@ export const cityHubLinks = {
         link('Flooring in Tampa', '/services/flooring/tampa/'),
         link('Painting in Tampa', '/services/painting/tampa/'),
         link('Home additions in Tampa', '/services/home-additions/tampa/'),
+        link('Whole-home remodel in Tampa', '/services/whole-home-remodeling/tampa/'),
+        link('Drywall repair in Tampa', '/services/drywall/tampa/'),
     ],
     'st-petersburg': [
         link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
     ],
     sarasota: [
         link('Outdoor kitchens in Sarasota', '/services/outdoor-kitchens/sarasota/'),
+        link('Painters in Sarasota', '/services/painting/sarasota/'),
     ],
     'palm-harbor': [
         link('Kitchen remodeling in Palm Harbor', '/services/kitchen-remodeling/palm-harbor/'),

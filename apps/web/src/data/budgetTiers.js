@@ -23,6 +23,16 @@ const byPath = {
     '/guides/foundation-repair-cost-florida/': mid,
     '/guides/inground-pool-cost-florida/': major,
     '/services/accessory-dwelling-units/in-law-suites/': major,
+    '/guides/sewer-line-replacement-cost-florida/': mid,
+    '/services/kitchen-remodeling/cabinet-installation/': mid,
+    '/guides/sunroom-lanai-addition-cost-florida/': major,
+    '/guides/home-addition-cost-florida/': major,
+    '/guides/tub-to-shower-conversion-cost-florida/': mid,
+    '/services/sunrooms-lanais/pool-enclosures-screen-rooms/': mid,
+    '/services/painting/sarasota/': small,
+    '/services/doors/impact-sliding-glass-doors/': mid,
+    '/services/whole-home-remodeling/tampa/': major,
+    '/services/drywall/tampa/': small,
 };
 
 export const budgetForPath = (path) => {

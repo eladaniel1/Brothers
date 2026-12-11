@@ -251,6 +251,14 @@ const RemodelingCostGuidePage = () => (
                         <Link to="/guides/ac-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">AC replacement cost</Link>
                         {', and '}
                         <Link to="/guides/walk-in-tub-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">walk-in tub cost</Link>
+                        . Sewer, sunroom, home-addition, and tub-to-shower pricing are on their own pages:{' '}
+                        <Link to="/guides/sewer-line-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">sewer line replacement cost</Link>
+                        {', '}
+                        <Link to="/guides/sunroom-lanai-addition-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">sunroom addition cost</Link>
+                        {', '}
+                        <Link to="/guides/home-addition-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">home addition cost</Link>
+                        {', and '}
+                        <Link to="/guides/tub-to-shower-conversion-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">tub to shower conversion cost</Link>
                         . The kitchen and bathroom guides link back here.
                     </p>
                 </section>
