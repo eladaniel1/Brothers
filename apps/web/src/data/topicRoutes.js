@@ -29,6 +29,11 @@ export const topicRoutes = [
     '/services/windows/hurricane-shutters-vs-impact-windows',
     '/guides/tankless-water-heater-cost-florida',
     '/guides/water-heater-replacement-cost-florida',
+    '/services/flooring/tile-installation',
+    '/services/bathroom-remodeling/curbless-roll-in-showers',
+    '/guides/window-replacement-cost-florida',
+    '/guides/garage-door-replacement-cost-florida',
+    '/guides/foundation-repair-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -61,6 +66,11 @@ export const topicIndex = [
     { group: 'Services', label: 'Shutters vs impact windows', to: '/services/windows/hurricane-shutters-vs-impact-windows/', blurb: 'A comparison of hurricane shutters and impact windows. We install the impact glass.' },
     { group: 'Guides', label: 'Tankless water heater cost', to: '/guides/tankless-water-heater-cost-florida/', blurb: 'Gas versus electric tankless heaters, warm inlet water, and what changes the installed price.' },
     { group: 'Guides', label: 'Water heater replacement cost', to: '/guides/water-heater-replacement-cost-florida/', blurb: 'Tank, heat-pump, and tankless replacement, plus pan, relief valve, and garage rules.' },
+    { group: 'Services', label: 'Tile floor installation', to: '/services/flooring/tile-installation/', blurb: 'Porcelain and ceramic tile on Tampa Bay and Sarasota slabs, after flatness and crack isolation are settled.' },
+    { group: 'Services', label: 'Curbless and roll-in showers', to: '/services/bathroom-remodeling/curbless-roll-in-showers/', blurb: 'Zero-threshold showers on a slab: recess or ramp, linear drain, and grab-bar blocking.' },
+    { group: 'Guides', label: 'Window replacement cost', to: '/guides/window-replacement-cost-florida/', blurb: 'Why a Sarasota vinyl benchmark is not an impact-window price in Tampa Bay.' },
+    { group: 'Guides', label: 'Garage door replacement cost', to: '/guides/garage-door-replacement-cost-florida/', blurb: 'Why an insulated-door benchmark is not a wind-rated Florida garage door price.' },
+    { group: 'Guides', label: 'Foundation repair cost', to: '/guides/foundation-repair-cost-florida/', blurb: 'Sandy soil, karst, sinkhole testing, and engineer-sealed repair pricing.' },
 ];
 
 export const hubLinks = {
@@ -81,6 +91,7 @@ export const hubLinks = {
         links: [
             link('Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'),
             link('Walk-in showers', '/services/bathroom-remodeling/walk-in-showers/'),
+            link('Curbless and roll-in showers', '/services/bathroom-remodeling/curbless-roll-in-showers/'),
             link('Walk-in tubs', '/services/bathroom-remodeling/walk-in-tubs/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
@@ -101,6 +112,7 @@ export const hubLinks = {
         links: [
             link('Hurricane impact window installation', '/services/windows/impact-windows/'),
             link('Hurricane shutters vs impact windows', '/services/windows/hurricane-shutters-vs-impact-windows/'),
+            link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
             link('Window replacement', '/services/windows/'),
         ],
     },
@@ -131,6 +143,7 @@ export const hubLinks = {
         heading: 'Flooring pages',
         links: [
             link('Luxury vinyl plank', '/services/flooring/luxury-vinyl-plank/'),
+            link('Tile floor installation', '/services/flooring/tile-installation/'),
             link('Flooring in Tampa', '/services/flooring/tampa/'),
             link('Kitchen remodeling', '/services/kitchen-remodeling/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
@@ -143,6 +156,22 @@ export const hubLinks = {
             link('Water heater replacement cost', '/guides/water-heater-replacement-cost-florida/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
             link('Kitchen remodeling', '/services/kitchen-remodeling/'),
+        ],
+    },
+    'garage-doors': {
+        heading: 'Garage door pages',
+        links: [
+            link('Garage door replacement cost', '/guides/garage-door-replacement-cost-florida/'),
+            link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
+            link('Epoxy garage floors', '/services/epoxy-flooring/'),
+        ],
+    },
+    'concrete-foundations': {
+        heading: 'Concrete pages',
+        links: [
+            link('Foundation repair cost', '/guides/foundation-repair-cost-florida/'),
+            link('FEMA 50 percent rule', '/guides/fema-50-percent-rule/'),
+            link('Driveways', '/services/driveways/'),
         ],
     },
     driveways: {

@@ -223,6 +223,7 @@ export const servicePages = [
                 h2: 'What is a curbless or zero-entry shower?',
                 blocks: [
                     { p: 'Curbless and zero-entry mean the same thing in a house: no dam at the shower entrance. The floor slopes to a linear drain or a point drain, the membrane runs under the tile and up the walls, and the water stays in the wet area. On a concrete slab, creating that slope often means recessing the shower floor. On a wood-framed floor, the joists are stiffened and the recess is framed. If the existing floor cannot take the slope, we say so and price a low curb instead of pretending the curb can vanish.' },
+                    { p: ['The engineering of a true zero-threshold pan on a Florida slab, including recess versus ramp, the linear drain, and grab-bar blocking for a wheelchair entry, is on the ', { t: 'curbless and roll-in shower', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' }, ' page. This page stays with walk-in showers, including the ones that keep a curb.'] },
                     { p: 'A low curb is still a walk-in shower. It is the right answer in a small hall bath where a full recess would hit a joist, a post-tension cable, or a finished floor the owner is keeping. The proposal names the curb height. Glass is templated after the tile, not before.' },
                 ],
             },
@@ -257,6 +258,7 @@ export const servicePages = [
         ],
         related: [
             { label: 'Tub to shower conversion', to: '/services/bathroom-remodeling/tub-to-shower-conversion/' },
+            { label: 'Curbless and roll-in showers', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' },
             { label: 'Walk-in tubs', to: '/services/bathroom-remodeling/walk-in-tubs/' },
             { label: 'Bathroom remodeling', to: '/services/bathroom-remodeling/' },
             { label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' },
@@ -581,6 +583,7 @@ export const servicePages = [
         ],
         related: [
             { label: 'Hurricane shutters vs impact windows', to: '/services/windows/hurricane-shutters-vs-impact-windows/' },
+            { label: 'Window replacement cost', to: '/guides/window-replacement-cost-florida/' },
             { label: 'Window replacement', to: '/services/windows/' },
             { label: 'Windows in Tampa', to: '/services/windows/tampa/' },
             { label: 'Home additions', to: '/services/home-additions/' },
