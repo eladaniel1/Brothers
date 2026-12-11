@@ -11,6 +11,11 @@ import { localDepth } from './topicLocalDepth';
 import { localDepthB } from './topicLocalDepthB';
 import { guidePages } from './topicGuides';
 import { servicePages } from './topicServices';
+import { lvpPage } from './batch1/lvp.js';
+import { paverPage } from './batch1/pavers.js';
+import { shutterPage } from './batch1/shutters.js';
+import { tanklessPage } from './batch1/tankless.js';
+import { waterHeaterPage } from './batch1/waterHeater.js';
 
 const mergeDepth = (...maps) => {
     const out = {};
@@ -42,7 +47,7 @@ const withDepth = (page) => {
     };
 };
 
-const pages = [...servicePages, ...cityPages, ...guidePages, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
+const pages = [...servicePages, lvpPage, paverPage, shutterPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];

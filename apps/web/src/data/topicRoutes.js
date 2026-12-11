@@ -24,6 +24,11 @@ export const topicRoutes = [
     '/services/painting/tampa',
     '/guides/kitchen-remodel-cost',
     '/guides/bathroom-remodel-cost',
+    '/services/flooring/luxury-vinyl-plank',
+    '/services/driveways/paver-patios',
+    '/services/windows/hurricane-shutters-vs-impact-windows',
+    '/guides/tankless-water-heater-cost-florida',
+    '/guides/water-heater-replacement-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -51,6 +56,11 @@ export const topicIndex = [
     { group: 'Cities', label: 'Painting in Tampa', to: '/services/painting/tampa/', blurb: 'Interior and exterior paint on Tampa houses, with prep matched to stucco, humidity, and sun.' },
     { group: 'Guides', label: 'Kitchen remodel cost', to: '/guides/kitchen-remodel-cost/', blurb: 'National cost benchmarks for a kitchen remodel, and what changes the price in Tampa Bay.' },
     { group: 'Guides', label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/', blurb: 'National cost benchmarks for a bathroom remodel, and what changes the price in Tampa.' },
+    { group: 'Services', label: 'Luxury vinyl plank', to: '/services/flooring/luxury-vinyl-plank/', blurb: 'Wood-look plank on Tampa Bay and Sarasota slabs, after a moisture test.' },
+    { group: 'Services', label: 'Paver patios', to: '/services/driveways/paver-patios/', blurb: 'Paver patios and pool decks on a compacted base, with drainage planned first.' },
+    { group: 'Services', label: 'Shutters vs impact windows', to: '/services/windows/hurricane-shutters-vs-impact-windows/', blurb: 'A comparison of hurricane shutters and impact windows. We install the impact glass.' },
+    { group: 'Guides', label: 'Tankless water heater cost', to: '/guides/tankless-water-heater-cost-florida/', blurb: 'Gas versus electric tankless heaters, warm inlet water, and what changes the installed price.' },
+    { group: 'Guides', label: 'Water heater replacement cost', to: '/guides/water-heater-replacement-cost-florida/', blurb: 'Tank, heat-pump, and tankless replacement, plus pan, relief valve, and garage rules.' },
 ];
 
 export const hubLinks = {
@@ -90,6 +100,7 @@ export const hubLinks = {
         heading: 'Window pages',
         links: [
             link('Hurricane impact window installation', '/services/windows/impact-windows/'),
+            link('Hurricane shutters vs impact windows', '/services/windows/hurricane-shutters-vs-impact-windows/'),
             link('Window replacement', '/services/windows/'),
         ],
     },
@@ -119,9 +130,28 @@ export const hubLinks = {
     flooring: {
         heading: 'Flooring pages',
         links: [
+            link('Luxury vinyl plank', '/services/flooring/luxury-vinyl-plank/'),
             link('Flooring in Tampa', '/services/flooring/tampa/'),
             link('Kitchen remodeling', '/services/kitchen-remodeling/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
+        ],
+    },
+    plumbing: {
+        heading: 'Plumbing pages',
+        links: [
+            link('Tankless water heater cost', '/guides/tankless-water-heater-cost-florida/'),
+            link('Water heater replacement cost', '/guides/water-heater-replacement-cost-florida/'),
+            link('Bathroom remodeling', '/services/bathroom-remodeling/'),
+            link('Kitchen remodeling', '/services/kitchen-remodeling/'),
+        ],
+    },
+    driveways: {
+        heading: 'Driveway and patio pages',
+        links: [
+            link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
+            link('Pools', '/services/pools/'),
+            link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
+            link('Concrete and foundations', '/services/concrete-foundations/'),
         ],
     },
     'general-contracting': {

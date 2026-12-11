@@ -63,27 +63,27 @@ const additionalServicesRaw = [
     {
         slug: 'windows',
         title: 'Windows',
-        summary: 'Laminated impact windows for Tampa Bay and Sarasota, or approved shutters where that is the code path, with a Florida product approval for the wall.',
+        summary: 'Laminated impact windows for Tampa Bay and Sarasota, with a Florida product approval for the wall. Approved shutters are the other code path. We install the glass, not the shutters.',
         image: '/images/service-windows.webp',
         metaTitle: 'Impact Windows in Tampa Bay & Sarasota | Brothers Remodelers',
-        metaDescription: 'Impact windows in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Laminated glass or approved shutters, with a Florida product approval and a city or county permit.',
-        intro: 'An impact window in Florida is laminated glass that stays in the opening when wind-borne debris hits it. Brothers Remodelers installs that glass in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Where the Florida Building Code puts the house in a wind-borne debris region, the other compliant path is a standard window protected by an approved shutter. We measure the design pressure of the wall, match a Florida product approval to it, and flash the opening so wind-driven rain stays out of the wall.',
+        metaDescription: 'Impact windows in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Laminated glass with a Florida product approval and a city or county permit. We do not install shutters.',
+        intro: 'An impact window in Florida is laminated glass that stays in the opening when wind-borne debris hits it. Brothers Remodelers installs that glass in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Where the Florida Building Code puts the house in a wind-borne debris region, the other compliant path is a standard window protected by an approved shutter. We install the impact-glass path. We do not install hurricane shutters. The comparison is on its own page. We measure the design pressure of the wall, match a Florida product approval to it, and flash the opening so wind-driven rain stays out of the wall.',
         scope: [
             'Opening measurement and design-pressure check',
             'Laminated impact windows',
-            'Approved shutters where impact glass is not the path',
+            'Comparison of approved shutters, without installing them',
             'Florida product approval matched to the wall',
             'Flashing, sealant, and water management',
             'Interior and exterior trim',
         ],
         options: [
             ['Laminated impact windows', 'The glass has a laminated interlayer, so the opening stays closed if debris strikes it. In a wind-borne debris region this is one of the two code paths, along with an approved shutter over a standard window.'],
-            ['Standard windows with shutters', 'A shutter or panel can meet the same wind-borne debris rule when it carries an approval for that wall. It has to be in place to protect the opening. Impact glass does that job without being deployed.'],
+            ['Approved shutters, compared only', 'A shutter can meet the same wind-borne debris rule when it carries an approval and someone deploys it. Brothers Remodelers does not install shutters. The comparison page is there so you can choose before you hire the trade that matches the choice.'],
             ['Window styles', 'Single-hung, double-hung, sliding, casement, awning, and fixed impact units are sized to the openings and the look of the house.'],
             ['Salt-air frames', 'Coastal Pinellas, Manatee, and Sarasota houses need a frame and finish specified for salt. Inland Pasco and east Hillsborough still need the wind approval, with less corrosion on the hardware.'],
         ],
         processSteps: [
-            ['Measurement & selection', 'We measure every opening, confirm whether the address is in a wind-borne debris region, and choose laminated impact glass or an approved shutter for that design pressure.'],
+            ['Measurement & selection', 'We measure every opening, confirm whether the address is in a wind-borne debris region, and specify laminated impact glass for that design pressure. Shutter installation is not part of this scope.'],
             ['Permits & ordering', 'We file the window permit and order custom-sized windows so they arrive ready to install, with no field cutting that weakens the frame.'],
             ['Removal & prep', 'Old windows come out and the rough opening is inspected, repaired if needed, and prepped with proper flashing before the new unit goes in.'],
             ['Installation & flashing', 'Windows are set level and plumb, sealed, and flashed so water is directed out of the wall cavity \u2014 the step that prevents most window leaks.'],
@@ -91,7 +91,7 @@ const additionalServicesRaw = [
         ],
         floridaNotes: [
             ['Wind-borne debris regions', 'Tampa Bay and Sarasota sit outside the high-velocity hurricane zone. Many addresses are still in a wind-borne debris region, where the Florida Building Code requires impact glass or an approved shutter. We confirm the address before the product is ordered.'],
-            ['Florida product approval', 'The window or the shutter needs a Florida product approval for the design pressure of that wall. A Miami-Dade notice of acceptance is the high-velocity path. We use it here only when that approval also covers the site.'],
+            ['Florida product approval', 'The impact window needs a Florida product approval for the design pressure of that wall. A shutter would need its own approval. A Miami-Dade notice of acceptance is the high-velocity path. We use it here only when that approval also covers the site.'],
             ['Water management', 'Florida wind-driven rain tests every opening. Flashing and sealant, not only the laminated glass, are what keep water out of a block wall.'],
         ],
         faqs: [
