@@ -233,7 +233,13 @@ const RemodelingCostGuidePage = () => (
                         <Link to="/guides/tankless-water-heater-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">tankless water heater cost</Link>
                         {' '}guide is only tankless equipment, and the{' '}
                         <Link to="/guides/water-heater-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">water heater replacement cost</Link>
-                        {' '}guide compares a tank, a heat pump, and tankless. The kitchen and bathroom guides link back here.
+                        {' '}guide compares a tank, a heat pump, and tankless. Window, garage door, and foundation pricing live on their own pages:{' '}
+                        <Link to="/guides/window-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">window replacement cost</Link>
+                        {', '}
+                        <Link to="/guides/garage-door-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">garage door replacement cost</Link>
+                        {', and '}
+                        <Link to="/guides/foundation-repair-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">foundation repair cost</Link>
+                        . The kitchen and bathroom guides link back here.
                     </p>
                 </section>
 

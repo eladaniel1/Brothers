@@ -163,6 +163,7 @@ export const lvpPage = {
     ],
     related: [
         { label: 'Flooring', to: '/services/flooring/' },
+        { label: 'Tile floor installation', to: '/services/flooring/tile-installation/' },
         { label: 'Flooring in Tampa', to: '/services/flooring/tampa/' },
         { label: 'Epoxy garage floors', to: '/services/epoxy-flooring/' },
         { label: 'Kitchen remodeling', to: '/services/kitchen-remodeling/' },
