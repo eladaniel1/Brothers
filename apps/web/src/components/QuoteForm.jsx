@@ -31,7 +31,10 @@ const ConsentNotice = ({ className, linkClassName = consentLink }) => (
     </p>
 );
 
-const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '', serviceChoices = [], variant = 'default', idPrefix = 'qf', hideChrome = false, aside = null }) => {
+const defaultBudgets = ['Under $50k', '$50k–$150k', '$150k–$400k', '$400k+'];
+
+const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '', serviceChoices = [], variant = 'default', idPrefix = 'qf', hideChrome = false, aside = null, budgetOptions = null }) => {
+    const budgets = budgetOptions?.length ? budgetOptions : defaultBudgets;
     const location = useLocation();
     const [form, setForm] = useState({
         ...empty,
@@ -171,10 +174,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                     {cell('budget', 'Budget range', painted(
                         <select id={pid('budget')} value={form.budget} onChange={set('budget')} className={control}>
                             <option value="">Select range</option>
-                            <option value="Under $50k">Under $50k</option>
-                            <option value="$50k–$150k">$50k–$150k</option>
-                            <option value="$150k–$400k">$150k–$400k</option>
-                            <option value="$400k+">$400k+</option>
+                            {budgets.map((tier) => <option key={tier} value={tier}>{tier}</option>)}
                         </select>
                     ))}
                     {cell('timeline', 'Desired start', painted(
@@ -279,10 +279,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                     <label className={label} htmlFor="qf-budget">Budget range</label>
                     <select id="qf-budget" value={form.budget} onChange={set('budget')} className={field}>
                         <option value="">Select range</option>
-                        <option value="Under $50k">Under $50k</option>
-                        <option value="$50k–$150k">$50k–$150k</option>
-                        <option value="$150k–$400k">$150k–$400k</option>
-                        <option value="$400k+">$400k+</option>
+                        {budgets.map((tier) => <option key={tier} value={tier}>{tier}</option>)}
                     </select>
                 </div>
                 <div className="grid gap-2 sm:col-span-2">

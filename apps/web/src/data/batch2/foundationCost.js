@@ -1,180 +1,265 @@
-import {
-    DATE,
-    DBPR,
-    FBC,
-    FEMA_MSC,
-    HILLS,
-    MANATEE,
-    PASCO,
-    PINELLAS,
-    S627_SINK,
-    S627_TEST,
-    SARASOTA_CITY,
-    SARASOTA_CO,
-    STPETE,
-    TAMPA,
-    USGS_KARST,
-    USGS_WSP,
-    byline,
-} from './sources.js';
-
-const sources = [
-    { href: USGS_KARST, label: 'USGS Circular 1182, Sinkholes, West-Central Florida' },
-    { href: USGS_WSP, label: 'USGS Water-Supply Paper 2409, Upper Floridan aquifer, west-central Florida' },
-    { href: S627_SINK, label: 'Florida Statutes section 627.706, sinkhole insurance definitions' },
-    { href: S627_TEST, label: 'Florida Statutes section 627.7072, sinkhole testing standards' },
-    { href: FBC, label: 'Florida Building Commission' },
-    { href: FEMA_MSC, label: 'FEMA Flood Map Service Center' },
-    { href: DBPR, label: 'Florida DBPR license detail for CGC1542451' },
-    { href: TAMPA, label: 'City of Tampa' },
-    { href: HILLS, label: 'Hillsborough County' },
-    { href: PINELLAS, label: 'Pinellas County' },
-    { href: PASCO, label: 'Pasco County' },
-    { href: MANATEE, label: 'Manatee County' },
-    { href: SARASOTA_CO, label: 'Sarasota County' },
-    { href: SARASOTA_CITY, label: 'City of Sarasota' },
-    { href: STPETE, label: 'City of St. Petersburg' },
-];
-
+import { DATE, DBPR, FBC, FEMA_MSC, HILLS, MANATEE, PASCO, PINELLAS, S627_SINK, S627_TEST, SARASOTA_CITY, SARASOTA_CO, STPETE, TAMPA, USGS_KARST, USGS_WSP, byline } from './sources.js';
+const sources = [{
+  href: USGS_KARST,
+  label: 'USGS Circular 1182, Sinkholes, West-Central Florida'
+}, {
+  href: USGS_WSP,
+  label: 'USGS Water-Supply Paper 2409, Upper Floridan aquifer, west-central Florida'
+}, {
+  href: S627_SINK,
+  label: 'Florida Statutes section 627.706, sinkhole insurance definitions'
+}, {
+  href: S627_TEST,
+  label: 'Florida Statutes section 627.7072, sinkhole testing standards'
+}, {
+  href: FBC,
+  label: 'Florida Building Commission'
+}, {
+  href: FEMA_MSC,
+  label: 'FEMA Flood Map Service Center'
+}, {
+  href: DBPR,
+  label: 'Florida DBPR license detail for CGC1542451'
+}, {
+  href: TAMPA,
+  label: 'City of Tampa'
+}, {
+  href: HILLS,
+  label: 'Hillsborough County'
+}, {
+  href: PINELLAS,
+  label: 'Pinellas County'
+}, {
+  href: PASCO,
+  label: 'Pasco County'
+}, {
+  href: MANATEE,
+  label: 'Manatee County'
+}, {
+  href: SARASOTA_CO,
+  label: 'Sarasota County'
+}, {
+  href: SARASOTA_CITY,
+  label: 'City of Sarasota'
+}, {
+  href: STPETE,
+  label: 'City of St. Petersburg'
+}, {
+  href: "https://www.nahb.org/-/media/NAHB/advocacy/docs/legal-issues/construction-liability/white-papers/lets-talk-dirt.pdf",
+  label: "NAHB, Let's Talk Dirt (fill-related structural repair averages)"
+}];
 export const foundationCostPage = {
-    path: '/guides/foundation-repair-cost-florida/',
-    kind: 'guide',
-    date: DATE,
-    h1: 'Foundation Repair Cost in Florida: Slab, Sinkhole & Settlement Pricing for Tampa Bay & Sarasota',
-    metaTitle: 'Foundation Repair Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Foundation repair cost drivers in Tampa Bay: sandy soil, karst, Florida sinkhole testing, and engineer-sealed repairs. The bid is written.',
-    serviceType: 'Foundation repair',
-    serviceName: 'Concrete & Foundations',
-    defaultCity: 'Hillsborough County',
-    image: '/images/concrete-texture.webp',
-    imageAlt: 'Close view of a textured concrete surface',
-    photo: '/images/concrete-footing.webp',
-    photoAlt: 'Concrete placed in a footing excavation',
-    crumbs: [
-        { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
-        { label: 'Foundation repair cost' },
-    ],
-    hero: 'What drives the price of a slab or settlement repair on houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. There is no honest statewide rate.',
-    byline,
-    bylineNote: 'This page does not publish a price per pier or a price per crack. No Cost vs. Value row we rely on is a foundation repair. The price is the engineer-sealed scope, in a line-item proposal, after the cause is known.',
-    answerHeading: 'How much does foundation repair cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the written proposal after the cause is known, not a rate per crack and not a rate per pier. Houses here sit on sandy soil over limestone. The U.S. Geological Survey describes west-central Florida as mantled karst, where sinkholes are a common landform because groundwater dissolves the limestone and the cover moves into the voids. A crack can be ordinary shrinkage, a plumbing leak under the slab, a tree, or true sinkhole activity. Those are different repairs. Florida law separates a narrow catastrophic ground-cover collapse, which property policies must cover, from optional sinkhole-loss coverage, and it says settling or cracking alone is not the catastrophic collapse. Testing, when a sinkhole question is real, follows the statute and is signed by a professional engineer or a professional geologist. Brothers Remodelers builds the repair that sealed plan describes, under CGC1542451. We do not seal the geology report. The workmanship warranty on our installation is two years.',
-    stats: [
-        { num: 'Karst', label: 'The limestone geology USGS describes under west-central Florida' },
-        { num: '627.706', label: 'Florida statute that defines sinkhole loss and catastrophic collapse' },
-        { num: 'Engineer', label: 'The seal on the repair design, which is not our contractor license' },
-        { num: '2 years', label: 'Workmanship warranty on the installation we perform' },
-    ],
-    sections: [
-        {
-            h2: 'Sandy soil, limestone, and what a crack is allowed to mean',
-            blocks: [
-                { p: ['Most of Florida sits on thick carbonate rock that circulating groundwater can dissolve. In west-central Florida the limestone is covered by sand and clay. USGS calls that mantled karst. Sinkholes there are a common landform, and new ones sometimes damage houses and roads. The same circular describes three patterns that matter to an owner: dissolution of the limestone surface, cover-subsidence where the overburden slowly raveles into a void, and cover-collapse where the cover fails more abruptly. The paper is ', { t: 'USGS Circular 1182, Sinkholes, West-Central Florida', href: USGS_KARST }, '.'] },
-                { p: ['A later USGS water-supply paper on the Upper Floridan aquifer notes that cover-collapse and cover-subsidence sinkholes become more common as the confining layer thickens, including in northwest Hillsborough, Pinellas, and southwest Pasco. Thin sandy cover near the coast produces many small sinks. A thicker cover can hide a void until it fails. That discussion is in ', { t: 'Water-Supply Paper 2409', href: USGS_WSP }, '. None of this means a stair-step crack in a Brandon screen room is a sinkhole. It means the geology is real enough that a photo of a crack is not a diagnosis. Shrinkage of a slab poured on a hot day, a crushed drain under the house, and a root under a patio are ordinary. They are cheaper and they are different. We do not sell piers for a diagnosis we have not earned.'] },
-                {
-                    figure: {
-                        src: '/images/concrete-rebar.webp',
-                        alt: 'Steel reinforcement being placed before a concrete pour',
-                        caption: 'Reinforcement belongs in new structural concrete. A repair uses the steel the sealed plan calls for. Photo: Lintang Samudera / Pexels. Not a Brothers Remodelers project.',
-                    },
-                },
-            ],
-        },
-        {
-            h2: 'What Florida insurance law actually covers',
-            blocks: [
-                { p: ['Section 627.706 requires every property insurer in the state to cover a catastrophic ground-cover collapse. The statute says that collapse means all of the following: the ground cover collapses abruptly, the depression is clearly visible, the building has structural damage including the foundation, and the structure is condemned and ordered vacated by the agency allowed to issue that order. The same subsection says damage that is merely the settling or cracking of a foundation, structure, or building is not a catastrophic ground-cover collapse. Contents coverage applies if there is a loss from that collapse. The statute is ', { t: 'section 627.706', href: S627_SINK }, '.'] },
-                { p: 'Sinkhole-loss coverage is different. The insurer must make it available for an additional premium. It may inspect before issuing it. A residential policy may carry a sinkhole deductible of 1, 2, 5, or 10 percent of the dwelling limit, with a discount that matches the deductible chosen. The statute defines a sinkhole as a landform created by subsidence as limestone or dolostone dissolves, and sinkhole activity as settlement or weakening of the earth supporting the building only when that settlement comes from contemporaneous movement of soils or rock into voids created by water on that rock. A claim notice has a two-year window from when the policyholder knew or reasonably should have known about the loss. We are not the insurer and we are not the neutral evaluator. We will not tell you a crack is covered.' },
-                { p: ['When testing is required, section 627.7072 is the testing standard. Section 627.706 defines the professional engineer and the professional geologist who may do this work: the engineer is licensed under chapter 471, and the geologist under chapter 492, each with experience identifying sinkhole activity and other causes of structural damage. We do not sign that report. If your carrier is investigating, the timeline is theirs. Read ', { t: 'section 627.7072', href: S627_TEST }, ' before you assume a contractor letter is the test the statute means.'] },
-            ],
-        },
-        {
-            h2: 'Repair methods an engineer may specify',
-            blocks: [
-                { p: 'The method is the one on the sealed plan. Pressed pilings, helical piers, and grouting are different tools for different soils and different failures. A helical pier is a steel shaft turned into the ground to reach a stratum that can carry the load. Underpinning transfers the house load past a weak zone. Chemical or compaction grouting fills voids when that is what the borings support. A slab crack that is stable and not a structural member may only need monitoring, or a surface repair that is honest about being cosmetic. We do not pick the tool from a supplier catalog. We build the plan the engineer sealed, and the proposal lists the engineer, the method, and the permit.' },
-                {
-                    table: {
-                        caption: 'How common foundation scopes differ, without a published unit price',
-                        columns: ['Scope', 'What it is for', 'What it is not', 'Who seals it'],
-                        rows: [
-                            ['Monitor and maintain', 'A hairline shrinkage crack that is not moving and is not at a bearing wall', 'A sinkhole repair', 'No structural seal if nothing structural is being altered'],
-                            ['Cosmetic or non-structural patch', 'A surface that is sound and the owner wants it closed', 'A promise the settlement stopped', 'The proposal says cosmetic, in those words'],
-                            ['Underpinning or piers', 'A structural settlement the engineer traces to weak support', 'A flat price per pier copied from another state', 'A Florida professional engineer'],
-                            ['Grouting', 'Voids the borings show, when the plan calls for fill rather than piers', 'A substitute chosen because it was faster', 'The same sealed plan'],
-                            ['Plumbing leak under the slab', 'A wet spot, a hot floor, or a bill that jumped', 'A karst repair', 'A licensed plumbing specialty trade partner for the pipe'],
-                        ],
-                    },
-                },
-                { p: 'A plumbing leak under a slab is common in older Tampa and St. Petersburg houses and it can mimic settlement. The pipe repair is a licensed plumbing specialty trade partner. The slab patch after the pipe is concrete. Mixing those scopes into one pier package is how people pay for the wrong fix. If the engineer wants borings, the borings happen before the pier count is real. A count offered from the curb is a guess.' },
-            ],
-        },
-        {
-            h2: 'What actually changes the price',
-            blocks: [
-                { p: 'There is no Sarasota market row for foundation repair in the cost tables we cite on other guides, and we will not borrow a kitchen number and pretend. These are the lines that move a Hillsborough, Pinellas, Pasco, Manatee, or Sarasota proposal. You see them after someone qualified has said what the crack is.' },
-                {
-                    table: {
-                        caption: 'Cost drivers for slab and settlement repair in Tampa Bay and Sarasota',
-                        columns: ['Driver', 'Why a flat rate fails', 'When it shows up'],
-                        rows: [
-                            ['Engineering and geology', 'The diagnosis is a professional service with its own fee', 'Before a structural repair is drawn'],
-                            ['Access', 'Interior finishes, a pool cage, or a tight side yard change the work', 'Almost every occupied house'],
-                            ['Method and extent', 'Two piers and twenty piers are not the same contract', 'Only after the plan says how many and where'],
-                            ['Plumbing under the slab', 'A leak is a different trade and a different permit', 'When the floor is wet or the water bill moved'],
-                            ['Permit and inspections', 'City fees and special inspections are not in a pier cartoon', 'Every structural repair'],
-                            ['Flood zone', 'A large repair can meet the substantial-improvement rule', 'Lots in a Special Flood Hazard Area'],
-                            ['Insurance timeline', 'A carrier investigation is not our schedule', 'When you have opened a claim'],
-                            ['Finish restoration', 'Tile, flooring, and paint after the structure is closed', 'When the work came through the living space'],
-                        ],
-                    },
-                },
-                { p: 'Cosmetic crack filler sold by the tube is not this guide. If that is all the house needs, the proposal will say so and it will be a small number for an honest reason. If the engineer specifies underpinning, the number includes the equipment access, the pins or brackets the plan names, the lift if a lift is specified, and the patch. We do not quote a pier and leave the patch, the permit, and the engineer off the page.' },
-            ],
-        },
-        {
-            h2: 'Permits, flood zones, and who reviews the address',
-            blocks: [
-                { p: ['Structural repair is permitted. The reviewer is the building department that owns the parcel. City of Tampa uses ', { t: 'tampa.gov', href: TAMPA }, '. Unincorporated Hillsborough, including Brandon, Riverview, and much of the northwest county the USGS paper flags, uses ', { t: 'Hillsborough County', href: HILLS }, '. The City of St. Petersburg uses ', { t: 'stpete.org', href: STPETE }, '. Unincorporated Pinellas uses ', { t: 'Pinellas County', href: PINELLAS }, '. Pasco, including Wesley Chapel and southwest Pasco where the USGS notes thicker cover, uses ', { t: 'Pasco County', href: PASCO }, '. Bradenton is not the same desk as ', { t: 'Manatee County', href: MANATEE }, '. City of Sarasota lots use ', { t: 'sarasotafl.gov', href: SARASOTA_CITY }, '. Other Sarasota County lots, and Lakewood Ranch parcels on that side of the county line, use ', { t: 'Sarasota County', href: SARASOTA_CO }, '.'] },
-                { p: ['The repair itself is built under the Florida Building Code edition that applies to that permit. The code home is the ', { t: 'Florida Building Commission', href: FBC }, '. An engineer seal is required when the work is structural. We submit the sealed sheets. We do not ask a reviewer to accept a contractor sketch of a pier layout.'] },
-                { p: ['If the house is in a Special Flood Hazard Area, a large repair can interact with the substantial-improvement rule. Look up the panel on the ', { t: 'FEMA Flood Map Service Center', href: FEMA_MSC }, ' before you add the repair to a kitchen and a bath in the same year. The way that 50 percent test works is on our ', { t: 'FEMA 50 percent rule', to: '/guides/fema-50-percent-rule/' }, ' page. We check it when the lot is in a mapped flood zone. We do not assume a Wesley Chapel lot and a Shore Acres lot share a flood rule.'] },
-            ],
-        },
-        {
-            h2: 'How to hire this without buying the wrong repair',
-            blocks: [
-                { p: ['Start with the symptom written down: where the crack is, whether doors stick, whether the floor is wet, whether a depression is visible in the yard. Then the right professional. A plumbing leak goes to a licensed plumbing specialty trade partner. A structural question goes to a Florida professional engineer. A sinkhole question that an insurer is testing goes to the engineer or geologist the statute describes. Brothers Remodelers is the contractor that builds the repair, under CGC1542451, which you can check on the ', { t: 'DBPR license detail', href: DBPR }, '. We are not the geologist. The parent service for footings, slabs, and structural concrete is ', { t: 'concrete and foundations', to: '/services/concrete-foundations/' }, '. This guide stays on cost drivers and on the difference between a crack, a leak, and karst.'] },
-                { p: ['Financing, if a repair is large enough that you want it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. See ', { t: 'financing', to: '/financing/' }, '. Workmanship on the installation we perform is two years. An engineer report is that engineer work product. A manufacturer warranty on a pier system, if the plan uses one, is the warranty printed for that system. We do not publish a duration. Access, the number of points on the plan, inspections, and a carrier review are why a monitored crack and a full underpinning do not share a calendar.'] },
-                { p: 'HOA and condo buildings add a layer. A villa in Lakewood Ranch may need architectural approval before equipment sits in the side yard. A condo slab is often the association structure, not the unit owner repair. We ask that question before we propose piers under a building we do not have the right to touch. Single-family houses in Brandon, Largo, and Bradenton are usually the owner structure. The proposal says which one we found.' },
-                { sources },
-            ],
-        },
-    ],
-    quoteHeading: 'Get a repair scope for this slab',
-    quoteText: 'Tell us the city and what the crack or the floor is doing. If the cause is structural, the next step is an engineer. We price the repair that plan describes. We do not price a pier from a photograph.',
-    cta: 'Request a concrete and foundation estimate',
-    faqs: [
-        { q: 'How much does foundation repair cost in Florida?', a: 'The price is the proposal after the cause is known. There is no honest rate per crack or per pier on this page. Engineering, access, the method on the sealed plan, permits, and finish restoration are the lines that move a Tampa Bay or Sarasota number. A cosmetic patch and underpinning are not the same contract.' },
-        { q: 'How much does slab foundation repair cost?', a: 'A slab crack that is stable and non-structural is a different scope from a slab that has lost support. We do not publish a slab price. If a plumbing leak is the cause, a licensed plumbing specialty trade partner repairs the pipe and the slab is patched after. If an engineer specifies piers or grouting, that sealed plan is what we price.' },
-        { q: 'Are cracks in a Florida slab normal?', a: 'Hairline shrinkage cracks are common on slabs poured on grade in a hot climate. A crack that is widening, a door that suddenly will not close, a floor that is newly wet, or a depression in the yard is not something to paint over. Those signs need a cause. USGS describes real karst under west-central Florida, and it also does not make every crack a sinkhole.' },
-        { q: 'What is the difference between settlement and a sinkhole?', a: 'Settlement is the building moving because support changed. Sinkhole activity, in section 627.706, is settlement or weakening only when soil or rock is moving now into voids created by water dissolving limestone or similar rock. A tree, a dry spell, a poor fill, or a leak can settle a house without being a sinkhole. The statute definition is the one that matters for insurance, not a contractor nickname.' },
-        { q: 'Does homeowners insurance cover foundation repair?', a: 'A catastrophic ground-cover collapse, as section 627.706 defines it, is coverage property insurers must provide. It requires an abrupt collapse, a visible depression, structural damage including the foundation, and the building condemned and ordered vacated. Settling or cracking alone is not that collapse. Broader sinkhole-loss coverage is optional and costs an additional premium. We do not tell you a crack is covered.' },
-        { q: 'Who is allowed to test for a sinkhole?', a: 'Section 627.7072 is the testing standard, and section 627.706 defines the professional engineer and the professional geologist who do this work. Brothers Remodelers does not seal that report. A letter from a contractor is not the test the statute describes.' },
-        { q: 'Do I need an engineer before a repair?', a: 'Yes when the repair is structural. The pier layout, the grouting, or the decision to monitor comes from a Florida professional engineer. We build that plan under CGC1542451. We do not draw a structural repair and ask the building department to accept it without the seal.' },
-        { q: 'What are helical piers and underpinning?', a: 'They are ways to carry the house load past weak soil to a deeper stratum, when the sealed plan specifies them. A helical pier is turned into the ground. Underpinning transfers the load to new support. Grouting fills voids when the borings say that is the repair. We do not choose among them from a catalog, and we do not publish a price per pier.' },
-        { q: 'Can a plumbing leak look like foundation failure?', a: 'Yes. A wet carpet, a hot spot in the slab, or a water bill that jumped can be a supply or drain line under the house. That pipe is a licensed plumbing specialty trade partner. Pinning the house before anyone finds the leak is the expensive way to miss the cause.' },
-        { q: 'Do I need a permit for foundation repair?', a: 'Structural repair is permitted by the city or the county that owns the parcel. Tampa, St. Petersburg, and Sarasota city limits are city desks. Brandon, Riverview, Wesley Chapel, and many Lakewood Ranch lots are county desks. We submit the sealed drawings. A cosmetic patch that does not alter the structure is described that way on the proposal.' },
-        { q: 'Does a flood zone change the repair?', a: 'It can. In a Special Flood Hazard Area, a large repair combined with other work can trip the substantial-improvement rule. Check the panel on the FEMA Flood Map Service Center, and read our FEMA 50 percent guide before you stack a foundation repair with a renovation in the same year.' },
-        { q: 'Which counties are more prone to sinkholes?', a: 'USGS describes sinkholes as common across west-central Florida mantled karst, and notes cover-collapse and cover-subsidence where the confining layer thickens, including parts of northwest Hillsborough, Pinellas, and southwest Pasco. That is geology, not a ranking of your street. A house in Sarasota or Manatee still gets a diagnosis for the lot, not a county slogan.' },
-        { q: 'How long does a foundation repair take?', a: 'The schedule follows access, the engineer, the number of points on the plan, inspections, and any insurance investigation. A monitored crack is not a full underpinning. We write the days after the plan exists. We do not publish one duration.' },
-        { q: 'Who performs the repair?', a: 'Brothers Remodelers builds the repair under Florida certified general contractor license CGC1542451. The engineer or geologist who diagnoses sinkhole activity is that licensed professional, not the contractor license. Plumbing under the slab is a licensed plumbing specialty trade partner. Our workmanship warranty is two years on the installation we perform.' },
-        { q: 'Can the repair be financed?', a: 'Financing is available through Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. It does not replace the engineer seal or the permit. The proposal is still the scope and the price.' },
-    ],
-    related: [
-        { label: 'Concrete and foundations', to: '/services/concrete-foundations/' },
-        { label: 'FEMA 50 percent rule', to: '/guides/fema-50-percent-rule/' },
-        { label: 'Remodeling permits', to: '/guides/remodeling-permits-tampa-bay-sarasota/' },
-        { label: 'Remodeling costs in Tampa Bay', to: '/guides/remodeling-cost-tampa-bay/' },
-        { label: 'Plumbing', to: '/services/plumbing/' },
-        { label: 'Financing', to: '/financing/' },
-    ],
+  path: '/guides/foundation-repair-cost-florida/',
+  kind: 'guide',
+  date: DATE,
+  h1: 'Foundation Repair Cost in Florida: Slab, Sinkhole & Settlement Pricing for Tampa Bay & Sarasota',
+  metaTitle: 'Foundation Repair Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaDescription: 'Foundation repair cost drivers in Tampa Bay: sandy soil, karst, Florida sinkhole testing, and engineer-sealed repairs. The bid is written.',
+  serviceType: 'Foundation repair',
+  serviceName: 'Concrete & Foundations',
+  defaultCity: 'Hillsborough County',
+  image: '/images/concrete-texture.webp',
+  imageAlt: 'Close view of a textured concrete surface',
+  photo: '/images/concrete-footing.webp',
+  photoAlt: 'Concrete placed in a footing excavation',
+  crumbs: [{
+    label: 'Remodeling costs',
+    to: '/guides/remodeling-cost-tampa-bay'
+  }, {
+    label: 'Foundation repair cost'
+  }],
+  hero: "",
+  byline,
+  bylineNote: "Published figures on this page are labeled with their source and year. They are not a Brothers Remodelers bid.",
+  answerHeading: 'How much does foundation repair cost in Tampa Bay and Sarasota?',
+  answer: "NAHB's Let's Talk Dirt white paper says nationwide it costs an average of over $50,000 to investigate and repair a structural failure caused by fill dirt, and that in some states the average exceeds $100,000. That is a national fill-failure figure, not a Tampa Bay crack price. The engineer-sealed proposal sets this house.",
+  stats: [{
+    num: 'Karst',
+    label: 'The limestone geology USGS describes under west-central Florida'
+  }, {
+    num: '627.706',
+    label: 'Florida statute that defines sinkhole loss and catastrophic collapse'
+  }, {
+    num: 'Engineer',
+    label: 'The seal on the repair design, which is not our contractor license'
+  }, {
+    num: '2 years',
+    label: 'Workmanship warranty on the installation we perform'
+  }],
+  sections: [{
+    h2: 'Sandy soil, limestone, and what a crack is allowed to mean',
+    blocks: [{
+      p: ["Most of Florida sits on thick carbonate rock that circulating groundwater can dissolve. In west-central Florida the limestone is covered by sand and clay.", {
+        t: 'USGS Circular 1182, Sinkholes, West-Central Florida',
+        href: USGS_KARST
+      }, '.']
+    }, {
+      p: ["A later USGS water-supply paper on the Upper Floridan aquifer notes that cover-collapse and cover-subsidence sinkholes become more common as the confining layer thickens, including in northwest Hillsborough, Pinellas, and southwest Pasco. Thin sandy cover near the coast produces many small sinks.", {
+        t: 'Water-Supply Paper 2409',
+        href: USGS_WSP
+      }, "None of this means a stair-step crack in a Brandon screen room is a sinkhole. It means the geology is real enough that a photo of a crack is not a diagnosis."]
+    }, {
+      figure: {
+        src: '/images/concrete-rebar.webp',
+        alt: 'Steel reinforcement being placed before a concrete pour',
+        caption: 'Reinforcement belongs in new structural concrete. A repair uses the steel the sealed plan calls for. Photo: Lintang Samudera / Pexels.'
+      }
+    }]
+  }, {
+    h2: 'Repair methods an engineer may specify',
+    blocks: [{
+      p: "The method is the one on the sealed plan. Pressed pilings, helical piers, and grouting are different tools for different soils and different failures."
+    }, {
+      table: {
+        caption: 'How common foundation scopes differ, without a published unit price',
+        columns: ['Scope', 'What it is for', 'What it is not', 'Who seals it'],
+        rows: [['Monitor and maintain', 'A hairline shrinkage crack that is not moving and is not at a bearing wall', 'A sinkhole repair', 'No structural seal if nothing structural is being altered'], ['Cosmetic or non-structural patch', 'A surface that is sound and the owner wants it closed', 'A promise the settlement stopped', 'The proposal says cosmetic, in those words'], ['Underpinning or piers', 'A structural settlement the engineer traces to weak support', 'A flat price per pier copied from another state', 'A Florida professional engineer'], ['Grouting', 'Voids the borings show, when the plan calls for fill rather than piers', 'A substitute chosen because it was faster', 'The same sealed plan'], ['Plumbing leak under the slab', 'A wet spot, a hot floor, or a bill that jumped', 'A karst repair', 'A licensed plumbing specialty trade partner for the pipe']]
+      }
+    }, {
+      p: "A plumbing leak under a slab is common in older Tampa and St. Petersburg houses and it can mimic settlement. The pipe repair is a licensed plumbing specialty trade partner."
+    }]
+  }, {
+    h2: 'What actually changes the price',
+    blocks: [{
+      p: "There is no Sarasota market row for foundation repair in the cost tables we cite on other guides, and we will not borrow a kitchen number and pretend. These are the lines that move a Hillsborough, Pinellas, Pasco, Manatee, or Sarasota proposal."
+    }, {
+      table: {
+        caption: 'Cost drivers for slab and settlement repair in Tampa Bay and Sarasota',
+        columns: ['Driver', 'Why a flat rate fails', 'When it shows up'],
+        rows: [['Engineering and geology', 'The diagnosis is a professional service with its own fee', 'Before a structural repair is drawn'], ['Access', 'Interior finishes, a pool cage, or a tight side yard change the work', 'Almost every occupied house'], ['Method and extent', 'Two piers and twenty piers are not the same contract', 'Only after the plan says how many and where'], ['Plumbing under the slab', 'A leak is a different trade and a different permit', 'When the floor is wet or the water bill moved'], ['Permit and inspections', 'City fees and special inspections are not in a pier cartoon', 'Every structural repair'], ['Flood zone', 'A large repair can meet the substantial-improvement rule', 'Lots in a Special Flood Hazard Area'], ['Insurance timeline', 'A carrier investigation is not our schedule', 'When you have opened a claim'], ['Finish restoration', 'Tile, flooring, and paint after the structure is closed', 'When the work came through the living space']]
+      }
+    }, {
+      p: "Cosmetic crack filler sold by the tube is not this guide. If that is all the house needs, the proposal will say so and it will be a small number for an honest reason."
+    }]
+  }, {
+    h2: 'Permits, flood zones, and who reviews the address',
+    blocks: [{
+      p: ['Structural repair is permitted. The reviewer is the building department that owns the parcel. City of Tampa uses ', {
+        t: 'tampa.gov',
+        href: TAMPA
+      }, '. Unincorporated Hillsborough, including Brandon, Riverview, and much of the northwest county the USGS paper flags, uses ', {
+        t: 'Hillsborough County',
+        href: HILLS
+      }, '. The City of St. Petersburg uses ', {
+        t: 'stpete.org',
+        href: STPETE
+      }, '. Unincorporated Pinellas uses ', {
+        t: 'Pinellas County',
+        href: PINELLAS
+      }, '. Pasco, including Wesley Chapel and southwest Pasco where the USGS notes thicker cover, uses ', {
+        t: 'Pasco County',
+        href: PASCO
+      }, '. Bradenton is not the same desk as ', {
+        t: 'Manatee County',
+        href: MANATEE
+      }, '. City of Sarasota lots use ', {
+        t: 'sarasotafl.gov',
+        href: SARASOTA_CITY
+      }, '. Other Sarasota County lots, and Lakewood Ranch parcels on that side of the county line, use ', {
+        t: 'Sarasota County',
+        href: SARASOTA_CO
+      }, '.']
+    }, {
+      p: ['The repair itself is built under the Florida Building Code edition that applies to that permit. The code home is the ', {
+        t: 'Florida Building Commission',
+        href: FBC
+      }, '. An engineer seal is required when the work is structural. We submit the sealed sheets. We do not ask a reviewer to accept a contractor sketch of a pier layout.']
+    }, {
+      p: ['If the house is in a Special Flood Hazard Area, a large repair can interact with the substantial-improvement rule. Look up the panel on the ', {
+        t: 'FEMA Flood Map Service Center',
+        href: FEMA_MSC
+      }, ' before you add the repair to a kitchen and a bath in the same year. The way that 50 percent test works is on our ', {
+        t: 'FEMA 50 percent rule',
+        to: '/guides/fema-50-percent-rule/'
+      }, ' page. We check it when the lot is in a mapped flood zone. We do not assume a Wesley Chapel lot and a Shore Acres lot share a flood rule.']
+    }]
+  }, {
+    h2: 'How to hire this without buying the wrong repair',
+    blocks: [{
+      p: ["Start with the symptom written down: where the crack is, whether doors stick, whether the floor is wet, whether a depression is visible in the yard. Then the right professional.", {
+        t: 'DBPR license detail',
+        href: DBPR
+      }, '. We are not the geologist. The parent service for footings, slabs, and structural concrete is ', {
+        t: 'concrete and foundations',
+        to: '/services/concrete-foundations/'
+      }, '. This guide stays on cost drivers and on the difference between a crack, a leak, and karst.']
+    }, {
+      p: ['Financing, if a repair is large enough that you want it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. See ', {
+        t: 'financing',
+        to: '/financing/'
+      }, "Workmanship on the installation we perform is two years. An engineer report is that engineer work product."]
+    }, {
+      p: "HOA and condo buildings add a layer. A villa in Lakewood Ranch may need architectural approval before equipment sits in the side yard."
+    }, {
+      sources
+    }]
+  }],
+  quoteHeading: 'Get a repair scope for this slab',
+  quoteText: 'Tell us what the crack or the floor is doing. If the cause is structural, an engineer seals the repair, and we price that plan.',
+  cta: 'Request a concrete and foundation estimate',
+  faqs: [{
+    q: 'How much does foundation repair cost in Florida?',
+    a: "The price is the proposal after the cause is known. There is no honest rate per crack or per pier on this page."
+  }, {
+    q: 'How much does slab foundation repair cost?',
+    a: "A slab crack that is stable and non-structural is a different scope from a slab that has lost support. If a plumbing leak is the cause, a licensed plumbing specialty trade partner repairs the pipe and the slab is patched after."
+  }, {
+    q: 'Are cracks in a Florida slab normal?',
+    a: "Hairline shrinkage cracks are common on slabs poured on grade in a hot climate."
+  }, {
+    q: 'What is the difference between settlement and a sinkhole?',
+    a: "Settlement is the building moving because support changed. Sinkhole activity, in section 627.706, is settlement or weakening only when soil or rock is moving now into voids created by water dissolving limestone or similar rock."
+  }, {
+    q: 'Does homeowners insurance cover foundation repair?',
+    a: "A catastrophic ground-cover collapse, as section 627.706 defines it, is coverage property insurers must provide. It requires an abrupt collapse, a visible depression, structural damage including the foundation, and the building condemned and ordered vacated."
+  }, {
+    q: 'Who is allowed to test for a sinkhole?',
+    a: "Section 627.7072 is the testing standard, and section 627.706 defines the professional engineer and the professional geologist who do this work. Brothers Remodelers does not seal that report. A letter from a contractor is not the test the statute describes."
+  }, {
+    q: 'Do I need an engineer before a repair?',
+    a: "Yes when the repair is structural. The pier layout, the grouting, or the decision to monitor comes from a Florida professional engineer. We build that plan under CGC1542451."
+  }, {
+    q: 'What are helical piers and underpinning?',
+    a: "They are ways to carry the house load past weak soil to a deeper stratum, when the sealed plan specifies them. A helical pier is turned into the ground."
+  }, {
+    q: 'Can a plumbing leak look like foundation failure?',
+    a: "Yes. A wet carpet, a hot spot in the slab, or a water bill that jumped can be a supply or drain line under the house."
+  }, {
+    q: 'Do I need a permit for foundation repair?',
+    a: "Structural repair is permitted by the city or the county that owns the parcel. Tampa, St. Petersburg, and Sarasota city limits are city desks."
+  }, {
+    q: 'Does a flood zone change the repair?',
+    a: "It can. In a Special Flood Hazard Area, a large repair combined with other work can trip the substantial-improvement rule."
+  }, {
+    q: 'Which counties are more prone to sinkholes?',
+    a: "USGS describes sinkholes as common across west-central Florida mantled karst, and notes cover-collapse and cover-subsidence where the confining layer thickens, including parts of northwest Hillsborough, Pinellas, and southwest Pasco. That is geology, not a ranking of your street."
+  }, {
+    q: 'How long does a foundation repair take?',
+    a: "The schedule follows access, the engineer, the number of points on the plan, inspections, and any insurance investigation. A monitored crack is not a full underpinning. We write the days after the plan exists."
+  }, {
+    q: 'Who performs the repair?',
+    a: "Brothers Remodelers builds the repair under Florida certified general contractor license CGC1542451. The engineer or geologist who diagnoses sinkhole activity is that licensed professional, not the contractor license."
+  }, {
+    q: 'Can the repair be financed?',
+    a: "Financing is available through Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. It does not replace the engineer seal or the permit. The proposal is still the scope and the price."
+  }],
+  related: [{
+    label: 'Concrete and foundations',
+    to: '/services/concrete-foundations/'
+  }, {
+    label: 'FEMA 50 percent rule',
+    to: '/guides/fema-50-percent-rule/'
+  }, {
+    label: 'Remodeling permits',
+    to: '/guides/remodeling-permits-tampa-bay-sarasota/'
+  }, {
+    label: 'Remodeling costs in Tampa Bay',
+    to: '/guides/remodeling-cost-tampa-bay/'
+  }, {
+    label: 'Plumbing',
+    to: '/services/plumbing/'
+  }, {
+    label: 'Financing',
+    to: '/financing/'
+  }]
 };

@@ -1,180 +1,304 @@
-import {
-    ACCESS,
-    BRADENTON,
-    CLEARWATER,
-    DATE,
-    DBPR,
-    FBC,
-    GLASS_IMPACT,
-    GLASS_WET,
-    HILLS,
-    LARGO,
-    MANATEE,
-    PASCO,
-    PINELLAS,
-    S553,
-    S553_79,
-    SARASOTA_CITY,
-    SARASOTA_CO,
-    TAMPA,
-    byline,
-} from './sources.js';
-
-const sources = [
-    { href: GLASS_WET, label: '2023 Florida Building Code, Residential, R308.4.5, glazing and wet surfaces' },
-    { href: GLASS_IMPACT, label: '2023 Florida Building Code, Building, Chapter 24, glass and glazing' },
-    { href: FBC, label: 'Florida Building Commission' },
-    { href: S553, label: 'Florida Statutes section 553.73, code edition by permit-application date' },
-    { href: S553_79, label: 'Florida Statutes section 553.79, building permits' },
-    { href: ACCESS, label: 'U.S. Access Board, bathing rooms guide' },
-    { href: DBPR, label: 'Florida DBPR license detail for CGC1542451' },
-    { href: TAMPA, label: 'City of Tampa' },
-    { href: HILLS, label: 'Hillsborough County' },
-    { href: PINELLAS, label: 'Pinellas County' },
-    { href: PASCO, label: 'Pasco County' },
-    { href: MANATEE, label: 'Manatee County' },
-    { href: SARASOTA_CO, label: 'Sarasota County' },
-    { href: SARASOTA_CITY, label: 'City of Sarasota' },
-    { href: CLEARWATER, label: 'City of Clearwater' },
-    { href: LARGO, label: 'City of Largo' },
-    { href: BRADENTON, label: 'City of Bradenton' },
-];
-
+import { ACCESS, BRADENTON, CLEARWATER, DATE, DBPR, FBC, GLASS_IMPACT, GLASS_WET, HILLS, LARGO, MANATEE, PASCO, PINELLAS, S553, S553_79, SARASOTA_CITY, SARASOTA_CO, TAMPA, byline } from './sources.js';
+const sources = [{
+  href: GLASS_WET,
+  label: '2023 Florida Building Code, Residential, R308.4.5, glazing and wet surfaces'
+}, {
+  href: GLASS_IMPACT,
+  label: '2023 Florida Building Code, Building, Chapter 24, glass and glazing'
+}, {
+  href: FBC,
+  label: 'Florida Building Commission'
+}, {
+  href: S553,
+  label: 'Florida Statutes section 553.73, code edition by permit-application date'
+}, {
+  href: S553_79,
+  label: 'Florida Statutes section 553.79, building permits'
+}, {
+  href: ACCESS,
+  label: 'U.S. Access Board, bathing rooms guide'
+}, {
+  href: DBPR,
+  label: 'Florida DBPR license detail for CGC1542451'
+}, {
+  href: TAMPA,
+  label: 'City of Tampa'
+}, {
+  href: HILLS,
+  label: 'Hillsborough County'
+}, {
+  href: PINELLAS,
+  label: 'Pinellas County'
+}, {
+  href: PASCO,
+  label: 'Pasco County'
+}, {
+  href: MANATEE,
+  label: 'Manatee County'
+}, {
+  href: SARASOTA_CO,
+  label: 'Sarasota County'
+}, {
+  href: SARASOTA_CITY,
+  label: 'City of Sarasota'
+}, {
+  href: CLEARWATER,
+  label: 'City of Clearwater'
+}, {
+  href: LARGO,
+  label: 'City of Largo'
+}, {
+  href: BRADENTON,
+  label: 'City of Bradenton'
+}];
 export const showerDoorPage = {
-    path: '/services/bathroom-remodeling/shower-door-installation/',
-    kind: 'service',
-    date: DATE,
-    h1: 'Shower Door Installation in Tampa Bay & Sarasota: Frameless & Semi-Frameless',
-    metaTitle: 'Shower Door Installation in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Frameless, semi-frameless, and bypass shower doors in Tampa Bay and Sarasota. Tempered safety glass, coatings, and curb details. CGC1542451.',
-    serviceType: 'Shower door installation',
-    serviceName: 'Bathroom Remodeling',
-    defaultCity: 'Hillsborough County',
-    image: '/images/walk-in-shower.webp',
-    imageAlt: 'Glass walk-in shower enclosure with a wall valve and a tiled wet wall',
-    photo: '/images/project-bath.webp',
-    photoAlt: 'Bathroom with a soaking tub and a glass opening toward the wet area',
-    crumbs: [
-        { label: 'Services', to: '/services' },
-        { label: 'Bathroom remodeling', to: '/services/bathroom-remodeling' },
-        { label: 'Shower door installation' },
-    ],
-    hero: 'Tempered shower doors and panels for houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota, templated after the tile and anchored into blocking, not into the grout.',
-    byline,
-    bylineNote: 'This page is the glass. The pan, the membrane, and the curb-or-no-curb decision live on the shower pages linked below. We do not publish a door price. The proposal after the opening is measured is the price.',
-    answerHeading: 'What kind of shower door belongs on a Tampa Bay or Sarasota bath?',
-    answer: 'The door has to be safety glass, and it has to fit the opening that the tile actually left. On a house in Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota, that usually means a frameless hinge door, a semi-frameless door with a header or a jamb, or a bypass slider, all in tempered glass. The Florida Building Code treats shower glazing whose bottom edge is less than 60 inches above the standing surface as a hazardous location, and the Building volume tests glazing in doors and in shower enclosures to CPSC 16 CFR 1201 Category II. The code does not choose 3/8 inch versus 1/2 inch. Thickness is what the span and the hardware need so the panel does not flex at the hinge. A coating can slow the mineral film that Gulf Coast water leaves on glass. It is a product sheet, not a code credit. Brothers Remodelers coordinates the bathroom under CGC1542451. If the valve or the drain has to move, a licensed plumbing specialty trade partner does that piping. The workmanship warranty is two years.',
-    stats: [
-        { num: '60 in', label: 'Height in the residential code that makes shower glazing a hazardous location' },
-        { num: 'Category II', label: 'Impact class the Building code assigns to doors and shower enclosures' },
-        { num: 'CGC1542451', label: 'Florida certified general contractor on the project' },
-        { num: '2 years', label: 'Workmanship warranty on the installation' },
-    ],
-    sections: [
-        {
-            h2: 'Frameless, semi-frameless, and bypass',
-            blocks: [
-                { p: 'Three door families cover almost every opening we measure in these five counties. They are not style names for the same panel. The hardware path is different, the glass thickness that makes sense is different, and the way water leaves the opening is different.' },
-                {
-                    table: {
-                        caption: 'Shower door types for Tampa Bay and Sarasota bathrooms',
-                        columns: ['Type', 'What carries the glass', 'Where it fits', 'What it asks of the wall'],
-                        rows: [
-                            ['Frameless hinge', 'The glass itself, on hinges or a pivot, with clamps at the jamb', 'A square, plumb opening with a curb or a detailed threshold', 'Solid blocking behind the tile at every hinge and clamp'],
-                            ['Semi-frameless', 'A metal jamb, a header, or both, with glass that is still mostly open', 'An opening that is a little out of plumb, or a wider span', 'A continuous anchor line, still into framing, not into board alone'],
-                            ['Bypass', 'A top track and a bottom guide, with two panels that slide past each other', 'A tub or a shower that is too wide for one swinging door', 'A header that can carry the track, and a curb that can take the guide'],
-                            ['Fixed panel only', 'Clamps and a brace, no swinging leaf', 'A walk-in that wants a splash screen and a curtain, or no door at all', 'The same blocking rule, plus a bottom detail that does not dam the water'],
-                        ],
-                    },
-                },
-                { p: 'A frameless door is the one people ask for in a primary bath in south Tampa or a villa in Lakewood Ranch. The glass is the structure. If the curb is out of level by more than the hinge can absorb, the door will not close, or it will close and then creep open. We measure the opening after the tile, including the out-of-plumb of the two walls and the crown of the curb. We do not order glass from a catalog width and then grind the tile to suit it.' },
-                { p: 'A semi-frameless door spends a little metal to forgive a wall that a 1970s block house in Clearwater or St. Petersburg was never going to make perfectly plumb. The header can also keep a wide panel from racking. It is the honest choice when the opening is wide and the household does not want a heavy 1/2-inch leaf. A bypass door is the usual close on a tub-shower combo, where a swinging leaf would hit the toilet or the vanity. The bottom guide sits on the tub deck or the curb. That guide is a small dam. On a true zero-threshold pan it is the wrong tool, which is why the curbless page and this page have to be read together.' },
-            ],
-        },
-        {
-            h2: 'Tempered glass, the 60-inch line, and 3/8 versus 1/2',
-            blocks: [
-                { p: ['Residential section R308.4.5, in the 2023 Florida Building Code, Residential, says glazing in a wall or enclosure containing or facing a shower is a hazardous location when the bottom exposed edge is less than 60 inches above any standing or walking surface. The exception is glazing more than 60 inches horizontally from the edge of the shower. A shower door fails both tests on purpose: it is in the opening, and its bottom edge is at the curb. The section is published by the International Code Council at ', { t: 'R308.4.5', href: GLASS_WET }, '.'] },
-                { p: ['The Building volume, Chapter 24, says that where safety glazing is required it is tested to CPSC 16 CFR Part 1201 and meets Category II, unless a table says otherwise. The exception that allows ANSI Z97.1 is for glazing that is not in doors and not in enclosures for bathtubs and showers. A shower door is both a door and a shower enclosure. Category II is the class we look for on the permanent mark. The chapter is ', { t: 'Chapter 24, glass and glazing', href: GLASS_IMPACT }, '. Annealed glass, the ordinary window lite, is not a shower door. It breaks into long shards. Tempered glass breaks into small cubes. That difference is the point of the test.'] },
-                { p: 'The permanent mark has to stay on the pane. It identifies the maker and the standard. A sticker that the cleaner peels off is not the mark. We leave the etched or ceramic mark in a corner where it can still be read, usually low on the panel, and we do not hide it under a clamp if the code official is going to look for it. If a panel arrives without a mark, it does not go in the opening.' },
-                { p: 'Three-eighths of an inch and one-half inch are both common tempered thicknesses for frameless hardware. The code section above does not name either one. A short door on a 36-inch opening often works in 3/8 inch. A tall panel, a wide hinge door, or a house where someone will pull on the pull for twenty years, is where 1/2 inch earns its weight. Heavier glass needs hinges rated for that weight, and it needs blocking that can take the pull-out, not just the shear. A bypass panel can be thinner because the track, not a pair of hinges, carries it. We write the thickness on the proposal next to the hardware series. We do not swap a 3/8-inch lite into hinges that were quoted for 1/2 inch because the lighter pane was in the shop.' },
-                {
-                    figure: {
-                        src: '/images/bathroom.webp',
-                        alt: 'Glass shower enclosure beside a separate tub in a finished bathroom',
-                        caption: 'Glass is templated after the tile is set, so the hinges land on blocking and the sweep meets the curb. Not a documented Brothers Remodelers project.',
-                    },
-                },
-            ],
-        },
-        {
-            h2: 'Hard water, salt air, and a coating that is not a promise',
-            blocks: [
-                { p: 'Glass in a Tampa Bay shower spots. The water that comes out of the shower head carries minerals, and the steam dries them on the pane. Houses near the gulf, on the Pinellas beaches, on Anna Maria, and on Sarasota barrier islands, add salt air at the bath fan and at any window that actually opens. A factory protective coating is a thin treatment the glass maker describes on a data sheet. It can make water sheet off so the mineral film is slower to bond. It is not a substitute for a squeegee, and it is not a warranty that the glass will look new in year five if nobody dries it.' },
-                { p: 'We name the glass product and whether a coating is on that product. A coating that cannot be documented is not a line on the proposal. Cleaners matter. Abrasive pads and acid that the sheet forbids will strip a coating and etch the glass underneath, and then no coating will hide the etch. Hardware in a humid, salty house wants stainless of a grade the hardware maker rates for a wet interior, not a plated hinge that shows red at the screw in a year. We specify the metal. The two-year workmanship warranty covers how it was set. The coating and the hinge carry the manufacturer warranties we hand you at the end.' },
-                { p: 'A bypass track collects the same film in the channel. If the channel is not something you can rinse, the rollers fail and the door hops. That is a maintenance item we show you, not a hidden defect. Frameless hinges have fewer places for scale to sit, which is one reason people in hard-water neighborhoods prefer them, and they have more glass to squeegee, which is the trade.' },
-            ],
-        },
-        {
-            h2: 'The curb, the curbless pan, and where the water is supposed to go',
-            blocks: [
-                { p: ['A door is the close of a shower, not the waterproofing. The membrane, the slope, and the drain are already decided on the ', { t: 'walk-in shower', to: '/services/bathroom-remodeling/walk-in-showers/' }, ' page when a curb remains, and on the ', { t: 'curbless and roll-in shower', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' }, ' page when the dam is gone. This page starts when that wet area is tiled and ready to template.'] },
-                { p: 'On a curb, the sweep or the vinyl at the bottom of the door has to meet the curb across the whole width. A gap at one end, because the curb was crowned or the glass was cut to the short side, is a leak onto the bathroom floor every shower. We dry-fit that relationship before the glass is drilled, which is why the template happens on site and not from a napkin sketch. Out-of-level curbs get a note on the drawing. Sometimes the fix is a tapered sweep. Sometimes the curb has to be corrected before glass is ordered. We say which one before anyone pays for a pane that cannot be recut.' },
-                { p: 'On a curbless pan the rule flips. A bottom track or a tall sweep can become the curb you just removed, and it can push water out onto the bathroom floor instead of back to the linear drain. A fixed panel with an open end, or a panel detailed so splash returns to the drain, is the usual close. A swinging frameless door can work if the bottom clearance lets water back in and the hinge side is not a dam. We draw that bottom detail on the curbless jobs. We do not set a framed bypass on a zero-threshold pan and call the water problem solved. If the pan is not this scope, we send you to the curbless page before we talk about hardware.' },
-                {
-                    cards: [
-                        { tag: 'With a curb', name: 'Sweep on the dam', fact: 'The bottom seal meets the curb for the full width of the opening.', note: 'A crowned curb is measured. It is not averaged away.' },
-                        { tag: 'No curb', name: 'No new dam', fact: 'The bottom detail lets water return to the linear drain.', note: 'A track that stops the water is a curb with a different name.' },
-                        { tag: 'Tub', name: 'Bypass or a slider', fact: 'The leaf has to miss the toilet and the vanity.', note: 'The tub deck has to accept the guide without a leak at the joint.' },
-                        { tag: 'Not this', name: 'Glass before tile', fact: 'Hinges land on the finished wall, not on a stud we hope is still there.', note: 'Template day is after the tile, not before demo.' },
-                    ],
-                },
-            ],
-        },
-        {
-            h2: 'Anchoring into the wall, and the plumbing that has to stay put',
-            blocks: [
-                { p: 'A hinge pulls out of the wall every time the door opens. Cement board and thinset are not a structural anchor. The screw has to reach solid wood blocking, or the framing, through the tile and the board. We put that blocking in while the wall is open, at the heights the hardware series prints, on the jamb the door will hang from. If the shower is already tiled and there is no blocking, we find the studs and we tell you whether the hinge layout can hit them. A layout that misses every stud is not solved with a longer screw into board. It is solved by opening the wall, or by choosing a header-hung door that carries the weight at the top and uses the jamb only as a guide.' },
-                { p: 'Clamps at the bottom and braces at the top follow the same rule. A brace that lands in a niche, or on a valve plate, is in the wrong place. The valve, the head, and the handheld are plumbing. If they are staying, the glass is planned around them. If a panel would cross the valve, the panel moves, or a licensed plumbing specialty trade partner relocates the valve while the wall is open. We do not notch tempered glass around a handle. Tempered glass cannot be cut after it is tempered. A field cut is how a panel explodes, and it is how the safety mark stops meaning what it meant.' },
-                { p: ['Moving a valve or a drain is a plumbing permit. Florida Statutes section 553.79 is the permit requirement for altering a building. The filing goes to the city or the county that owns the parcel. A glass-only replacement on an existing curb, with no piping change, is a different question, and we ask that building department before we call it exempt. City of Tampa lots use the ', { t: 'city', href: TAMPA }, '. Unincorporated Hillsborough, including Brandon and Riverview, uses ', { t: 'Hillsborough County', href: HILLS }, '. Many Largo addresses outside the city limits use ', { t: 'Pinellas County', href: PINELLAS }, '. Clearwater uses the ', { t: 'city', href: CLEARWATER }, '. Wesley Chapel is ', { t: 'Pasco County', href: PASCO }, '. Bradenton uses the ', { t: 'city', href: BRADENTON }, ' when the parcel is inside the city, and ', { t: 'Manatee County', href: MANATEE }, ' when it is not. Sarasota splits the same way between the ', { t: 'city', href: SARASOTA_CITY }, ' and ', { t: 'Sarasota County', href: SARASOTA_CO }, '.'] },
-            ],
-        },
-        {
-            h2: 'Condos, HOAs, and what the price is not',
-            blocks: [
-                { p: 'A glass-only job in a house is often a one-day set after the template comes back from the shop. The lead time is the shop, not the screwdriver. A condo in St. Petersburg, a tower in downtown Tampa, or an association in Lakewood Ranch can add a week that has nothing to do with glass: an alteration form, a certificate of insurance, and a water shutoff window if any piping is involved. We do not book the template until that approval is in writing. A door style the association has already rejected is not a surprise we save for install morning.' },
-                { p: ['The parent bathroom service is ', { t: 'bathroom remodeling', to: '/services/bathroom-remodeling/' }, '. A tub that is leaving, when the new opening will get this glass, is the ', { t: 'tub-to-shower conversion', to: '/services/bathroom-remodeling/tub-to-shower-conversion/' }, '. Grab-bar reach and a seat, when the household is planning to age in the same room, are described by the ', { t: 'Access Board bathing guide', href: ACCESS }, ' as a reference. A private house is not automatically reviewed as a public bathing room. We still keep the door swing out of the seat and the bars.'] },
-                { p: ['We do not publish a dollar per door. Width, height, thickness, coating, and whether the wall has to be opened for blocking are the lines. Financing, when you want it on a larger bath, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. The license is CGC1542451 on the ', { t: 'DBPR record', href: DBPR }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026. That date and the application-date rule are on the ', { t: 'Florida Building Commission', href: FBC }, ' site and in ', { t: 'section 553.73', href: S553 }, '.'] },
-                { sources },
-            ],
-        },
-    ],
-    quoteHeading: 'Get a price for a shower door',
-    quoteText: 'Tell us the city and whether the shower is already tiled. We measure the opening, check the blocking, and send a line-item proposal that names the door type, the glass thickness, and whether any piping has to move.',
-    cta: 'Request a bathroom estimate',
-    faqs: [
-        { q: 'How much does shower door installation cost in Tampa Bay?', a: 'The local price is the written proposal after the opening is measured. Width, height, frameless versus semi-frameless versus bypass, 3/8-inch versus 1/2-inch glass, a coating, and whether the wall has to be opened for blocking are the lines that move it. We do not publish a flat price per door for a hall bath in Largo and a primary bath in Sarasota.' },
-        { q: 'What is the difference between frameless and semi-frameless?', a: 'A frameless door hangs on hinges or a pivot, and the glass is the structure. A semi-frameless door uses a metal jamb, a header, or both, so the opening can be a little out of plumb and a wide span does not rack. Both are still mostly glass. A full frame around every edge is a third product, and we name it if that is what the opening needs.' },
-        { q: 'When is a bypass door the right choice?', a: 'When the opening is wide and a swinging leaf would hit the toilet, the vanity, or the door to the room. Bypass panels slide on a track. The track needs a header that can carry it and a curb or tub deck that can take the bottom guide. It is a poor choice on a curbless pan, because the guide becomes a dam.' },
-        { q: 'Does Florida code require tempered glass in a shower door?', a: 'Shower glazing with a bottom edge less than 60 inches above the floor is a hazardous location under the 2023 Florida Building Code, Residential, section R308.4.5. Doors and shower enclosures are in the group the Building volume tests to CPSC 16 CFR 1201 Category II. Ordinary annealed glass does not meet that test. The pane has to carry a permanent safety mark.' },
-        { q: 'Is 1/2-inch glass required, or is 3/8 inch allowed?', a: 'The code sections we cite do not name a thickness. They name an impact class. Three-eighths inch and one-half inch are both used in frameless hardware. The heavier pane is for a taller or wider hinge door, and only with hinges rated for that weight and blocking that can take the pull. A bypass panel can be thinner because the track carries it. The proposal names the thickness.' },
-        { q: 'What does ANSI Z97.1 have to do with a shower door?', a: 'ANSI Z97.1 is a safety-glazing test. In the Florida Building Code, Building, Chapter 24, the ANSI path is the exception for glazing that is not in a door and not in a tub or shower enclosure. A shower door is in that enclosure, so the section points to CPSC 16 CFR 1201 Category II. If a product sheet leads with only an ANSI class, we read it against that section before it goes in the opening.' },
-        { q: 'Will a coating stop hard-water spots?', a: 'A factory coating can make water sheet off so minerals bond more slowly. It does not stop spotting if the glass is left wet, and a cleaner the product sheet forbids can etch the pane. Tampa Bay and Sarasota water leaves a film. Salt air near the gulf adds to it. We name the product. We do not warrant a spot-free pane in year five.' },
-        { q: 'Can you install a door on an existing curb?', a: 'Yes, when the curb is sound, the opening is within what the hardware can absorb, and the hinges can hit blocking or studs. We measure plumb and level before glass is ordered. A crowned curb or a wall with no solid anchor is corrected first, or the door type changes to one the wall can carry. We do not drill tile and hope.' },
-        { q: 'Can you put a framed door on a curbless shower?', a: 'A bottom track can recreate the curb and push water onto the bathroom floor. On a zero-threshold pan we detail the bottom so water returns to the linear drain, often with a fixed panel or a sweep that is not a dam. The pan itself is the curbless shower page. This page is only the glass that closes it.' },
-        { q: 'When is the glass measured?', a: 'After the tile is set and the curb or the threshold is finished. Tempered glass cannot be recut. A measure taken at studs, before board and tile, is a guess. The shop lead time starts at the template, not at the day the tile goes up.' },
-        { q: 'Who moves the shower valve if the door hits it?', a: 'A licensed plumbing specialty trade partner. Brothers Remodelers coordinates the bathroom under CGC1542451. We do not notch tempered glass around a handle, and we do not move piping under the general contractor license. A valve that can stay is planned around. A valve that cannot stay is in the proposal before the wall closes.' },
-        { q: 'Do I need a permit to replace a shower door?', a: 'A glass-only replacement that does not alter plumbing or electrical is a question for the building department that owns the parcel, and we ask it. Moving a valve or a drain is an alteration under Florida Statutes section 553.79, and we file it. Condo and HOA alteration forms are separate from the city or county permit.' },
-        { q: 'How long does installation take?', a: 'The set itself is short once the glass is in the shop and the opening is ready. The calendar is the template, the fabrication, and any association shutoff. We write those days after we see the room. We do not publish one duration for a Clearwater condo and a Wesley Chapel house.' },
-        { q: 'Will the door work with grab bars?', a: 'The swing and the panel have to miss the bars and the seat. Blocking for bars goes in while the wall is open, which is also when door-hinge blocking goes in. The Access Board bathing guide is the reference we use for reach when you want that layout. A private house is not automatically a public bathing room. We still do not put the hinge where the bar has to land.' },
-        { q: 'What warranty covers the door?', a: 'Two years on workmanship under CGC1542451. The glass, the coating, and the hardware carry the manufacturer warranties we hand you at closeout. Financing on a larger bathroom, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval.' },
-    ],
-    related: [
-        { label: 'Walk-in showers', to: '/services/bathroom-remodeling/walk-in-showers/' },
-        { label: 'Curbless and roll-in showers', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' },
-        { label: 'Bathroom remodeling', to: '/services/bathroom-remodeling/' },
-        { label: 'Tub to shower conversion', to: '/services/bathroom-remodeling/tub-to-shower-conversion/' },
-        { label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' },
-        { label: 'Tile floor installation', to: '/services/flooring/tile-installation/' },
-    ],
+  path: '/services/bathroom-remodeling/shower-door-installation/',
+  kind: 'service',
+  date: DATE,
+  h1: 'Shower Door Installation in Tampa Bay & Sarasota: Frameless & Semi-Frameless',
+  metaTitle: 'Shower Door Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaDescription: 'Frameless, semi-frameless, and bypass shower doors in Tampa Bay and Sarasota. Tempered safety glass, coatings, and curb details. CGC1542451.',
+  serviceType: 'Shower door installation',
+  serviceName: 'Bathroom Remodeling',
+  defaultCity: 'Hillsborough County',
+  image: '/images/walk-in-shower.webp',
+  imageAlt: 'Glass walk-in shower enclosure with a wall valve and a tiled wet wall',
+  photo: '/images/project-bath.webp',
+  photoAlt: 'Bathroom with a soaking tub and a glass opening toward the wet area',
+  crumbs: [{
+    label: 'Services',
+    to: '/services'
+  }, {
+    label: 'Bathroom remodeling',
+    to: '/services/bathroom-remodeling'
+  }, {
+    label: 'Shower door installation'
+  }],
+  hero: "",
+  byline,
+  bylineNote: "",
+  answerHeading: 'What kind of shower door belongs on a Tampa Bay or Sarasota bath?',
+  answer: "A shower door in Tampa Bay and Sarasota is tempered safety glass, templated after the tile is finished, in a frameless, semi-frameless, or bypass style. Brothers Remodelers installs the door under CGC1542451. The curb or the curbless pan decides the bottom detail. The written proposal after the opening is measured is the price.",
+  stats: [{
+    num: '60 in',
+    label: 'Height in the residential code that makes shower glazing a hazardous location'
+  }, {
+    num: 'Category II',
+    label: 'Impact class the Building code assigns to doors and shower enclosures'
+  }, {
+    num: 'CGC1542451',
+    label: 'Florida certified general contractor on the project'
+  }, {
+    num: '2 years',
+    label: 'Workmanship warranty on the installation'
+  }],
+  sections: [{
+    h2: 'Frameless, semi-frameless, and bypass',
+    blocks: [{
+      p: "Three door families cover almost every opening we measure in these five counties. They are not style names for the same panel. The hardware path is different, the glass thickness that makes sense is different, and the way water leaves the opening is different."
+    }, {
+      table: {
+        caption: 'Shower door types for Tampa Bay and Sarasota bathrooms',
+        columns: ['Type', 'What carries the glass', 'Where it fits', 'What it asks of the wall'],
+        rows: [['Frameless hinge', 'The glass itself, on hinges or a pivot, with clamps at the jamb', 'A square, plumb opening with a curb or a detailed threshold', 'Solid blocking behind the tile at every hinge and clamp'], ['Semi-frameless', 'A metal jamb, a header, or both, with glass that is still mostly open', 'An opening that is a little out of plumb, or a wider span', 'A continuous anchor line, still into framing, not into board alone'], ['Bypass', 'A top track and a bottom guide, with two panels that slide past each other', 'A tub or a shower that is too wide for one swinging door', 'A header that can carry the track, and a curb that can take the guide'], ['Fixed panel only', 'Clamps and a brace, no swinging leaf', 'A walk-in that wants a splash screen and a curtain, or no door at all', 'The same blocking rule, plus a bottom detail that does not dam the water']]
+      }
+    }, {
+      p: "A frameless door is the one people ask for in a primary bath in south Tampa or a villa in Lakewood Ranch. The glass is the structure."
+    }, {
+      p: "A semi-frameless door spends a little metal to forgive a wall that a 1970s block house in Clearwater or St. Petersburg was never going to make perfectly plumb. The header can also keep a wide panel from racking."
+    }]
+  }, {
+    h2: 'Tempered glass, the 60-inch line, and 3/8 versus 1/2',
+    blocks: [{
+      p: ["Residential section R308.4. 5, in the 2023 Florida Building Code, Residential, says glazing in a wall or enclosure containing or facing a shower is a hazardous location when the bottom exposed edge is less than 60 inches above any standing or walking surface.", {
+        t: 'R308.4.5',
+        href: GLASS_WET
+      }, '.']
+    }, {
+      p: ["The Building volume, Chapter 24, says that where safety glazing is required it is tested to CPSC 16 CFR Part 1201 and meets Category II, unless a table says otherwise.", {
+        t: 'Chapter 24, glass and glazing',
+        href: GLASS_IMPACT
+      }, '. Annealed glass, the ordinary window lite, is not a shower door. It breaks into long shards. Tempered glass breaks into small cubes. That difference is the point of the test.']
+    }, {
+      p: "The permanent mark has to stay on the pane. It identifies the maker and the standard. A sticker that the cleaner peels off is not the mark. If a panel arrives without a mark, it does not go in the opening."
+    }, {
+      p: "Three-eighths of an inch and one-half inch are both common tempered thicknesses for frameless hardware. The code section above does not name either one."
+    }, {
+      figure: {
+        src: '/images/bathroom.webp',
+        alt: 'Glass shower enclosure beside a separate tub in a finished bathroom',
+        caption: 'Glass is templated after the tile is set, so the hinges land on blocking and the sweep meets the curb.'
+      }
+    }]
+  }, {
+    h2: 'The curb, the curbless pan, and where the water is supposed to go',
+    blocks: [{
+      p: ['A door is the close of a shower, not the waterproofing. The membrane, the slope, and the drain are already decided on the ', {
+        t: 'walk-in shower',
+        to: '/services/bathroom-remodeling/walk-in-showers/'
+      }, ' page when a curb remains, and on the ', {
+        t: 'curbless and roll-in shower',
+        to: '/services/bathroom-remodeling/curbless-roll-in-showers/'
+      }, ' page when the dam is gone. This page starts when that wet area is tiled and ready to template.']
+    }, {
+      p: "On a curb, the sweep or the vinyl at the bottom of the door has to meet the curb across the whole width."
+    }, {
+      p: "On a curbless pan the rule flips. A bottom track or a tall sweep can become the curb you just removed, and it can push water out onto the bathroom floor instead of back to the linear drain."
+    }, {
+      cards: [{
+        tag: 'With a curb',
+        name: 'Sweep on the dam',
+        fact: "The bottom seal meets the curb for the full width of the opening.",
+        note: "A crowned curb is measured. It is not averaged away."
+      }, {
+        tag: 'No curb',
+        name: 'No new dam',
+        fact: "The bottom detail lets water return to the linear drain.",
+        note: "A track that stops the water is a curb with a different name."
+      }, {
+        tag: 'Tub',
+        name: 'Bypass or a slider',
+        fact: "The leaf has to miss the toilet and the vanity.",
+        note: "The tub deck has to accept the guide without a leak at the joint."
+      }, {
+        tag: 'Not this',
+        name: 'Glass before tile',
+        fact: "Hinges land on the finished wall, not on a stud we hope is still there.",
+        note: "Template day is after the tile, not before demo."
+      }]
+    }]
+  }, {
+    h2: 'Anchoring into the wall, and the plumbing that has to stay put',
+    blocks: [{
+      p: "A hinge pulls out of the wall every time the door opens. Cement board and thinset are not a structural anchor."
+    }, {
+      p: "Clamps at the bottom and braces at the top follow the same rule. A brace that lands in a niche, or on a valve plate, is in the wrong place."
+    }, {
+      p: ["Moving a valve or a drain is a plumbing permit. Florida Statutes section 553.79 is the permit requirement for altering a building.", {
+        t: 'city',
+        href: TAMPA
+      }, '. Unincorporated Hillsborough, including Brandon and Riverview, uses ', {
+        t: 'Hillsborough County',
+        href: HILLS
+      }, '. Many Largo addresses outside the city limits use ', {
+        t: 'Pinellas County',
+        href: PINELLAS
+      }, '. Clearwater uses the ', {
+        t: 'city',
+        href: CLEARWATER
+      }, '. Wesley Chapel is ', {
+        t: 'Pasco County',
+        href: PASCO
+      }, '. Bradenton uses the ', {
+        t: 'city',
+        href: BRADENTON
+      }, ' when the parcel is inside the city, and ', {
+        t: 'Manatee County',
+        href: MANATEE
+      }, ' when it is not. Sarasota splits the same way between the ', {
+        t: 'city',
+        href: SARASOTA_CITY
+      }, ' and ', {
+        t: 'Sarasota County',
+        href: SARASOTA_CO
+      }, '.']
+    }]
+  }, {
+    h2: 'Condos, HOAs, and what the price is not',
+    blocks: [{
+      p: "A glass-only job in a house is often a one-day set after the template comes back from the shop. The lead time is the shop, not the screwdriver."
+    }, {
+      p: ['The parent bathroom service is ', {
+        t: 'bathroom remodeling',
+        to: '/services/bathroom-remodeling/'
+      }, '. A tub that is leaving, when the new opening will get this glass, is the ', {
+        t: 'tub-to-shower conversion',
+        to: '/services/bathroom-remodeling/tub-to-shower-conversion/'
+      }, '. Grab-bar reach and a seat, when the household is planning to age in the same room, are described by the ', {
+        t: 'Access Board bathing guide',
+        href: ACCESS
+      }, ' as a reference. A private house is not automatically reviewed as a public bathing room. We still keep the door swing out of the seat and the bars.']
+    }, {
+      p: ["We do not publish a dollar per door. Width, height, thickness, coating, and whether the wall has to be opened for blocking are the lines.", {
+        t: 'DBPR record',
+        href: DBPR
+      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026. That date and the application-date rule are on the ', {
+        t: 'Florida Building Commission',
+        href: FBC
+      }, ' site and in ', {
+        t: 'section 553.73',
+        href: S553
+      }, '.']
+    }, {
+      sources
+    }]
+  }],
+  quoteHeading: 'Get a price for a shower door',
+  quoteText: 'Tell us the city and whether the shower is already tiled. We measure the opening, check the blocking, and send a line-item proposal that names the door type, the glass thickness, and whether any piping has to move.',
+  cta: 'Request a bathroom estimate',
+  faqs: [{
+    q: 'How much does shower door installation cost in Tampa Bay?',
+    a: "The local price is the written proposal after the opening is measured. Width, height, frameless versus semi-frameless versus bypass, 3/8-inch versus 1/2-inch glass, a coating, and whether the wall has to be opened for blocking are the lines that move it."
+  }, {
+    q: 'What is the difference between frameless and semi-frameless?',
+    a: "A frameless door hangs on hinges or a pivot, and the glass is the structure."
+  }, {
+    q: 'When is a bypass door the right choice?',
+    a: "When the opening is wide and a swinging leaf would hit the toilet, the vanity, or the door to the room. Bypass panels slide on a track."
+  }, {
+    q: 'Does Florida code require tempered glass in a shower door?',
+    a: "Shower glazing with a bottom edge less than 60 inches above the floor is a hazardous location under the 2023 Florida Building Code, Residential, section R308.4. 5."
+  }, {
+    q: 'Is 1/2-inch glass required, or is 3/8 inch allowed?',
+    a: "The code sections we cite do not name a thickness. They name an impact class."
+  }, {
+    q: 'What does ANSI Z97.1 have to do with a shower door?',
+    a: "ANSI Z97.1 is a safety-glazing test. In the Florida Building Code, Building, Chapter 24, the ANSI path is the exception for glazing that is not in a door and not in a tub or shower enclosure."
+  }, {
+    q: 'Will a coating stop hard-water spots?',
+    a: "A factory coating can make water sheet off so minerals bond more slowly. It does not stop spotting if the glass is left wet, and a cleaner the product sheet forbids can etch the pane."
+  }, {
+    q: 'Can you install a door on an existing curb?',
+    a: "Yes, when the curb is sound, the opening is within what the hardware can absorb, and the hinges can hit blocking or studs. We measure plumb and level before glass is ordered."
+  }, {
+    q: 'Can you put a framed door on a curbless shower?',
+    a: "A bottom track can recreate the curb and push water onto the bathroom floor. On a zero-threshold pan we detail the bottom so water returns to the linear drain, often with a fixed panel or a sweep that is not a dam."
+  }, {
+    q: 'When is the glass measured?',
+    a: "After the tile is set and the curb or the threshold is finished. Tempered glass cannot be recut."
+  }, {
+    q: 'Who moves the shower valve if the door hits it?',
+    a: "A licensed plumbing specialty trade partner. Brothers Remodelers coordinates the bathroom under CGC1542451. A valve that can stay is planned around. A valve that cannot stay is in the proposal before the wall closes."
+  }, {
+    q: 'Do I need a permit to replace a shower door?',
+    a: "A glass-only replacement that does not alter plumbing or electrical is a question for the building department that owns the parcel, and we ask it."
+  }, {
+    q: 'How long does installation take?',
+    a: "The set itself is short once the glass is in the shop and the opening is ready. The calendar is the template, the fabrication, and any association shutoff. We write those days after we see the room."
+  }, {
+    q: 'Will the door work with grab bars?',
+    a: "The swing and the panel have to miss the bars and the seat. Blocking for bars goes in while the wall is open, which is also when door-hinge blocking goes in."
+  }, {
+    q: 'What warranty covers the door?',
+    a: "Two years on workmanship under CGC1542451. The glass, the coating, and the hardware carry the manufacturer warranties we hand you at closeout."
+  }],
+  related: [{
+    label: 'Walk-in showers',
+    to: '/services/bathroom-remodeling/walk-in-showers/'
+  }, {
+    label: 'Curbless and roll-in showers',
+    to: '/services/bathroom-remodeling/curbless-roll-in-showers/'
+  }, {
+    label: 'Bathroom remodeling',
+    to: '/services/bathroom-remodeling/'
+  }, {
+    label: 'Tub to shower conversion',
+    to: '/services/bathroom-remodeling/tub-to-shower-conversion/'
+  }, {
+    label: 'Bathroom remodel cost',
+    to: '/guides/bathroom-remodel-cost/'
+  }, {
+    label: 'Tile floor installation',
+    to: '/services/flooring/tile-installation/'
+  }]
 };

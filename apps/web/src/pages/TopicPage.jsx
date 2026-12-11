@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link, Navigate, useLocation } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
+import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import QuoteForm from '@/components/QuoteForm';
 import { areas, company } from '@/data/site';
 import {
@@ -14,8 +14,10 @@ import {
     contractorNode,
     faqNode,
     organizationNode,
+    reviewerPerson,
     websiteNode,
 } from '@/data/schema';
+import { budgetForPath } from '@/data/budgetTiers';
 import { getTopicPage } from '@/data/topicPages';
 
 const Rich = ({ parts }) => {
@@ -177,7 +179,8 @@ const schemaFor = (page, url) => {
             description: page.metaDescription,
             datePublished: page.date,
             dateModified: page.date,
-            author: { '@type': 'Organization', name: company.name, url: `${SITE}/` },
+            author: reviewerPerson,
+            reviewedBy: reviewerPerson,
             publisher: { '@id': ORGANIZATION_ID },
             mainEntityOfPage: url,
             image: `${SITE}${page.image}`,
@@ -214,6 +217,8 @@ const schemaFor = (page, url) => {
             serviceType: page.serviceType,
             url,
             description: page.metaDescription,
+            author: reviewerPerson,
+            reviewedBy: reviewerPerson,
             provider: { '@id': CONTRACTOR_ID },
             areaServed: page.areaServed || [
                 'Hillsborough County',
@@ -258,31 +263,28 @@ const TopicPage = () => {
             </Helmet>
             <PageHero
                 title={page.h1}
-                subtitle={page.hero}
                 image={page.image}
                 imageAlt={page.imageAlt}
                 crumbs={page.crumbs}
+                afterTitle={(
+                    <p id="aeo-answer" className="lead">{page.answer}</p>
+                )}
             />
             <Section>
-                <p className="text-sm font-semibold text-neutral-700">{page.byline}</p>
+                <p className="text-sm font-semibold text-neutral-700">Technically Reviewed by Daniel Alejandro Cardenas Romero, Florida Certified General Contractor (CGC1542451)</p>
+                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">Active Florida DBPR license CGC1542451. Daniel Alejandro Cardenas Romero qualifies Republic Renovations Inc, doing business as Brothers Remodelers.</p>
                 {page.bylineNote ? <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">{page.bylineNote}</p> : null}
-                <div className={`mt-8 grid items-start gap-8 ${page.photo ? 'lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]' : ''}`}>
-                    <div className="min-w-0">
-                        <Eyebrow>Direct answer</Eyebrow>
-                        <h2 className="font-display mt-3 break-words text-3xl font-bold uppercase md:text-4xl">{page.answerHeading}</h2>
-                        <p id="aeo-answer" className="mt-4 break-words text-lg leading-relaxed text-neutral-800">{page.answer}</p>
-                    </div>
-                    {page.photo ? (
-                        <img
-                            src={page.photo}
-                            alt={page.photoAlt}
-                            width="960"
-                            height="720"
-                            loading="lazy"
-                            className="aspect-[4/3] w-full max-w-full object-cover"
-                        />
-                    ) : null}
-                </div>
+                {page.hero ? <p className="mt-4 max-w-3xl break-words leading-relaxed text-neutral-700">{page.hero}</p> : null}
+                {page.photo ? (
+                    <img
+                        src={page.photo}
+                        alt={page.photoAlt}
+                        width="960"
+                        height="720"
+                        loading="lazy"
+                        className="mt-6 aspect-[4/3] w-full max-w-3xl object-cover"
+                    />
+                ) : null}
                 {page.stats?.length ? (
                     <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                         {page.stats.map((stat) => (
@@ -307,6 +309,7 @@ const TopicPage = () => {
                         defaultService={page.serviceName}
                         defaultCity={page.defaultCity}
                         serviceChoices={[page.serviceName]}
+                        budgetOptions={budgetForPath(page.path)}
                         aside={(
                             <>
                                 <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Free estimate</p>
