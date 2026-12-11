@@ -330,6 +330,9 @@ export const servicePages = [
             { label: 'Tub to shower conversion', to: '/services/bathroom-remodeling/tub-to-shower-conversion/' },
             { label: 'Bathroom remodeling', to: '/services/bathroom-remodeling/' },
             { label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' },
+            { label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/' },
+            { label: 'Bathtub replacement', to: '/services/bathroom-remodeling/bathtub-replacement/' },
+            { label: 'Curbless and roll-in showers', to: '/services/bathroom-remodeling/curbless-roll-in-showers/' },
         ],
     },
     {

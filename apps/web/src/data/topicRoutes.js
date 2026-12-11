@@ -39,6 +39,11 @@ export const topicRoutes = [
     '/services/accessory-dwelling-units/in-law-suites',
     '/guides/inground-pool-cost-florida',
     '/guides/whole-house-generator-cost-florida',
+    '/services/bathroom-remodeling/bathtub-replacement',
+    '/guides/driveway-cost-florida',
+    '/guides/epoxy-garage-floor-cost-florida',
+    '/guides/ac-replacement-cost-florida',
+    '/guides/walk-in-tub-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -81,6 +86,11 @@ export const topicIndex = [
     { group: 'Services', label: 'In-law suites', to: '/services/accessory-dwelling-units/in-law-suites/', blurb: 'A family suite, attached or detached, drawn only after the kitchen rules for that parcel are read.' },
     { group: 'Guides', label: 'Inground pool cost', to: '/guides/inground-pool-cost-florida/', blurb: 'Shell, water table, barrier rules, and deck. The written proposal is the local price.' },
     { group: 'Guides', label: 'Whole-house generator cost', to: '/guides/whole-house-generator-cost-florida/', blurb: 'Fuel, transfer switch, flood elevation, and permits. The written proposal is the local price.' },
+    { group: 'Services', label: 'Bathtub replacement', to: '/services/bathroom-remodeling/bathtub-replacement/', blurb: 'Alcove, drop-in, and freestanding tubs, after the drain and the wet wall are checked.' },
+    { group: 'Guides', label: 'Driveway cost', to: '/guides/driveway-cost-florida/', blurb: 'Concrete, pavers, and asphalt. The apron in the right of way is priced apart from the pad.' },
+    { group: 'Guides', label: 'Epoxy garage floor cost', to: '/guides/epoxy-garage-floor-cost-florida/', blurb: 'Moisture, grinding, and the difference between a solids epoxy and a polyaspartic.' },
+    { group: 'Guides', label: 'AC replacement cost', to: '/guides/ac-replacement-cost-florida/', blurb: 'Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.' },
+    { group: 'Guides', label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/', blurb: 'Fill, drain, and power versus a curbless shower. The proposal is the installed price.' },
 ];
 
 export const hubLinks = {
@@ -105,6 +115,8 @@ export const hubLinks = {
             link('Curbless and roll-in showers', '/services/bathroom-remodeling/curbless-roll-in-showers/'),
             link('Shower door installation', '/services/bathroom-remodeling/shower-door-installation/'),
             link('Walk-in tubs', '/services/bathroom-remodeling/walk-in-tubs/'),
+            link('Bathtub replacement', '/services/bathroom-remodeling/bathtub-replacement/'),
+            link('Walk-in tub cost', '/guides/walk-in-tub-cost-florida/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
         ],
@@ -154,6 +166,23 @@ export const hubLinks = {
             link('Plumbing', '/services/plumbing/'),
         ],
     },
+    hvac: {
+        heading: 'HVAC pages',
+        links: [
+            link('AC replacement cost', '/guides/ac-replacement-cost-florida/'),
+            link('AC repair', '/services/ac-repair/'),
+            link('Whole-house generator cost', '/guides/whole-house-generator-cost-florida/'),
+        ],
+    },
+    'epoxy-flooring': {
+        heading: 'Garage floor pages',
+        links: [
+            link('Epoxy garage floor cost', '/guides/epoxy-garage-floor-cost-florida/'),
+            link('Flooring', '/services/flooring/'),
+            link('Concrete and foundations', '/services/concrete-foundations/'),
+            link('Garage door replacement cost', '/guides/garage-door-replacement-cost-florida/'),
+        ],
+    },
     painting: {
         heading: 'Painting pages',
         links: [
@@ -174,6 +203,7 @@ export const hubLinks = {
         links: [
             link('Luxury vinyl plank', '/services/flooring/luxury-vinyl-plank/'),
             link('Tile floor installation', '/services/flooring/tile-installation/'),
+            link('Epoxy garage floor cost', '/guides/epoxy-garage-floor-cost-florida/'),
             link('Flooring in Tampa', '/services/flooring/tampa/'),
             link('Kitchen remodeling', '/services/kitchen-remodeling/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
@@ -202,11 +232,13 @@ export const hubLinks = {
             link('Foundation repair cost', '/guides/foundation-repair-cost-florida/'),
             link('FEMA 50 percent rule', '/guides/fema-50-percent-rule/'),
             link('Driveways', '/services/driveways/'),
+            link('Epoxy garage floor cost', '/guides/epoxy-garage-floor-cost-florida/'),
         ],
     },
     driveways: {
         heading: 'Driveway and patio pages',
         links: [
+            link('Driveway cost', '/guides/driveway-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Pools', '/services/pools/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),

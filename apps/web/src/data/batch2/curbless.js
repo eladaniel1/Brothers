@@ -180,5 +180,7 @@ export const curblessPage = {
         { label: 'Bathroom remodel cost', to: '/guides/bathroom-remodel-cost/' },
         { label: 'Tile floor installation', to: '/services/flooring/tile-installation/' },
         { label: 'Shower door installation', to: '/services/bathroom-remodeling/shower-door-installation/' },
+        { label: 'Bathtub replacement', to: '/services/bathroom-remodeling/bathtub-replacement/' },
+        { label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/' },
     ],
 };

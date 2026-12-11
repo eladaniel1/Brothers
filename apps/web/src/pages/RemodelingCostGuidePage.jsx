@@ -243,6 +243,14 @@ const RemodelingCostGuidePage = () => (
                         <Link to="/guides/inground-pool-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">inground pool cost</Link>
                         {' '}and{' '}
                         <Link to="/guides/whole-house-generator-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">whole-house generator cost</Link>
+                        . Driveway, garage-floor, air-conditioning, and walk-in tub pricing are cost guides as well:{' '}
+                        <Link to="/guides/driveway-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">driveway cost</Link>
+                        {', '}
+                        <Link to="/guides/epoxy-garage-floor-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">epoxy garage floor cost</Link>
+                        {', '}
+                        <Link to="/guides/ac-replacement-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">AC replacement cost</Link>
+                        {', and '}
+                        <Link to="/guides/walk-in-tub-cost-florida/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">walk-in tub cost</Link>
                         . The kitchen and bathroom guides link back here.
                     </p>
                 </section>

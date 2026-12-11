@@ -159,6 +159,7 @@ export const paverPage = {
     ],
     related: [
         { label: 'Driveways', to: '/services/driveways/' },
+        { label: 'Driveway cost', to: '/guides/driveway-cost-florida/' },
         { label: 'Pools', to: '/services/pools/' },
         { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
         { label: 'Concrete and foundations', to: '/services/concrete-foundations/' },
