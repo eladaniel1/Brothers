@@ -51,7 +51,7 @@ export const shutterPage = {
   byline,
   bylineNote: "",
   answerHeading: 'How do hurricane shutters and impact windows differ in Tampa Bay?',
-  answer: "Hurricane shutters and impact windows are two code paths for opening protection in Tampa Bay and Sarasota, and they are not the same product. Brothers Remodelers installs impact windows and does not install shutters. Insurance credits are set by the insurer. The Florida Building Code, 9th Edition, has been in effect since Dec 31, 2026.",
+  answer: "Hurricane shutters and impact windows are two code paths for opening protection in Tampa Bay and Sarasota, and they are not the same product. Brothers Remodelers installs impact windows and does not install shutters. Shutters have to be put up before a storm. Impact glass protects the opening all the time.",
   stats: [{
     num: 'Two paths',
     label: 'Impact glazing or an approved shutter, where the code requires opening protection'

@@ -51,7 +51,7 @@ export const lvpPage = {
   byline,
   bylineNote: "",
   answerHeading: 'Is luxury vinyl plank a good floor in Florida?',
-  answer: "Luxury vinyl plank is a waterproof-style floor for slab houses in Tampa Bay and Sarasota, installed only after a moisture test and a flatness check. Transitions, baseboards, and slab repair the test shows are part of the same install. Heat at a slider can soften a thin wear layer, so the product is chosen for that exposure.",
+  answer: "Luxury vinyl plank is a waterproof-style floor for slab houses in Tampa Bay and Sarasota. Brothers Remodelers installs it only after a moisture test and a flatness check. Transitions, baseboards, and slab repair the test shows are part of the same install. Heat at a slider can soften a thin wear layer.",
   stats: [{
     num: 'ASTM F2170',
     label: 'In-slab relative humidity test named by flooring practice'

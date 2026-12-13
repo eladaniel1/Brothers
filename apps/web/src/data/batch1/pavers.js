@@ -45,7 +45,7 @@ export const paverPage = {
   byline,
   bylineNote: "",
   answerHeading: 'What goes into a paver patio that lasts in Tampa Bay?',
-  answer: "A paver patio or pool deck in Tampa Bay and Sarasota is the base, the edge restraint, and the drainage, not the carton of the paver. A licensed pool specialty trade partner does the shell and the bond. The field sits on compacted base and bedding sand, held by an edge restraint.",
+  answer: "A paver patio or pool deck in Tampa Bay and Sarasota is the base, the edge restraint, and the drainage, not the carton of the paver. Brothers Remodelers builds that field on compacted base and bedding sand. A flat yard needs a drain or a longer slope so water leaves the house.",
   stats: [{
     num: 'Base first',
     label: 'Sand without compaction is why pavers settle'

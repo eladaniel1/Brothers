@@ -78,7 +78,7 @@ export const showerDoorPage = {
   byline,
   bylineNote: "",
   answerHeading: 'What kind of shower door belongs on a Tampa Bay or Sarasota bath?',
-  answer: "A shower door in Tampa Bay and Sarasota is tempered safety glass, templated after the tile is finished, in a frameless, semi-frameless, or bypass style. The curb or the curbless pan decides the bottom detail. Hinges land on blocking, so the glass is ordered only after the tile is set.",
+  answer: "A shower door in Tampa Bay and Sarasota is tempered safety glass, templated after the tile is finished, in a frameless, semi-frameless, or bypass style. Brothers Remodelers installs the door. The curb or the curbless pan decides the bottom detail. Hinges land on blocking, so the glass is ordered only after the tile is set.",
   stats: [{
     num: '60 in',
     label: 'Height in the residential code that makes shower glazing a hazardous location'

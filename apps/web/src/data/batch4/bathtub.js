@@ -69,7 +69,7 @@ export const bathtubPage = {
   byline,
   bylineNote: "",
   answerHeading: 'What does a bathtub replacement involve in a Tampa Bay or Sarasota house?',
-  answer: "Bathtub replacement in Tampa Bay and Sarasota puts a new alcove, drop-in, or freestanding tub on a drain that can take it, after the wall behind the surround is checked. A licensed plumbing specialty trade partner sets the drain and the valve. The valve is tested before the surround closes.",
+  answer: "Bathtub replacement in Tampa Bay and Sarasota puts a new alcove, drop-in, or freestanding tub on a drain that can take it, after the wall behind the surround is checked. Brothers Remodelers coordinates the bath. A licensed plumbing specialty trade partner sets the drain and the valve. The valve is tested before the surround closes.",
   stats: [{
     num: 'Tub set',
     label: 'City of Tampa inspection that fills the tub to overflow before the walls close'
