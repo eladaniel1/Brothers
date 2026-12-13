@@ -39,7 +39,7 @@ export const Section = ({ children, className = '', id }) => {
     );
 };
 
-export const PageHero = ({ title, subtitle, image, crumbs = [], imageAlt = '' }) => (
+export const PageHero = ({ title, subtitle, image, crumbs = [], imageAlt = '', afterTitle = null }) => (
     <section className={`phero ${image ? '' : 'plain'}`}>
         {image ? <LcpImage src={image} alt={imageAlt || title} fetchPriority="high" decoding="sync" width="1440" height="640" /> : null}
         <div className="wrap">
@@ -53,6 +53,7 @@ export const PageHero = ({ title, subtitle, image, crumbs = [], imageAlt = '' })
                 ))}
             </div>
             <h1>{title}</h1>
+            {afterTitle}
             {subtitle ? <p className="lead">{subtitle}</p> : null}
         </div>
     </section>
@@ -125,7 +126,7 @@ const Footer = () => (
         <div className="wrap ftr-top">
             <div>
                 <Link className="ftr-logo" to="/" aria-label="Brothers Remodelers home"><img src={logoOnDarkUrl} alt="Brothers Remodelers" width="118" height="76" /></Link>
-                <p>Republic Renovations Inc d/b/a Brothers Remodelers.<br />License <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: '#fff', borderBottom: '1px solid rgba(255,255,255,.35)' }}>{company.licenseNumber}</a> is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc.</p>
+                <p>Brothers Remodelers, a d/b/a of Republic Renovations Inc · FL Certified General Contractor #<a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: '#fff', borderBottom: '1px solid rgba(255,255,255,.35)' }}>{company.licenseNumber}</a> (Qualified by Daniel Alejandro Cardenas Romero) · 13542 N Florida Ave, Tampa, FL 33613</p>
             </div>
             <div>
                 <p className="ftr-label">Services</p>
