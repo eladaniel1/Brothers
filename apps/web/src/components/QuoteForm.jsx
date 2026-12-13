@@ -2,8 +2,11 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { CheckCircle2, Loader2, AlertTriangle } from 'lucide-react';
 import { services, areas, company } from '@/data/site';
+import { ACCEPT_ATTR, formatBytes, inspectFile, mergeFiles, selectionError, uploadPathname } from '@/lib/estimateFiles';
 
-const empty = { name: '', email: '', phone: '', city: '', service: '', budget: '', timeline: '', message: '', company_website: '' };
+const empty = { name: '', email: '', phone: '', city: '', service: '', budget: '', timeline: '', company_website: '' };
+
+const UPLOAD_ERROR = 'We could not upload those files. You can remove them and send the form without files, or use a JPG, PNG, HEIC, WEBP, or PDF under 8 MB.';
 
 const honeypotStyle = {
     position: 'absolute',
@@ -24,6 +27,55 @@ const projectTypes = ['Kitchen', 'Bathroom', 'Addition', 'Whole home', 'Concrete
 
 const consentLink = 'font-semibold text-[var(--navy)] underline decoration-[var(--sand-600)] underline-offset-2 hover:text-[var(--bronze)]';
 
+const FilePicker = ({ id, appearance, files, onPick, onRemove, error, labelClassName = '' }) => {
+    const bare = appearance === 'bare';
+    const band = appearance === 'band';
+    const hintId = `${id}-hint`;
+    const errorId = `${id}-error`;
+    const inputClass = bare
+        ? 'file'
+        : band
+            ? 'min-h-[40px] w-full min-w-0 border border-white/25 bg-white px-2.5 py-2 text-sm text-[#111111] file:mr-3 file:border file:border-[#c9c3b7] file:bg-white file:px-3 file:py-1 file:text-xs file:font-bold file:uppercase file:tracking-wide file:text-[#111111]'
+            : 'min-h-[44px] w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-[#111111] file:mr-3 file:border file:border-[#c9c3b7] file:bg-white file:px-3 file:py-1 file:text-xs file:font-bold file:uppercase file:tracking-wide file:text-[#111111]';
+    const listClass = bare
+        ? 'file-list'
+        : 'mt-2 grid gap-2';
+    const itemClass = bare
+        ? undefined
+        : 'flex items-center justify-between gap-3 border border-[#c9c3b7] bg-white px-3 py-2 text-sm text-[#111111]';
+    const removeClass = bare
+        ? undefined
+        : 'text-xs font-semibold uppercase tracking-wide underline';
+    const hintClass = bare ? 'fine file-note' : band ? 'text-[11px] leading-snug text-[#d7e0ec]' : 'text-[11px] leading-snug text-neutral-500';
+    return (
+        <>
+            <label className={labelClassName} htmlFor={id}>Add photos or documents (optional)</label>
+            <input
+                id={id}
+                className={inputClass}
+                type="file"
+                multiple
+                accept={ACCEPT_ATTR}
+                onChange={onPick}
+                aria-invalid={error ? 'true' : undefined}
+                aria-describedby={error ? `${hintId} ${errorId}` : hintId}
+            />
+            <p id={hintId} className={hintClass}>JPG, PNG, HEIC, WEBP, or PDF. Up to 6 files, 8 MB each.</p>
+            {files.length ? (
+                <ul className={listClass}>
+                    {files.map((item, index) => (
+                        <li key={`${item.name}-${item.size}-${item.lastModified}`} className={itemClass}>
+                            <span>{item.name} ({formatBytes(item.size)})</span>
+                            <button type="button" className={removeClass} onClick={() => onRemove(index)} aria-label={`Remove ${item.name}`}>Remove</button>
+                        </li>
+                    ))}
+                </ul>
+            ) : null}
+            {error ? <p id={errorId} className={bare ? 'fine' : band ? 'text-sm text-white' : 'text-sm text-neutral-800'} role="alert">{error}</p> : null}
+        </>
+    );
+};
+
 const ConsentNotice = ({ className, linkClassName = consentLink }) => (
     <p className={className} data-consent-notice>
         By submitting this form, you agree that {company.name} may call and text you at the number you provided, including by automated means, about your project and estimate. Consent is not a condition of purchase. Message and data rates may apply; message frequency varies. Reply STOP to opt out or HELP for help. We never sell your information. See our{' '}
@@ -42,28 +94,81 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
     });
     const [status, setStatus] = useState('idle');
     const [error, setError] = useState('');
+    const [files, setFiles] = useState([]);
+    const [fileError, setFileError] = useState('');
 
     const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
 
+    const onPick = (event) => {
+        const picked = Array.from(event.target.files || []);
+        event.target.value = '';
+        const next = mergeFiles(files, picked);
+        setFiles(next.files);
+        setFileError(next.error);
+        if (status === 'error') {
+            setStatus('idle');
+            setError('');
+        }
+    };
+
+    const onRemove = (index) => {
+        setFiles((current) => current.filter((_, itemIndex) => itemIndex !== index));
+        setFileError('');
+        if (status === 'error') {
+            setStatus('idle');
+            setError('');
+        }
+    };
+
     const submit = async (e) => {
         e.preventDefault();
+        const problem = selectionError(files);
+        if (problem) {
+            setFileError(problem);
+            return;
+        }
         setStatus('loading');
         setError('');
         try {
+            const attachments = [];
+            if (files.length) {
+                const { upload } = await import('@vercel/blob/client');
+                for (const item of files) {
+                    const inspected = inspectFile(item);
+                    const blob = await upload(uploadPathname(item.name), item, {
+                        access: 'private',
+                        handleUploadUrl: '/api/estimate-upload/',
+                        contentType: inspected.contentType,
+                    });
+                    attachments.push({
+                        pathname: blob.pathname,
+                        filename: item.name,
+                        size: item.size,
+                    });
+                }
+            }
             const response = await fetch('/api/estimate/', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ ...form, source_page: sourcePage || location.pathname }),
+                body: JSON.stringify({
+                    ...form,
+                    source_page: sourcePage || location.pathname,
+                    ...(attachments.length ? { attachments } : {}),
+                }),
             });
             const payload = await response.json().catch(() => ({}));
             if (!response.ok) {
                 throw new Error(payload.error || 'We could not send that. Please call us and we will take the details by phone.');
             }
             setStatus('done');
+            setFiles([]);
+            setFileError('');
             setForm({ ...empty, service: defaultService, city: defaultCity });
         } catch (err) {
             setStatus('error');
-            setError(err?.message || 'We could not send that. Please call us and we will take the details by phone.');
+            const message = err?.message || '';
+            const uploadFailed = /client token|presigned URL/i.test(message);
+            setError(uploadFailed ? UPLOAD_ERROR : (message || 'We could not send that. Please call us and we will take the details by phone.'));
         }
     };
 
@@ -114,7 +219,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                         <option>No</option>
                     </select>
                 </div>
-                <div className="full"><label htmlFor="qf-message">About the project</label><textarea id="qf-message" value={form.message} onChange={set('message')} placeholder="What do you want done?" /></div>
+                <div className="full"><FilePicker id="qf-files" appearance="bare" files={files} onPick={onPick} onRemove={onRemove} error={fileError} /></div>
                 {status === 'error' ? <p className="full fine">{error}</p> : null}
                 <div className="full"><button className="btn btn-primary" type="submit" disabled={status === 'loading'}>{status === 'loading' ? 'Sending…' : 'Request My Estimate'}</button></div>
                 <ConsentNotice className="full fine leading-relaxed" />
@@ -186,9 +291,9 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                             <option value="Planning stage">Still planning</option>
                         </select>
                     ), band ? '' : 'sm:col-span-2')}
-                    {cell('message', 'Project details', painted(
-                        <textarea id={pid('message')} rows={band ? 1 : 2} value={form.message} onChange={set('message')} className={`${control} resize-y py-2 ${band ? 'min-h-[40px]' : 'min-h-[64px]'}`} placeholder="Square footage, scope, drawings, building type..." />
-                    ), band ? 'sm:col-span-2 lg:col-span-2' : 'sm:col-span-2')}
+                    <div className={`grid min-w-0 gap-1 sm:col-span-2 ${band ? 'lg:col-span-5' : ''}`}>
+                        <FilePicker id={pid('files')} appearance={band ? 'band' : 'field'} labelClassName={lab} files={files} onPick={onPick} onRemove={onRemove} error={fileError} />
+                    </div>
                     <button
                         type="submit"
                         disabled={status === 'loading'}
@@ -296,8 +401,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                     </select>
                 </div>
                 <div className="grid gap-2 sm:col-span-2">
-                    <label className={label} htmlFor="qf-message">Project details</label>
-                    <textarea id="qf-message" rows={4} value={form.message} onChange={set('message')} className={`${field} min-h-[120px]`} placeholder="Square footage, scope, drawings, building type..." />
+                    <FilePicker id="qf-files" appearance="field" labelClassName={label} files={files} onPick={onPick} onRemove={onRemove} error={fileError} />
                 </div>
             </div>
 
