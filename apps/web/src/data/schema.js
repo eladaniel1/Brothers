@@ -8,6 +8,13 @@ export const CONTRACTOR_ID = `${SITE}/#contractor`;
 export const ORGANIZATION_ID = `${SITE}/#organization`;
 export const WEBSITE_ID = `${SITE}/#website`;
 
+export const reviewerPerson = {
+    '@type': 'Person',
+    name: 'Daniel Alejandro Cardenas Romero',
+    jobTitle: 'Certified General Contractor (CGC1542451)',
+    worksFor: { '@id': ORGANIZATION_ID },
+};
+
 export const LOGO_URL = `${SITE}${logoUrl}`;
 export const BUSINESS_IMAGE = `${SITE}/images/hero-great-room.webp`;
 
