@@ -1,5 +1,7 @@
 import { DATE, DBPR, FBC, FEMA_MSC, HILLS, S553_79, S713, TAMPA, byline } from '../batch5/sources.js';
 
+const ACCELA = 'https://aca-prod.accela.com/TAMPA/Default.aspx';
+
 const sources = [
     { href: TAMPA, label: 'City of Tampa' },
     { href: HILLS, label: 'Hillsborough County' },
@@ -43,7 +45,7 @@ export const gcTampaPage = {
         {
             h2: 'One license, and the parcel decides the desk',
             blocks: [
-                { p: ['The parent service is ', { t: 'general contracting', to: '/services/general-contracting/' }, '. A whole house in one contract is ', { t: 'whole-home remodeling in Tampa', to: '/services/whole-home-remodeling/tampa/' }, '. If the lot is inside the city, applications go through Accela. If the lot is unincorporated, including much of Carrollwood, Westchase, Town and Country, and Lake Magdalene, ', { t: 'Hillsborough County', href: HILLS }, ' reviews it. ', { t: 'tampa.gov', href: TAMPA }, ' is the city, not every address that uses the Tampa post office.'] },
+                { p: ['The parent service is ', { t: 'general contracting', to: '/services/general-contracting/' }, '. A whole house in one contract is ', { t: 'whole-home remodeling in Tampa', to: '/services/whole-home-remodeling/tampa/' }, '. If the lot is inside the city, applications go through ', { t: 'Accela', href: ACCELA }, '. If the lot is unincorporated, including much of Carrollwood, Westchase, Town and Country, and Lake Magdalene, ', { t: 'Hillsborough County', href: HILLS }, ' reviews it. ', { t: 'tampa.gov', href: TAMPA }, ' is the city, not every address that uses the Tampa post office.'] },
                 { p: 'South Tampa and Hyde Park are often older block houses on tight lots, sometimes with a flood zone or an architectural review. Seminole Heights is the same era of house on a different street grid. New Tampa is newer stock and often an association on top of whichever government owns the parcel. The proposal names the reviewer before demolition is priced as final.' },
                 { p: 'Plumbing, electrical, gas, and HVAC are not performed under the general contractor license as if it were those specialty licenses. Licensed specialty trade partners do that work. Brothers Remodelers schedules them so the rough inspections happen, then insulation or drywall as the permit requires, then finishes. That single sequence is the point of hiring one contractor.' },
             ],
