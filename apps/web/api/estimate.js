@@ -164,7 +164,7 @@ export default async function handler(req, res) {
         ['Email', email],
         ['Phone', phone],
         ['City / ZIP', clean(body.city, 80)],
-        ['Service', clean(body.service, 120)],
+        ['Service', /whole[\s-]*home/i.test(clean(body.service, 120)) ? 'Remodel' : clean(body.service, 120)],
         ['Budget', clean(body.budget, 80)],
         ['Timeline', clean(body.timeline, 80)],
         ['Source page', clean(body.source_page, 180)],

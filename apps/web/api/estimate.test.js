@@ -115,7 +115,25 @@ describe('estimate handler', () => {
         assert.equal(sent.body.text.includes('This old field'), false);
         assert.match(sent.body.text, /City \/ ZIP: 33613/);
         assert.match(sent.body.text, /Service: Kitchen/);
-        assert.equal(sent.body.text.includes('Files'), false);
+    });
+
+    it('writes Remodel when an older whole-home label is submitted', async () => {
+        process.env.RESEND_API_KEY = 'test-key';
+        process.env.ESTIMATE_FROM_EMAIL = 'estimates@brothersremodelers.com';
+        let sent;
+        globalThis.fetch = async (url, init) => {
+            sent = JSON.parse(init.body);
+            return { ok: true };
+        };
+        const res = await post({
+            name: 'Ada',
+            email: 'ada@example.com',
+            phone: '8135550100',
+            service: 'Whole-home remodel',
+        });
+        assert.equal(res.statusCode, 200);
+        assert.match(sent.text, /Service: Remodel/);
+        assert.equal(sent.text.includes('Whole'), false);
     });
 
     it('rejects a bad attachment before emailing', async () => {

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { CheckCircle2, Loader2, AlertTriangle } from 'lucide-react';
-import { services, areas, company } from '@/data/site';
+import { areas, company } from '@/data/site';
 import { ACCEPT_ATTR, formatBytes, inspectFile, mergeFiles, selectionError, uploadPathname } from '@/lib/estimateFiles';
 
 const empty = { name: '', email: '', phone: '', city: '', service: '', budget: '', timeline: '', company_website: '' };
@@ -23,9 +23,35 @@ const honeypotStyle = {
 const field = 'min-h-[44px] w-full border border-neutral-300 bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-[hsl(var(--brand))]';
 const label = 'text-xs font-bold uppercase tracking-widest text-neutral-600';
 
-const projectTypes = ['Kitchen', 'Bathroom', 'Addition', 'Whole home', 'Concrete', 'Other'];
+const projectTypes = ['Kitchen', 'Bathroom', 'Addition', 'Remodel', 'Concrete', 'Other'];
+
+// Older pages and cached forms still say "Whole home" or "Whole-home remodel".
+const normalizeProjectType = (value) => {
+    const text = String(value || '').trim();
+    if (/whole[\s-]*home/i.test(text)) return 'Remodel';
+    return text;
+};
 
 const consentLink = 'font-semibold text-[var(--navy)] underline decoration-[var(--sand-600)] underline-offset-2 hover:text-[var(--bronze)]';
+
+const ProjectTypes = ({ selected, onSelect, legendClassName = '' }) => (
+    <fieldset className="full chips-field">
+        <legend className={legendClassName}>Project type</legend>
+        <div className="chips">
+            {projectTypes.map((type) => (
+                <button
+                    type="button"
+                    key={type}
+                    className={selected === type ? 'on' : undefined}
+                    aria-pressed={selected === type}
+                    onClick={() => onSelect(type)}
+                >
+                    {type}
+                </button>
+            ))}
+        </div>
+    </fieldset>
+);
 
 const FilePicker = ({ id, appearance, files, onPick, onRemove, error, labelClassName = '' }) => {
     const bare = appearance === 'bare';
@@ -83,11 +109,11 @@ const ConsentNotice = ({ className, linkClassName = consentLink }) => (
     </p>
 );
 
-const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '', serviceChoices = [], variant = 'default', idPrefix = 'qf', hideChrome = false, aside = null }) => {
+const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bare = false, sourcePage = '', variant = 'default', idPrefix = 'qf', hideChrome = false, aside = null }) => {
     const location = useLocation();
     const [form, setForm] = useState({
         ...empty,
-        service: defaultService,
+        service: normalizeProjectType(defaultService),
         city: defaultCity,
         timeline: bare ? 'Within 3 months' : '',
         budget: bare ? 'Not sure yet' : '',
@@ -163,7 +189,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
             setStatus('done');
             setFiles([]);
             setFileError('');
-            setForm({ ...empty, service: defaultService, city: defaultCity });
+            setForm({ ...empty, service: normalizeProjectType(defaultService), city: defaultCity });
         } catch (err) {
             setStatus('error');
             const message = err?.message || '';
@@ -195,14 +221,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                 <div><label htmlFor="qf-phone">Phone</label><input id="qf-phone" required value={form.phone} onChange={set('phone')} placeholder="(000) 000-0000" /></div>
                 <div><label htmlFor="qf-email">Email</label><input id="qf-email" type="email" required value={form.email} onChange={set('email')} placeholder="you@email.com" /></div>
                 <div><label htmlFor="qf-city">ZIP code</label><input id="qf-city" value={form.city} onChange={set('city')} placeholder="33613" /></div>
-                <fieldset className="full">
-                    <legend>Project type</legend>
-                    <div className="chips">
-                        {projectTypes.map((type) => (
-                            <button type="button" key={type} className={form.service === type ? 'on' : undefined} onClick={() => setForm((current) => ({ ...current, service: type }))}>{type}</button>
-                        ))}
-                    </div>
-                </fieldset>
+                <ProjectTypes selected={form.service} onSelect={(type) => setForm((current) => ({ ...current, service: type }))} />
                 <div>
                     <label htmlFor="qf-timeline">When do you want to start?</label>
                     <select id="qf-timeline" value={form.timeline} onChange={set('timeline')}>
@@ -237,7 +256,6 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
         const lab = band
             ? 'text-[10px] font-bold uppercase tracking-widest text-[#d7e0ec]'
             : 'text-[10px] font-bold uppercase tracking-widest text-neutral-600';
-        const serviceOptions = [...new Set([...serviceChoices, ...services.map((s) => s.title)])];
         const cell = (name, labelText, controlNode, className = '') => (
             <div className={`grid min-w-0 gap-1 ${className}`}>
                 <label className={lab} htmlFor={pid(name)}>{labelText}</label>
@@ -266,13 +284,13 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                             <option value="Other">Other / nearby</option>
                         </select>
                     ))}
-                    {cell('service', 'Service needed', painted(
-                        <select id={pid('service')} value={form.service} onChange={set('service')} className={control}>
-                            <option value="">Select service</option>
-                            {serviceOptions.map((title) => <option key={title} value={title}>{title}</option>)}
-                            <option value="Other">Something else</option>
-                        </select>
-                    ))}
+                    <div className={`min-w-0 sm:col-span-2 ${band ? 'lg:col-span-5' : ''}`}>
+                        <ProjectTypes
+                            legendClassName={lab}
+                            selected={form.service}
+                            onSelect={(type) => setForm((current) => ({ ...current, service: type }))}
+                        />
+                    </div>
                     {cell('budget', 'Budget range', painted(
                         <select id={pid('budget')} value={form.budget} onChange={set('budget')} className={control}>
                             <option value="">Select range</option>
@@ -372,13 +390,12 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                         <option value="Other">Other / nearby</option>
                     </select>
                 </div>
-                <div className="grid gap-2">
-                    <label className={label} htmlFor="qf-service">Service needed</label>
-                    <select id="qf-service" value={form.service} onChange={set('service')} className={field}>
-                        <option value="">Select service</option>
-                        {[...new Set([...serviceChoices, ...services.map((s) => s.title)])].map((title) => <option key={title} value={title}>{title}</option>)}
-                        <option value="Other">Something else</option>
-                    </select>
+                <div className="sm:col-span-2">
+                    <ProjectTypes
+                        legendClassName={label}
+                        selected={form.service}
+                        onSelect={(type) => setForm((current) => ({ ...current, service: type }))}
+                    />
                 </div>
                 <div className="grid gap-2">
                     <label className={label} htmlFor="qf-budget">Budget range</label>
