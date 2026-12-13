@@ -12,7 +12,7 @@ const PIN = 'https://pinellas.gov/building-departments-in-pinellas-county/';
 const PINAPP = 'https://pinellas.gov/applying-for-a-building-permit/';
 const PASCO = 'https://www.pascocountyfl.gov/services/building_construction/';
 const MAN = 'https://www.mymanatee.org/departments/development-services-department/building-division';
-const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
+const ACCELA = 'https://aca-prod.accela.com/Tampa/Welcome.aspx';
 const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const DISASTER = 'https://www.floridadisaster.org/';
 const src = (href, label) => ({ href, label });

@@ -2,7 +2,7 @@ const FBC = 'https://www.floridabuilding.org/c/default.aspx?menu=Building_Codes'
 const S553 = 'https://www.flsenate.gov/Laws/Statutes/2025/553.79';
 const FEMA = 'https://www.fema.gov/floodplain-management';
 const HCFL = 'https://hcfl.gov/businesses/permits-and-records/permits';
-const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
+const ACCELA = 'https://aca-prod.accela.com/Tampa/Welcome.aspx';
 const PINAPP = 'https://pinellas.gov/applying-for-a-building-permit/';
 const STPETE = 'https://www.stpete.org/business/building_permitting/building_permits.php';
 const SARA = 'https://www.sarasotafl.gov/Department-Pages/Development-Services/Building-Permitting';
