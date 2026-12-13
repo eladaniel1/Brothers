@@ -1,7 +1,6 @@
-import { ACCELA, DATE, DBPR, FBC, FEMA_MSC, HILLS, S553_79, S713, TAMPA, byline } from '../batch5/sources.js';
+import { DATE, DBPR, FBC, FEMA_MSC, HILLS, S553_79, S713, TAMPA, byline } from '../batch5/sources.js';
 
 const sources = [
-    { href: ACCELA, label: 'City of Tampa Accela Citizen Access' },
     { href: TAMPA, label: 'City of Tampa' },
     { href: HILLS, label: 'Hillsborough County' },
     { href: FEMA_MSC, label: 'FEMA Flood Map Service Center' },
@@ -44,7 +43,7 @@ export const wholeHomeTampaPage = {
         {
             h2: 'City of Tampa or Hillsborough County',
             blocks: [
-                { p: ['The parent service is ', { t: 'whole-home remodeling', to: '/services/whole-home-remodeling/' }, '. If the lot is inside the city limits, plans go through the City of Tampa Construction Services Center on ', { t: 'Accela', href: ACCELA }, '. If the lot has a Tampa mailing address but sits in unincorporated Hillsborough, including much of Carrollwood, Town and Country, Westchase, and Lake Magdalene, the county reviews it. Start at ', { t: 'tampa.gov', href: TAMPA }, ' or ', { t: 'Hillsborough County', href: HILLS }, ' only after the parcel map agrees.'] },
+                { p: ['The parent service is ', { t: 'whole-home remodeling', to: '/services/whole-home-remodeling/' }, '. If the lot is inside the city limits, plans go through the City of Tampa Construction Services Center on Accela. If the lot has a Tampa mailing address but sits in unincorporated Hillsborough, including much of Carrollwood, Town and Country, Westchase, and Lake Magdalene, the county reviews it. Start at ', { t: 'tampa.gov', href: TAMPA }, ' or ', { t: 'Hillsborough County', href: HILLS }, ' only after the parcel map agrees.'] },
                 { p: 'South Tampa and Hyde Park bring older block houses, tight side yards, and sometimes a historic or architectural review before the permit is treated as routine. Seminole Heights has the same age of house with its own street character. New Tampa is newer stock and often an association on top of the county or the city. The proposal names the reviewer. It does not treat every 336 zip code as one building department.' },
                 { p: 'A whole-home remodel here means kitchens, baths, floors, and the systems behind them in one sequence. It is not three separate contracts that book the same week. Plumbing, electrical, and HVAC are licensed specialty trade partners. Brothers Remodelers coordinates them under CGC1542451 so the rough inspections happen before the drywall.' },
             ],
