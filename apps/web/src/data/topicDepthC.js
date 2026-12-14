@@ -120,7 +120,7 @@ export const depthC = {
             { q: 'What happens if the alcove is too small?', a: 'We change the unit or we move a non-structural wall. A block wall moves only with an engineered lintel in the permit set.' },
             { q: 'Is a permit required in Pasco?', a: 'Yes, for the plumbing connection and for any pump or heater. Pasco applications go through PascoGateway.' },
             { q: 'Do you quote from an advertised tub price?', a: 'No. That number is the fixture. The installed scope, including the permit, is the proposal.' },
-            { q: 'Who holds CGC1542451?', a: 'Daniel Alejandro Cardenas Romero, qualifier for Republic Renovations Inc d/b/a Brothers Remodelers. Verify it at myfloridalicense.com.' },
+            { q: 'Who holds CGC1542451?', a: 'Licensed Florida Certified General Contractor, CGC1542451, for Republic Renovations Inc d/b/a Brothers Remodelers. Verify it at myfloridalicense.com.' },
         ],
     },
     '/services/sunrooms-lanais/': {

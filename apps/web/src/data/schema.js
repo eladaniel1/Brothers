@@ -8,13 +8,6 @@ export const CONTRACTOR_ID = `${SITE}/#contractor`;
 export const ORGANIZATION_ID = `${SITE}/#organization`;
 export const WEBSITE_ID = `${SITE}/#website`;
 
-export const reviewerPerson = {
-    '@type': 'Person',
-    name: 'Daniel Alejandro Cardenas Romero',
-    jobTitle: 'Certified General Contractor (CGC1542451)',
-    worksFor: { '@id': ORGANIZATION_ID },
-};
-
 export const LOGO_URL = `${SITE}${logoUrl}`;
 export const BUSINESS_IMAGE = `${SITE}/images/hero-great-room.webp`;
 
@@ -41,7 +34,7 @@ const identifier = {
     '@type': 'PropertyValue',
     propertyID: 'Florida DBPR CGC',
     value: company.licenseNumber,
-    description: 'Held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, qualifier for Republic Renovations Inc d/b/a Brothers Remodelers. The Tampa street address is the business office, not the license address.',
+    description: 'Florida Certified General Contractor license for Republic Renovations Inc d/b/a Brothers Remodelers. The Tampa street address is the business office, not the license address.',
 };
 
 export const organizationNode = {

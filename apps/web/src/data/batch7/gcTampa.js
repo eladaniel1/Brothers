@@ -75,7 +75,7 @@ export const gcTampaPage = {
             blocks: [
                 { p: 'Draws match inspections and rooms you can walk. A draw for finishes before rough inspections have passed is the wrong schedule. When the direct contract is over $5,000, the notice of commencement under section 713.135 is recorded and a copy is filed before the first inspection. You sign it. We record it and file the copy.' },
                 { p: 'The code edition is the one in effect on the application date, under section 553.79, through the Florida Building Commission. Change orders are written before the extra work. A Tampa job without written changes becomes an argument at the end. The document is how the original price stays readable.' },
-                { p: 'Workmanship is warranted for two years. Product warranties sit in the closeout with the permits and the signed inspection record. Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. License CGC1542451 is the qualifier for Republic Renovations Inc, doing business as Brothers Remodelers. Verify it on the DBPR record linked below.' },
+                { p: 'Workmanship is warranted for two years. Product warranties sit in the closeout with the permits and the signed inspection record. Financing, if you use it, is Service Finance, Ygrene, Renew Financial, or GreenSky, subject to credit approval. Licensed Florida Certified General Contractor, CGC1542451, for Republic Renovations Inc, doing business as Brothers Remodelers. Verify it on the DBPR record linked below.' },
                 { sources },
             ],
         },
@@ -103,7 +103,7 @@ export const gcTampaPage = {
     quoteText: 'Tell us the neighborhood and whether the scope is one room or the whole house. We confirm city or county and send a line-item proposal.',
     cta: 'Request a general-contracting estimate',
     faqs: [
-        { q: 'Are you a general contractor in Tampa?', a: 'Yes. Daniel Alejandro Cardenas Romero holds CGC1542451 and qualifies Republic Renovations Inc, doing business as Brothers Remodelers. Specialty trades are licensed partners.' },
+        { q: 'Are you a general contractor in Tampa?', a: 'Yes. Licensed Florida Certified General Contractor, CGC1542451, for Republic Renovations Inc, doing business as Brothers Remodelers. Specialty trades are licensed partners.' },
         { q: 'Do you use Accela?', a: 'For lots inside the City of Tampa, yes. Unincorporated Hillsborough uses the county, even when the mailing city is Tampa.' },
         { q: 'Is Carrollwood a city permit?', a: 'Often no. Much of Carrollwood is unincorporated. We confirm the parcel before the application is filed.' },
         { q: 'What is the difference between this page and whole-home remodeling?', a: 'Whole-home is one kind of general-contracting scope: most of the house in one sequence. This page is the Tampa coordination role, including smaller permitted remodels.' },
