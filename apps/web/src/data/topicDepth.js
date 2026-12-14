@@ -16,7 +16,7 @@ const PASCO = 'https://www.pascocountyfl.gov/services/building_construction/';
 const MAN = 'https://www.mymanatee.org/departments/development-services-department/building-division';
 const VENICE = 'https://www.venicegov.com/government/building-department/permitting';
 const VENICE_CODE = 'https://www.venicegov.com/government/building-and-code/plan-review';
-const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
+const ACCELA = 'https://aca-prod.accela.com/TAMPA/Default.aspx';
 const SCGOV = 'https://www.scgov.net/';
 const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const DISASTER = 'https://www.floridadisaster.org/';
@@ -80,7 +80,7 @@ export const depthByPath = {
             { q: 'Will new doors fix a swollen sink base?', a: 'No. If the box is soft or out of square, that run is replaced. A new door on a twisted frame will not close.' },
             { q: 'Do coastal kitchens need different hinges?', a: 'On salt-air lots, yes. We specify corrosion-resistant hinges. An inland house does not get that hardware added without a reason.' },
             { q: 'Does an HOA have to approve cabinet colors inside the house?', a: 'Usually no. If the work changes the exterior, Fla. Stat. § 720.3035 is the architectural-control statute, and we follow the recorded standards.' },
-            { q: 'Who checks the license?', a: 'You can. CGC1542451 is on the Florida DBPR license search at myfloridalicense.com. The qualifier is Daniel Alejandro Cardenas Romero.' },
+            { q: 'Who checks the license?', a: 'You can. Licensed Florida Certified General Contractor, CGC1542451, is on the Florida DBPR license search at myfloridalicense.com.' },
             { q: 'Can a reface include a new counter without a permit?', a: 'Often yes, when the sink stays on its drain and no new circuit is added. The proposal says whether this one needs a permit.' },
             { q: 'What if the association limits work hours?', a: 'Those hours go on the schedule. They do not change the door specification. They change when the install happens.' },
         ],

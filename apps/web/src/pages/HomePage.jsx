@@ -43,7 +43,7 @@ const steps = [
 ];
 
 const faqs = [
-    ['Are you a licensed contractor?', 'Yes. Florida Certified General Contractor license CGC1542451 is held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers, the qualifier for Republic Renovations Inc d/b/a Brothers Remodelers. Verify it on the Florida DBPR license search at myfloridalicense.com.'],
+    ['Are you a licensed contractor?', 'Yes. Licensed Florida Certified General Contractor, CGC1542451. Verify it on the Florida DBPR license search at myfloridalicense.com.'],
     ['Which areas do you serve?', 'Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties. Our office is at 13542 N Florida Ave, Tampa, FL 33613.'],
     ['Do you pull the permits?', 'Yes. We prepare and file the permit applications with your city or county and schedule the inspections the job needs.'],
     ['Will I get a written contract?', 'Yes. Every job has a written contract with the scope of work, the price and the payment schedule. If something changes, it goes on a signed change order before the work is done.'],

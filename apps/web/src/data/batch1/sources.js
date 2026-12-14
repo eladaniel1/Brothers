@@ -33,4 +33,5 @@ export const BRADENTON = 'https://www.cityofbradenton.com/';
 export const LARGO = 'https://www.largo.com/';
 
 export const DATE = '2026-12-11';
-export const byline = 'By Brothers Remodelers · Updated December 2026 · Florida CGC1542451';
+export const byline = 'Licensed Florida Certified General Contractor, CGC1542451';
+export const credentialNote = 'Licensed Florida Certified General Contractor, CGC1542451. Active Florida DBPR license for Republic Renovations Inc, doing business as Brothers Remodelers.';

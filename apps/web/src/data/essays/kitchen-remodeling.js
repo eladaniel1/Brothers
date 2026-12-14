@@ -289,7 +289,7 @@ export const kitchenEssays = {
             },
             {
                 title: 'File when the layout requires it',
-                text: 'Moved plumbing, a new circuit, or an opened wall is filed with the city or with Manatee County. A refresh that leaves pipes and structure alone usually is not filed. License CGC1542451 is the qualifier on any application we do submit.',
+                text: 'Moved plumbing, a new circuit, or an opened wall is filed with the city or with Manatee County. A refresh that leaves pipes and structure alone usually is not filed. License CGC1542451 is on any application we do submit.',
             },
             {
                 title: 'Build from rough to top',

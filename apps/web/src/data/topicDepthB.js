@@ -12,7 +12,7 @@ const PIN = 'https://pinellas.gov/building-departments-in-pinellas-county/';
 const PINAPP = 'https://pinellas.gov/applying-for-a-building-permit/';
 const PASCO = 'https://www.pascocountyfl.gov/services/building_construction/';
 const MAN = 'https://www.mymanatee.org/departments/development-services-department/building-division';
-const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
+const ACCELA = 'https://aca-prod.accela.com/TAMPA/Default.aspx';
 const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const DISASTER = 'https://www.floridadisaster.org/';
 const src = (href, label) => ({ href, label });
@@ -69,7 +69,7 @@ export const depthB = {
             { q: 'Which code edition applies right now?', a: 'The Florida Building Code, 8th Edition (2023), is the edition in force until the 9th Edition takes effect on December 31, 2026, per the Florida Building Commission milestone record.' },
             { q: 'Do New Tampa and Lakewood Ranch boards review an outdoor kitchen?', a: 'When the work is visible outside, yes. Fla. Stat. § 720.3035 is the architectural-control statute. We submit the recorded standards they actually adopted.' },
             { q: 'Is there a Sarasota market price for an outdoor kitchen?', a: 'No. The 2025 Cost vs. Value Sarasota table does not include that project. The proposal after the visit is the price.' },
-            { q: 'Who verifies CGC1542451?', a: 'The Florida DBPR license search. The qualifier is Daniel Alejandro Cardenas Romero, for Republic Renovations Inc d/b/a Brothers Remodelers.' },
+            { q: 'Who verifies CGC1542451?', a: 'The Florida DBPR license search. Licensed Florida Certified General Contractor, CGC1542451, for Republic Renovations Inc d/b/a Brothers Remodelers.' },
         ],
     },
     '/services/bathroom-remodeling/tub-to-shower-conversion/': {

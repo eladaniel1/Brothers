@@ -15,7 +15,7 @@ const PASCO = 'https://www.pascocountyfl.gov/services/building_construction/';
 const MAN = 'https://www.mymanatee.org/departments/development-services-department/building-division';
 const VENICE = 'https://www.venicegov.com/government/building-department/permitting';
 const VENICE_CODE = 'https://www.venicegov.com/government/building-and-code/plan-review';
-const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
+const ACCELA = 'https://aca-prod.accela.com/TAMPA/Default.aspx';
 const SCGOV = 'https://www.scgov.net/';
 const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const CVV_MEANING = 'https://www.jlconline.com/cost-vs-value/2025/what-the-numbers-mean/';
@@ -308,7 +308,7 @@ export const depthD = {
         ],
         faqs: [
             { q: 'Are these prices for Tampa?', a: 'They are the report\'s Sarasota, Florida market, the Gulf Coast market it publishes inside our counties. Tampa is priced from the house after a visit.' },
-            { q: 'Why not use the national column?', a: 'Daniel\'s rule for this site is Florida-specific figures. The Sarasota column is the Florida figure. The national column is not used.' },
+            { q: 'Why not use the national column?', a: 'This site uses Florida-specific figures. The Sarasota column is the Florida figure. The national column is not used.' },
             { q: 'Does the report include a basement kitchen?', a: 'It prices a basement remodel. That row does not describe slab houses in these five counties, so we do not use it as a kitchen guide.' },
             { q: 'What recouped percent is the Sarasota minor kitchen?', a: '104.4 percent in the 2025 report. That is resale value divided by the report\'s job cost, not a promise about your sale.' },
             { q: 'Who publishes the Sarasota numbers?', a: 'The Journal of Light Construction, in the 2025 Cost vs. Value Report. Verisk supplied cost data. Resale opinions came from a survey of real estate professionals.' },

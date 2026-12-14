@@ -1017,7 +1017,7 @@ const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
                             <div><p className="k">Email</p><a className="v sm" href={`mailto:${company.email}`}>{company.email}</a></div>
                             <div><p className="k">Tampa office</p><div className="v sm">13542 N Florida Ave<br />Tampa, FL 33613</div></div>
                             <div><p className="k">Hours</p><div className="v sm">Mon–Sat, 7:00am–6:00pm</div></div>
-                            <div><p className="k">License</p><div className="v sm">CGC1542451, held by Daniel Alejandro Cardenas Romero d/b/a Brothers Remodelers</div></div>
+                            <div><p className="k">License</p><div className="v sm">Licensed Florida Certified General Contractor, CGC1542451</div></div>
                         </div>
                         <GulfCoastMap inset={false} className="no-inset" />
                     </aside>
