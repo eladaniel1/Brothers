@@ -3,7 +3,7 @@ const STATUTE = 'https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display
 const VENICE = 'https://www.venicegov.com/government/building-department/permitting';
 const VENICE_CODE = 'https://www.venicegov.com/government/building-and-code/plan-review';
 const VENICE_PORTAL = 'https://trakit.venicegov.com/etrakit/default.aspx';
-const ACCELA = 'https://aca-prod.accela.com/Tampa/Default.aspx';
+const ACCELA = 'https://aca-prod.accela.com/TAMPA/Default.aspx';
 const SCGOV = 'https://www.scgov.net/';
 const CVV = 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/';
 const byline = 'Brothers Remodelers · Updated December 2026 · Florida CGC1542451';
