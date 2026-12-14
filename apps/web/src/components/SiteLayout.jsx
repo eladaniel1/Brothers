@@ -126,7 +126,7 @@ const Footer = () => (
         <div className="wrap ftr-top">
             <div>
                 <Link className="ftr-logo" to="/" aria-label="Brothers Remodelers home"><img src={logoOnDarkUrl} alt="Brothers Remodelers" width="118" height="76" /></Link>
-                <p>Brothers Remodelers, a d/b/a of Republic Renovations Inc · FL Certified General Contractor #<a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: '#fff', borderBottom: '1px solid rgba(255,255,255,.35)' }}>{company.licenseNumber}</a> (Qualified by Daniel Alejandro Cardenas Romero) · 13542 N Florida Ave, Tampa, FL 33613</p>
+                <p>Brothers Remodelers, a d/b/a of Republic Renovations Inc · FL Certified General Contractor #<a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=1C3E502F9E8BF71B16D232BF63A31C8C" style={{ color: '#fff', borderBottom: '1px solid rgba(255,255,255,.35)' }}>{company.licenseNumber}</a> · 13542 N Florida Ave, Tampa, FL 33613</p>
             </div>
             <div>
                 <p className="ftr-label">Services</p>

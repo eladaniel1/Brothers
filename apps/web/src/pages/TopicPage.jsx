@@ -14,7 +14,6 @@ import {
     contractorNode,
     faqNode,
     organizationNode,
-    reviewerPerson,
     websiteNode,
 } from '@/data/schema';
 import { budgetForPath } from '@/data/budgetTiers';
@@ -179,8 +178,7 @@ const schemaFor = (page, url) => {
             description: page.metaDescription,
             datePublished: page.date,
             dateModified: page.date,
-            author: reviewerPerson,
-            reviewedBy: reviewerPerson,
+            author: { '@id': ORGANIZATION_ID },
             publisher: { '@id': ORGANIZATION_ID },
             mainEntityOfPage: url,
             image: `${SITE}${page.image}`,
@@ -217,8 +215,6 @@ const schemaFor = (page, url) => {
             serviceType: page.serviceType,
             url,
             description: page.metaDescription,
-            author: reviewerPerson,
-            reviewedBy: reviewerPerson,
             provider: { '@id': CONTRACTOR_ID },
             areaServed: page.areaServed || [
                 'Hillsborough County',
@@ -271,8 +267,8 @@ const TopicPage = () => {
                 )}
             />
             <Section>
-                <p className="text-sm font-semibold text-neutral-700">Technically Reviewed by Daniel Alejandro Cardenas Romero, Florida Certified General Contractor (CGC1542451)</p>
-                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">Active Florida DBPR license CGC1542451. Daniel Alejandro Cardenas Romero qualifies Republic Renovations Inc, doing business as Brothers Remodelers.</p>
+                <p className="text-sm font-semibold text-neutral-700">Licensed Florida Certified General Contractor, CGC1542451</p>
+                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">Active Florida DBPR license CGC1542451 for Republic Renovations Inc, doing business as Brothers Remodelers.</p>
                 {page.bylineNote ? <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">{page.bylineNote}</p> : null}
                 {page.hero ? <p className="mt-4 max-w-3xl break-words leading-relaxed text-neutral-700">{page.hero}</p> : null}
                 {page.photo ? (
