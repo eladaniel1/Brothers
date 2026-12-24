@@ -50,8 +50,8 @@ export const drivewayCostPage = {
     serviceType: 'Driveway replacement',
     serviceName: 'Driveways',
     defaultCity: 'Hillsborough County',
-    image: '/images/palms-drive.webp',
-    imageAlt: 'Florida house with palms and a paved drive to the garage',
+    image: '/images/driveway-concrete.webp',
+    imageAlt: 'Concrete driveway leading to a two-car garage',
     photo: '/images/stock/interlocking-pavers.webp',
     photoAlt: 'Interlocking concrete pavers in a tight pattern',
     crumbs: [

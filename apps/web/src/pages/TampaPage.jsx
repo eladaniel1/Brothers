@@ -3,10 +3,11 @@ import LocalTradeLinks from '@/components/LocalTradeLinks';
 import { CityTopicLinks } from '@/components/TopicHubLinks';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
-import { BadgeCheck, Calculator, CalendarClock, CalendarDays, Check, DraftingCompass, HardHat, Layers, MessagesSquare, Phone } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import { company, kitchenImage } from '@/data/site';
+import { Check } from 'lucide-react';
+import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
+import { Cells, FaqColumns } from '@/components/HubBlocks';
+import ProjectPlanner from '@/components/ProjectPlanner';
+import { cityImage, company } from '@/data/site';
 import { SITE, areaGraph } from '@/data/schema';
 
 const crumbs = [
@@ -57,8 +58,6 @@ const whyRemodel = [
     ['Combining projects into one renovation', 'Owners planning several updates — kitchen, baths, floors, impact windows — usually save time and money running them as one coordinated project instead of separate jobs.'],
 ];
 
-// Icons for the considerations list, in the same order.
-const considerationIcons = [DraftingCompass, CalendarDays, Layers, BadgeCheck, MessagesSquare, CalendarClock, Calculator, HardHat];
 
 const considerations = [
     ['Scope of work', 'Define what is included and, just as important, what is not. A written scope keeps bids comparable and prevents mid-project surprises.'],
@@ -79,6 +78,7 @@ const process = [
     ['Construction', 'The job runs on a live schedule, with weekly photo updates and protected work areas.'],
     ['Project Completion', 'Sign-offs, punch list, warranty documents and a clean handover you can move into.'],
 ];
+
 
 const faqItems = [    ['What remodeling services does Brothers Remodelers provide in Tampa?', 'Brothers Remodelers provides kitchen remodeling, bathroom remodeling, home additions, whole-home remodeling, concrete services, and general contracting for homeowners in Tampa and throughout Hillsborough County. Every project starts with a free site walkthrough and a written line-item proposal.'],
     ['How much does home remodeling cost in Tampa?', 'Cost varies with the scope, size, materials and condition of the home, so we do not quote numbers before seeing the space. After a walkthrough you receive a line-item fixed-price proposal with allowances stated for owner-selected finishes, which lets you compare bids on equal terms.'],
@@ -122,82 +122,53 @@ const TampaPage = () => (
             ))}
         </Helmet>
 
-        {/* Hero */}
-        <div className="relative isolate overflow-hidden bg-[hsl(var(--ink))]">
-            <img src={kitchenImage} alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" />
-            <div className="relative mx-auto max-w-[72rem] px-4 py-16 md:py-24">
-                <nav className="mb-5 flex flex-wrap items-center gap-2 text-xs uppercase tracking-widest text-white/50">
-                    <Link to="/" className="hover:text-[hsl(var(--brand))]">Home</Link>
-                    {crumbs.map((c) => (
-                        <span key={c.label} className="flex items-center gap-2">
-                            <span>/</span>
-                            {c.to ? (
-                                <Link to={c.to} className="hover:text-[hsl(var(--brand))]">{c.label}</Link>
-                            ) : (
-                                <span className="text-white/80">{c.label}</span>
-                            )}
-                        </span>
-                    ))}
-                </nav>
-                <h1 className="font-display max-w-3xl text-4xl font-bold uppercase leading-[1.05] text-white sm:text-5xl md:text-6xl">
-                    Tampa Home Remodeling &amp; General Contracting
-                </h1>
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
-                    Brothers Remodelers provides residential remodeling and general contracting services for homeowners
-                    in Tampa, Florida, and throughout Hillsborough County — from kitchen and bathroom remodels to home
-                    additions, whole-home renovations and concrete work.
-                </p>
-                <div className="mt-8 flex flex-wrap gap-3">
-                    <Link
-                        to="/quote/"
-                        className="flex min-h-[44px] items-center bg-[hsl(var(--brand))] px-6 text-sm font-bold uppercase tracking-wide text-[hsl(var(--brand-foreground))] transition-transform hover:-translate-y-px active:translate-y-0"
-                    >
-                        Request a Free Quote
-                    </Link>
-                    <Link
-                        to="/services/"
-                        className="flex min-h-[44px] items-center border-2 border-white/40 px-6 text-sm font-bold uppercase tracking-wide text-white hover:border-white"
-                    >
-                        Explore Our Services
-                    </Link>
-                </div>
-            </div>
-            <div className="hatch h-1.5 w-full" />
-        </div>
+        <PageHero
+            title={<>Tampa Home Remodeling &amp; General Contracting</>}
+            subtitle={<>Brothers Remodelers provides residential remodeling and general contracting services for homeowners in Tampa, Florida, and throughout Hillsborough County — from kitchen and bathroom remodels to home additions, whole-home renovations and concrete work.</>}
+            image={cityImage('hillsborough')}
+            imageAlt=""
+            crumbs={crumbs}
+            actions={(
+                <>
+                    <Link className="btn btn-primary" to="/quote/">Request a Free Quote</Link>
+                    <Link className="btn btn-line" to="/services/">Explore Our Services</Link>
+                </>
+            )}
+        />
 
         {/* Direct answer / AEO */}
-        <Section width="narrow">
-            <Eyebrow>Quick answer</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">
-                Looking for a Remodeling Contractor in Tampa, FL?
-            </h2>
-            <p className="mt-5 leading-relaxed text-neutral-600">
-                Brothers Remodelers is a licensed residential remodeling and general contracting company serving
-                homeowners in Tampa, Florida — the county seat of Hillsborough County. Services include kitchen
-                remodeling, bathroom remodeling, home additions, whole-home remodeling, concrete work, and general
-                contracting. Tampa homeowners, from historic bungalows to newer subdivisions, get written
-                line-item proposals and full permit coordination.
-            </p>
+        <Section>
+            <div className="lede-split">
+                <h2 className="t-h2">
+                    Looking for a Remodeling Contractor in Tampa, FL?
+                </h2>
+                <p className="lead">
+                    Brothers Remodelers is a licensed residential remodeling and general contracting company serving
+                    homeowners in Tampa, Florida — the county seat of Hillsborough County. Services include kitchen
+                    remodeling, bathroom remodeling, home additions, whole-home remodeling, concrete work, and general
+                    contracting. Tampa homeowners, from historic bungalows to newer subdivisions, get written
+                    line-item proposals and full permit coordination.
+                </p>
+            </div>
         </Section>
 
         {/* Services */}
         <Section width="wide" className="border-t border-neutral-200">
-            <Eyebrow>What we build</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Home Remodeling Services in Tampa</h2>
-            <p className="mt-4 leading-relaxed text-neutral-600">
+            <h2 className="t-h2">Home Remodeling Services in Tampa</h2>
+            <p className="t-body mt-4">
                 One licensed contractor, six core disciplines. Every Tampa project runs under the same standard:
                 a written scope and a live schedule.
             </p>
-            <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-8 md:grid-cols-2">
+            <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
                 {tampaServices.map((s) => (
-                    <article key={s.title} className="flex h-full min-w-0 flex-col border-t-2 border-neutral-200 pt-5">
-                        <h3 className="font-display text-xl font-bold uppercase leading-tight">
+                    <article key={s.title} className="flex h-full min-w-0 flex-col border-t border-neutral-300 pt-5">
+                        <h3 className="t-h4">
                             <Link to={s.to} className="hover:text-[hsl(var(--brand))]">{s.title}</Link>
                         </h3>
-                        <p className="mt-2 text-sm leading-relaxed text-neutral-600">{s.text}</p>
+                        <p className="t-body mt-2">{s.text}</p>
                         <Link
                             to={s.to}
-                            className="mt-auto inline-flex items-center gap-1.5 pt-3 text-xs font-bold uppercase tracking-widest text-[hsl(var(--brand))] hover:underline"
+                            className="text-link mt-auto pt-3"
                         >
                             {s.title} details
                         </Link>
@@ -209,35 +180,21 @@ const TampaPage = () => (
 
         {/* Why Tampa homeowners remodel */}
         <Section width="wide" className="bg-neutral-50">
-            <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
-                <div>
-                    <Eyebrow>Why remodel</Eyebrow>
-                    <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Why Tampa Homeowners Remodel</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">
-                        Tampa’s housing stock spans 1920s bungalows in Seminole Heights, post-war block homes in
-                        Town ’n’ Country and Temple Terrace, and newer builds in Westchase and Riverview. Most remodels
-                        we see trace back to one of six reasons.
-                    </p>
-                </div>
-                <ul className="space-y-5">
-                    {whyRemodel.map(([title, text]) => (
-                        <li key={title} className="flex gap-3 border-b border-neutral-200 pb-5 last:border-0">
-                            <Check className="mt-1 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />
-                            <div>
-                                <h3 className="font-semibold">{title}</h3>
-                                <p className="mt-1 text-sm leading-relaxed text-neutral-600">{text}</p>
-                            </div>
-                        </li>
-                    ))}
-                </ul>
+            <div className="lede-split">
+                <h2 className="t-h2">Why Tampa Homeowners Remodel</h2>
+                <p className="lead">
+                    Tampa’s housing stock spans 1920s bungalows in Seminole Heights, post-war block homes in
+                    Town ’n’ Country and Temple Terrace, and newer builds in Westchase and Riverview. Most remodels
+                    we see trace back to one of six reasons.
+                </p>
             </div>
+            <Cells items={whyRemodel} />
         </Section>
 
         {/* Tampa & Hillsborough County */}
-        <Section width="standard">
-            <Eyebrow>Service area</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Tampa &amp; Hillsborough County Service Area</h2>
-            <div className="mt-5 space-y-4 leading-relaxed text-neutral-600">
+        <Section>
+            <h2 className="t-h2">Tampa &amp; Hillsborough County Service Area</h2>
+            <div className="t-body cols mt-6">
                 <p>
                     Tampa is the county seat and largest city of Hillsborough County, Florida. Our Hillsborough County
                     service area is built around Tampa and the communities that surround it — including Brandon,
@@ -250,105 +207,57 @@ const TampaPage = () => (
                     flood-zone properties get the foundation and glazing details that come with Tampa Bay living.
                 </p>
                 <p>
-                    See the full <Link to="/areas-we-serve/hillsborough/" className="font-semibold underline hover:text-[hsl(var(--brand))]">Hillsborough County service area page</Link> or
-                    browse all <Link to="/areas-we-serve/" className="font-semibold underline hover:text-[hsl(var(--brand))]">areas we serve</Link> across the Tampa Bay and Sarasota region.
+                    See the full <Link to="/areas-we-serve/hillsborough/" className="link">Hillsborough County service area page</Link> or
+                    browse all <Link to="/areas-we-serve/" className="link">areas we serve</Link> across the Tampa Bay and Sarasota region.
                 </p>
             </div>
         </Section>
 
         {/* What to consider */}
         <Section width="wide" className="border-t border-neutral-200">
-            <Eyebrow>Before you sign</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">What to Consider Before Starting a Remodeling Project</h2>
-            <p className="mt-4 leading-relaxed text-neutral-600">
+            <h2 className="t-h2">What to Consider Before Starting a Remodeling Project</h2>
+            <p className="t-body mt-4">
                 A successful remodel is decided before demolition starts. These are the eight things we tell every
                 homeowner to work through — with us or with any contractor.
             </p>
-            <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-8 md:grid-cols-2">
-                {considerations.map(([title, text], i) => (
-                    <div key={title} className="flex h-full min-w-0 flex-col border-t-2 border-neutral-200 pt-5">
-                        <h3 className="font-display flex items-center text-lg font-bold uppercase">
-                            {considerationIcons[i] ? (
-                                React.createElement(considerationIcons[i], { className: 'mr-2 h-10 w-10 shrink-0 text-[hsl(var(--brand))]', strokeWidth: 1.5, 'aria-hidden': true })
-                            ) : (
-                                <span className="mr-2 text-[hsl(var(--brand))]">{String(i + 1).padStart(2, '0')}</span>
-                            )}
-                            {title}
-                        </h3>
-                        <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
+            <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
+                {considerations.map(([title, text]) => (
+                    <div key={title} className="flex h-full min-w-0 flex-col border-t border-neutral-300 pt-5">
+                        <h3 className="t-h4">{title}</h3>
+                        <p className="t-body mt-2">{text}</p>
                     </div>
                 ))}
             </div>
         </Section>
 
         {/* Process */}
-        <Section width="narrow" className="bg-neutral-50">
-            <Eyebrow>How it works</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Our Tampa Remodeling Process</h2>
-            <ol className="mt-10 grid gap-x-8 gap-y-8 md:grid-cols-2">
-                {process.map(([title, text], i) => (
-                    <li key={title} className="flex gap-6 border-b border-neutral-200 pb-8 last:border-0">
-                        <span className="font-display text-5xl font-bold text-[hsl(var(--brand))]">0{i + 1}</span>
-                        <div>
-                            <h3 className="font-display text-2xl font-bold uppercase">{title}</h3>
-                            <p className="mt-2 leading-relaxed text-neutral-600">{text}</p>
-                        </div>
-                    </li>
-                ))}
-            </ol>
+        <Section width="wide" className="bg-neutral-50">
+            <h2 className="t-h2">Our Tampa Remodeling Process</h2>
+            <Cells items={process} numbered />
         </Section>
 
+
         {/* Trust */}
-        <Section width="wide" className="bg-[hsl(var(--ink))] text-white">
-            <Eyebrow className="text-white/60">Why homeowners choose us</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Why Tampa Homeowners Choose Brothers Remodelers</h2>
-            <ul className="mt-10 grid gap-3 text-sm leading-relaxed text-white/80 md:grid-cols-2">
-                <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />Florida certified general contractor — license #CGC1542451, fully licensed and insured.</li>
-                <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />Written line-item proposals and permit coordination.</li>
-                <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />Written line-item proposals and signed change orders before work proceeds.</li>
-                <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />Two-year workmanship warranty plus manufacturer warranties, documented at closeout.</li>
+        <Section width="wide" className="bg-navy">
+            <h2 className="t-h2">Why Tampa Homeowners Choose Brothers Remodelers</h2>
+            <ul className="t-body mt-10 grid gap-3 md:grid-cols-2">
+                <li className="flex gap-2"><Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />Florida certified general contractor — license #CGC1542451, fully licensed and insured.</li>
+                <li className="flex gap-2"><Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />Written line-item proposals and permit coordination.</li>
+                <li className="flex gap-2"><Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />Written line-item proposals and signed change orders before work proceeds.</li>
+                <li className="flex gap-2"><Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />Two-year workmanship warranty plus manufacturer warranties, documented at closeout.</li>
             </ul>
-            <p className="mt-8 text-sm text-white/60">
-                Learn more <Link to="/about/" className="font-semibold underline hover:text-[hsl(var(--brand))]">about our company</Link> or
-                review our <Link to="/safety/" className="font-semibold underline hover:text-[hsl(var(--brand))]">licensing and insurance documentation</Link>.
+            <p className="mt-8 text-sm ">
+                Learn more <Link to="/about/" className="link">about our company</Link>, or
+                review our <Link to="/safety/" className="link">licensing and insurance documentation</Link>.
             </p>
         </Section>
 
-        {/* FAQ */}
-        <Section width="narrow">
-            <Eyebrow>FAQ</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Frequently Asked Questions</h2>
-            <div className="mt-8 divide-y divide-neutral-200 border-y border-neutral-200">
-                {faqItems.map(([q, a]) => (
-                    <div key={q} className="py-5">
-                        <h3 className="font-display text-lg font-bold uppercase">{q}</h3>
-                        <p className="mt-2 text-sm leading-relaxed text-neutral-600">{a}</p>
-                    </div>
-                ))}
-            </div>
-        </Section>
+        <ProjectPlanner city="tampa" heading="See what your Tampa project costs" />
 
-        {/* Quote */}
-        <Section width="wide" className="border-t border-neutral-200">
-            <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr]">
-                <div>
-                    <Eyebrow>Free estimate</Eyebrow>
-                    <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Request a Free Quote</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">
-                        Tell us about your Tampa remodeling project. We walk the site, then send a line-item proposal
-                        within five business days — or call and an estimator picks up.
-                    </p>
-                    <a
-                        href={company.phoneHref}
-                        className="mt-6 inline-flex min-h-[44px] items-center gap-2 border border-neutral-300 px-5 text-sm font-semibold text-[hsl(var(--ink))] hover:border-[hsl(var(--ink))]"
-                    >
-                        <Phone className="h-4 w-4" strokeWidth={2.2} />
-                        {company.phone}
-                    </a>
-                    <p className="mt-4 text-sm text-neutral-500">{company.hours} · {company.license}</p>
-                </div>
-                <GetEstimateCTA heading="Get an Estimate" text="Tell us about your Tampa remodeling project and get a free, no-obligation line-item proposal within five business days." />
-            </div>
+        {/* FAQ */}
+        <Section>
+            <h2 className="t-h2">Frequently Asked Questions</h2>
+            <FaqColumns items={faqItems} />
         </Section>
 
         <LocalTradeLinks areaUrl="/areas-we-serve/hillsborough/tampa" />

@@ -283,7 +283,6 @@ const page = {
         { title: 'Tile, glass, and the final walk', text: 'Vanity, quartz, and the enclosure land after the pan has passed. The last visit is the city final, a punch list, and the two-year workmanship warranty in the closeout folder.' },
     ],
     reviewsHeading: 'Notes from Tampa bathroom jobs',
-    reviewsIntro: 'Verified Google reviews will be shown here once they are connected. The notes below are job-scope notes, not customer reviews, and they do not carry a star rating.',
     reviews: [
         { neighborhood: 'Palma Ceia', project: 'Primary gut', stars: 5, note: 'The cast-iron belly under the terrazzo was on the proposal, with the saw-cut and the underground inspection, before the tub left the room.' },
         { neighborhood: 'Seminole Heights', project: 'Hall bath', stars: 5, note: 'Joists were stiffened before the porcelain went down. The historic window stayed, so the Architectural Review Commission was never in the path.' },

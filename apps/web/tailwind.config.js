@@ -17,6 +17,19 @@ module.exports = {
 		},
 		extend: {
 			colors: {
+				// Cool grays that sit with the navy. The stock neutrals read warm beside it.
+				neutral: {
+					50: '#F3F5F9',
+					100: '#E9EDF3',
+					200: '#D9DFE8',
+					300: '#B9C2D0',
+					400: '#8C97A9',
+					500: '#5F6B7F',
+					600: '#4A5568',
+					700: '#3A4457',
+					800: '#263042',
+					900: '#141C2B',
+				},
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',

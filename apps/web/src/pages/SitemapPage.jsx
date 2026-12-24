@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
-import SiteLayout, { Eyebrow, PageHero, Section } from '@/components/SiteLayout';
+import SiteLayout, { PageHero, Section } from '@/components/SiteLayout';
 import { areas, services } from '@/data/site';
 import { topicIndex } from '@/data/topicRoutes';
 import { hillsboroughCities } from '@/data/cities';
@@ -9,7 +9,7 @@ import { allCities, citiesByCounty } from '@/data/allCities';
 
 const Group = ({ title, links }) => (
     <div>
-        <h2 className="font-display text-xl font-bold uppercase tracking-wide text-[hsl(var(--ink))]">{title}</h2>
+        <h2 className="t-h4">{title}</h2>
         <ul className="mt-4 space-y-2">
             {links.map(({ label, to }) => (
                 <li key={to}>
@@ -69,7 +69,6 @@ const SitemapPage = () => {
             </Helmet>
             <PageHero title="Sitemap" subtitle="Every page on the Brothers Remodelers website, organized by section." crumbs={[{ label: 'Sitemap' }]} />
             <Section width="wide">
-                <Eyebrow>Site index</Eyebrow>
                 <div className="mt-8 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
                     <Group title="Main Pages" links={mainLinks} />
                     <Group title="Services" links={serviceLinks} />

@@ -1,24 +1,22 @@
 import React from 'react';
 import { lowerTitle, withArticle } from '@/lib/format';
 import { Helmet } from 'react-helmet';
-import BrandsSection from '@/components/BrandsSection';
-import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
 import { SITE, areaGraph, faqPageGraph, pageGraph, serviceHubGraph } from '@/data/schema';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { Check, Mail, MapPin, Phone } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
+
+import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import QuoteForm from '@/components/QuoteForm';
+import { imageSources } from '@/lib/images';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
+import HubPage from '@/components/HubPage';
+import EstimateBand from '@/components/EstimateBand';
+import { FaqColumns } from '@/components/HubBlocks';
 import ServiceCardGrid from '@/components/ServiceCardGrid';
-import TopicHubLinks from '@/components/TopicHubLinks';
 import { topicIndex } from '@/data/topicRoutes';
-import { areas, company, concreteImage, faqs, heroImage, kitchenImage, officeImage, processSteps, services } from '@/data/site';
-import { serviceEnhancements, processStepIcons } from '@/data/serviceEnhancements';
-import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
-import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
-import { TradeCopy } from '@/components/TradeCopy';
+import { areas, company, concreteImage, faqs, heroImage, kitchenImage, processSteps, services } from '@/data/site';
+import { serviceEnhancements } from '@/data/serviceEnhancements';
+import { hubExtraFaqs } from '@/components/HubDepth';
 import { cityPageByNeighborhood } from '@/data/cities';
 import { neighborhoodToCity } from '@/data/allCities';
 
@@ -41,17 +39,21 @@ const Meta = ({ title, description, noindex = false, path, crumb }) => (
     </Helmet>
 );
 
-const Prose = ({ children }) => <div className="space-y-4 leading-relaxed text-neutral-600">{children}</div>;
-
-const FaqList = ({ items }) => (
-    <div className="divide-y divide-neutral-200 border-y border-neutral-200">
-        {items.map(([q, a]) => (
-            <div key={q} className="py-5">
-                <h3 className="font-display text-lg font-bold uppercase">{q}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{a}</p>
+// County map beside every county and its main communities.
+const CountyMap = ({ heading, text, children }) => (
+    <section className="h-areas">
+        <GulfCoastMap inset={false} />
+        <div className="h-areas-copy">
+            <h2>{heading}</h2>
+            {text ? <p className="lead">{text}</p> : null}
+            <div className={text ? 'county-list' : 'county-list mt-8'}>
+                {areas.map((a) => (
+                    <div className="county" key={a.slug}><h3><Link to={`/areas-we-serve/${a.slug}/`}>{a.city.replace(' County', '')}</Link></h3><p>{a.neighborhoods.slice(0, 7).join(', ')}</p></div>
+                ))}
             </div>
-        ))}
-    </div>
+            {children}
+        </div>
+    </section>
 );
 
 // Verified shared city/community list for the 14 additional service pages.
@@ -81,15 +83,15 @@ const serviceCities = [
 
 export const CitiesWeServe = () => (
     <Section width="narrow" className="border-t border-neutral-200">
-        <h2 className="font-display text-3xl font-bold uppercase md:text-4xl">Cities We Serve</h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-neutral-600">
+        <h2 className="t-h2">Cities We Serve</h2>
+        <p className="t-body mt-3 max-w-2xl">
             Brothers Remodelers offers this service across the Tampa Bay and Sarasota region. The communities listed below are the verified cities and neighborhoods we serve, grouped by county.
         </p>
         <dl className="mt-6 space-y-4">
             {serviceCities.map((c) => (
-                <div key={c.county} className="border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-4">
-                    <dt className="font-display text-base font-bold uppercase tracking-wide">{c.county}</dt>
-                    <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{c.cities}</dd>
+                <div key={c.county} className="panel">
+                    <dt className="t-label">{c.county}</dt>
+                    <dd className="t-body mt-1">{c.cities}</dd>
                 </div>
             ))}
         </dl>
@@ -114,22 +116,19 @@ export const ServicesPage = () => (
         <Section width="wide">
             <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                 <div>
-                    <Eyebrow>What we build</Eyebrow>
-                    <h2 className="font-display mt-4 max-w-2xl text-4xl font-bold uppercase leading-tight md:text-5xl">Remodeling services we provide</h2>
-                    <p className="mt-3 max-w-xl text-sm leading-relaxed text-neutral-600">One licensed contractor runs every trade on your project, from permits and engineering to final inspection.</p>
+                    <h2 className="t-h2 max-w-2xl">Remodeling services we provide</h2>
+                    <p className="t-body mt-3 max-w-xl">One licensed contractor runs every trade on your project, from permits and engineering to final inspection.</p>
                 </div>
             </div>
             <ServiceCardGrid items={services} />
             <div className="mt-16">
-                <Eyebrow>Specialty pages</Eyebrow>
-                <h2 className="font-display mt-4 max-w-2xl text-3xl font-bold uppercase md:text-4xl">Projects and cost guides</h2>
-                <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                <h2 className="t-h2 max-w-2xl">Projects and cost guides</h2>
+                <ul className="svc-index">
                     {topicIndex.map((item) => (
-                        <li key={item.to} className="min-w-0">
-                            <Link to={item.to} className="block h-full min-w-0 border border-neutral-200 p-4 hover:border-[hsl(var(--brand))]">
-                                <p className="text-xs font-bold uppercase tracking-widest text-neutral-500">{item.group}</p>
-                                <h3 className="font-display mt-2 break-words text-lg font-bold uppercase">{item.label}</h3>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{item.blurb}</p>
+                        <li key={item.to}>
+                            <Link to={item.to}>
+                                <h3>{item.label}</h3>
+                                <p>{item.blurb}</p>
                             </Link>
                         </li>
                     ))}
@@ -140,6 +139,9 @@ export const ServicesPage = () => (
     </SiteLayout>
 );
 
+// Services whose scope matches a project type in the planner.
+const plannerRooms = { 'accessory-dwelling-units': 'addition' };
+
 export const ServiceDetailPage = () => {
     const { slug } = useParams();
     const service = services.find((s) => s.slug === slug);
@@ -149,6 +151,8 @@ export const ServiceDetailPage = () => {
     const metaDescription = service.metaDescription || `${service.summary} Licensed and insured ${lowerTitle(service.title)} contractors serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties.`;
     const canonicalUrl = `https://brothersremodelers.com/services/${service.slug}/`;
     const pageTitle = service.slug === 'windows' ? 'Impact Windows' : service.slug === 'doors' ? 'Impact Doors' : service.slug === 'garage-doors' ? 'Wind-Rated Garage Doors' : service.title;
+    const trade = lowerTitle(service.title);
+    const faqItems = [...service.faqs, ...(hubExtraFaqs[service.slug] ?? [])];
     const enh = serviceEnhancements[service.slug];
     const hubSchema = serviceHubGraph({
         slug: service.slug,
@@ -157,204 +161,85 @@ export const ServiceDetailPage = () => {
         description: metaDescription,
         summary: service.summary,
         brand: brandSchemaFor(service.slug),
-        faqs: hubExtraFaqs[service.slug] ? [...service.faqs, ...hubExtraFaqs[service.slug]] : service.faqs,
+        faqs: faqItems,
     });
 
     return (
-        <SiteLayout>
-            <Helmet>
-                <title>{metaTitle}</title>
-                <meta name="description" content={metaDescription} />
-                <link rel="canonical" href={canonicalUrl} />
-                <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
-            </Helmet>
-            <PageHero title={metaTitle.split(' | ')[0]} subtitle={service.summary} image={service.image} crumbs={[{ label: 'Services', to: '/services' }, { label: pageTitle }]} />
-            <Section width="wide">
-                <AnswerBlock slug={service.slug} />
-                <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-                    <div>
-                        <Eyebrow>Overview</Eyebrow>
-                        <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">{service.slug === 'windows' ? 'Impact windows for Tampa Bay and Sarasota' : service.slug === 'doors' ? 'Impact doors for Tampa Bay and Sarasota' : service.slug === 'garage-doors' ? 'Impact and wind-rated garage doors for Tampa Bay and Sarasota' : `${service.title} done right the first time`}</h2>
-                        <Prose>
-                            <p className="mt-4">{service.intro}</p>
-                        </Prose>
-                        <LeadPhoto slug={service.slug} />
-
-                        {enh && (
-                            <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
-                                <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
-                                <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
-                                    <div>
-                                        <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                        <dd className="text-neutral-600">{enh.timeline}</dd>
-                                    </div>
-                                    <div>
-                                        <dt className="font-semibold text-neutral-800">Permits required</dt>
-                                        <dd className="text-neutral-600">{enh.permitTypes}</dd>
-                                    </div>
-                                    <div>
-                                        <dt className="font-semibold text-neutral-800">Main cost drivers</dt>
-                                        <dd className="text-neutral-600">{enh.costDrivers}</dd>
-                                    </div>
-                                    <div>
-                                        <dt className="font-semibold text-neutral-800">Warranty</dt>
-                                        <dd className="text-neutral-600">Two-year workmanship warranty on this {lowerTitle(service.title)} scope, plus manufacturer coverage on the products installed.</dd>
-                                    </div>
-                                </dl>
-                            </div>
-                        )}
-
-                        <h3 className="font-display mt-10 text-2xl font-bold uppercase">What is included</h3>
-                        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                            {service.scope.map((item) => (
-                                <li key={item} className="flex gap-2 border border-neutral-200 p-3 text-sm text-neutral-700">
-                                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />{item}
-                                </li>
-                            ))}
-                        </ul>
-
-                        {service.options && service.options.length > 0 && (
-                            <>
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Service options &amp; benefits</h3>
-                                <dl className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                                    {service.options.map(([term, desc]) => (
-                                        <div key={term} className="py-5">
-                                            <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                                            <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{desc}</dd>
-                                        </div>
-                                    ))}
-                                </dl>
-                            </>
-                        )}
-
-                        {service.processSteps && service.processSteps.length > 0 && (
-                            <>
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Our {lowerTitle(service.title)} process</h3>
-                                <ol className="mt-6 grid gap-6 sm:grid-cols-2">
-                                    {service.processSteps.map(([title, text], i) => {
-                                        const StepIcon = enh ? processStepIcons[i % processStepIcons.length] : null;
-                                        return (
-                                        <li key={title} className="border-t-2 border-[hsl(var(--brand))] pt-4">
-                                            {StepIcon ? (
-                                                <div className="flex items-center gap-3">
-                                                    <StepIcon className="h-5 w-5 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                                    <span className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">Step 0{i + 1}</span>
-                                                </div>
-                                            ) : (
-                                                <span className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">Step 0{i + 1}</span>
-                                            )}
-                                            <h4 className="font-display mt-2 text-lg font-bold uppercase">{title}</h4>
-                                            <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
-                                        </li>
-                                        );
-                                    })}
-                                </ol>
-                            </>
-                        )}
-
-                        <BrandsSection slug={service.slug} title={service.title} />
-
-                        <LocalCityLinks slug={service.slug} />
-
-                        {service.floridaNotes && service.floridaNotes.length > 0 && (
-                            <>
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Florida considerations</h3>
-                                <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    {service.title} in this part of Florida has its own wind, moisture, and permit conditions. These are the issues that most often affect {lowerTitle(service.title)} projects here.
-                                </p>
-                                <div className="mt-6 grid gap-6 md:grid-cols-2">
-                                    {service.floridaNotes.map(([title, text]) => (
-                                        <div key={title} className="border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
-                                            <h4 className="font-display text-lg font-bold uppercase">{title}</h4>
-                                            <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
-                                        </div>
-                                    ))}
-                                </div>
-                            </>
-                        )}
-
-                        {enh && (
-                            <>
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of {lowerTitle(service.title)}</h3>
-                                <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    A {lowerTitle(service.title)} estimate is the lines below, and those lines are what a {lowerTitle(service.title)} bid should be compared on.
-                                </p>
-                                <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
-                                    {enh.costFactors.map(([term, desc]) => (
-                                        <div key={term} className="py-5">
-                                            <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                                            <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{desc}</dd>
-                                        </div>
-                                    ))}
-                                </dl>
-                                {enh.whyText ? <p className="mt-4 text-sm leading-relaxed text-neutral-600">{enh.whyText}</p> : null}
-                            </>
-                        )}
-                        <TradeCopy slug={service.slug} />
-
-                        <h3 className="font-display mt-12 text-2xl font-bold uppercase">Cities we serve</h3>
-                        <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                            {service.title} is offered in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Open a county for the {lowerTitle(service.title)} communities, or the full{' '}
-                            <Link to="/areas-we-serve/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">areas list</Link>.
-                        </p>
-                        <div className="mt-4 flex flex-wrap gap-2">
-                            {areas.map((a) => (
-                                <Link key={a.slug} to={a.path ?? `/areas-we-serve/${a.slug}`} className="border border-neutral-300 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]">
-                                    {a.city}
-                                </Link>
-                            ))}
-                        </div>
-
-                        <TopicHubLinks id={service.slug} />
-
-                        {service.relatedServices && service.relatedServices.length > 0 && (
-                            <>
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
-                                <div className="mt-4 flex flex-wrap gap-2">
-                                    {service.relatedServices.map((s) => (
-                                        <Link key={s.slug} to={`/services/${s.slug}`} className="border border-neutral-300 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]">
-                                            {s.label}
-                                        </Link>
-                                    ))}
-                                </div>
-                            </>
-                        )}
-
-                        <PhotoStrip slug={service.slug} />
-                        {hubExtraFaqs[service.slug] ? <HubDepth slug={service.slug} /> : null}
-                        <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
-                        <div className="mt-4"><FaqList items={hubExtraFaqs[service.slug] ? [...service.faqs, ...hubExtraFaqs[service.slug]] : service.faqs} /></div>
-
-                        <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your {lowerTitle(service.title)} project</h3>
-                        <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                            <p>
-                                A {lowerTitle(service.title)} visit measures this scope, then comes back as a written line-item proposal.{' '}
-                                <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for that {lowerTitle(service.title)} proposal</Link>.
-                            </p>
-                        </div>
-
-                        {enh && (
-                            <>
-                                <h3 className="font-display mt-12 text-2xl font-bold uppercase">Where we work</h3>
-                                <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    We provide {lowerTitle(service.title)} across the Tampa Bay and Sarasota region, including{' '}
-                                    <Link to="/areas-we-serve/hillsborough/tampa/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Tampa</Link>,{' '}
-                                    <Link to="/areas-we-serve/pinellas/st-petersburg/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">St. Petersburg</Link>,{' '}
-                                    <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
-                                    <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
-                                    and{' '}
-                                    <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.
-                                </p>
-                            </>
-                        )}
-                    </div>
-                    <div className="lg:sticky lg:top-32 lg:self-start">
-                        <GetEstimateCTA heading="Get an Estimate" text={`Request a free line-item proposal for your ${lowerTitle(service.title)} project after a site visit.`} />
-                    </div>
+        <HubPage
+            slug={service.slug}
+            head={(
+                <Helmet>
+                    <title>{metaTitle}</title>
+                    <meta name="description" content={metaDescription} />
+                    <link rel="canonical" href={canonicalUrl} />
+                    <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
+                </Helmet>
+            )}
+            title={metaTitle.split(' | ')[0]}
+            crumb={pageTitle}
+            subtitle={service.summary}
+            image={service.image}
+            heading={service.slug === 'windows' ? 'Impact windows for Tampa Bay and Sarasota' : service.slug === 'doors' ? 'Impact doors for Tampa Bay and Sarasota' : service.slug === 'garage-doors' ? 'Impact and wind-rated garage doors for Tampa Bay and Sarasota' : `${service.title} done right the first time`}
+            intro={<p>{service.intro}</p>}
+            glance={enh ? [
+                ['Typical timeline', enh.timeline],
+                ['Permits required', enh.permitTypes],
+                ['Main cost drivers', enh.costDrivers],
+                ['Warranty', `Two-year workmanship warranty on this ${trade} scope, plus manufacturer coverage on the products installed.`],
+            ] : null}
+            scopeHeading="What is included"
+            scope={service.scope}
+            options={service.options}
+            processHeading={`Our ${trade} process`}
+            steps={service.processSteps}
+            planner={plannerRooms[service.slug]}
+            estimateText={`Request a free line-item proposal for your ${trade} project after a site visit.`}
+            costHeading={`What affects the cost of ${trade}`}
+            costIntro={`A ${trade} estimate is the lines below, and those lines are what a ${trade} bid should be compared on.`}
+            costFactors={enh?.costFactors}
+            costOutro={enh?.whyText}
+            florida={{
+                intro: `${service.title} in this part of Florida has its own wind, moisture, and permit conditions. These are the issues that most often affect ${trade} projects here.`,
+                items: service.floridaNotes,
+            }}
+            depth={Boolean(hubExtraFaqs[service.slug])}
+            brandsTitle={service.title}
+            citiesBlock={(
+                <div>
+                    <h3 className="t-h3">Cities we serve</h3>
+                    <p className="t-body mt-3">
+                        {service.title} is offered in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Open a county for the {trade} communities, or the full{' '}
+                        <Link to="/areas-we-serve/" className="link">areas list</Link>.
+                    </p>
+                    <ul className="link-fill">
+                        {areas.map((a) => <li key={a.slug}><Link to={a.path ?? `/areas-we-serve/${a.slug}`} className="link-row">{a.city}</Link></li>)}
+                    </ul>
                 </div>
-            </Section>
-            <CtaBand heading={`Get ${withArticle(lowerTitle(service.title))} estimate`} />
-        </SiteLayout>
+            )}
+            topicId={service.slug}
+            related={service.relatedServices}
+            faqs={faqItems}
+            planHeading={`Plan your ${trade} project`}
+            plan={(
+                <p>
+                    A {trade} visit measures this scope, then comes back as a written line-item proposal.{' '}
+                    <Link to="/quote/" className="link">Ask for that {trade} proposal</Link>.
+                </p>
+            )}
+            whereHeading="Where we work"
+            where={enh ? (
+                <>
+                    We provide {trade} across the Tampa Bay and Sarasota region, including{' '}
+                    <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
+                    <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
+                    <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
+                    <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
+                    and{' '}
+                    <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.
+                </>
+            ) : null}
+            ctaHeading={`Get ${withArticle(trade)} estimate`}
+        />
     );
 };
 
@@ -372,21 +257,16 @@ export const AreasPage = () => (
                 ],
             }))}</script>
         </Helmet>
-        <PageHero title="Areas We Serve in Tampa Bay & Sarasota" subtitle="Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties." image={officeImage} crumbs={[{ label: 'Areas We Serve' }]} />
-        <section className="sec"><div className="wrap"><GulfCoastMap /></div></section>
-        <Section width="wide">
-            <div className="grid gap-8 md:grid-cols-2">
+        <PageHero title="Areas We Serve in Tampa Bay & Sarasota" subtitle="Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties." image="/images/palm-entry.webp" crumbs={[{ label: 'Areas We Serve' }]} />
+        <CountyMap heading="Five counties, one Tampa office" />
+        <Section>
+            <div className="area-cards">
                 {areas.map((a) => (
-                    <article key={a.slug} className="border border-neutral-200">
-                        <img src={a.image} alt={`${a.city} construction project`} className="h-52 w-full object-cover" />
-                        <div className="p-6">
-                            <h2 className="font-display text-2xl font-bold uppercase">{a.city} Contractors</h2>
-                            <p className="text-xs uppercase tracking-widest text-neutral-500">{a.region}</p>
-                            <p className="mt-3 text-sm leading-relaxed text-neutral-600">{a.blurb}</p>
-                            <Link to={a.path ?? `/areas-we-serve/${a.slug}`} className="mt-5 inline-flex min-h-[44px] items-center bg-[hsl(var(--ink))] px-5 text-xs font-bold uppercase tracking-widest text-white">
-                                {a.city} details
-                            </Link>
-                        </div>
+                    <article key={a.slug}>
+                        <img {...imageSources(a.image, '(max-width: 760px) 100vw, 45vw')} alt="" loading="lazy" />
+                        <h2 className="t-h3">{a.city} Contractors</h2>
+                        <p className="t-body">{a.blurb}</p>
+                        <Link to={a.path ?? `/areas-we-serve/${a.slug}`} className="text-link">{a.city} details</Link>
                     </article>
                 ))}
             </div>
@@ -420,80 +300,77 @@ export const AreaDetailPage = ({ slugOverride }) => {
                 }))}</script>
             </Helmet>
             <PageHero title={`Home Remodeling in ${area.city}, FL`} subtitle={area.blurb} image={area.image} crumbs={[{ label: 'Areas We Serve', to: '/areas-we-serve' }, { label: area.city }]} />
-            <Section width="wide">
-                <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-                    <div>
-                        <Eyebrow>Building in {area.city}</Eyebrow>
-                        <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">What {area.city} projects require</h2>
-                        <Prose><p className="mt-4">{area.notes}</p></Prose>
-                        <h3 className="font-display mt-10 text-2xl font-bold uppercase">Neighborhoods we cover</h3>
-                        <div className="mt-4 flex flex-wrap gap-2">
-                            {area.neighborhoods.map((n) => {
-                                const hillsSlug = area.slug === 'hillsborough' ? cityPageByNeighborhood[n] : undefined;
-                                const match = neighborhoodToCity[n];
-                                const link = match ? `/areas-we-serve/${match.countySlug}/${match.slug}` : (hillsSlug ? `/areas-we-serve/hillsborough/${hillsSlug}` : null);
-                                return link ? (
-                                    <Link
-                                        key={n}
-                                        to={link}
-                                        className="border border-neutral-300 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-neutral-600 hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]"
-                                    >
-                                        {n}
-                                    </Link>
-                                ) : (
-                                    <span key={n} className="border border-neutral-300 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-neutral-600">{n}</span>
-                                );
-                            })}
-                        </div>
-                        {area.slug === 'hillsborough' && (
-                            <p className="mt-4 text-sm leading-relaxed text-neutral-600">
-                                Planning a project in the city itself? See our dedicated{' '}
-                                <Link to="/areas-we-serve/hillsborough/tampa/" className="font-semibold underline hover:text-[hsl(var(--brand))]">
-                                    Tampa home remodeling and general contracting page
-                                </Link>.
-                            </p>
-                        )}
-                        {area.slug === 'hillsborough' && (
-                            <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-                                Building in the Brandon area? See our dedicated{' '}
-                                <Link to="/areas-we-serve/hillsborough/brandon/" className="font-semibold underline hover:text-[hsl(var(--brand))]">
-                                    Brandon home remodeling and general contracting page
-                                </Link>.
-                            </p>
-                        )}
-                        {area.slug === 'hillsborough' && (
-                            <p className="mt-2 text-sm leading-relaxed text-neutral-600">
-                                We also maintain dedicated city pages for{' '}
-                                <Link to="/areas-we-serve/hillsborough/riverview/" className="font-semibold underline hover:text-[hsl(var(--brand))]">Riverview</Link>,{' '}
-                                <Link to="/areas-we-serve/hillsborough/westchase/" className="font-semibold underline hover:text-[hsl(var(--brand))]">Westchase</Link>,{' '}
-                                <Link to="/areas-we-serve/hillsborough/lutz/" className="font-semibold underline hover:text-[hsl(var(--brand))]">Lutz</Link>,{' '}
-                                <Link to="/areas-we-serve/hillsborough/odessa/" className="font-semibold underline hover:text-[hsl(var(--brand))]">Odessa</Link> and{' '}
-                                <Link to="/areas-we-serve/hillsborough/fishhawk/" className="font-semibold underline hover:text-[hsl(var(--brand))]">FishHawk</Link>.
-                            </p>
-                        )}
-                        {area.slug === 'sarasota' && (
-                            <p className="mt-4 text-sm leading-relaxed text-neutral-600">
-                                Lakewood Ranch spans Manatee and Sarasota counties; see our{' '}
-                                <Link to="/areas-we-serve/manatee/lakewood-ranch/" className="font-semibold underline hover:text-[hsl(var(--brand))]">
-                                    Lakewood Ranch page
-                                </Link>.
-                            </p>
-                        )}
-                        <h3 className="font-display mt-10 text-2xl font-bold uppercase">Services available in {area.city}</h3>
-                        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                            {services.map((s) => (
-                                <li key={s.slug}>
-                                    <Link to={`/services/${s.slug}`} className="flex gap-2 border border-neutral-200 p-3 text-sm text-neutral-700 hover:border-[hsl(var(--brand))]">
-                                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />{s.title} in {area.city}
-                                    </Link>
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                    <div className="lg:sticky lg:top-32 lg:self-start">
-                        <QuoteForm compact defaultCity={area.city} />
-                    </div>
+            <Section>
+                <div className="lede-split">
+                    <h2 className="t-h2">What {area.city} projects require</h2>
+                    <p className="lead">{area.notes}</p>
                 </div>
+                <h3 className="t-h3 mt-16">Neighborhoods we cover</h3>
+                <div className="mt-4 flex flex-wrap gap-2">
+                    {area.neighborhoods.map((n) => {
+                        const hillsSlug = area.slug === 'hillsborough' ? cityPageByNeighborhood[n] : undefined;
+                        const match = neighborhoodToCity[n];
+                        const link = match ? `/areas-we-serve/${match.countySlug}/${match.slug}` : (hillsSlug ? `/areas-we-serve/hillsborough/${hillsSlug}` : null);
+                        return link ? (
+                            <Link
+                                key={n}
+                                to={link}
+                                className="chip"
+                            >
+                                {n}
+                            </Link>
+                        ) : (
+                            <span key={n} className="chip">{n}</span>
+                        );
+                    })}
+                </div>
+                {area.slug === 'hillsborough' && (
+                    <p className="t-body mt-4">
+                        Planning a project in the city itself? See our dedicated{' '}
+                        <Link to="/areas-we-serve/hillsborough/tampa/" className="link">
+                            Tampa home remodeling and general contracting page
+                        </Link>.
+                    </p>
+                )}
+                {area.slug === 'hillsborough' && (
+                    <p className="t-body mt-2">
+                        Building in the Brandon area? See our dedicated{' '}
+                        <Link to="/areas-we-serve/hillsborough/brandon/" className="link">
+                            Brandon home remodeling and general contracting page
+                        </Link>.
+                    </p>
+                )}
+                {area.slug === 'hillsborough' && (
+                    <p className="t-body mt-2">
+                        We also maintain dedicated city pages for{' '}
+                        <Link to="/areas-we-serve/hillsborough/riverview/" className="link">Riverview</Link>,{' '}
+                        <Link to="/areas-we-serve/hillsborough/westchase/" className="link">Westchase</Link>,{' '}
+                        <Link to="/areas-we-serve/hillsborough/lutz/" className="link">Lutz</Link>,{' '}
+                        <Link to="/areas-we-serve/hillsborough/odessa/" className="link">Odessa</Link> and{' '}
+                        <Link to="/areas-we-serve/hillsborough/fishhawk/" className="link">FishHawk</Link>.
+                    </p>
+                )}
+                {area.slug === 'sarasota' && (
+                    <p className="t-body mt-4">
+                        Lakewood Ranch spans Manatee and Sarasota counties; see our{' '}
+                        <Link to="/areas-we-serve/manatee/lakewood-ranch/" className="link">
+                            Lakewood Ranch page
+                        </Link>.
+                    </p>
+                )}
+            </Section>
+            <EstimateBand
+                heading={`Get a written price in ${area.city}`}
+                text="Tell us about the house. We set a time to see it, then send a line-item proposal."
+                defaultCity={area.city}
+            />
+            <Section>
+                <h2 className="t-h2">Services available in {area.city}</h2>
+                <ul className="link-fill">
+                    {services.map((s) => (
+                        <li key={s.slug}><Link to={`/services/${s.slug}`} className="link-row">{s.title} in {area.city}</Link></li>
+                    ))}
+                </ul>
             </Section>
             <CtaBand heading={`Serving ${area.city} six days a week`} />
         </SiteLayout>
@@ -512,65 +389,17 @@ const FounderCards = ({ people }) => {
     return (
         <div className="mt-10 grid gap-4 sm:grid-cols-3">
             {ready.map((person) => (
-                <article key={person.role} data-founder-slot className="min-w-0 border border-[var(--line)] bg-[var(--cream)]">
+                <article key={person.role} data-founder-slot className="min-w-0 border border-[var(--line)] bg-white">
                     <img src={person.photo} alt={person.name} className="aspect-[4/3] w-full object-cover" />
                     <div className="p-4">
-                        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">{person.name}</p>
-                        <h3 className="font-display mt-2 text-2xl font-bold uppercase leading-tight">{person.role}</h3>
+                        <p className="t-label">{person.name}</p>
+                        <h3 className="t-h3 mt-2">{person.role}</h3>
                     </div>
                 </article>
             ))}
         </div>
     );
 };
-
-const CompactQuote = ({ heading, text }) => (
-    <section id="quote" className="bg-[var(--paper)]">
-        <div className="wrap py-6 lg:py-7">
-            <QuoteForm
-                variant="tight"
-                aside={(
-                    <>
-                        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Free estimate</p>
-                        <h2 className="font-display mt-1 break-words font-bold uppercase text-[#111]" style={{ fontSize: '1.7rem', lineHeight: 1.02 }}>{heading}</h2>
-                        <p className="mt-2 break-words text-sm leading-snug text-neutral-700">{text}</p>
-                        <dl className="mt-3 grid gap-2 border-y border-neutral-300 py-2.5 sm:grid-cols-3">
-                            <div>
-                                <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">License</dt>
-                                <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">{company.licenseNumber}</dd>
-                            </div>
-                            <div>
-                                <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Warranty</dt>
-                                <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">2-year workmanship</dd>
-                            </div>
-                            <div>
-                                <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Call</dt>
-                                <dd className="font-display text-lg font-bold leading-none">
-                                    <a className="text-[var(--navy)]" href={company.phoneHref}>{company.phone}</a>
-                                </dd>
-                            </div>
-                        </dl>
-                        <ul className="mt-2.5 space-y-1.5">
-                            {[
-                                'Measure on site, then a written scope',
-                                'Line-item written proposal',
-                                'Changes are written change orders before the work',
-                            ].map((item) => (
-                                <li key={item} className="flex items-start gap-2 text-sm leading-snug text-neutral-800">
-                                    <svg viewBox="0 0 16 16" className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true">
-                                        <rect width="16" height="16" fill="#0f223d" />
-                                        <path d="M3.5 8.2 6.4 11l6.1-6.2" fill="none" stroke="#F3EEE4" strokeWidth="1.8" />
-                                    </svg>
-                                    <span>{item}</span>
-                                </li>
-                            ))}
-                        </ul>
-                    </>
-                )}
-            />
-        </div>
-    </section>
-);
 
 const aboutDescription = 'Brothers Remodelers is three friends from three trades, remodeling Tampa Bay and Sarasota under license CGC1542451. Written proposals. Two-year workmanship warranty.';
 
@@ -596,44 +425,26 @@ export const AboutPage = () => (
         <PageHero
             title="About Brothers Remodelers"
             subtitle="Three friends. Not three brothers. The company is Brothers Remodelers. The people who built it are three best friends, each from a different construction trade."
-            image="/images/construction-site.webp"
-            imageAlt="Remodeling work on a Florida house"
+            image="/images/plans-table.webp"
+            imageAlt="Hands marking up a set of building plans"
             crumbs={[{ label: 'About' }]}
         />
 
-        <section className="sec bg-paper about-story">
-            <div className="about-watermark-frame" aria-hidden="true">
-                <div className="about-watermark">
-                    <img src="/images/three-friends-illustration.webp" alt="" />
-                </div>
-            </div>
-            <div className="wrap">
+        <section className="sec"><div className="wrap">
             <div className="about-origin">
-            <div className="friends-ring">
-                <figure className="friends-circle">
-                    <picture>
-                        <source type="image/avif" srcSet="/images/three-friends-illustration-circle.avif" />
-                        <source type="image/webp" srcSet="/images/three-friends-illustration-circle.webp" />
-                        <img src="/images/three-friends-illustration-circle.jpg" alt="Illustration of the three Brothers Remodelers founders laughing together" width="1000" height="1000" />
-                    </picture>
-                </figure>
-            </div>
-            <div className="about-origin-copy">
-            <Eyebrow>The name</Eyebrow>
             <h2>Three friends. One standard.</h2>
-            <p className="lead">We're not actually brothers. We're three friends who came up in different trades: one a general contractor, one a roofer, one a kitchen and bath specialist. Somewhere along the way we realized we do better work together than apart.</p>
             <div className="prose">
+                <p className="lead">We're not actually brothers. We're three friends who came up in different trades: one a general contractor, one a roofer, one a kitchen and bath specialist. Somewhere along the way we realized we do better work together than apart.</p>
                 <p>Between the three of us, we've done every part of a remodel: the permit and the structure, the outside of the house that has to keep Florida weather out, and the kitchens and baths you actually live in. Nobody on your project is guessing, and nothing falls through the gap between one contractor and the next.</p>
                 <p>We started Brothers because we kept seeing the same thing happen to homeowners: a vague quote, a contractor who stops answering, a final bill that doesn't match the first one. We'd rather earn the next referral than squeeze the last dollar out of this job.</p>
-            </div>
             </div>
             </div>
             <FounderCards people={founders} />
         </div></section>
 
-        <section className="sec hold-sec"><div className="wrap hold">
-            <h3>What you can hold us to</h3>
-            <ul>
+        <section className="sec bg-tint"><div className="wrap">
+            <h2>What you can hold us to</h2>
+            <ul className="hold-list">
                 {[
                     'A written, line-item proposal before you sign anything.',
                     'Permits and inspections handled by us.',
@@ -644,30 +455,18 @@ export const AboutPage = () => (
                     'Your floors, furniture and the rest of the house protected while we work, and the job site cleaned up at the end of each day.',
                     "Straight answers, including telling you when something isn't worth doing.",
                 ].map((item) => (
-                    <li key={item}>
-                        <svg viewBox="0 0 20 20" aria-hidden="true">
-                            <path d="M4 10.2 8.1 14.2 16 6" fill="none" stroke="currentColor" strokeWidth="1.8" />
-                        </svg>
-                        <span>{item}</span>
-                    </li>
+                    <li key={item}>{item}</li>
                 ))}
             </ul>
-            <p>We work with top vendors and installers we trust, and you'll always know who's responsible for your job and how to reach them.</p>
-            <p>Read <Link className="font-semibold underline" to="/process/">how a job runs from first visit to walkthrough</Link>, see <Link className="font-semibold underline" to="/faq/">answers to common questions</Link>, or look at <Link className="font-semibold underline" to="/careers/">open roles with us</Link>.</p>
+            <p className="t-body mt-8 max-w-3xl">We work with top vendors and installers we trust, and you'll always know who's responsible for your job and how to reach them.</p>
         </div></section>
 
-        <section className="sec about-area"><div className="wrap">
-            <div className="shead">
-                <div>
-                    <Eyebrow>Where we work</Eyebrow>
-                    <h2>Tampa Bay and Sarasota. Florida’s Gulf Coast.</h2>
-                </div>
-                <p className="lead">Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. That is the map. We do not take work in South Florida.</p>
-            </div>
-            <p className="mt-2"><Link className="arrow-link" to="/areas-we-serve/">See the five counties</Link></p>
-        </div></section>
+        <CountyMap heading="Tampa Bay and Sarasota. Florida’s Gulf Coast." text="Hillsborough, Pinellas, Pasco, Manatee, and Sarasota counties. That is the map. We do not take work in South Florida.">
+            <Link className="arrow-link" to="/areas-we-serve/">See the five counties</Link>
+        </CountyMap>
 
-        <CompactQuote
+
+        <EstimateBand
             heading="Tell us what you want done."
             text="Tell us about the house. We will set a time to come see it."
         />
@@ -678,15 +477,13 @@ export const ProcessPage = () => (
     <SiteLayout>
         <Meta path="/process/" crumb="Process" title="Our Remodeling Process | Brothers Remodelers" description="From consultation and line-item estimate to pre-construction, build and closeout, see how Brothers Remodelers runs every remodeling project." />
         <PageHero title="Our Remodeling Process" subtitle="Five stages, documented, so you always know what happens next." image={concreteImage} crumbs={[{ label: 'Process' }]} />
-        <Section width="narrow">
-            <ol className="space-y-8">
+        <Section>
+            <ol className="cells">
                 {processSteps.map(([title, text], i) => (
-                    <li key={title} className="flex gap-6 border-b border-neutral-200 pb-8">
-                        <span className="font-display text-5xl font-bold text-[hsl(var(--brand))]">0{i + 1}</span>
-                        <div>
-                            <h2 className="font-display text-2xl font-bold uppercase">{title}</h2>
-                            <p className="mt-2 leading-relaxed text-neutral-600">{text}</p>
-                        </div>
+                    <li key={title}>
+                        <span className="step-num">{i + 1}</span>
+                        <h2 className="t-h3">{title}</h2>
+                        <p>{text}</p>
                     </li>
                 ))}
             </ol>
@@ -715,12 +512,12 @@ export const SafetyPage = () => (
     <SiteLayout>
         <Meta path="/safety/" crumb="Safety" title="Safety, Licensing & Insurance | Brothers Remodelers" description="Brothers Remodelers holds a Florida Certified General Contractor license, general liability, workers' compensation and disability coverage, with site-specific safety plans on every job." />
         <PageHero title="Safety, Licensing & Insurance" subtitle="Documentation your building, lender or landlord can verify before we mobilize." image={concreteImage} crumbs={[{ label: 'Safety' }]} />
-        <Section width="narrow">
-            <Prose>
-                <p>{company.license}. Certificates of insurance are issued to your HOA, managing agent or lender on request, usually the same business day.</p>
-                <p>Every job gets a site-specific safety plan: heat and hydration protocols, dust containment and negative air in occupied homes, daily housekeeping, and OSHA-trained supervision on site.</p>
-                <p>All required building department, special and progress inspections are scheduled by us and recorded in your closeout package alongside sign-offs and warranty documents.</p>
-            </Prose>
+        <Section>
+            <ul className="cells first">
+                <li><h2 className="t-h3">Insurance certificates</h2><p>{company.license}. Certificates of insurance are issued to your HOA, managing agent or lender on request, usually the same business day.</p></li>
+                <li><h2 className="t-h3">Jobsite safety</h2><p>Every job gets a site-specific safety plan: heat and hydration protocols, dust containment and negative air in occupied homes, daily housekeeping, and OSHA-trained supervision on site.</p></li>
+                <li><h2 className="t-h3">Inspections and closeout</h2><p>All required building department, special and progress inspections are scheduled by us and recorded in your closeout package alongside sign-offs and warranty documents.</p></li>
+            </ul>
         </Section>
         <CtaBand />
     </SiteLayout>
@@ -775,7 +572,6 @@ export const FinancingPage = () => (
 
         <section className="sec"><div className="wrap">
             <div className="fin-head">
-                <Eyebrow>Current promotions</Eyebrow>
                 <h2>Three offers. Ask which one fits.</h2>
                 <p className="lead">Service Finance, Ygrene, Renew Financial, and GreenSky. Approval and the program are set by the lender.</p>
             </div>
@@ -795,7 +591,7 @@ export const FinancingPage = () => (
                 </div>
             </div>
             <p className="offer-note">Promotional offers are subject to credit approval and are offered through our third-party lending partners. Rates, terms and eligibility vary by lender and program. Ask us which offer fits your project.</p>
-            <ul className="lender-logos" aria-label="Financing partners">
+            <ul className="lender-logos row" aria-label="Financing partners">
                 <li><img src="/images/lenders/service-finance.png" alt="Service Finance" /></li>
                 <li><img src="/images/lenders/ygrene.svg" alt="Ygrene" /></li>
                 <li><img src="/images/lenders/renew-financial.png" alt="Renew Financial" /></li>
@@ -803,30 +599,25 @@ export const FinancingPage = () => (
             </ul>
         </div></section>
 
-        <section className="sec bg-paper" id="why-finance"><div className="wrap">
+        <section className="sec bg-tint" id="why-finance"><div className="wrap">
             <div className="fin-head">
-                <Eyebrow>Why finance</Eyebrow>
                 <h2>Why homeowners finance their remodel</h2>
                 <p className="lead">Financing lets you do the remodel you actually need now, even if you do not have the full amount in cash. You do not have to wait years, or shrink the job to whatever is left in the account.</p>
             </div>
             <div className="fin-cards">
                 <article className="fin-card">
-                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26V14l10-8 10 8v12" /><path d="M13 26v-7h6v7" /></svg>
                     <h3>Do the remodel now</h3>
                     <p>The bathroom, kitchen, or addition you need does not have to wait on a full savings balance. You price the real scope, then ask a lender whether a payment plan is available.</p>
                 </article>
                 <article className="fin-card">
-                    <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="3.2" /><path d="M8 22v-6c0-1.8 3.6-3.2 8-3.2s8 1.4 8 3.2v6" /><ellipse cx="16" cy="16" rx="8" ry="3.2" /><path d="M8 16v-5c0-1.8 3.6-3.2 8-3.2s8 1.4 8 3.2v5" /></svg>
                     <h3>Keep your savings</h3>
                     <p>The whole price does not have to leave your account on the first day. Money set aside for an emergency can stay there.</p>
                 </article>
                 <article className="fin-card">
-                    <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="8" width="20" height="16" /><path d="M6 14h20" /><path d="M11 6v4M21 6v4" /></svg>
                     <h3>A payment that fits</h3>
                     <p>The cost can be spread into a monthly payment. You read the lender’s offer and decide if it fits the budget.</p>
                 </article>
                 <article className="fin-card">
-                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5c-4 6-8 9-8 14a8 8 0 0 0 16 0c0-5-4-8-8-14z" /></svg>
                     <h3>Fix it before it grows</h3>
                     <p>A leaking shower, an old bathroom, or a kitchen that no longer works gets bigger and more expensive when it sits. Doing the work means you live in the finished rooms while you pay.</p>
                 </article>
@@ -834,9 +625,9 @@ export const FinancingPage = () => (
             <div className="fin-start">
                 <h3>How it works</h3>
                 <div className="steps three">
-                    <div className="step"><div className="k">01</div><h3>Get your written quote</h3><p>We visit the house and send a line-item written proposal. That is the project.</p></div>
-                    <div className="step"><div className="k">02</div><h3>Apply with a partner</h3><p>You apply with Service Finance, Ygrene, Renew Financial, or GreenSky. The lender decides.</p></div>
-                    <div className="step"><div className="k">03</div><h3>Pick the offer</h3><p>If an offer fits, you choose it and we schedule the work in the written contract.</p></div>
+                    <div className="step"><div className="k">1</div><h3>Get your written quote</h3><p>We visit the house and send a line-item written proposal. That is the project.</p></div>
+                    <div className="step"><div className="k">2</div><h3>Apply with a partner</h3><p>You apply with Service Finance, Ygrene, Renew Financial, or GreenSky. The lender decides.</p></div>
+                    <div className="step"><div className="k">3</div><h3>Pick the offer</h3><p>If an offer fits, you choose it and we schedule the work in the written contract.</p></div>
                 </div>
                 <div className="btns" style={{ marginTop: 28 }}>
                     <a className="btn btn-primary" href="#quote">Get a written quote</a>
@@ -847,7 +638,6 @@ export const FinancingPage = () => (
 
         <section className="sec" id="financing-options"><div className="wrap">
             <div className="fin-head">
-                <Eyebrow>Your financing options</Eyebrow>
                 <h2>PACE, or an installment plan.</h2>
                 <p className="lead">Two ways to pay for the work. Approval and terms are set by the lender.</p>
             </div>
@@ -879,7 +669,6 @@ export const FinancingPage = () => (
 
         <section className="sec bg-navy"><div className="wrap">
             <div className="fin-head">
-                <Eyebrow>The sequence</Eyebrow>
                 <h2>The project is priced first.</h2>
                 <p className="lead">Financing pays for a scope you have already read. It does not replace the proposal.</p>
             </div>
@@ -890,14 +679,13 @@ export const FinancingPage = () => (
                     ['Ask at the estimate', 'Tell us you want to look at Service Finance, Ygrene, Renew Financial, or GreenSky. Approval comes from the lender.'],
                     ['The lender answers', 'If you apply, the lender sets the terms and whether you are approved. Then the remodel still follows the written contract.'],
                 ].map(([title, text], index) => (
-                    <div className="step" key={title}><div className="k">0{index + 1}</div><h3>{title}</h3><p>{text}</p></div>
+                    <div className="step" key={title}><div className="k">{index + 1}</div><h3>{title}</h3><p>{text}</p></div>
                 ))}
             </div>
         </div></section>
 
         <section className="sec"><div className="wrap">
             <div className="fin-head">
-                <Eyebrow>What it can cover</Eyebrow>
                 <h2>The work in the contract.</h2>
                 <p className="lead">Financing is for a Brothers Remodelers project in Hillsborough, Pinellas, Pasco, Manatee, or Sarasota County. The lender decides what it will finance.</p>
             </div>
@@ -908,40 +696,28 @@ export const FinancingPage = () => (
                     ['Additions', 'A room added to the house, permitted and priced before anyone talks about a payment.', '/services/home-additions/'],
                     ['Whole home', 'Several rooms sequenced as one project, with one scope to finance.', '/services/whole-home-remodeling/'],
                 ].map(([title, text, to]) => (
-                    <Link key={title} to={to} className="min-w-0 border-t-2 border-[var(--navy)] pt-4 hover:border-[var(--sand-600)]">
-                        <h3 className="font-display text-xl font-bold uppercase">{title}</h3>
-                        <p className="mt-2 text-sm leading-relaxed text-neutral-700">{text}</p>
+                    <Link key={title} to={to} className="min-w-0 border-t border-neutral-300 pt-4 hover:border-[var(--navy)]">
+                        <h3 className="t-h4">{title}</h3>
+                        <p className="t-body mt-2">{text}</p>
                     </Link>
                 ))}
             </div>
-            <p className="mt-6 max-w-3xl text-sm leading-relaxed text-neutral-600">A change after you start is still a written change order before the extra work. The two-year workmanship warranty on the construction is separate from whatever the lender’s agreement says.</p>
+            <p className="t-body mt-6 max-w-3xl">A change after you start is still a written change order before the extra work. The two-year workmanship warranty on the construction is separate from whatever the lender’s agreement says.</p>
         </div></section>
 
-        <section className="sec bg-paper"><div className="wrap faq">
-            <div className="faq-aside">
-                <Eyebrow>FAQ</Eyebrow>
+        <section className="sec bg-tint"><div className="wrap">
+            <div className="lede-split">
                 <h2>Questions before you apply</h2>
-                <p className="lead">The questions to settle before you apply.</p>
-                <div className="btns">
-                    <a className="btn btn-primary" href={company.phoneHref}>Call {company.phone}</a>
+                <div>
+                    <p className="lead">The questions to settle before you apply.</p>
+                    <div className="btns mt-6"><a className="btn btn-primary" href={company.phoneHref}>Call {company.phone}</a></div>
                 </div>
             </div>
-            <div>
-                <h2 className="sr-only">Financing questions</h2>
-                <div className="divide-y divide-neutral-200 border-y border-neutral-200">
-                    {financingFaqs.map(([question, answer]) => (
-                        <div key={question} className="py-5">
-                            <h3 className="font-display text-lg font-bold uppercase">{question}</h3>
-                            <p className="mt-2 text-sm leading-relaxed text-neutral-700">{answer}</p>
-                        </div>
-                    ))}
-                </div>
-            </div>
+            <FaqColumns items={financingFaqs} />
         </div></section>
 
         <section className="sec" id="financing-sources"><div className="wrap">
             <div className="fin-head">
-                <Eyebrow>Sources</Eyebrow>
                 <h2>Where these facts come from</h2>
             </div>
             <ul className="fin-sources">
@@ -957,7 +733,7 @@ export const FinancingPage = () => (
             </ul>
         </div></section>
 
-        <CompactQuote
+        <EstimateBand
             heading="Ask about financing at the visit."
             text="We will price the work in a line-item written proposal. Service Finance, Ygrene, Renew Financial, and GreenSky are available, subject to credit approval. The lender sets the terms."
         />
@@ -967,13 +743,28 @@ export const FinancingPage = () => (
 export const CareersPage = () => (
     <SiteLayout>
         <Meta path="/careers/" crumb="Careers" title="Remodeling Careers in Tampa Bay | Brothers Remodelers" description="Join Brothers Remodelers. We hire carpenters, laborers and project managers across Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties." />
-        <PageHero title="Remodeling Careers in Tampa Bay" subtitle="We hire people who take pride in the punch list." image={officeImage} crumbs={[{ label: 'Careers' }]} />
-        <Section width="narrow">
-            <Prose>
-                <p>We are regularly hiring lead carpenters, skilled laborers and project managers. Pay is competitive and weekly, tools and PPE are provided, and we promote from the field.</p>
-                <p>Send your experience and the trades you are strongest in to <a className="font-semibold underline" href={`mailto:${company.email}`}>{company.email}</a>, or use the form below and note the role in the details field.</p>
-            </Prose>
-            <div className="mt-10"><QuoteForm compact sourcePage="/careers/" /></div>
+        <PageHero title="Remodeling Careers in Tampa Bay" subtitle="We hire people who take pride in the punch list." image="/images/hero-carpenter.webp" crumbs={[{ label: 'Careers' }]} />
+        <Section className="bg-tint">
+            <QuoteForm
+                variant="tight"
+                sourcePage="/careers/"
+                aside={(
+                    <>
+                        <h2 className="t-h2">Work with us</h2>
+                        <div className="lead mt-5 space-y-4">
+                            <p>We are regularly hiring lead carpenters, skilled laborers and project managers. Pay is competitive and weekly, tools and PPE are provided, and we promote from the field.</p>
+                            <p>Send your experience and the trades you are strongest in to <a className="link" href={`mailto:${company.email}`}>{company.email}</a>, or send the form and we will call you.</p>
+                        </div>
+                        <dl className="hub-proof">
+                            <div><dt>Roles</dt><dd>Lead carpenters, laborers, project managers</dd></div>
+                            <div><dt>Pay</dt><dd>Competitive, paid weekly</dd></div>
+                            <div><dt>Tools and PPE</dt><dd>Provided</dd></div>
+                            <div><dt>Promotion</dt><dd>From the field</dd></div>
+                        </dl>
+                        <img {...imageSources('/images/construction-site.webp', '(max-width: 1020px) 100vw, 45vw')} alt="" loading="lazy" className="mt-9 h-56 w-full object-cover" />
+                    </>
+                )}
+            />
         </Section>
     </SiteLayout>
 );
@@ -994,7 +785,7 @@ export const FaqPage = () => (
             }))}</script>
         </Helmet>
         <PageHero title="Home Remodeling Questions and Answers" subtitle="Straight answers to what owners ask before signing a construction contract." image={heroImage} crumbs={[{ label: 'FAQ' }]} />
-        <Section width="narrow"><FaqList items={faqs} /></Section>
+        <Section><FaqColumns items={faqs} /></Section>
         <CtaBand />
     </SiteLayout>
 );
@@ -1014,12 +805,11 @@ const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
                 ],
             }))}</script>
         </Helmet>
-        <section className="sec bg-paper" style={{ paddingTop: 72 }}>
+        <section className="sec bg-tint" style={{ paddingTop: 72 }}>
             <div className="wrap">
-                <div className="crumbs on-light"><Link to="/">Home</Link> <span>/</span> {crumb}</div>
+                <div className="crumbs"><Link to="/">Home</Link> <span>/</span> {crumb}</div>
                 <div className="split contact">
                     <div>
-                        <Eyebrow>Free estimate</Eyebrow>
                         <h1 className="page-h1">{h1}</h1>
                         <p className="lead" style={{ marginBottom: 40, maxWidth: 620 }}>Tell us a little about the job. We will call you back to set up a site visit, then send a written proposal.</p>
                         <QuoteForm bare />
@@ -1066,16 +856,27 @@ export const PrivacyPage = () => (
     <SiteLayout>
         <Meta path="/privacy/" crumb="Privacy" title="Privacy Policy | Brothers Remodelers" description="How Brothers Remodelers collects, uses and protects the information you submit through quote requests and contact forms." />
         <PageHero title="Privacy Policy" crumbs={[{ label: 'Privacy' }]} />
-        <Section width="narrow">
-            <Prose>
-                <p>We collect only the details you submit through our quote and contact forms: name, email, phone, project location and project description. We use them to prepare your estimate and to contact you about your project.</p>
-                <p>We do not sell or rent your information. We share it only with team members and trade partners who need it to price or perform your work.</p>
-                <p>To request deletion of your information, email <a className="font-semibold underline" href={`mailto:${company.email}`}>{company.email}</a>. Use of this website is covered by our <Link className="font-semibold underline" to="/terms/">terms of service</Link>.</p>
-                <h2 id="information-we-collect" className="!mt-10 text-3xl font-bold leading-tight">Information we collect and how we use it</h2>
-                <p>We collect the name, phone, email, ZIP or project location, and project details you submit. We use that information only to contact you about your request, schedule estimates, and provide our services. We do not sell, rent, or trade your personal information, and we do not share your phone number or text-messaging consent with third parties or affiliates for their marketing.</p>
-                <h2 id="calls-and-text-messages" className="!mt-10 text-3xl font-bold leading-tight">Calls and text messages</h2>
-                <p>By submitting a form, you consent to calls and text messages from {company.name} about your project and estimate. Message and data rates may apply, and message frequency varies. Reply STOP to opt out or HELP for help. To have your information updated or deleted, contact <a className="font-semibold underline" href="mailto:support@brothersremodelers.com">support@brothersremodelers.com</a>.</p>
-            </Prose>
+        <Section>
+            <div className="lede-split legal">
+                <h2 className="t-h3">In short</h2>
+                <div className="t-body space-y-4">
+                    <p>We collect only the details you submit through our quote and contact forms: name, email, phone, project location and project description. We use them to prepare your estimate and to contact you about your project.</p>
+                    <p>We do not sell or rent your information. We share it only with team members and trade partners who need it to price or perform your work.</p>
+                    <p>To request deletion of your information, email <a className="link" href={`mailto:${company.email}`}>{company.email}</a>.</p>
+                </div>
+            </div>
+            <div className="lede-split legal">
+                <h2 id="information-we-collect" className="t-h3">Information we collect and how we use it</h2>
+                <div className="t-body space-y-4">
+                    <p>We collect the name, phone, email, ZIP or project location, and project details you submit. We use that information only to contact you about your request, schedule estimates, and provide our services. We do not sell, rent, or trade your personal information, and we do not share your phone number or text-messaging consent with third parties or affiliates for their marketing.</p>
+                </div>
+            </div>
+            <div className="lede-split legal">
+                <h2 id="calls-and-text-messages" className="t-h3">Calls and text messages</h2>
+                <div className="t-body space-y-4">
+                    <p>By submitting a form, you consent to calls and text messages from {company.name} about your project and estimate. Message and data rates may apply, and message frequency varies. Reply STOP to opt out or HELP for help. To have your information updated or deleted, contact <a className="link" href="mailto:support@brothersremodelers.com">support@brothersremodelers.com</a>.</p>
+                </div>
+            </div>
         </Section>
     </SiteLayout>
 );
@@ -1084,12 +885,25 @@ export const TermsPage = () => (
     <SiteLayout>
         <Meta path="/terms/" crumb="Terms" title="Terms of Service | Brothers Remodelers" description="Terms governing use of the Brothers Remodelers website, estimates, and communications." />
         <PageHero title="Terms of Service" crumbs={[{ label: 'Terms' }]} />
-        <Section width="narrow">
-            <Prose>
-                <p>Content on this website is provided for general information about our construction services. Pricing examples and timelines are illustrative and are not offers.</p>
-                <p>Estimates become binding only when issued in a signed written contract that states scope, schedule and payment milestones.</p>
-                <p>By submitting a form you consent to be contacted about your project by phone, text or email.</p>
-            </Prose>
+        <Section>
+            <div className="lede-split legal">
+                <h2 className="t-h3">What this website is</h2>
+                <div className="t-body space-y-4">
+                    <p>Content on this website is provided for general information about our construction services. Pricing examples and timelines are illustrative and are not offers.</p>
+                </div>
+            </div>
+            <div className="lede-split legal">
+                <h2 className="t-h3">When an estimate is binding</h2>
+                <div className="t-body space-y-4">
+                    <p>Estimates become binding only when issued in a signed written contract that states scope, schedule and payment milestones.</p>
+                </div>
+            </div>
+            <div className="lede-split legal">
+                <h2 className="t-h3">How we contact you</h2>
+                <div className="t-body space-y-4">
+                    <p>By submitting a form you consent to be contacted about your project by phone, text or email.</p>
+                </div>
+            </div>
         </Section>
     </SiteLayout>
 );
