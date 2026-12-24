@@ -5,8 +5,8 @@ import { ArrowRight } from 'lucide-react';
 import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import BrandsSection from '@/components/BrandsSection';
 import CountUp from '@/components/CountUp';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import QuoteForm from '@/components/QuoteForm';
+import EstimateBand from '@/components/EstimateBand';
+import { Cells, FaqColumns } from '@/components/HubBlocks';
 import { brandSchemaFor } from '@/data/brands';
 import { company } from '@/data/site';
 import { CONTRACTOR_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
@@ -166,9 +166,9 @@ const BespokeLocalServicePage = ({ page }) => {
                     </dl>
                 </div>
             </section>
-            <Section width="page">
-                <div className="split city-layout">
-                    <div className="prose min-w-0">
+            <Section>
+                <div className="wide-body">
+                    <div className="min-w-0">
                         <dl className="grid gap-3 border border-neutral-200 bg-neutral-50 p-4 sm:grid-cols-2">
                             {page.trust.map((item) => (
                                 <div key={item}>
@@ -271,14 +271,7 @@ const BespokeLocalServicePage = ({ page }) => {
                                 </tr>
                             ))}
                         </ScrollTable>
-                        <div className="mt-8 space-y-8">
-                            {page.permitLayers.map((layer) => (
-                                <section key={layer.title}>
-                                    <h3 className="t-h4">{layer.title}</h3>
-                                    <p className="t-body mt-3">{layer.body}</p>
-                                </section>
-                            ))}
-                        </div>
+                        <Cells items={page.permitLayers.map((layer) => [layer.title, layer.body])} />
 
                         <h2 className="t-h2 mt-12">{page.specHeading}</h2>
                         <p className="t-body mt-4">{page.specIntro}</p>
@@ -301,7 +294,6 @@ const BespokeLocalServicePage = ({ page }) => {
                         <BrandsSection slug="bathroom-remodeling" title="Bathroom" />
 
                         <h2 className="t-h2 mt-12 break-words">{page.reviewsHeading}</h2>
-                        <p className="t-body mt-4">{page.reviewsIntro}</p>
                         <div className="mt-6 grid min-w-0 items-stretch gap-4 sm:grid-cols-2">
                             {page.reviews.map((review) => (
                                 <blockquote key={review.neighborhood} className="city-rule flex h-full min-w-0 flex-col">
@@ -313,31 +305,20 @@ const BespokeLocalServicePage = ({ page }) => {
                                 </blockquote>
                             ))}
                         </div>
-                        <p className="mt-4 text-sm text-neutral-600">
-                            <Link to="/reviews/" className="link">Read the published reviews</Link>
-                        </p>
 
-                        <div className="mt-12 grid min-w-0 gap-8 border border-neutral-200 bg-neutral-50 p-4 sm:p-6">
-                            <div className="min-w-0">
-                                <h2 className="t-h3 break-words">{page.quoteHeading}</h2>
-                                <p className="t-body mt-3">{page.quoteIntro}</p>
-                            </div>
-                            <QuoteForm compact defaultService="Bathroom Remodeling" defaultCity="Hillsborough County" />
-                        </div>
-
-                        <h2 className="t-h2 mt-12 break-words">{page.faqHeading}</h2>
-                        <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                            {page.faqs.map((faq) => (
-                                <div key={faq.q} className="py-5">
-                                    <h3 className="t-h4">{faq.q}</h3>
-                                    <p className="t-body mt-2">{faq.a}</p>
-                                </div>
-                            ))}
-                        </div>
+                    </div>
+                </div>
+            </Section>
+            <EstimateBand heading={page.quoteHeading} text={page.quoteIntro} defaultService="Bathroom Remodeling" defaultCity="Hillsborough County" />
+            <Section>
+                <div className="wide-body">
+                    <div className="min-w-0">
+                        <h2 className="t-h2 break-words">{page.faqHeading}</h2>
+                        <FaqColumns items={page.faqs.map((faq) => [faq.q, faq.a])} />
 
                         <h2 className="t-h3 mt-12">{page.crossHeading}</h2>
                         <p className="t-body mt-3">{page.crossIntro}</p>
-                        <ul className="link-list mt-4">
+                        <ul className="link-fill">
                             {page.crossLinks.map((link) => (
                                 <li key={link.to}>
                                     <Link to={link.to} className="link-row">
@@ -347,24 +328,18 @@ const BespokeLocalServicePage = ({ page }) => {
                                 </li>
                             ))}
                         </ul>
+                        <h2 className="t-h3 mt-16">{page.nearbyHeading}</h2>
+                        <ul className="link-fill">
+                            {page.nearby.map((link) => (
+                                <li key={link.to}>
+                                    <Link to={link.to} className="link-row">
+                                        {link.label}
+                                        <ArrowRight className="link-row-arrow" />
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
-
-                    <aside className="city-aside">
-                        <GetEstimateCTA heading="Get an Estimate" text={page.ctaText} />
-                        <div>
-                            <p className="t-label">{page.nearbyHeading}</p>
-                            <ul className="mt-3 space-y-2">
-                                {page.nearby.map((link) => (
-                                    <li key={link.to}>
-                                        <Link to={link.to} className="link-row">
-                                            {link.label}
-                                            <ArrowRight className="link-row-arrow" />
-                                        </Link>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    </aside>
                 </div>
             </Section>
             <CtaBand heading={page.ctaHeading} />

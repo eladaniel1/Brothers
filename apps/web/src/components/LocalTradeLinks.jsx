@@ -13,7 +13,7 @@ const LocalTradeLinks = ({ areaUrl }) => {
     return (
         <Section width="wide" className="border-t border-neutral-200">
             <h2 className="t-h2">Popular services in {city.name}</h2>
-            <ul className="link-list wide mt-8">
+            <ul className="link-fill mt-8">
                 {localTrades.map((t) => (
                     <li key={t.slug}>
                         <Link to={`/services/${t.slug}/${city.slug}`} className="link-row h-full">

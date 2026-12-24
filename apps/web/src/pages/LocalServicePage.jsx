@@ -3,7 +3,9 @@ import { Helmet } from 'react-helmet';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
+import { Cells, FaqColumns } from '@/components/HubBlocks';
+import EstimateBand from '@/components/EstimateBand';
+import ProjectPlanner from '@/components/ProjectPlanner';
 import { brandSchemaFor } from '@/data/brands';
 import { CONTRACTOR_ID, ORGANIZATION_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
 import { LAST_UPDATED, getCityEssay } from '@/data/essays';
@@ -18,6 +20,14 @@ const SITE = 'https://brothersremodelers.com';
 // table, local context and considerations, brands and local FAQs. The generic
 // scope and process live on the main service page, linked from here, so the 13
 // city pages for a trade do not repeat the same blocks.
+const plannerRooms = { 'kitchen-remodeling': 'kitchen', 'bathroom-remodeling': 'bathroom' };
+
+const Columns = ({ paragraphs }) => (
+    <div className="t-body cols mt-8">
+        {paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}
+    </div>
+);
+
 const LocalServicePage = () => {
     const { slug, citySlug } = useParams();
     const trade = getLocalTrade(slug);
@@ -30,6 +40,7 @@ const LocalServicePage = () => {
     const essay = getCityEssay(slug, city.slug);
     if (!essay) return <Navigate to={`/services/${slug}/`} replace />;
     const h1 = `${trade.name} in ${city.name}, FL`;
+    const plannerRoom = plannerRooms[slug];
     const permitLabel = city.permitOffice.replace(/^the /i, '').replace(/\.$/, '');
     const permitHead = city.permitOffice.split(/,| for /)[0];
     const permitShort = /City of /i.test(permitHead) && /County/i.test(city.permitOffice)
@@ -132,85 +143,74 @@ const LocalServicePage = () => {
                 imageAlt={`${trade.name} in ${city.name}, Florida`}
                 crumbs={[{ label: 'Services', to: '/services/' }, { label: service.title, to: `/services/${slug}/` }, { label: city.name }]}
             />
-            <Section width="wide">
-                <dl className="city-stats" style={{ gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', marginBottom: 36 }}>
-                    <div>
-                        <dt className="num">{company.licenseNumber}</dt>
-                        <dd className="lbl">Florida GC license</dd>
-                    </div>
-                    <div>
-                        <dt className="num">{city.county.replace(/ County$/, '')}</dt>
-                        <dd className="lbl">County</dd>
-                    </div>
-                    <div>
-                        <dt className="num" style={{ fontSize: permitShort.length > 16 ? 22 : undefined }}>{permitShort}</dt>
-                        <dd className="lbl">{permitLabel}</dd>
-                    </div>
+            <div className="hub">
+                <dl className="glance">
+                    <div><dt>Florida GC license</dt><dd>{company.licenseNumber}</dd></div>
+                    <div><dt>County</dt><dd>{city.county.replace(/ County$/, '')}</dd></div>
+                    <div><dt>{permitShort}</dt><dd>{permitLabel}</dd></div>
+                    <div><dt>Workmanship warranty</dt><dd>Two years</dd></div>
                 </dl>
-                <div className="split city-layout">
-                    <div className="prose city-body min-w-0">
-                        <p className="small mute">Last updated {LAST_UPDATED}</p>
+                <Section>
+                    <div className="lede-split">
                         <h2>Who handles {trade.name.toLowerCase()} in {city.name}?</h2>
-                        <p id="aeo-answer">{essay.answer}</p>
-                        <h2>What the {trade.name.toLowerCase()} work includes</h2>
-                        {essay.included.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}
-                        <div className="city-steps">
-                            <h2>How the job runs</h2>
-                            <ol>
-                                {essay.steps.map((step, index) => (
-                                    <li key={step.title}>
-                                        <span className="n">{index + 1}</span>
-                                        <h3>{step.title}</h3>
-                                        <p>{step.text}</p>
-                                    </li>
-                                ))}
-                            </ol>
-                        </div>
-                        <h2>Permits and the local rules</h2>
-                        {essay.permits.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}
-                        {essay.local.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}
-                        <h2>What affects the cost</h2>
-                        {essay.cost.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}
-                        <p>
-                            <Link to={`/services/${slug}/`}>{trade.name} service details</Link>
-                            {' · '}
-                            <Link to={city.areaUrl.endsWith('/') ? city.areaUrl : `${city.areaUrl}/`}>{city.name} service area</Link>
-                        </p>
-                        <h2>Questions homeowners ask</h2>
                         <div>
-                            {essay.faqs.map(({ q, a }) => (
-                                <div key={q}>
-                                    <h3>{q}</h3>
-                                    <p>{a}</p>
-                                </div>
-                            ))}
+                            <p id="aeo-answer" className="lead">{essay.answer}</p>
+                            <p className="small mute mt-4">Last updated {LAST_UPDATED}</p>
                         </div>
                     </div>
-                    <aside className="city-aside">
-                        <GetEstimateCTA heading="Get an Estimate" text={`Two-year workmanship warranty. Written price for ${trade.name} in ${city.name}.`} />
+                </Section>
+                <Section className="border-t">
+                    <h2>What the {trade.name.toLowerCase()} work includes</h2>
+                    <Columns paragraphs={essay.included} />
+                </Section>
+                <Section className="bg-navy">
+                    <h2>How the job runs</h2>
+                    <Cells items={essay.steps.map((step) => [step.title, step.text])} numbered />
+                </Section>
+                <Section>
+                    <h2>Permits and the local rules</h2>
+                    <Columns paragraphs={[...essay.permits, ...essay.local]} />
+                </Section>
+                {plannerRoom
+                    ? <ProjectPlanner room={plannerRoom} city={city.slug} heading={`See what a job like yours costs in ${city.name}`} />
+                    : <EstimateBand text={`Written price for ${trade.name} in ${city.name}, line by line, after we see the job.`} defaultCity={city.county} />}
+                <Section>
+                    <h2>What affects the cost</h2>
+                    <Columns paragraphs={essay.cost} />
+                    <p className="btns mt-10">
+                        <Link className="btn btn-navy" to={`/services/${slug}/`}>{trade.name} service details</Link>
+                        <Link className="btn btn-line" to={city.areaUrl.endsWith('/') ? city.areaUrl : `${city.areaUrl}/`}>{city.name} service area</Link>
+                    </p>
+                </Section>
+                <Section className="bg-tint">
+                    <h2>Questions homeowners ask</h2>
+                    <FaqColumns items={essay.faqs.map(({ q, a }) => [q, a])} />
+                </Section>
+                <Section>
+                    <div className="hub-links">
                         <div>
-                            <p className="t-label">Same trade nearby</p>
-                            <ul className="mt-3 space-y-2">
+                            <h3 className="t-h3">Same trade nearby</h3>
+                            <ul className="link-fill">
                                 {nearbyShown.map((c) => (
                                     <li key={c.slug}>
-                                        <Link to={`/services/${slug}/${c.slug}/`}>{trade.name} in {c.name}</Link>
+                                        <Link className="link-row" to={`/services/${slug}/${c.slug}/`}>{trade.name} in {c.name}</Link>
                                     </li>
                                 ))}
                             </ul>
                         </div>
                         <div>
-                            <p className="t-label">Other trades in {city.name}</p>
-                            <ul className="mt-3 space-y-2">
+                            <h3 className="t-h3">Other trades in {city.name}</h3>
+                            <ul className="link-fill">
                                 {otherTrades.map((t) => (
                                     <li key={t.slug}>
-                                        <Link to={`/services/${t.slug}/${city.slug}/`}>{t.name} in {city.name}</Link>
+                                        <Link className="link-row" to={`/services/${t.slug}/${city.slug}/`}>{t.name} in {city.name}</Link>
                                     </li>
                                 ))}
                             </ul>
                         </div>
-                    </aside>
-                </div>
-            </Section>
+                    </div>
+                </Section>
+            </div>
             <CtaBand heading={`Get an estimate in ${city.name}`} />
         </SiteLayout>
     );
@@ -222,9 +222,9 @@ export const LocalCityLinks = ({ slug }) => {
     const trade = getLocalTrade(slug);
     if (!trade) return null;
     return (
-        <>
-            <h3 className="t-h3 mt-12">{trade.name} by city</h3>
-            <ul className="link-list mt-4">
+        <div>
+            <h3 className="t-h3">{trade.name} by city</h3>
+            <ul className="link-fill five">
                 {tradePageCities.map((c) => (
                     <li key={c.slug}>
                         <Link to={`/services/${slug}/${c.slug}/`} className="link-row">
@@ -234,7 +234,7 @@ export const LocalCityLinks = ({ slug }) => {
                     </li>
                 ))}
             </ul>
-        </>
+        </div>
     );
 };
 

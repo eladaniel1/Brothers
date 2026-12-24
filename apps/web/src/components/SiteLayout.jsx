@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, Phone, X } from 'lucide-react';
-import { company, legalName, logoOnDarkUrl, logoUrl } from '@/data/site';
+import { company, legalName, logoOnDarkUrl } from '@/data/site';
 import { countyLinks, guideLinks, serviceGroups } from '@/data/navigation';
 import LcpImage from '@/components/LcpImage';
 
@@ -160,7 +160,7 @@ const Header = () => {
             <header className="hdr">
                 <div className="wrap">
                     <Link className="logo" to="/" aria-label="Brothers Remodelers home">
-                        <img src={logoUrl} alt="Brothers Remodelers" width="105" height="68" />
+                        <img src={logoOnDarkUrl} alt="Brothers Remodelers" width="124" height="80" />
                     </Link>
                     <DesktopNav />
                     <div className="hdr-cta">

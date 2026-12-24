@@ -9,14 +9,14 @@ const BrandsSection = ({ slug, title }) => {
     if (!groups.length) return null;
 
     return (
-        <>
-            <h3 className="t-h3 mt-12">Brands we install</h3>
+        <div className="brands">
+            <h3 className="t-h3">Brands we install</h3>
             <p className="t-body mt-3">
                 These are the {lowerTitle(title)} brands we install most often in the Tampa Bay and Sarasota region.
             </p>
-            <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
+            <dl className="brand-groups">
                 {groups.map(([category, names]) => (
-                    <div key={category} className="py-4">
+                    <div key={category}>
                         <dt className="t-label">{category}</dt>
                         <dd className="mt-2 flex flex-wrap gap-2">
                             {names.map((name) => (
@@ -28,7 +28,7 @@ const BrandsSection = ({ slug, title }) => {
                     </div>
                 ))}
             </dl>
-        </>
+        </div>
     );
 };
 

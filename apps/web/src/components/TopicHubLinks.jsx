@@ -7,9 +7,9 @@ const TopicHubLinks = ({ id, heading }) => {
     const group = hubLinks[id];
     if (!group) return null;
     return (
-        <>
-            <h3 className="t-h3 mt-12">{heading || group.heading}</h3>
-            <ul className="link-list mt-4">
+        <div>
+            <h3 className="t-h3">{heading || group.heading}</h3>
+            <ul className="link-fill">
                 {group.links.map((item) => (
                     <li key={item.to} className="min-w-0">
                         <Link to={item.to} className="link-row min-w-0">
@@ -19,7 +19,7 @@ const TopicHubLinks = ({ id, heading }) => {
                     </li>
                 ))}
             </ul>
-        </>
+        </div>
     );
 };
 
@@ -29,7 +29,7 @@ export const CityTopicLinks = ({ citySlug }) => {
     return (
         <>
             <h3 className="t-h3 mt-12">Local project pages</h3>
-            <ul className="link-list mt-4">
+            <ul className="link-fill">
                 {links.map((item) => (
                     <li key={item.to} className="min-w-0">
                         <Link to={item.to} className="link-row min-w-0">

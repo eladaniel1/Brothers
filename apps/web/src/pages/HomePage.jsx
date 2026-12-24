@@ -2,19 +2,43 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import SiteLayout, { CtaBand, LICENSE_URL } from '@/components/SiteLayout';
+import { FaqColumns } from '@/components/HubBlocks';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
 import { company } from '@/data/site';
 import { serviceGroups } from '@/data/navigation';
+import ProjectPlanner from '@/components/ProjectPlanner';
 import LcpImage from '@/components/LcpImage';
 import { imageSources } from '@/lib/images';
 import { homeGraph } from '@/data/schema';
 
-const featured = [
-    { size: 'wide', title: 'Kitchens', text: 'New layouts, cabinets, counters, plumbing and electrical, managed start to finish.', href: '/services/kitchen-remodeling/', image: '/images/project-kitchen-island.webp', alt: 'White kitchen with a long island and three black pendant lights' },
-    { size: 'narrow', title: 'Bathrooms', text: 'Showers, tubs, tile and vanities, built on a waterproofed base.', href: '/services/bathroom-remodeling/', image: '/images/walk-in-shower.webp', alt: 'Marble-tiled walk-in shower with a glass door' },
-    { size: 'third', title: 'Home additions', text: 'Room additions and extensions, framed to engineered drawings and Florida wind code.', href: '/services/home-additions/', image: '/images/service-additions.webp', alt: 'Timber-clad rear addition on a house' },
-    { size: 'third', title: 'Whole-home remodels', text: 'Several rooms or the whole house, planned and sequenced as one project.', href: '/services/whole-home-remodeling/', image: '/images/odessa-house.webp', alt: 'Single-story Florida house with a stone entry and palms' },
-    { size: 'third', title: 'Pool decks and concrete', text: 'Slabs, driveways, walkways, patios and pool decks.', href: '/services/concrete-foundations/', image: '/images/pool-deck.webp', alt: 'Pool with a wide deck and lounge chairs' },
+const chapters = [
+    {
+        title: 'Kitchens',
+        text: 'New layouts, cabinets, counters, plumbing and electrical, managed start to finish.',
+        to: '/services/kitchen-remodeling/',
+        cta: 'Kitchen remodeling',
+        image: '/images/project-kitchen-island.webp',
+        alt: 'White kitchen with a long island and three black pendant lights',
+        links: [['Cabinet refacing', '/services/cabinet-refacing/'], ['Cabinet installation', '/services/kitchen-remodeling/cabinet-installation/'], ['Countertop installation', '/services/kitchen-remodeling/countertop-installation/'], ['Outdoor kitchens', '/services/outdoor-kitchens/']],
+    },
+    {
+        title: 'Bathrooms',
+        text: 'Showers, tubs, tile and vanities, built on a waterproofed base.',
+        to: '/services/bathroom-remodeling/',
+        cta: 'Bathroom remodeling',
+        image: '/images/bathroom.webp',
+        alt: 'Bathroom with a glass shower, navy vanity and wood-framed mirror',
+        links: [['Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'], ['Walk-in showers', '/services/bathroom-remodeling/walk-in-showers/'], ['Walk-in tubs', '/services/bathroom-remodeling/walk-in-tubs/']],
+    },
+    {
+        title: 'Additions and whole homes',
+        text: 'More room on the lot you already own, framed to engineered drawings and Florida wind code.',
+        to: '/services/home-additions/',
+        cta: 'Home additions',
+        image: '/images/service-additions.webp',
+        alt: 'Timber-clad rear addition on a house',
+        links: [['Whole-home remodeling', '/services/whole-home-remodeling/'], ['Accessory dwelling units', '/services/accessory-dwelling-units/'], ['Garage conversions', '/services/garage-conversions/'], ['Sunrooms and lanais', '/services/sunrooms-lanais/']],
+    },
 ];
 
 const counties = [
@@ -57,7 +81,7 @@ const HomePage = () => (
             <title>Tampa Bay Remodeling | Brothers Remodelers</title>
             <meta name="description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <link rel="canonical" href="https://brothersremodelers.com/" />
-            <link rel="preload" as="image" href="/images/hero-great-room-768.webp" fetchpriority="high" />
+            <link rel="preload" as="image" href="/images/palms-drive-768.webp" fetchpriority="high" />
             <meta property="og:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
             <meta property="og:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta property="og:url" content="https://brothersremodelers.com/" />
@@ -71,43 +95,54 @@ const HomePage = () => (
             <script type="application/ld+json">{JSON.stringify(homeGraph())}</script>
         </Helmet>
 
-        <section className="hero">
-            <div className="hero-copy">
-                <h1>Home remodeling for Tampa Bay and Sarasota</h1>
-                <p className="lead">Kitchens, baths, additions and whole-home remodels, run by one state-certified general contractor from the first permit to the final inspection.</p>
-                <div className="btns">
-                    <Link className="btn btn-primary" to="/contact/">Get a Free Estimate</Link>
-                    <a className="btn btn-ghost" href={company.phoneHref}>Call {company.phone}</a>
+        <section className="h-hero">
+            <div className="h-hero-photo">
+                <LcpImage src="/images/palms-drive.webp" alt="Florida house at the end of a paver driveway lined with royal palms" sizes="100vw" fetchPriority="high" decoding="sync" width="1600" height="901" />
+            </div>
+            <div className="wrap">
+                <div className="h-hero-panel">
+                    <h1>Home remodeling for Tampa Bay and Sarasota</h1>
+                    <p className="lead">Kitchens, baths, additions and whole-home remodels, run by one state-certified general contractor from the first permit to the final inspection.</p>
+                    <div className="btns">
+                        <Link className="btn btn-primary" to="/contact/">Get a Free Estimate</Link>
+                        <a className="btn btn-line" href={company.phoneHref}>Call {company.phone}</a>
+                    </div>
                 </div>
             </div>
-            <div className="hero-photo">
-                <LcpImage src="/images/hero-great-room.webp" alt="Bright double-height great room with a white kitchen behind" sizes="60vw" fetchPriority="high" decoding="sync" width="1600" height="1066" />
-            </div>
         </section>
 
-        <section className="trust" aria-label="Credentials">
-            <dl className="wrap">
-                <div><dt>License {company.licenseNumber}</dt><dd>Florida Certified General Contractor. <a className="link" href={LICENSE_URL}>Check it with the state</a>.</dd></div>
-                <div><dt>Two-year warranty</dt><dd>On our workmanship, on top of the manufacturer’s coverage.</dd></div>
-                <div><dt>Permits handled</dt><dd>We file with your city or county and book the inspections.</dd></div>
-                <div><dt>Written contracts</dt><dd>Scope, price and payment schedule on paper before we start.</dd></div>
-            </dl>
-        </section>
+        <ProjectPlanner heading="See what your project costs here" />
 
-        <section className="sec"><div className="wrap">
-            <div className="shead">
-                <h2>What we remodel</h2>
-                <p className="lead">One contractor for the whole job: layout, permits, the trades and the finish work.</p>
-            </div>
-            <div className="work">
-                {featured.map((item) => (
-                    <Link className={`work-item ${item.size}`} key={item.href} to={item.href}>
-                        <img {...imageSources(item.image, '(max-width: 760px) 100vw, 50vw')} alt={item.alt} loading="lazy" />
+        <section className="h-chapters">
+            <h2 className="sr-only">What we remodel</h2>
+            {chapters.map((item) => (
+                <article className="h-chapter" key={item.to}>
+                    <div className="h-chapter-photo"><img {...imageSources(item.image, '(max-width: 1020px) 100vw, 62vw')} alt={item.alt} loading="lazy" /></div>
+                    <div className="h-chapter-copy">
                         <h3>{item.title}</h3>
                         <p>{item.text}</p>
-                    </Link>
-                ))}
+                        <ul>{item.links.map(([label, to]) => <li key={to}><Link to={to}>{label}</Link></li>)}</ul>
+                        <Link className="text-link" to={item.to}>{item.cta}</Link>
+                    </div>
+                </article>
+            ))}
+        </section>
+
+        <section className="h-license"><div className="wrap">
+            <h2>Look us up before you call us.</h2>
+            <p className="h-license-num"><a href={LICENSE_URL}>{company.licenseNumber}</a></p>
+            <div className="h-license-foot">
+                <p className="lead">That is our Florida Certified General Contractor license. Type it into the <a className="link" href={LICENSE_URL}>state license search</a> and read the record yourself.</p>
+                <dl>
+                    <div><dt>Two-year warranty</dt><dd>On our workmanship, on top of the manufacturer’s coverage.</dd></div>
+                    <div><dt>Itemized price</dt><dd>A line-item scope you can compare against any other bid.</dd></div>
+                    <div><dt>Signed changes</dt><dd>Any change is written and priced before the work is done.</dd></div>
+                </dl>
             </div>
+        </div></section>
+
+        <section className="h-all"><div className="wrap">
+            <h2>Everything we build</h2>
             <div className="directory">
                 {serviceGroups.map((group) => (
                     <div key={group.title}>
@@ -118,33 +153,34 @@ const HomePage = () => (
             </div>
         </div></section>
 
-        <section className="feature">
-            <div className="feature-photo"><img {...imageSources('/images/plans-table.webp', '(max-width: 760px) 100vw, 50vw')} alt="Contractor marking up a set of building plans" loading="lazy" /></div>
-            <div className="feature-copy">
-                <h2>What you can check before you hire us</h2>
-                <dl>
-                    <div><dt>The license is public</dt><dd>Florida Certified General Contractor {company.licenseNumber}. Look it up on the <a className="link" href={LICENSE_URL}>DBPR license search</a> before we ever visit.</dd></div>
-                    <div><dt>The price is itemized</dt><dd>You get a line-item scope you can read and compare against any other bid.</dd></div>
-                    <div><dt>Changes are signed first</dt><dd>If something changes, it goes on a written change order, with a price, before the work is done.</dd></div>
-                </dl>
-                <Link className="text-link" to="/about/">About the company</Link>
-            </div>
-        </section>
-
-        <section className="sec"><div className="wrap">
-            <div className="shead">
+        <section className="sec"><div className="wrap h-process">
+            <div className="h-process-side">
                 <h2>How a project runs</h2>
                 <p className="lead">You know what is being built, what it costs and what happens next before any demolition starts.</p>
+                <img {...imageSources('/images/plans-table.webp', '(max-width: 1020px) 100vw, 40vw')} alt="Contractor marking up a set of building plans" loading="lazy" />
             </div>
-            <ol className="steps">
+            <ol>
                 {steps.map(([title, text], index) => (
-                    <li className="step" key={title}><span className="step-num">{index + 1}</span><h3>{title}</h3><p>{text}</p></li>
+                    <li key={title}><span>{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div></li>
                 ))}
             </ol>
         </div></section>
 
-        <section className="sec bg-tint"><div className="wrap areas">
-            <div>
+        <section className="h-cost"><div className="wrap">
+            <div className="shead">
+                <h2>Read the numbers before you call</h2>
+                <p className="lead">What each job costs on this coast, what moves the price, and which rules apply to your house.</p>
+            </div>
+            <ul className="h-guides">
+                {guides.map(([title, to, text]) => (
+                    <li key={to}><h3><Link to={to}>{title}</Link></h3><p>{text}</p></li>
+                ))}
+            </ul>
+        </div></section>
+
+        <section className="h-areas">
+            <GulfCoastMap inset={false} />
+            <div className="h-areas-copy">
                 <h2>Five counties on the Gulf Coast</h2>
                 <p className="lead">From Wesley Chapel down to Venice, run out of our office in north Tampa.</p>
                 <div className="county-list">
@@ -154,23 +190,9 @@ const HomePage = () => (
                 </div>
                 <Link className="text-link" to="/areas-we-serve/">All service areas</Link>
             </div>
-            <GulfCoastMap inset={false} />
-        </div></section>
+        </section>
 
-        <section className="sec"><div className="wrap guides">
-            <div>
-                <h2>Know the cost before you call</h2>
-                <p className="lead">Plain guides to what drives the price of a job and which permits apply in this part of Florida.</p>
-                <Link className="text-link" to="/guides/remodeling-cost-tampa-bay/">What affects remodeling cost</Link>
-            </div>
-            <ul>
-                {guides.map(([title, to, text]) => (
-                    <li key={to}><h3><Link to={to}>{title}</Link></h3><p>{text}</p></li>
-                ))}
-            </ul>
-        </div></section>
-
-        <section className="sec sec-ruled"><div className="wrap fin">
+        <section className="sec"><div className="wrap fin">
             <div>
                 <h2>Pay for it over time</h2>
                 <p className="lead">Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval.</p>
@@ -184,19 +206,12 @@ const HomePage = () => (
             </ul>
         </div></section>
 
-        <section className="sec bg-tint"><div className="wrap faq">
-            <div className="faq-aside">
+        <section className="sec bg-tint"><div className="wrap">
+            <div className="head-row">
                 <h2>Questions people ask before they sign</h2>
                 <Link className="text-link" to="/faq/">More questions and answers</Link>
             </div>
-            <div className="qa">
-                {faqs.map(([question, answer], index) => (
-                    <details key={question} open={index === 0}>
-                        <summary>{question}</summary>
-                        <p>{answer}</p>
-                    </details>
-                ))}
-            </div>
+            <FaqColumns items={faqs} />
         </div></section>
         <CtaBand />
     </SiteLayout>

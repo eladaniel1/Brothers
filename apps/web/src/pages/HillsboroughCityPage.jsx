@@ -2,9 +2,10 @@ import React from 'react';
 import LocalTradeLinks from '@/components/LocalTradeLinks';
 import { Helmet } from 'react-helmet';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { Check, Phone } from 'lucide-react';
+import { Check } from 'lucide-react';
 import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
+import { Cells, FaqColumns } from '@/components/HubBlocks';
+import ProjectPlanner from '@/components/ProjectPlanner';
 import { cityImage, company } from '@/data/site';
 import { SITE, areaGraph } from '@/data/schema';
 import { getHillsboroughCity } from '@/data/cities';
@@ -86,18 +87,20 @@ const HillsboroughCityPage = () => {
             />
 
             {/* Direct answer / AEO */}
-            <Section width="narrow">
-                <h2 className="t-h2">
-                    Looking for a Remodeling Contractor in {city.name}, FL?
-                </h2>
-                <p className="t-body mt-5">{city.quickAnswer}</p>
+            <Section>
+                <div className="lede-split">
+                    <h2 className="t-h2">
+                        Looking for a Remodeling Contractor in {city.name}, FL?
+                    </h2>
+                    <p className="lead">{city.quickAnswer}</p>
+                </div>
             </Section>
 
             {/* Services */}
             <Section width="wide" className="border-t border-neutral-200">
                 <h2 className="t-h2">Home Remodeling Services in {city.name}</h2>
                 <p className="t-body mt-4">{city.servicesIntro}</p>
-                <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-8 md:grid-cols-2">
+                <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
                     {city.services.map((s) => (
                         <article key={s.title} className="flex h-full min-w-0 flex-col border-t border-neutral-300 pt-5">
                             <h3 className="t-h4">
@@ -117,29 +120,17 @@ const HillsboroughCityPage = () => {
 
             {/* Why homeowners remodel */}
             <Section width="wide" className="bg-neutral-50">
-                <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
-                    <div>
-                        <h2 className="t-h2">{city.whyTitle}</h2>
-                        <p className="t-body mt-4">{city.whyIntro}</p>
-                    </div>
-                    <ul className="space-y-5">
-                        {city.whyRemodel.map(([title, text]) => (
-                            <li key={title} className="flex gap-3 border-b border-neutral-200 pb-5 last:border-0">
-                                <Check className="mt-1 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />
-                                <div>
-                                    <h3 className="font-semibold">{title}</h3>
-                                    <p className="t-body mt-1">{text}</p>
-                                </div>
-                            </li>
-                        ))}
-                    </ul>
+                <div className="lede-split">
+                    <h2 className="t-h2">{city.whyTitle}</h2>
+                    <p className="lead">{city.whyIntro}</p>
                 </div>
+                <Cells items={city.whyRemodel} />
             </Section>
 
             {/* Service area */}
-            <Section width="standard">
+            <Section>
                 <h2 className="t-h2">{city.areaTitle}</h2>
-                <div className="t-body mt-5 space-y-4">
+                <div className="t-body cols mt-6">
                     {city.areaParas.map((p) => (
                         <p key={p.slice(0, 40)}>{p}</p>
                     ))}
@@ -157,7 +148,7 @@ const HillsboroughCityPage = () => {
                     A successful remodel is decided before demolition starts. These are the eight things we tell every
                     homeowner to work through — with us or with any contractor.
                 </p>
-                <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-8 md:grid-cols-2">
+                <div className="mt-10 grid w-full items-stretch gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
                     {homeownerInfo.map(([title, text], i) => (
                         <div key={title} className="flex h-full min-w-0 flex-col border-t border-neutral-300 pt-5">
                             <h3 className="t-h4 flex items-center">
@@ -173,17 +164,7 @@ const HillsboroughCityPage = () => {
             {/* Process */}
             <Section width="wide" className="bg-neutral-50">
                 <h2 className="t-h2">Our Remodeling Process</h2>
-                <ol className="mt-10 grid gap-x-8 gap-y-8 md:grid-cols-2">
-                    {process.map(([title, text], i) => (
-                        <li key={title} className="flex gap-6 border-b border-neutral-200 pb-8 last:border-0">
-                            <span className="step-num">{i + 1}</span>
-                            <div>
-                                <h3 className="t-h3">{title}</h3>
-                                <p className="t-body mt-2">{text}</p>
-                            </div>
-                        </li>
-                    ))}
-                </ol>
+                <Cells items={process} numbered />
             </Section>
 
 
@@ -197,45 +178,17 @@ const HillsboroughCityPage = () => {
                     <li className="flex gap-2"><Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />Two-year workmanship warranty plus manufacturer warranties, documented at closeout.</li>
                 </ul>
                 <p className="mt-8 text-sm ">
-                    Read <Link to="/reviews/" className="link">client reviews</Link>, learn
-                    more <Link to="/about/" className="link">about our company</Link>, or
-                    review our <Link to="/safety/" className="link">licensing and insurance documentation</Link>.
+                    Learn more <Link to="/about/" className="link">about our company</Link>, or
+                review our <Link to="/safety/" className="link">licensing and insurance documentation</Link>.
                 </p>
             </Section>
 
-            {/* FAQ */}
-            <Section width="narrow">
-                <h2 className="t-h2">Frequently Asked Questions</h2>
-                <div className="mt-8 divide-y divide-neutral-200 border-y border-neutral-200">
-                    {city.faqs.map(([q, a]) => (
-                        <div key={q} className="py-5">
-                            <h3 className="t-h4">{q}</h3>
-                            <p className="t-body mt-2">{a}</p>
-                        </div>
-                    ))}
-                </div>
-            </Section>
+            <ProjectPlanner city={city.slug} heading={`See what your ${city.name} project costs`} />
 
-            {/* Quote */}
-            <Section width="wide" className="border-t border-neutral-200">
-                <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr]">
-                    <div>
-                        <h2 className="t-h2">Request a Free Quote</h2>
-                        <p className="t-body mt-4">
-                            Tell us about your {city.name} remodeling project. We walk the site, then send a line-item proposal
-                            within five business days — or call and an estimator picks up.
-                        </p>
-                        <a
-                            href={company.phoneHref}
-                            className="btn btn-line mt-6"
-                        >
-                            <Phone className="h-4 w-4" strokeWidth={2.2} />
-                            {company.phone}
-                        </a>
-                        <p className="mt-4 text-sm text-neutral-500">{company.hours} · {company.license}</p>
-                    </div>
-                    <GetEstimateCTA heading="Get an Estimate" text={`Tell us about your ${city.name} remodeling project and get a free, no-obligation line-item proposal within five business days.`} />
-                </div>
+            {/* FAQ */}
+            <Section>
+                <h2 className="t-h2">Frequently Asked Questions</h2>
+                <FaqColumns items={city.faqs} />
             </Section>
 
             <LocalTradeLinks areaUrl={`/areas-we-serve/hillsborough/${citySlug}`} />

@@ -1,17 +1,11 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
-import BrandsSection from '@/components/BrandsSection';
 import { brandSchemaFor } from '@/data/brands';
+import HubPage from '@/components/HubPage';
 import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
-import { Check, FileCheck, Layers, Ruler, Wrench, Home } from 'lucide-react';
-import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import TopicHubLinks from '@/components/TopicHubLinks';
 import { company, brownstoneImage } from '@/data/site';
-import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
-import { TradeCopy } from '@/components/TradeCopy';
-import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
+import { hubExtraFaqs } from '@/components/HubDepth';
 
 const META_TITLE = 'Home Additions & Extensions in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -28,32 +22,26 @@ const scope = [
 
 const processSteps = [
     {
-        icon: Ruler,
         title: 'Consultation & feasibility',
         text: 'We walk the property, measure setbacks and confirm what the lot and zoning will allow. You leave the meeting knowing whether an addition is feasible, roughly what it costs, and what the building department will require before a drawing is started.',
     },
     {
-        icon: Layers,
         title: 'Design & engineering',
         text: 'An addition is structural work first and finishes second. We coordinate architect and engineer partners to produce stamped drawings — foundation, framing, wind-load and energy calcs — so the estimate reflects what will actually be built and permitted.',
     },
     {
-        icon: FileCheck,
         title: 'Permits & procurement',
         text: 'We file the building, electrical, plumbing and mechanical permits with the city or county, then order long-lead items — trusses, windows, impact doors, lumber packages — so they arrive on schedule and do not stall the build.',
     },
     {
-        icon: Wrench,
         title: 'Foundation & framing',
         text: 'Footings and foundation walls are formed and poured to the engineer’s drawings, inspected, then block or engineered framing is raised to wind code. The new structure is tied into the existing roof and envelope with continuous flashing.',
     },
     {
-        icon: Home,
         title: 'Mechanical & finish',
         text: 'Plumbing, electrical and HVAC rough-in is coordinated under one permit set. Insulation, drywall, windows, doors and finishes close the addition out, and the new space is blended into the existing house inside and out.',
     },
     {
-        icon: Check,
         title: 'Inspection & closeout',
         text: 'Final building, electrical, plumbing and mechanical inspections are scheduled and passed. The punch list is walked with you, warranty documents are handed over, and the addition is move-in ready.',
     },
@@ -127,161 +115,78 @@ const hubSchema = serviceHubGraph({
 });
 
 const HomeAdditionsPage = () => (
-    <SiteLayout>
-        <Helmet>
-            <title>{META_TITLE}</title>
-            <meta name="description" content={META_DESC} />
-            <link rel="canonical" href="https://brothersremodelers.com/services/home-additions/" />
-            <meta name="robots" content="index, follow" />
-            <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
-        </Helmet>
-
-        <PageHero
-            title="Home Additions & Extensions"
-            subtitle="Rear additions, second-story builds and room expansions — engineered foundations, wind-code framing and roof tie-ins managed from permit to final inspection by one licensed Florida contractor."
-            image={brownstoneImage}
-            crumbs={[{ label: 'Services', to: '/services' }, { label: 'Home Additions & Extensions' }]}
-        />
-
-        <Section width="wide">
-            <AnswerBlock slug="home-additions" />
-            <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-                <div>
-                    <h2 className="t-h2">
-                        New space, engineered to belong to the house
-                    </h2>
-                    <div className="t-body mt-4 space-y-4">
-                        <p>
-                            A home addition is structural work first and finishes second. Every addition touches
-                            foundations, framing, the roof, the building envelope, mechanical systems and the existing
-                            house itself — and every one of them has to land in the right sequence or the new space
-                            leaks, settles or fails inspection.
-                        </p>
-                        <p>
-                            Brothers Remodelers runs the whole addition under one Florida Certified General Contractor
-                            license. We coordinate the architect and engineer, form and frame to the stamped drawings
-                            and Florida wind-load requirements, tie the new envelope into the existing roof, and keep a
-                            a written schedule so the addition lands on the drawings.
-                            You get a line-item proposal before construction begins and priced change orders before
-                            anything changes.
-                        </p>
-                    </div>
-                    <LeadPhoto slug="home-additions" />
-
-                    <div className="panel mt-8">
-                        <p className="t-label">At a glance</p>
-                        <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">A written schedule after the drawings, the permit path, and material lead times are known.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Permits required</dt>
-                                <dd className="text-neutral-600">Building, electrical, plumbing and mechanical permits, plus zoning or site-plan review.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Main cost drivers</dt>
-                                <dd className="text-neutral-600">Foundation, square footage, story, roof tie-in, mechanical scope, finishes, existing conditions.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Warranty</dt>
-                                <dd className="text-neutral-600">Two-year workmanship warranty plus manufacturer coverage on installed products.</dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <h3 className="t-h3 mt-10">What a home addition includes</h3>
-                    <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                        {scope.map((item) => (
-                            <li key={item} className="check-item">
-                                <Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />
-                                {item}
-                            </li>
-                        ))}
-                    </ul>
-
-                    <h3 className="t-h3 mt-12">Our home addition process</h3>
-                    <ol className="mt-6 grid gap-6 sm:grid-cols-2">
-                        {processSteps.map(({ title, text }, i) => (
-                            <li key={title} className="border-t border-neutral-300 pt-4">
-                                <span className="step-num">{i + 1}</span>
-                                <h4 className="t-h4 mt-2">{title}</h4>
-                                <p className="t-body mt-2">{text}</p>
-                            </li>
-                        ))}
-                    </ol>
-
-                    <h3 className="t-h3 mt-12">What affects the cost of a home addition</h3>
-                    <p className="t-body mt-3">
-                        An addition estimate is the foundation, the tie-in, and the openings. Those lines are how you compare an addition bid.
-                    </p>
-                    <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {costFactors.map(([term, desc]) => (
-                            <div key={term} className="py-5">
-                                <dt className="t-h4">{term}</dt>
-                                <dd className="t-body mt-2">{desc}</dd>
-                            </div>
-                        ))}
-                    </dl>
-                    <TradeCopy slug="home-additions" />
-
-                    <BrandsSection slug="home-additions" title="Home addition" />
-
-                    <TopicHubLinks id="additions" />
-
-                    <h3 className="t-h3 mt-12">Related services</h3>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                        {relatedServices.map((s) => (
-                            <Link
-                                key={s.slug}
-                                to={`/services/${s.slug}`}
-                                className="chip"
-                            >
-                                {s.label}
-                            </Link>
-                        ))}
-                    </div>
-
-                    <PhotoStrip slug="home-additions" />
-                    <HubDepth slug="home-additions" />
-                    <h3 className="t-h3 mt-12">Questions we get asked</h3>
-                    <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {faqs.map(([q, a]) => (
-                            <div key={q} className="py-5">
-                                <h4 className="t-h4">{q}</h4>
-                                <p className="t-body mt-2">{a}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <h3 className="t-h3 mt-12">Plan your addition</h3>
-                    <div className="t-body mt-4 space-y-4">
-                        <p>
-                            An addition visit checks setbacks and the tie-in, then comes back as a line-item proposal.{' '}
-                            <Link to="/quote/" className="link">Ask for the addition proposal</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="t-h3 mt-12">Where we build additions</h3>
-                    <p className="t-body mt-3">
-                        We build home additions across the Tampa Bay and Sarasota region, including{' '}
-                        <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
-                        <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
-                        <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
-                        <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
-                        and{' '}
-                        <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.{' '}
-                    </p>
-                </div>
-
-                <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your addition after a site visit." />
-                </div>
-            </div>
-        </Section>
-
-        <CtaBand heading="Get a home addition estimate" />
-    </SiteLayout>
+    <HubPage
+        slug="home-additions"
+        head={(
+            <Helmet>
+                <title>{META_TITLE}</title>
+                <meta name="description" content={META_DESC} />
+                <link rel="canonical" href="https://brothersremodelers.com/services/home-additions/" />
+                <meta name="robots" content="index, follow" />
+                <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
+            </Helmet>
+        )}
+        title="Home Additions & Extensions"
+        subtitle="Rear additions, second-story builds and room expansions — engineered foundations, wind-code framing and roof tie-ins managed from permit to final inspection by one licensed Florida contractor."
+        image={brownstoneImage}
+        heading="New space, engineered to belong to the house"
+        intro={(
+            <>
+                <p>
+                    A home addition is structural work first and finishes second. Every addition touches
+                    foundations, framing, the roof, the building envelope, mechanical systems and the existing
+                    house itself — and every one of them has to land in the right sequence or the new space
+                    leaks, settles or fails inspection.
+                </p>
+                <p>
+                    Brothers Remodelers runs the whole addition under one Florida Certified General Contractor
+                    license. We coordinate the architect and engineer, form and frame to the stamped drawings
+                    and Florida wind-load requirements, tie the new envelope into the existing roof, and keep a
+                    a written schedule so the addition lands on the drawings.
+                    You get a line-item proposal before construction begins and priced change orders before
+                    anything changes.
+                </p>
+            </>
+        )}
+        glance={[
+            ['Typical timeline', 'A written schedule after the drawings, the permit path, and material lead times are known.'],
+            ['Permits required', 'Building, electrical, plumbing and mechanical permits, plus zoning or site-plan review.'],
+            ['Main cost drivers', 'Foundation, square footage, story, roof tie-in, mechanical scope, finishes, existing conditions.'],
+            ['Warranty', 'Two-year workmanship warranty plus manufacturer coverage on installed products.'],
+        ]}
+        scopeHeading="What a home addition includes"
+        scope={scope}
+        processHeading="Our home addition process"
+        steps={processSteps.map((step) => [step.title, step.text])}
+        planner="addition"
+        costHeading="What affects the cost of a home addition"
+        costIntro="An addition estimate is the foundation, the tie-in, and the openings. Those lines are how you compare an addition bid."
+        costFactors={costFactors}
+        brandsTitle="Home addition"
+        topicId="additions"
+        related={relatedServices}
+        faqs={faqs}
+        planHeading="Plan your addition"
+        plan={(
+            <p>
+                An addition visit checks setbacks and the tie-in, then comes back as a line-item proposal.{' '}
+                <Link to="/quote/" className="link">Ask for the addition proposal</Link>.
+            </p>
+        )}
+        whereHeading="Where we build additions"
+        where={(
+            <>
+                We build home additions across the Tampa Bay and Sarasota region, including{' '}
+                <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
+                <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
+                <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
+                <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
+                and{' '}
+                <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.
+            </>
+        )}
+        ctaHeading="Get a home addition estimate"
+    />
 );
 
 export default HomeAdditionsPage;

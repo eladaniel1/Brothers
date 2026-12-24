@@ -3,7 +3,8 @@ import { Helmet } from 'react-helmet';
 import { Link, Navigate, useLocation } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
-import QuoteForm from '@/components/QuoteForm';
+import EstimateBand from '@/components/EstimateBand';
+import { FaqColumns } from '@/components/HubBlocks';
 import { areas, company } from '@/data/site';
 import {
     CONTRACTOR_ID,
@@ -40,7 +41,7 @@ const Rich = ({ parts }) => {
 };
 
 const LinkGrid = ({ links }) => (
-    <ul className="link-list mt-4">
+    <ul className="link-fill">
         {links.map((item) => (
             <li key={item.to} className="min-w-0">
                 <Link to={item.to} className="link-row min-w-0">
@@ -93,17 +94,28 @@ const DataTable = ({ table }) => (
     </div>
 );
 
+// Neighbouring paragraphs become one two-column passage, so text fills the page.
+const groupBlocks = (blocks) => blocks.reduce((out, block) => {
+    const last = out[out.length - 1];
+    if (block.p && last?.ps) last.ps.push(block);
+    else out.push(block.p ? { ps: [block] } : block);
+    return out;
+}, []);
+
+const textLength = (parts) => [parts].flat().reduce((sum, part) => sum + (part.t ?? part).length, 0);
+
 const Blocks = ({ blocks }) => blocks.map((block, index) => {
-    if (block.p) {
+    if (block.ps) {
+        const long = block.ps.reduce((sum, item) => sum + textLength(item.p), 0) > 420;
         return (
-            <p key={index} id={block.id} className="t-body mt-4 break-words">
-                <Rich parts={block.p} />
-            </p>
+            <div key={index} className={`t-body topic-text ${long ? 'cols' : ''}`}>
+                {block.ps.map((item, i) => <p key={i} id={item.id} className="break-words"><Rich parts={item.p} /></p>)}
+            </div>
         );
     }
     if (block.ul) {
         return (
-            <ul key={index} className="mt-4 space-y-3">
+            <ul key={index} className="topic-list">
                 {block.ul.map((item) => (
                     <li key={item} className="t-body flex gap-3 break-words">
                         <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[hsl(var(--brand))]" />
@@ -115,7 +127,7 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
     }
     if (block.cards) {
         return (
-            <div key={index} className="mt-6 grid gap-4 md:grid-cols-2">
+            <div key={index} className="topic-cards">
                 {block.cards.map((card) => (
                     <article key={card.name} className="flex min-w-0 flex-col border border-neutral-200 p-4">
                         <p className="t-label">{card.tag}</p>
@@ -146,7 +158,7 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
     }
     if (block.sources) {
         return (
-            <ul key={index} className="mt-4 space-y-2">
+            <ul key={index} className="topic-list sources">
                 {block.sources.map((source) => (
                     <li key={source.href} className="t-body min-w-0 break-words">
                         <a href={source.href} className="link" rel="noopener noreferrer">
@@ -267,88 +279,43 @@ const TopicPage = () => {
                 )}
             />
             <Section>
-                <p className="text-sm font-semibold text-neutral-700">Licensed Florida Certified General Contractor, CGC1542451</p>
-                <p className="t-body mt-2 max-w-3xl">Active Florida DBPR license CGC1542451 for Republic Renovations Inc, doing business as Brothers Remodelers.</p>
-                {page.bylineNote ? <p className="t-body mt-2 max-w-3xl">{page.bylineNote}</p> : null}
-                {page.hero ? <p className="t-body mt-4 max-w-3xl break-words">{page.hero}</p> : null}
-                {page.photo ? (
-                    <img
-                        src={page.photo}
-                        alt={page.photoAlt}
-                        width="960"
-                        height="720"
-                        loading="lazy"
-                        className="mt-6 aspect-[4/3] w-full max-w-3xl object-cover"
-                    />
-                ) : null}
+                <div className={page.photo ? 'topic-intro' : undefined}>
+                    <div>
+                        {page.hero ? <p className="topic-hero break-words">{page.hero}</p> : null}
+                        {page.bylineNote ? <p className="t-body mt-5">{page.bylineNote}</p> : null}
+                        <p className="t-h4 mt-8">Licensed Florida Certified General Contractor, CGC1542451</p>
+                        <p className="t-body mt-1">Active Florida DBPR license CGC1542451 for Republic Renovations Inc, doing business as Brothers Remodelers.</p>
+                    </div>
+                    {page.photo ? <img src={page.photo} alt={page.photoAlt} width="960" height="720" loading="lazy" /> : null}
+                </div>
                 {page.stats?.length ? (
-                    <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                    <dl className="topic-stats">
                         {page.stats.map((stat) => (
-                            <div key={stat.label} className="min-w-0 border border-neutral-200 bg-neutral-50 p-5">
-                                <p className="t-h3 break-words">{stat.num}</p>
-                                <p className="mt-2 text-sm text-neutral-600">{stat.label}</p>
+                            <div key={stat.label}>
+                                <dt>{stat.label}</dt>
+                                <dd>{stat.num}</dd>
                             </div>
                         ))}
-                    </div>
+                    </dl>
                 ) : null}
                 {page.sections.map((section) => (
                     <section key={section.h2} id={section.id} className="topic-sec scroll-mt-28">
-                        <h2 className="t-h3 break-words">{section.h2}</h2>
-                        <div className="min-w-0"><Blocks blocks={section.blocks} /></div>
+                        <h2 className="t-h2 break-words">{section.h2}</h2>
+                        <Blocks blocks={groupBlocks(section.blocks)} />
                     </section>
                 ))}
             </Section>
-            <section id="quote" className="bg-tint">
-                <div className="wrap py-14 lg:py-20">
-                    <QuoteForm
-                        variant="tight"
-                        defaultService={page.serviceName}
-                        defaultCity={page.defaultCity}
-                        serviceChoices={[page.serviceName]}
-                        budgetOptions={budgetForPath(page.path)}
-                        aside={(
-                            <>
-                                <h2 className="t-h2 break-words">{page.quoteHeading}</h2>
-                                <p className="lead mt-4 break-words">{page.quoteText}</p>
-                                <dl className="mt-8 grid gap-4 border-y border-neutral-300 py-5 sm:grid-cols-3">
-                                    <div>
-                                        <dt className="t-label">License</dt>
-                                        <dd className="t-h4">{company.licenseNumber}</dd>
-                                    </div>
-                                    <div>
-                                        <dt className="t-label">Warranty</dt>
-                                        <dd className="t-h4">2-year workmanship</dd>
-                                    </div>
-                                    <div>
-                                        <dt className="t-label">Call</dt>
-                                        <dd className="t-h4">
-                                            <a className="text-[var(--navy)]" href={company.phoneHref}>{company.phone}</a>
-                                        </dd>
-                                    </div>
-                                </dl>
-                                <ul className="mt-6 space-y-3">
-                                    {[
-                                        'Measure on site, then a written scope',
-                                        'Line-item written proposal',
-                                        'Changes are written change orders before the work',
-                                    ].map((item) => (
-                                        <li key={item} className="flex items-start gap-3 text-neutral-700">
-                                            <svg viewBox="0 0 16 16" className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true">
-                                                <rect width="16" height="16" fill="#0B1F4A" />
-                                                <path d="M3.5 8.2 6.4 11l6.1-6.2" fill="none" stroke="#fff" strokeWidth="1.8" />
-                                            </svg>
-                                            <span>{item}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                            </>
-                        )}
-                    />
-                </div>
-            </section>
+            <EstimateBand
+                heading={page.quoteHeading}
+                text={page.quoteText}
+                defaultService={page.serviceName}
+                defaultCity={page.defaultCity}
+                serviceChoices={[page.serviceName]}
+                budgetOptions={budgetForPath(page.path)}
+            />
             <Section>
                 <h2 className="t-h2 break-words">Where we work</h2>
-                <p className="t-body mt-4 max-w-3xl">
+                <p className="lead mt-4">
                     Brothers Remodelers serves Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties. The office is at {company.address}.
                 </p>
                 <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
@@ -359,18 +326,9 @@ const TopicPage = () => {
                         </Link>
                     ))}
                 </div>
-                <section className="topic-sec">
-                <h2 className="t-h3 break-words">Questions homeowners ask</h2>
-                <div className="min-w-0 divide-y divide-neutral-200 border-b border-neutral-200">
-                    {page.faqs.map((faq) => (
-                        <div key={faq.q} className="py-5 first:pt-0">
-                            <h3 className="t-h4 break-words">{faq.q}</h3>
-                            <p className="t-body mt-2 break-words">{faq.a}</p>
-                        </div>
-                    ))}
-                </div>
-                </section>
-                <h2 className="t-h2 mt-12 break-words">Related pages</h2>
+                <h2 className="t-h2 mt-20 break-words">Questions homeowners ask</h2>
+                <FaqColumns items={page.faqs.map((faq) => [faq.q, faq.a])} />
+                <h2 className="t-h2 mt-20 break-words">Related pages</h2>
                 <LinkGrid links={page.related} />
             </Section>
             <CtaBand heading={page.cta} />

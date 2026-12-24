@@ -14,18 +14,8 @@ const Frame = ({ photo }) => (
     </figure>
 );
 
-export const LeadPhoto = ({ slug }) => {
-    const photo = servicePhotos[slug]?.lead;
-    if (!photo) return null;
-    return (
-        <div className="svc-lead">
-            <Frame photo={photo} />
-        </div>
-    );
-};
-
-export const PhotoStrip = ({ slug }) => {
-    const photos = servicePhotos[slug]?.strip;
+export const PhotoStrip = ({ slug, skip = [] }) => {
+    const photos = servicePhotos[slug]?.strip?.filter((photo) => !skip.includes(photo.src));
     if (!photos?.length) return null;
     return (
         <div className={`svc-gallery count-${photos.length}`}>

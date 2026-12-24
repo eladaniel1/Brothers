@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Cells } from '@/components/HubBlocks';
 import { batch2 } from '@/data/hubBatch2';
 import { batch3 } from '@/data/hubBatch3';
 import { batch4 } from '@/data/hubBatch4';
@@ -284,54 +285,41 @@ export const HubDepth = ({ slug }) => {
     const blocks = articles[slug];
     if (!blocks) return null;
     return (
-        <div className="hub-depth">
-            <h2 className="t-h2">{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
-            <p className="t-body mt-4">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
-            <div className="panel mt-6">
-                <p className="t-label">Key facts</p>
-                <dl className="mt-3 grid gap-4 sm:grid-cols-2">
-                    {facts[slug].map(([term, text]) => (
-                        <div key={term}>
-                            <dt className="t-label">{term}</dt>
-                            <dd className="t-body mt-1">{text}</dd>
-                        </div>
-                    ))}
-                </dl>
-            </div>
-            {blocks.map(([title, ...paras]) => (
-                <div key={title}>
-                    <h2 className="t-h2">{title.endsWith('?') ? title : `${title}?`}</h2>
-                    {paras.map((p) => <p key={p.slice(0, 40)} className="t-body mt-4">{p}</p>)}
+        <>
+            <section className="sec bg-navy">
+                <div className="wrap">
+                    <h2>{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
+                    <p className="lead mt-6">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
+                    <Cells items={facts[slug]} />
                 </div>
-            ))}
-            <h2 className="t-h2">What are the steps?</h2>
-            <ol className="mt-4 space-y-4">
-                {steps[slug].map(([title, text], i) => (
-                    <li key={title} className="flex gap-5 border-t border-neutral-300 pt-5">
-                        <span className="step-num shrink">{i + 1}</span>
-                        <div>
-                            <h3 className="t-h4">{title}</h3>
-                            <p className="t-body mt-1">{text}</p>
-                        </div>
-                    </li>
-                ))}
-            </ol>
-            <h2 className="t-h2">What changes the cost?</h2>
-            <dl className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                {costs[slug].map(([term, text]) => (
-                    <div key={term} className="py-4">
-                        <dt className="t-h4">{term}</dt>
-                        <dd className="t-body mt-1">{text}</dd>
-                    </div>
-                ))}
-            </dl>
-            <h2 className="t-h2">Which pages are related?</h2>
-            <ul className="mt-4 flex flex-wrap gap-2">
-                {links[slug].map(([to, label]) => (
-                    <li key={to}><Link className="chip" to={to}>{label}</Link></li>
-                ))}
-            </ul>
-        </div>
+            </section>
+            <section className="sec">
+                <div className="wrap hub-articles">
+                    {blocks.map(([title, ...paras]) => (
+                        <article key={title}>
+                            <h2>{title.endsWith('?') ? title : `${title}?`}</h2>
+                            <div className="t-body cols">
+                                {paras.map((p) => <p key={p.slice(0, 40)}>{p}</p>)}
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
+            <section className="sec sec-ruled">
+                <div className="wrap">
+                    <h2>What are the steps?</h2>
+                    <Cells items={steps[slug]} numbered />
+                    <h2 className="mt-20">What changes the cost?</h2>
+                    <Cells items={costs[slug]} />
+                    <h2 className="mt-20">Which pages are related?</h2>
+                    <ul className="link-fill">
+                        {links[slug].map(([to, label]) => (
+                            <li key={to}><Link className="link-row" to={to}>{label}</Link></li>
+                        ))}
+                    </ul>
+                </div>
+            </section>
+        </>
     );
 };
 
