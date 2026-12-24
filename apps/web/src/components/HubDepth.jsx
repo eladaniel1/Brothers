@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Cells } from '@/components/HubBlocks';
 import { batch2 } from '@/data/hubBatch2';
 import { batch3 } from '@/data/hubBatch3';
 import { batch4 } from '@/data/hubBatch4';
@@ -284,52 +285,41 @@ export const HubDepth = ({ slug }) => {
     const blocks = articles[slug];
     if (!blocks) return null;
     return (
-        <div className="hub-depth">
-            <h2 className="font-display">{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-600">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
-            <div className="key-facts mt-6 border-2 border-[var(--navy)] bg-[var(--paper)] p-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-[var(--bronze)]">Key facts</p>
-                <dl className="mt-3 grid gap-4 sm:grid-cols-2">
-                    {facts[slug].map(([term, text]) => (
-                        <div key={term}>
-                            <dt className="font-display text-sm font-bold uppercase">{term}</dt>
-                            <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</dd>
-                        </div>
-                    ))}
-                </dl>
-            </div>
-            {blocks.map(([title, ...paras]) => (
-                <div key={title}>
-                    <h2 className="font-display">{title.endsWith('?') ? title : `${title}?`}</h2>
-                    {paras.map((p) => <p key={p.slice(0, 40)} className="mt-4 text-sm leading-relaxed text-neutral-700">{p}</p>)}
+        <>
+            <section className="sec bg-navy">
+                <div className="wrap">
+                    <h2>{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
+                    <p className="lead mt-6">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
+                    <Cells items={facts[slug]} />
                 </div>
-            ))}
-            <h2 className="font-display">What are the steps?</h2>
-            <ol className="mt-4 space-y-4">
-                {steps[slug].map(([title, text], i) => (
-                    <li key={title} className="border-t-2 border-[var(--navy)] pt-3">
-                        <p className="font-display text-sm font-bold uppercase tracking-widest text-[var(--bronze)]">0{i + 1}</p>
-                        <h3 className="font-display mt-1 text-xl font-bold uppercase">{title}</h3>
-                        <p className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</p>
-                    </li>
-                ))}
-            </ol>
-            <h2 className="font-display">What changes the cost?</h2>
-            <dl className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                {costs[slug].map(([term, text]) => (
-                    <div key={term} className="py-4">
-                        <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                        <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</dd>
-                    </div>
-                ))}
-            </dl>
-            <h2 className="font-display">Which pages are related?</h2>
-            <ul className="mt-4 flex flex-wrap gap-2">
-                {links[slug].map(([to, label]) => (
-                    <li key={to}><Link className="inline-block border border-neutral-300 px-3 py-2 text-xs font-bold uppercase tracking-widest" to={to}>{label}</Link></li>
-                ))}
-            </ul>
-        </div>
+            </section>
+            <section className="sec">
+                <div className="wrap hub-articles">
+                    {blocks.map(([title, ...paras]) => (
+                        <article key={title}>
+                            <h2>{title.endsWith('?') ? title : `${title}?`}</h2>
+                            <div className="t-body cols">
+                                {paras.map((p) => <p key={p.slice(0, 40)}>{p}</p>)}
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
+            <section className="sec sec-ruled">
+                <div className="wrap">
+                    <h2>What are the steps?</h2>
+                    <Cells items={steps[slug]} numbered />
+                    <h2 className="mt-20">What changes the cost?</h2>
+                    <Cells items={costs[slug]} />
+                    <h2 className="mt-20">Which pages are related?</h2>
+                    <ul className="link-fill">
+                        {links[slug].map(([to, label]) => (
+                            <li key={to}><Link className="link-row" to={to}>{label}</Link></li>
+                        ))}
+                    </ul>
+                </div>
+            </section>
+        </>
     );
 };
 

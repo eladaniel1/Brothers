@@ -1,18 +1,11 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
-import BrandsSection from '@/components/BrandsSection';
-import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
+import HubPage from '@/components/HubPage';
 import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
-import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import TopicHubLinks from '@/components/TopicHubLinks';
 import { company, kitchenImage } from '@/data/site';
-import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
-import { TradeCopy } from '@/components/TradeCopy';
-import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
+import { hubExtraFaqs } from '@/components/HubDepth';
 
 const META_TITLE = 'Kitchen Remodeling in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -29,32 +22,26 @@ const scope = [
 
 const processSteps = [
     {
-        icon: Ruler,
         title: 'Consultation & layout',
         text: 'We measure the existing kitchen, confirm appliance clearances and traffic flow, and talk through how you cook, entertain and store. You leave the meeting knowing what the layout can and cannot do.',
     },
     {
-        icon: Layers,
         title: 'Design & selections',
         text: 'Cabinetry style and finish, counter material, tile, plumbing and lighting fixtures are pinned down before pricing, so the estimate reflects the kitchen you actually want — not a placeholder.',
     },
     {
-        icon: FileCheck,
         title: 'Permits & procurement',
         text: 'We file the plumbing, electrical and building permits with the city or county, then order long-lead items like cabinetry and stone so they arrive on schedule.',
     },
     {
-        icon: Wrench,
         title: 'Demolition & rough-in',
         text: 'Cabinets and old finishes come out, then licensed plumbers and electricians reroute lines, add dedicated circuits and update the gas line if the layout calls for it.',
     },
     {
-        icon: Check,
         title: 'Cabinetry, stone & finish',
         text: 'Cabinetry is installed and leveled, stone is templated after the cabinets are set, then counters, backsplash, fixtures and paint close the room out.',
     },
     {
-        icon: ShieldCheck,
         title: 'Inspection & closeout',
         text: 'Final plumbing and electrical inspections are scheduled, the punch list is walked with you, and warranty documents are handed over with a clean kitchen ready to use.',
     },
@@ -119,166 +106,75 @@ const hubSchema = serviceHubGraph({
 });
 
 const KitchenRemodelingPage = () => (
-    <SiteLayout>
-        <Helmet>
-            <title>{META_TITLE}</title>
-            <meta name="description" content={META_DESC} />
-            <link rel="canonical" href="https://brothersremodelers.com/services/kitchen-remodeling/" />
-            <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
-        </Helmet>
-
-        <PageHero
-            title="Kitchen Remodeling"
-            subtitle="Full kitchen rebuilds — relocated plumbing, custom cabinetry, stone counters and lighting — managed from permit to final inspection by one licensed Florida contractor."
-            image={kitchenImage}
-            crumbs={[{ label: 'Services', to: '/services' }, { label: 'Kitchen Remodeling' }]}
-        />
-
-        <Section width="wide">
-            <AnswerBlock slug="kitchen-remodeling" />
-            <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-                <div>
-                    <Eyebrow>Overview</Eyebrow>
-                    <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">
-                        A kitchen built around how you actually cook
-                    </h2>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            Kitchens carry more trades per square foot than any other room in the house. A full kitchen
-                            remodel touches demolition, rough plumbing, gas, electrical loads, cabinetry, stone
-                            fabrication, tile, drywall and paint — and every one of them has to land in the right
-                            sequence or the room misses its finish date.
-                        </p>
-                        <p>
-                            Brothers Remodelers runs the whole rebuild under one Florida Certified General Contractor
-                            license. We sequence the trades, file the permits, and keep a written schedule on
-                            site so the kitchen lands on the drawings and on the schedule. You get a line-item proposal
-                            before demolition and priced change orders before anything changes.
-                        </p>
-                    </div>
-                    <LeadPhoto slug="kitchen-remodeling" />
-
-                    <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
-                        <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
-                        <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">A written schedule after the permit path and material lead times are known.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Permits required</dt>
-                                <dd className="text-neutral-600">Plumbing, electrical and building permits, filed by us with the city or county.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Main cost drivers</dt>
-                                <dd className="text-neutral-600">Cabinetry, countertops, plumbing/electrical moves, appliances and existing conditions.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Warranty</dt>
-                                <dd className="text-neutral-600">Two-year workmanship warranty plus manufacturer coverage on installed products.</dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <h3 className="font-display mt-10 text-2xl font-bold uppercase">What a kitchen remodel includes</h3>
-                    <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                        {scope.map((item) => (
-                            <li key={item} className="flex gap-2 border border-neutral-200 p-3 text-sm text-neutral-700">
-                                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />
-                                {item}
-                            </li>
-                        ))}
-                    </ul>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Our kitchen remodeling process</h3>
-                    <ol className="mt-6 grid gap-6 sm:grid-cols-2">
-                        {processSteps.map(({ icon: Icon, title, text }, i) => (
-                            <li key={title} className="border-t-2 border-[hsl(var(--brand))] pt-4">
-                                <div className="flex items-center gap-3">
-                                    <Icon className="h-5 w-5 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                    <span className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">
-                                        Step 0{i + 1}
-                                    </span>
-                                </div>
-                                <h4 className="font-display mt-2 text-lg font-bold uppercase">{title}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
-                            </li>
-                        ))}
-                    </ol>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a kitchen remodel</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        A kitchen estimate is the lines below: what moves, what stays, and what the slab has to give up.
-                    </p>
-                    <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {costFactors.map(([term, desc]) => (
-                            <div key={term} className="py-5">
-                                <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                                <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{desc}</dd>
-                            </div>
-                        ))}
-                    </dl>
-                    <TradeCopy slug="kitchen-remodeling" />
-
-                    <LocalCityLinks slug="kitchen-remodeling" />
-
-                    <BrandsSection slug="kitchen-remodeling" title="Kitchen remodeling" />
-
-                    <TopicHubLinks id="kitchen" />
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                        {relatedServices.map((s) => (
-                            <Link
-                                key={s.slug}
-                                to={`/services/${s.slug}`}
-                                className="border border-neutral-300 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]"
-                            >
-                                {s.label}
-                            </Link>
-                        ))}
-                    </div>
-
-                    <PhotoStrip slug="kitchen-remodeling" />
-                    <HubDepth slug="kitchen-remodeling" />
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
-                    <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {faqs.map(([q, a]) => (
-                            <div key={q} className="py-5">
-                                <h4 className="font-display text-lg font-bold uppercase">{q}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{a}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your kitchen project</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A kitchen visit records the sink, the range, and the circuits, then comes back as a line-item proposal.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the kitchen proposal</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Where we build kitchens</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        We remodel kitchens across the Tampa Bay and Sarasota region, including{' '}
-                        <Link to="/areas-we-serve/hillsborough/tampa/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Tampa</Link>,{' '}
-                        <Link to="/areas-we-serve/pinellas/st-petersburg/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">St. Petersburg</Link>,{' '}
-                        <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
-                        <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
-                        and{' '}
-                        <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.
-                    </p>
-                </div>
-
-                <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your kitchen remodel after a site visit." />
-                </div>
-            </div>
-        </Section>
-
-        <CtaBand heading="Get a kitchen remodeling estimate" />
-    </SiteLayout>
+    <HubPage
+        slug="kitchen-remodeling"
+        head={(
+            <Helmet>
+                <title>{META_TITLE}</title>
+                <meta name="description" content={META_DESC} />
+                <link rel="canonical" href="https://brothersremodelers.com/services/kitchen-remodeling/" />
+                <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
+            </Helmet>
+        )}
+        title="Kitchen Remodeling"
+        subtitle="Full kitchen rebuilds — relocated plumbing, custom cabinetry, stone counters and lighting — managed from permit to final inspection by one licensed Florida contractor."
+        image={kitchenImage}
+        heading="A kitchen built around how you actually cook"
+        intro={(
+            <>
+                <p>
+                    Kitchens carry more trades per square foot than any other room in the house. A full kitchen
+                    remodel touches demolition, rough plumbing, gas, electrical loads, cabinetry, stone
+                    fabrication, tile, drywall and paint — and every one of them has to land in the right
+                    sequence or the room misses its finish date.
+                </p>
+                <p>
+                    Brothers Remodelers runs the whole rebuild under one Florida Certified General Contractor
+                    license. We sequence the trades, file the permits, and keep a written schedule on
+                    site so the kitchen lands on the drawings and on the schedule. You get a line-item proposal
+                    before demolition and priced change orders before anything changes.
+                </p>
+            </>
+        )}
+        glance={[
+            ['Typical timeline', 'A written schedule after the permit path and material lead times are known.'],
+            ['Permits required', 'Plumbing, electrical and building permits, filed by us with the city or county.'],
+            ['Main cost drivers', 'Cabinetry, countertops, plumbing/electrical moves, appliances and existing conditions.'],
+            ['Warranty', 'Two-year workmanship warranty plus manufacturer coverage on installed products.'],
+        ]}
+        scopeHeading="What a kitchen remodel includes"
+        scope={scope}
+        processHeading="Our kitchen remodeling process"
+        steps={processSteps.map((step) => [step.title, step.text])}
+        planner="kitchen"
+        costHeading="What affects the cost of a kitchen remodel"
+        costIntro="A kitchen estimate is the lines below: what moves, what stays, and what the slab has to give up."
+        costFactors={costFactors}
+        brandsTitle="Kitchen remodeling"
+        topicId="kitchen"
+        related={relatedServices}
+        faqs={faqs}
+        planHeading="Plan your kitchen project"
+        plan={(
+            <p>
+                A kitchen visit records the sink, the range, and the circuits, then comes back as a line-item proposal.{' '}
+                <Link to="/quote/" className="link">Ask for the kitchen proposal</Link>.
+            </p>
+        )}
+        whereHeading="Where we build kitchens"
+        where={(
+            <>
+                We remodel kitchens across the Tampa Bay and Sarasota region, including{' '}
+                <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
+                <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
+                <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
+                <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
+                and{' '}
+                <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.
+            </>
+        )}
+        ctaHeading="Get a kitchen remodeling estimate"
+    />
 );
 
 export default KitchenRemodelingPage;

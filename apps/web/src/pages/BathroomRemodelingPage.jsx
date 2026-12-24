@@ -1,18 +1,11 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
-import BrandsSection from '@/components/BrandsSection';
-import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
+import HubPage from '@/components/HubPage';
 import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
-import { Check, Clock, Droplets, FileCheck, Layers, Ruler, ShieldCheck, Wrench } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import TopicHubLinks from '@/components/TopicHubLinks';
 import { company } from '@/data/site';
-import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
-import { TradeCopy } from '@/components/TradeCopy';
-import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
+import { hubExtraFaqs } from '@/components/HubDepth';
 
 const bathroomImage = '/images/bathroom.webp';
 
@@ -31,32 +24,26 @@ const scope = [
 
 const processSteps = [
     {
-        icon: Ruler,
         title: 'Consultation & layout',
         text: 'We measure the existing bathroom, confirm fixture locations and clearances, and talk through how the room is used — who needs grab bars, a curbless shower, a double vanity or better storage. You leave knowing what the layout can and cannot do.',
     },
     {
-        icon: Layers,
         title: 'Design & selections',
         text: 'Tile, vanity, counter, plumbing fixtures and lighting are pinned down before pricing, so the estimate reflects the bathroom you actually want — not a placeholder. Drain locations and wet-wall routing are confirmed against the layout.',
     },
     {
-        icon: FileCheck,
         title: 'Permits & procurement',
         text: 'We file the plumbing, electrical and building permits with the city or county, then order long-lead items like stone, glass shower enclosures and custom vanities so they arrive on schedule.',
     },
     {
-        icon: Wrench,
         title: 'Demolition & rough-in',
         text: 'The bathroom is taken to the studs. Licensed plumbers and electricians reroute supply and drain lines, replace valves, add dedicated circuits for lighting and ventilation, and install blocking for grab bars and accessories.',
     },
     {
-        icon: Droplets,
         title: 'Waterproofing & tile',
         text: 'Sheet or liquid waterproofing membrane is installed over a sloped shower pan and inspected before any tile is set. Large-format tile, mosaics and stone are then laid, leveled and grouted.',
     },
     {
-        icon: Check,
         title: 'Fixtures & closeout',
         text: 'Vanity, counter, faucets, shower fixtures, glass enclosure, mirrors, lighting and paint are installed. Final inspections are scheduled, the punch list is walked with you, and warranty documents are handed over.',
     },
@@ -126,167 +113,76 @@ const hubSchema = serviceHubGraph({
 });
 
 const BathroomRemodelingPage = () => (
-    <SiteLayout>
-        <Helmet>
-            <title>{META_TITLE}</title>
-            <meta name="description" content={META_DESC} />
-            <link rel="canonical" href="https://brothersremodelers.com/services/bathroom-remodeling/" />
-            <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
-        </Helmet>
-
-        <PageHero
-            title="Bathroom Remodeling"
-            subtitle="Full bathroom rebuilds — waterproofed wet areas, tile and stone, plumbing and vanities — managed from permit to final inspection by one licensed Florida contractor."
-            image={bathroomImage}
-            crumbs={[{ label: 'Services', to: '/services' }, { label: 'Bathroom Remodeling' }]}
-        />
-
-        <Section width="wide">
-            <AnswerBlock slug="bathroom-remodeling" />
-            <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-                <div>
-                    <Eyebrow>Overview</Eyebrow>
-                    <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">
-                        A bathroom built to stay dry, code-compliant and usable for decades
-                    </h2>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            Bathrooms fail at the waterproofing, not at the tile. A full bathroom remodel touches
-                            demolition, rough plumbing, electrical, waterproofing, tile setting, cabinetry, stone and
-                            paint — and every one of them has to land in the right sequence or the room leaks, molds or
-                            misses its finish date.
-                        </p>
-                        <p>
-                            Brothers Remodelers runs the whole rebuild under one Florida Certified General Contractor
-                            license. We build the waterproofing assembly first and inspect it before a single tile is
-                            set, file the permits, and keep the schedule in writing so the bathroom lands on
-                            the drawings and on the schedule. You get a line-item proposal before demolition and priced
-                            change orders before anything changes.
-                        </p>
-                    </div>
-                    <LeadPhoto slug="bathroom-remodeling" />
-
-                    <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
-                        <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
-                        <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">A written schedule after the permit path and material lead times are known.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Permits required</dt>
-                                <dd className="text-neutral-600">Plumbing, electrical and building permits, filed by us with the city or county.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Main cost drivers</dt>
-                                <dd className="text-neutral-600">Plumbing moves, waterproofing, tile and stone, shower enclosure, vanity, permits.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Warranty</dt>
-                                <dd className="text-neutral-600">Two-year workmanship warranty plus manufacturer coverage on installed products.</dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <h3 className="font-display mt-10 text-2xl font-bold uppercase">What a bathroom remodel includes</h3>
-                    <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                        {scope.map((item) => (
-                            <li key={item} className="flex gap-2 border border-neutral-200 p-3 text-sm text-neutral-700">
-                                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />
-                                {item}
-                            </li>
-                        ))}
-                    </ul>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Our bathroom remodeling process</h3>
-                    <ol className="mt-6 grid gap-6 sm:grid-cols-2">
-                        {processSteps.map(({ icon: Icon, title, text }, i) => (
-                            <li key={title} className="border-t-2 border-[hsl(var(--brand))] pt-4">
-                                <div className="flex items-center gap-3">
-                                    <Icon className="h-5 w-5 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                    <span className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">
-                                        Step 0{i + 1}
-                                    </span>
-                                </div>
-                                <h4 className="font-display mt-2 text-lg font-bold uppercase">{title}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
-                            </li>
-                        ))}
-                    </ol>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a bathroom remodel</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        A bathroom estimate is the pan, the valve, the slab, and the finish. Those lines are how you compare a bath bid.
-                    </p>
-                    <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {costFactors.map(([term, desc]) => (
-                            <div key={term} className="py-5">
-                                <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                                <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{desc}</dd>
-                            </div>
-                        ))}
-                    </dl>
-                    <TradeCopy slug="bathroom-remodeling" />
-
-                    <LocalCityLinks slug="bathroom-remodeling" />
-
-                    <BrandsSection slug="bathroom-remodeling" title="Bathroom remodeling" />
-
-                    <TopicHubLinks id="bathroom" />
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                        {relatedServices.map((s) => (
-                            <Link
-                                key={s.slug}
-                                to={`/services/${s.slug}`}
-                                className="border border-neutral-300 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]"
-                            >
-                                {s.label}
-                            </Link>
-                        ))}
-                    </div>
-
-                    <PhotoStrip slug="bathroom-remodeling" />
-                    <HubDepth slug="bathroom-remodeling" />
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
-                    <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {faqs.map(([q, a]) => (
-                            <div key={q} className="py-5">
-                                <h4 className="font-display text-lg font-bold uppercase">{q}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{a}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your bathroom project</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A bathroom visit records the pan, the valve, and the fan, then comes back as a line-item proposal.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the bathroom proposal</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Where we build bathrooms</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        We remodel bathrooms across the Tampa Bay and Sarasota region, including{' '}
-                        <Link to="/areas-we-serve/hillsborough/tampa/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Tampa</Link>,{' '}
-                        <Link to="/areas-we-serve/pinellas/st-petersburg/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">St. Petersburg</Link>,{' '}
-                        <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
-                        <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
-                        and{' '}
-                        <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                    </p>
-                </div>
-
-                <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your bathroom remodel after a site visit." />
-                </div>
-            </div>
-        </Section>
-
-        <CtaBand heading="Get a bathroom remodeling estimate" />
-    </SiteLayout>
+    <HubPage
+        slug="bathroom-remodeling"
+        head={(
+            <Helmet>
+                <title>{META_TITLE}</title>
+                <meta name="description" content={META_DESC} />
+                <link rel="canonical" href="https://brothersremodelers.com/services/bathroom-remodeling/" />
+                <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
+            </Helmet>
+        )}
+        title="Bathroom Remodeling"
+        subtitle="Full bathroom rebuilds — waterproofed wet areas, tile and stone, plumbing and vanities — managed from permit to final inspection by one licensed Florida contractor."
+        image={bathroomImage}
+        heading="A bathroom built to stay dry, code-compliant and usable for decades"
+        intro={(
+            <>
+                <p>
+                    Bathrooms fail at the waterproofing, not at the tile. A full bathroom remodel touches
+                    demolition, rough plumbing, electrical, waterproofing, tile setting, cabinetry, stone and
+                    paint — and every one of them has to land in the right sequence or the room leaks, molds or
+                    misses its finish date.
+                </p>
+                <p>
+                    Brothers Remodelers runs the whole rebuild under one Florida Certified General Contractor
+                    license. We build the waterproofing assembly first and inspect it before a single tile is
+                    set, file the permits, and keep the schedule in writing so the bathroom lands on
+                    the drawings and on the schedule. You get a line-item proposal before demolition and priced
+                    change orders before anything changes.
+                </p>
+            </>
+        )}
+        glance={[
+            ['Typical timeline', 'A written schedule after the permit path and material lead times are known.'],
+            ['Permits required', 'Plumbing, electrical and building permits, filed by us with the city or county.'],
+            ['Main cost drivers', 'Plumbing moves, waterproofing, tile and stone, shower enclosure, vanity, permits.'],
+            ['Warranty', 'Two-year workmanship warranty plus manufacturer coverage on installed products.'],
+        ]}
+        scopeHeading="What a bathroom remodel includes"
+        scope={scope}
+        processHeading="Our bathroom remodeling process"
+        steps={processSteps.map((step) => [step.title, step.text])}
+        planner="bathroom"
+        costHeading="What affects the cost of a bathroom remodel"
+        costIntro="A bathroom estimate is the pan, the valve, the slab, and the finish. Those lines are how you compare a bath bid."
+        costFactors={costFactors}
+        brandsTitle="Bathroom remodeling"
+        topicId="bathroom"
+        related={relatedServices}
+        faqs={faqs}
+        planHeading="Plan your bathroom project"
+        plan={(
+            <p>
+                A bathroom visit records the pan, the valve, and the fan, then comes back as a line-item proposal.{' '}
+                <Link to="/quote/" className="link">Ask for the bathroom proposal</Link>.
+            </p>
+        )}
+        whereHeading="Where we build bathrooms"
+        where={(
+            <>
+                We remodel bathrooms across the Tampa Bay and Sarasota region, including{' '}
+                <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
+                <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
+                <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
+                <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
+                and{' '}
+                <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.
+            </>
+        )}
+        ctaHeading="Get a bathroom remodeling estimate"
+    />
 );
 
 export default BathroomRemodelingPage;

@@ -107,7 +107,7 @@ export const servicePhotos = {
     },
     'general-contracting': {
         lead: {
-            src: '/images/about-plans.webp',
+            src: '/images/plans-table.webp',
             alt: 'Drawings spread on a table, the pre-construction set a Florida general contractor prices before a remodel starts.',
             w: 1600,
             h: 1000,
@@ -279,10 +279,10 @@ export const servicePhotos = {
     },
     driveways: {
         lead: {
-            src: '/images/palms-drive.webp',
-            alt: 'A paver driveway through palms to a low stucco house, the approach that has to drain and stay level in a Florida yard.',
+            src: '/images/driveway-pavers.webp',
+            alt: 'A wide paver driveway leading to a two-story house, the approach that has to drain and stay level in a Florida yard.',
             w: 1600,
-            h: 901,
+            h: 1068,
         },
         strip: [
             {
@@ -423,10 +423,10 @@ export const servicePhotos = {
     },
     gutters: {
         lead: {
-            src: '/images/palms-drive.webp',
-            alt: 'A low stucco house under palms, the eave where a gutter has to carry rain off the roof before it hits the wall.',
+            src: '/images/odessa-house.webp',
+            alt: 'A stucco house in Odessa, Pasco County, with several roof lines, each eave a place where a gutter has to carry rain before it hits the wall.',
             w: 1600,
-            h: 901,
+            h: 1067,
         },
         strip: [
             {

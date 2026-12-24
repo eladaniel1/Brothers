@@ -1,17 +1,11 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
-import BrandsSection from '@/components/BrandsSection';
 import { brandSchemaFor } from '@/data/brands';
+import HubPage from '@/components/HubPage';
 import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
-import { Check, Clock, FileCheck, Layers, Ruler, ShieldCheck, Wrench, Users } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import TopicHubLinks from '@/components/TopicHubLinks';
 import { company, heroImage } from '@/data/site';
-import { AnswerBlock, HubDepth, hubExtraFaqs } from '@/components/HubDepth';
-import { TradeCopy } from '@/components/TradeCopy';
-import { LeadPhoto, PhotoStrip } from '@/components/ServicePhotos';
+import { hubExtraFaqs } from '@/components/HubDepth';
 
 const META_TITLE = 'General Contracting in Tampa Bay & Sarasota | Brothers Remodelers';
 const META_DESC =
@@ -28,27 +22,22 @@ const scope = [
 
 const processSteps = [
     {
-        icon: Ruler,
         title: 'Consultation & scope',
         text: 'We walk the property, listen to the goal, and tell you honestly what the project requires, what it costs, and what it does not. You leave the meeting with a clear picture of scope, sequence and feasibility.',
     },
     {
-        icon: Layers,
         title: 'Estimate & design',
         text: 'A line-item proposal with allowances stated plainly for owner-selected finishes. Where engineering or design is needed, we coordinate with architect and engineer partners so drawings are ready before pricing is locked.',
     },
     {
-        icon: FileCheck,
         title: 'Permits & procurement',
         text: 'We file the building, mechanical, electrical and plumbing permits with the city or county, then order long-lead materials — cabinetry, stone, trusses, windows — so they arrive on schedule and do not stall the build.',
     },
     {
-        icon: Wrench,
         title: 'Construction & supervision',
         text: 'Trades are sequenced, the schedule is live, and weekly photo updates keep you informed. Work areas are isolated in occupied homes with dust barriers and floor protection.',
     },
     {
-        icon: Check,
         title: 'Inspections & closeout',
         text: 'Every required inspection is scheduled and passed. The punch list is walked with you, warranty documents are handed over, and the site is cleaned for a move-in-ready handover.',
     },
@@ -117,165 +106,76 @@ const hubSchema = serviceHubGraph({
 });
 
 const GeneralContractingPage = () => (
-    <SiteLayout>
-        <Helmet>
-            <title>{META_TITLE}</title>
-            <meta name="description" content={META_DESC} />
-            <link rel="canonical" href="https://brothersremodelers.com/services/general-contracting/" />
-            <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
-        </Helmet>
-
-        <PageHero
-            title="General Contracting"
-            subtitle="Single-source management of whole-home renovations, additions and build-outs — from pre-construction budgeting through final inspection, under one licensed Florida contractor."
-            image={heroImage}
-            crumbs={[{ label: 'Services', to: '/services' }, { label: 'General Contracting' }]}
-        />
-
-        <Section width="wide">
-            <AnswerBlock slug="general-contracting" />
-            <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-                <div>
-                    <Eyebrow>Overview</Eyebrow>
-                    <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">
-                        One contractor accountable for the whole project
-                    </h2>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A remodeling project can touch a dozen trades — demolition, framing, plumbing, electrical,
-                            HVAC, drywall, cabinetry, stone, tile, paint — and every one of them has to land in the
-                            right sequence or the schedule slips and the budget follows it. General contracting is the
-                            discipline of owning that sequence under one license and one point of contact.
-                        </p>
-                        <p>
-                            Brothers Remodelers acts as that single point of accountability. We run pre-construction
-                            budgeting, coordinate designers and engineers, file the permits, procure the trades, and keep
-                            a written schedule so the project lands on the drawings.
-                            You get a line-item proposal before construction begins and priced change orders before
-                            anything changes.
-                        </p>
-                    </div>
-                    <LeadPhoto slug="general-contracting" />
-
-                    <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
-                        <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
-                        <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Typical timeline</dt>
-                                <dd className="text-neutral-600">A written schedule after the permit path and material lead times are known.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Permits required</dt>
-                                <dd className="text-neutral-600">Building, electrical, plumbing and mechanical permits, filed by us.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Main cost drivers</dt>
-                                <dd className="text-neutral-600">Square footage, structural and mechanical scope, permits, finishes, existing conditions.</dd>
-                            </div>
-                            <div>
-                                <dt className="font-semibold text-neutral-800">Warranty</dt>
-                                <dd className="text-neutral-600">Two-year workmanship warranty plus manufacturer coverage on installed products.</dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <h3 className="font-display mt-10 text-2xl font-bold uppercase">What general contracting includes</h3>
-                    <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                        {scope.map((item) => (
-                            <li key={item} className="flex gap-2 border border-neutral-200 p-3 text-sm text-neutral-700">
-                                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />
-                                {item}
-                            </li>
-                        ))}
-                    </ul>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Our general contracting process</h3>
-                    <ol className="mt-6 grid gap-6 sm:grid-cols-2">
-                        {processSteps.map(({ icon: Icon, title, text }, i) => (
-                            <li key={title} className="border-t-2 border-[hsl(var(--brand))] pt-4">
-                                <div className="flex items-center gap-3">
-                                    <Icon className="h-5 w-5 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                    <span className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">
-                                        Step 0{i + 1}
-                                    </span>
-                                </div>
-                                <h4 className="font-display mt-2 text-lg font-bold uppercase">{title}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
-                            </li>
-                        ))}
-                    </ol>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a general contracting project</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        A general-contracting estimate is the rooms, the systems, and the inspections. Those lines are how you compare a whole-house bid.
-                    </p>
-                    <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {costFactors.map(([term, desc]) => (
-                            <div key={term} className="py-5">
-                                <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                                <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{desc}</dd>
-                            </div>
-                        ))}
-                    </dl>
-                    <TradeCopy slug="general-contracting" />
-
-                    <BrandsSection slug="general-contracting" title="General contracting" />
-
-                    <TopicHubLinks id="general-contracting" />
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                        {relatedServices.map((s) => (
-                            <Link
-                                key={s.slug}
-                                to={`/services/${s.slug}`}
-                                className="border border-neutral-300 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]"
-                            >
-                                {s.label}
-                            </Link>
-                        ))}
-                    </div>
-
-                    <PhotoStrip slug="general-contracting" />
-                    <HubDepth slug="general-contracting" />
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
-                    <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                        {faqs.map(([q, a]) => (
-                            <div key={q} className="py-5">
-                                <h4 className="font-display text-lg font-bold uppercase">{q}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{a}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your project</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
-                        <p>
-                            A whole-house visit walks every room in the scope, then comes back as one line-item proposal.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the whole-house proposal</Link>.
-                        </p>
-                    </div>
-
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Where we work</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                        We manage general contracting projects across the Tampa Bay and Sarasota region, including{' '}
-                        <Link to="/areas-we-serve/hillsborough/tampa/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Tampa</Link>,{' '}
-                        <Link to="/areas-we-serve/pinellas/st-petersburg/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">St. Petersburg</Link>,{' '}
-                        <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
-                        <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
-                        and{' '}
-                        <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
-                    </p>
-                </div>
-
-                <div className="lg:sticky lg:top-32 lg:self-start">
-                    <GetEstimateCTA heading="Get an Estimate" text="Request a free line-item proposal for your project after a site visit." />
-                </div>
-            </div>
-        </Section>
-
-        <CtaBand heading="Get a general contracting estimate" />
-    </SiteLayout>
+    <HubPage
+        slug="general-contracting"
+        head={(
+            <Helmet>
+                <title>{META_TITLE}</title>
+                <meta name="description" content={META_DESC} />
+                <link rel="canonical" href="https://brothersremodelers.com/services/general-contracting/" />
+                <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
+            </Helmet>
+        )}
+        title="General Contracting"
+        subtitle="Single-source management of whole-home renovations, additions and build-outs — from pre-construction budgeting through final inspection, under one licensed Florida contractor."
+        image={heroImage}
+        heading="One contractor accountable for the whole project"
+        intro={(
+            <>
+                <p>
+                    A remodeling project can touch a dozen trades — demolition, framing, plumbing, electrical,
+                    HVAC, drywall, cabinetry, stone, tile, paint — and every one of them has to land in the
+                    right sequence or the schedule slips and the budget follows it. General contracting is the
+                    discipline of owning that sequence under one license and one point of contact.
+                </p>
+                <p>
+                    Brothers Remodelers acts as that single point of accountability. We run pre-construction
+                    budgeting, coordinate designers and engineers, file the permits, procure the trades, and keep
+                    a written schedule so the project lands on the drawings.
+                    You get a line-item proposal before construction begins and priced change orders before
+                    anything changes.
+                </p>
+            </>
+        )}
+        glance={[
+            ['Typical timeline', 'A written schedule after the permit path and material lead times are known.'],
+            ['Permits required', 'Building, electrical, plumbing and mechanical permits, filed by us.'],
+            ['Main cost drivers', 'Square footage, structural and mechanical scope, permits, finishes, existing conditions.'],
+            ['Warranty', 'Two-year workmanship warranty plus manufacturer coverage on installed products.'],
+        ]}
+        scopeHeading="What general contracting includes"
+        scope={scope}
+        processHeading="Our general contracting process"
+        steps={processSteps.map((step) => [step.title, step.text])}
+        planner="whole-home"
+        costHeading="What affects the cost of a general contracting project"
+        costIntro="A general-contracting estimate is the rooms, the systems, and the inspections. Those lines are how you compare a whole-house bid."
+        costFactors={costFactors}
+        brandsTitle="General contracting"
+        topicId="general-contracting"
+        related={relatedServices}
+        faqs={faqs}
+        planHeading="Plan your project"
+        plan={(
+            <p>
+                A whole-house visit walks every room in the scope, then comes back as one line-item proposal.{' '}
+                <Link to="/quote/" className="link">Ask for the whole-house proposal</Link>.
+            </p>
+        )}
+        whereHeading="Where we work"
+        where={(
+            <>
+                We manage general contracting projects across the Tampa Bay and Sarasota region, including{' '}
+                <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
+                <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
+                <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
+                <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
+                and{' '}
+                <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.
+            </>
+        )}
+        ctaHeading="Get a general contracting estimate"
+    />
 );
 
 export default GeneralContractingPage;

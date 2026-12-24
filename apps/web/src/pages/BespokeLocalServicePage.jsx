@@ -2,11 +2,11 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
+import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import BrandsSection from '@/components/BrandsSection';
 import CountUp from '@/components/CountUp';
-import GetEstimateCTA from '@/components/GetEstimateCTA';
-import QuoteForm from '@/components/QuoteForm';
+import EstimateBand from '@/components/EstimateBand';
+import { Cells, FaqColumns } from '@/components/HubBlocks';
 import { brandSchemaFor } from '@/data/brands';
 import { company } from '@/data/site';
 import { CONTRACTOR_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
@@ -21,7 +21,7 @@ const ScrollTable = ({ id, caption, columns, children }) => (
                 <thead className="bg-neutral-50">
                     <tr>
                         {columns.map((column) => (
-                            <th key={column} scope="col" className="border-b border-neutral-200 px-3 py-3 font-display text-xs font-bold uppercase tracking-wide text-neutral-700">{column}</th>
+                            <th key={column} scope="col" className="t-label border-b border-neutral-200 px-3 py-3">{column}</th>
                         ))}
                     </tr>
                 </thead>
@@ -166,34 +166,33 @@ const BespokeLocalServicePage = ({ page }) => {
                     </dl>
                 </div>
             </section>
-            <Section width="page">
-                <div className="split city-layout">
-                    <div className="prose min-w-0">
+            <Section>
+                <div className="wide-body">
+                    <div className="min-w-0">
                         <dl className="grid gap-3 border border-neutral-200 bg-neutral-50 p-4 sm:grid-cols-2">
                             {page.trust.map((item) => (
                                 <div key={item}>
                                     <dt className="sr-only">Project fact</dt>
-                                    <dd className="break-words text-xs font-semibold uppercase tracking-widest text-neutral-600">{item}</dd>
+                                    <dd className="t-label break-words">{item}</dd>
                                 </div>
                             ))}
                         </dl>
 
-                        <Eyebrow>Quick answer</Eyebrow>
-                        <h2 className="font-display mt-4 break-words text-3xl font-bold uppercase md:text-4xl">{page.capsuleHeading}</h2>
+                        <h2 className="t-h2 break-words">{page.capsuleHeading}</h2>
                         <p id="aeo-answer-capsule" className="mt-5 text-lg leading-relaxed text-neutral-700">{page.capsule}</p>
 
-                        <h2 className="font-display mt-12 text-2xl font-bold uppercase md:text-3xl">{page.costHeading}</h2>
-                        <p className="mt-4 leading-relaxed text-neutral-600">{page.costIntro}</p>
+                        <h2 className="t-h2 mt-12">{page.costHeading}</h2>
+                        <p className="t-body mt-4">{page.costIntro}</p>
                         <div className="mt-6 grid min-w-0 gap-3 md:hidden">
                             {page.tiers.map((tier) => (
                                 <article key={tier.name} className="min-w-0 max-w-full border border-neutral-200 p-4">
-                                    <h3 className="font-display break-words text-lg font-bold uppercase">{tier.name}</h3>
-                                    <p className="mt-1 text-xs font-semibold uppercase tracking-widest text-neutral-500">{tier.size}</p>
-                                    <p className="font-display mt-3 text-2xl font-bold" style={{ color: 'var(--navy-900)' }}>{tier.costLabel}</p>
+                                    <h3 className="t-h4 break-words">{tier.name}</h3>
+                                    <p className="t-label mt-1">{tier.size}</p>
+                                    <p className="t-h3 mt-3" style={{ color: 'var(--navy-900)' }}>{tier.costLabel}</p>
                                     <p className="text-sm text-neutral-500">{tier.perSqFt}</p>
-                                    <p className="mt-3 text-sm leading-relaxed text-neutral-700">{tier.included}</p>
-                                    <p className="mt-3 text-sm leading-relaxed text-neutral-700"><span className="font-semibold text-neutral-900">Timeline. </span>{tier.timeline}</p>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-700"><span className="font-semibold text-neutral-900">Inspections. </span>{tier.permits}</p>
+                                    <p className="t-body mt-3">{tier.included}</p>
+                                    <p className="t-body mt-3"><span className="font-semibold text-neutral-900">Timeline. </span>{tier.timeline}</p>
+                                    <p className="t-body mt-2"><span className="font-semibold text-neutral-900">Inspections. </span>{tier.permits}</p>
                                 </article>
                             ))}
                         </div>
@@ -209,10 +208,10 @@ const BespokeLocalServicePage = ({ page }) => {
                                 </tr>
                             ))}
                         </ScrollTable>
-                        <p className="mt-3 text-sm leading-relaxed text-neutral-500">{page.costFootnote}</p>
+                        <p className="t-body mt-3">{page.costFootnote}</p>
 
-                        <h2 className="font-display mt-12 break-words text-2xl font-bold uppercase md:text-3xl">{page.galleryHeading}</h2>
-                        <p className="mt-4 leading-relaxed text-neutral-600">{page.galleryIntro}</p>
+                        <h2 className="t-h2 mt-12 break-words">{page.galleryHeading}</h2>
+                        <p className="t-body mt-4">{page.galleryIntro}</p>
                         <div className="city-shots">
                             {page.gallery.map((shot) => (
                                 <article key={shot.title} className="city-shot">
@@ -228,13 +227,12 @@ const BespokeLocalServicePage = ({ page }) => {
                         </div>
 
                         <div className="city-steps">
-                            <Eyebrow>On a Tampa job</Eyebrow>
                             <h2>{page.processHeading}</h2>
                             <p className="lead">{page.processIntro}</p>
                             <ol>
                                 {page.process.map((step, index) => (
                                     <li key={step.title}>
-                                        <span className="n">0{index + 1}</span>
+                                        <span className="n">{index + 1}</span>
                                         <h3>{step.title}</h3>
                                         <p>{step.text}</p>
                                     </li>
@@ -242,26 +240,26 @@ const BespokeLocalServicePage = ({ page }) => {
                             </ol>
                         </div>
 
-                        <h2 className="font-display mt-12 break-words text-2xl font-bold uppercase md:text-3xl">{page.neighborhoodHeading}</h2>
-                        <p className="mt-4 leading-relaxed text-neutral-600">{page.neighborhoodIntro}</p>
+                        <h2 className="t-h2 mt-12 break-words">{page.neighborhoodHeading}</h2>
+                        <p className="t-body mt-4">{page.neighborhoodIntro}</p>
                         <div className="mt-6 grid items-stretch gap-6 md:grid-cols-2">
                             {page.neighborhoods.map((card) => (
                                 <article key={card.name} className="city-rule flex h-full min-w-0 flex-col">
                                     <p className="era">{card.eraTag}</p>
-                                    <h3 className="font-display mt-2 text-lg font-bold uppercase">{card.name}</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-700">{card.housingFact}</p>
-                                    <p className="mt-auto pt-2 text-sm leading-relaxed text-neutral-600">{card.remodelImpact}</p>
+                                    <h3 className="t-h4 mt-2">{card.name}</h3>
+                                    <p className="t-body mt-2">{card.housingFact}</p>
+                                    <p className="t-body mt-auto pt-2">{card.remodelImpact}</p>
                                 </article>
                             ))}
                         </div>
 
-                        <h2 className="font-display mt-12 text-2xl font-bold uppercase md:text-3xl">{page.permitHeading}</h2>
-                        <p className="mt-4 leading-relaxed text-neutral-600">{page.permitIntro}</p>
+                        <h2 className="t-h2 mt-12">{page.permitHeading}</h2>
+                        <p className="t-body mt-4">{page.permitIntro}</p>
                         <div className="mt-6 grid min-w-0 gap-3 md:hidden">
                             {page.permitRows.map(([label, detail]) => (
                                 <article key={label} className="min-w-0 max-w-full border border-neutral-200 p-4">
-                                    <h3 className="font-display break-words text-lg font-bold uppercase">{label}</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-700">{detail}</p>
+                                    <h3 className="t-h4 break-words">{label}</h3>
+                                    <p className="t-body mt-2">{detail}</p>
                                 </article>
                             ))}
                         </div>
@@ -273,22 +271,15 @@ const BespokeLocalServicePage = ({ page }) => {
                                 </tr>
                             ))}
                         </ScrollTable>
-                        <div className="mt-8 space-y-8">
-                            {page.permitLayers.map((layer) => (
-                                <section key={layer.title}>
-                                    <h3 className="font-display text-xl font-bold uppercase">{layer.title}</h3>
-                                    <p className="mt-3 leading-relaxed text-neutral-600">{layer.body}</p>
-                                </section>
-                            ))}
-                        </div>
+                        <Cells items={page.permitLayers.map((layer) => [layer.title, layer.body])} />
 
-                        <h2 className="font-display mt-12 text-2xl font-bold uppercase md:text-3xl">{page.specHeading}</h2>
-                        <p className="mt-4 leading-relaxed text-neutral-600">{page.specIntro}</p>
+                        <h2 className="t-h2 mt-12">{page.specHeading}</h2>
+                        <p className="t-body mt-4">{page.specIntro}</p>
                         <div className="mt-6 grid min-w-0 gap-3 md:hidden">
                             {page.specs.map(([item, detail]) => (
                                 <article key={item} className="min-w-0 max-w-full border border-neutral-200 p-4">
-                                    <h3 className="font-display break-words text-lg font-bold uppercase">{item}</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-700">{detail}</p>
+                                    <h3 className="t-h4 break-words">{item}</h3>
+                                    <p className="t-body mt-2">{detail}</p>
                                 </article>
                             ))}
                         </div>
@@ -302,72 +293,53 @@ const BespokeLocalServicePage = ({ page }) => {
                         </ScrollTable>
                         <BrandsSection slug="bathroom-remodeling" title="Bathroom" />
 
-                        <h2 className="font-display mt-12 break-words text-2xl font-bold uppercase md:text-3xl">{page.reviewsHeading}</h2>
-                        <p className="mt-4 leading-relaxed text-neutral-600">{page.reviewsIntro}</p>
+                        <h2 className="t-h2 mt-12 break-words">{page.reviewsHeading}</h2>
                         <div className="mt-6 grid min-w-0 items-stretch gap-4 sm:grid-cols-2">
                             {page.reviews.map((review) => (
                                 <blockquote key={review.neighborhood} className="city-rule flex h-full min-w-0 flex-col">
                                     <div className="flex flex-wrap items-center justify-between gap-2">
-                                        <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--brand))]">{review.neighborhood}</p>
+                                        <p className="t-label">{review.neighborhood}</p>
                                     </div>
-                                    <p className="mt-2 text-xs font-bold uppercase tracking-widest text-neutral-500">{review.project}</p>
-                                    <p className="mt-auto pt-3 text-sm leading-relaxed text-neutral-700">{review.note}</p>
+                                    <p className="t-label mt-2">{review.project}</p>
+                                    <p className="t-body mt-auto pt-3">{review.note}</p>
                                 </blockquote>
                             ))}
                         </div>
-                        <p className="mt-4 text-sm text-neutral-600">
-                            <Link to="/reviews/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">Read the published reviews</Link>
-                        </p>
 
-                        <div className="mt-12 grid min-w-0 gap-8 border border-neutral-200 bg-neutral-50 p-4 sm:p-6">
-                            <div className="min-w-0">
-                                <Eyebrow>Free quote</Eyebrow>
-                                <h2 className="font-display mt-4 break-words text-2xl font-bold uppercase">{page.quoteHeading}</h2>
-                                <p className="mt-3 text-sm leading-relaxed text-neutral-600">{page.quoteIntro}</p>
-                            </div>
-                            <QuoteForm compact defaultService="Bathroom Remodeling" defaultCity="Hillsborough County" />
-                        </div>
+                    </div>
+                </div>
+            </Section>
+            <EstimateBand heading={page.quoteHeading} text={page.quoteIntro} defaultService="Bathroom Remodeling" defaultCity="Hillsborough County" />
+            <Section>
+                <div className="wide-body">
+                    <div className="min-w-0">
+                        <h2 className="t-h2 break-words">{page.faqHeading}</h2>
+                        <FaqColumns items={page.faqs.map((faq) => [faq.q, faq.a])} />
 
-                        <h2 className="font-display mt-12 break-words text-2xl font-bold uppercase md:text-3xl">{page.faqHeading}</h2>
-                        <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
-                            {page.faqs.map((faq) => (
-                                <div key={faq.q} className="py-5">
-                                    <h3 className="font-display text-lg font-bold uppercase">{faq.q}</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-600">{faq.a}</p>
-                                </div>
-                            ))}
-                        </div>
-
-                        <h2 className="font-display mt-12 text-2xl font-bold uppercase">{page.crossHeading}</h2>
-                        <p className="mt-3 text-sm leading-relaxed text-neutral-600">{page.crossIntro}</p>
-                        <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                        <h2 className="t-h3 mt-12">{page.crossHeading}</h2>
+                        <p className="t-body mt-3">{page.crossIntro}</p>
+                        <ul className="link-fill">
                             {page.crossLinks.map((link) => (
                                 <li key={link.to}>
-                                    <Link to={link.to} className="group flex items-center justify-between border border-neutral-200 px-4 py-3 text-sm font-semibold hover:border-[hsl(var(--brand))]">
+                                    <Link to={link.to} className="link-row">
                                         {link.label}
-                                        <ArrowRight className="h-4 w-4 shrink-0 text-neutral-400 group-hover:text-[hsl(var(--brand))]" />
+                                        <ArrowRight className="link-row-arrow" />
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                        <h2 className="t-h3 mt-16">{page.nearbyHeading}</h2>
+                        <ul className="link-fill">
+                            {page.nearby.map((link) => (
+                                <li key={link.to}>
+                                    <Link to={link.to} className="link-row">
+                                        {link.label}
+                                        <ArrowRight className="link-row-arrow" />
                                     </Link>
                                 </li>
                             ))}
                         </ul>
                     </div>
-
-                    <aside className="city-aside">
-                        <GetEstimateCTA heading="Get an Estimate" text={page.ctaText} />
-                        <div>
-                            <p className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">{page.nearbyHeading}</p>
-                            <ul className="mt-3 space-y-2">
-                                {page.nearby.map((link) => (
-                                    <li key={link.to}>
-                                        <Link to={link.to} className="group flex items-center justify-between border border-neutral-200 px-4 py-3 text-sm font-semibold hover:border-[hsl(var(--brand))]">
-                                            {link.label}
-                                            <ArrowRight className="h-4 w-4 text-neutral-400 group-hover:text-[hsl(var(--brand))]" />
-                                        </Link>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    </aside>
                 </div>
             </Section>
             <CtaBand heading={page.ctaHeading} />
