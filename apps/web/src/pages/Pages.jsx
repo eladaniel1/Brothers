@@ -798,7 +798,7 @@ const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
                 <div className="split contact">
                     <div>
                         <h1 className="page-h1">{h1}</h1>
-                        <p className="lead" style={{ marginBottom: 40, maxWidth: 620 }}>Tell us a little about the job. We will call you back to set up a site visit, then send a written proposal.</p>
+                        <p className="lead" style={{ marginBottom: 40 }}>Tell us a little about the job. We will call you back to set up a site visit, then send a written proposal.</p>
                         <QuoteForm bare />
                     </div>
                     <aside style={{ paddingTop: 8 }}>
