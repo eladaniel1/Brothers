@@ -81,7 +81,7 @@ const HomePage = () => (
             <title>Tampa Bay Remodeling | Brothers Remodelers</title>
             <meta name="description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <link rel="canonical" href="https://brothersremodelers.com/" />
-            <link rel="preload" as="image" href="/images/palms-drive-768.webp" fetchpriority="high" />
+            <link rel="preload" as="image" href="/images/hero-great-room-768.webp" fetchpriority="high" />
             <meta property="og:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
             <meta property="og:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta property="og:url" content="https://brothersremodelers.com/" />
@@ -97,15 +97,15 @@ const HomePage = () => (
 
         <section className="h-hero">
             <div className="h-hero-photo">
-                <LcpImage src="/images/palms-drive.webp" alt="Florida house at the end of a paver driveway lined with royal palms" sizes="100vw" fetchPriority="high" decoding="sync" width="1600" height="901" />
+                <LcpImage src="/images/hero-great-room.webp" alt="Bright double-height great room with a white kitchen behind" sizes="100vw" fetchPriority="high" decoding="sync" width="1600" height="1066" />
             </div>
             <div className="wrap">
-                <div className="h-hero-panel">
+                <div className="h-hero-copy">
                     <h1>Home remodeling for Tampa Bay and Sarasota</h1>
                     <p className="lead">Kitchens, baths, additions and whole-home remodels, run by one state-certified general contractor from the first permit to the final inspection.</p>
                     <div className="btns">
                         <Link className="btn btn-primary" to="/contact/">Get a Free Estimate</Link>
-                        <a className="btn btn-line" href={company.phoneHref}>Call {company.phone}</a>
+                        <a className="btn btn-ghost" href={company.phoneHref}>Call {company.phone}</a>
                     </div>
                 </div>
             </div>

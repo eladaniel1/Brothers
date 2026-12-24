@@ -35,7 +35,7 @@ const countyImages = {
     hillsborough: '/images/odessa-house.webp',
     pinellas: '/images/garage-palms.webp',
     pasco: '/images/service-garage-doors.webp',
-    sarasota: '/images/palms-drive.webp',
+    sarasota: '/images/pool-deck.webp',
     manatee: '/images/palm-entry.webp',
 };
 export const cityImage = (countySlug) => countyImages[countySlug] || countyImages.hillsborough;
