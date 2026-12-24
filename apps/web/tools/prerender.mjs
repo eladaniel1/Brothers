@@ -182,7 +182,7 @@ try {
 
         const lastmodFor = (route) => {
             const topic = getTopicPage(route);
-            if (topic?.date) return topic.date;
+            if (topic?.date) return topic.updated ?? topic.date;
             if (tradeCityRoutes.has(route)) return LAST_UPDATED_ISO;
             return null;
         };

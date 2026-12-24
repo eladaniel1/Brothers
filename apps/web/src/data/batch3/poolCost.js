@@ -20,6 +20,7 @@ import {
     TAMPA,
     byline,
 } from './sources.js';
+import { PRICES_CHECKED, poolPrices } from '../marketPrices.js';
 
 const sources = [
     { href: S515_27, label: 'Florida Statutes section 515.27, residential pool safety feature options' },
@@ -46,9 +47,10 @@ export const poolCostPage = {
     path: '/guides/inground-pool-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Inground Pool Cost in Florida: Construction Prices for Tampa Bay & Sarasota',
     metaTitle: 'Inground Pool Cost in Tampa Bay & Sarasota (Florida) | Brothers Remodelers',
-    metaDescription: 'Inground pool cost drivers in Tampa Bay and Sarasota: shell, water table, barrier rules, and deck. The written proposal is the price.',
+    metaDescription: 'An inground pool in Tampa averages $69,451 in published prices. Compare vinyl, fiberglass and concrete costs, plus deck, barrier and permit rules.',
     serviceType: 'Inground pool',
     serviceName: 'Pools',
     defaultCity: 'Hillsborough County',
@@ -62,24 +64,24 @@ export const poolCostPage = {
     ],
     hero: 'A pricing guide for inground pools on lots in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. The shell is only one line. The water table, the barrier, and the deck are the rest.',
     byline,
-    bylineNote: 'This page does not publish a local installed price. No statewide table we trust turns a gunite pool in Wesley Chapel and a fiberglass pool on a Pinellas canal lot into one number. The written proposal is the price. Pool construction and electrical bonding are performed by licensed specialty trade partners, coordinated under CGC1542451.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does an inground pool cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the line-item proposal after the lot is seen. An inground pool in Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota is a permitted structure, not a catalog shell. The shell, gunite or fiberglass, is one line. Dewatering on a high water table, an engineered plan where the lot is in a flood zone, a code barrier, the deck, and often a screen enclosure are the lines that move the total. Florida Statutes section 515.27 says a new residential pool needs at least one safety feature before it can pass final inspection. Section 515.29 says a barrier used for that purpose is at least 4 feet high on the outside. The Florida Building Code, Residential, Chapter 45, adds the detailed barrier rules the inspector uses for the edition in force. Brothers Remodelers coordinates the project under CGC1542451. A licensed pool specialty trade partner builds the shell. A licensed electrical specialty trade partner bonds the pool. The workmanship warranty on the work we coordinate is two years.',
+    answer: 'An inground pool in Tampa averages $69,451 in published prices, with most between $47,736 and $91,805. Vinyl pools run $40,000 to $75,000, fiberglass $55,000 to $100,000 and concrete $65,000 to $120,000. A high water table, a flood zone, the deck and a screen enclosure can add to that. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: '4 ft', label: 'Minimum outside height of a residential pool barrier in section 515.29' },
+        { num: '$69,451', label: 'Published Tampa average for an inground pool' },
         { num: '1 of 5', label: 'Safety features, at least one required by section 515.27 before final inspection' },
         { num: 'Dec 31, 2026', label: 'Florida Building Code 9th Edition effective date' },
-        { num: 'Written bid', label: 'The only local price. This page does not invent a shell dollar' },
     ],
     sections: [
+        poolPrices,
         {
-            h2: 'Why a published average is not your pool',
+            h2: 'Why your pool can cost more than the average',
             blocks: [
-                { p: 'A national “average pool cost” adds a vinyl liner in a northern yard to a concrete pool on a Gulf lot and divides. That average does not know whether your water table is at the grass, whether the excavator can reach the back yard without crossing a neighbor’s easement, or whether the barrier has to be a screen enclosure because the yard fence is on the wrong line. We do not print that average and call it a Tampa Bay price.' },
+                { p: 'A national “average pool cost” adds a vinyl liner in a northern yard to a concrete pool on a Gulf lot and divides. That average does not know whether your water table is at the grass, whether the excavator can reach the back yard without crossing a neighbor’s easement, or whether the barrier has to be a screen enclosure because the yard fence is on the wrong line. Use the Tampa figures above as a starting point, then check these lines.' },
                 { p: ['The install service, including how a project is sequenced, is ', { t: 'pools', to: '/services/pools/' }, '. This page stays on cost, permits, and the safety rules. A paver deck around the water is ', { t: 'paver patios and pool decks', to: '/services/driveways/paver-patios/' }, '. A screen cage is discussed with ', { t: 'sunrooms and lanais', to: '/services/sunrooms-lanais/' }, '. Those pages are scopes. They are not discounts hiding inside a shell price.'] },
                 {
                     table: {
-                        caption: 'Cost drivers on an inground pool in Tampa Bay and Sarasota, without a published rate',
+                        caption: 'Cost drivers on an inground pool in Tampa Bay and Sarasota',
                         columns: ['Line', 'Why it is not inside a shell allowance', 'When it shows up'],
                         rows: [
                             ['Access and haul-off', 'A shell price assumes the machine can reach the hole', 'A fenced side yard in St. Petersburg or a locked community in Lakewood Ranch'],
@@ -141,7 +143,7 @@ export const poolCostPage = {
     quoteText: 'Tell us the city and whether the lot is on a canal or in a flood zone if you already know. We look at access, the water, and the barrier, then send a line-item proposal. The shell, the bond, and the deck are separate lines.',
     cta: 'Request a pool estimate',
     faqs: [
-        { q: 'How much does an inground pool cost in Florida?', a: 'In Hillsborough, Pinellas, Pasco, Manatee, and Sarasota, the price is the written proposal after the lot is seen. Shell type, access for equipment, dewatering, engineering, the barrier, the deck, and a screen enclosure are separate lines. This page does not print a statewide dollar. A national average mixes pool types this coast does not build the same way.' },
+        { q: 'How much does an inground pool cost in Florida?', a: 'An inground pool in Tampa averages $69,451 in published prices, with most between $47,736 and $91,805. Vinyl pools run $40,000 to $75,000, fiberglass $55,000 to $100,000 and concrete $65,000 to $120,000. A high water table, a flood zone, the deck and a screen enclosure can add to that. These are published market prices, not a Brothers Remodelers quote.' },
         { q: 'What is not included in a shell price?', a: 'Often the deck, the barrier, the equipment pad, the electrical bond, dewatering, engineering, and the screen enclosure. A shell you cannot walk to, and that has not passed a barrier inspection, is not a finished pool. The proposal lists those lines instead of burying them in one allowance.' },
         { q: 'Is gunite cheaper than fiberglass?', a: 'Not as a rule we will print. Gunite is formed on site and can follow an odd lot. Fiberglass is a mold, and the truck has to reach the hole. Access, the water table, and the finish can outweigh the shell. We price the one the lot can actually take, in lines, after the visit.' },
         { q: 'Why does a high water table change the price?', a: 'Groundwater in the excavation has to be pumped, and an empty shell can float. The engineer specifies relief, weight, or a dewatering sequence. Low Pinellas lots, coastal Manatee, and parts of Hillsborough see this. We do not publish a depth for your street. If the pump needs a water-management authorization, we check Southwest Florida Water Management District before it runs.' },

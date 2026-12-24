@@ -2,6 +2,7 @@ import {
     BRADENTON, CLEARWATER, DATE, DBPR, ESTAR_CRIT, ESTAR_HP, ESTAR_UEF, FBC_REPORT,
     FEMA_MSC, HILLS, ICC_WH, MANATEE, PASCO, S553, byline,
 } from './sources.js';
+import { PRICES_CHECKED, waterHeaterPrices } from '../marketPrices.js';
 
 const ICC_PLUMBING = 'https://codes.iccsafe.org/content/FLPC2026V1.0/chapter-5-water-heaters';
 
@@ -26,9 +27,10 @@ export const waterHeaterPage = {
     path: '/guides/water-heater-replacement-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Water Heater Replacement Cost in Tampa Bay & Sarasota (Florida Pricing)',
     metaTitle: 'Water Heater Replacement Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Water heater replacement cost in Tampa Bay and Sarasota: tank, heat pump, or tankless, plus pan, relief valve, garage, and flood rules. Written bid. CGC1542451.',
+    metaDescription: 'Water heater replacement in Florida averages $1,216 in published prices. See what tankless, heat-pump and code work add in Tampa Bay and Sarasota.',
     serviceType: 'Water heater replacement',
     serviceName: 'Plumbing',
     defaultCity: 'Pinellas County',
@@ -42,16 +44,17 @@ export const waterHeaterPage = {
     ],
     hero: 'The whole replacement: tank, heat-pump, or tankless, and the Florida rules for the pan, the relief valve, the garage, and a flood-zone house.',
     byline,
-    bylineNote: 'Efficiency numbers on this page are ENERGY STAR descriptions of the Uniform Energy Factor rating. They are not a price list. Brothers Remodelers does not publish a flat replacement price by gallon size. A licensed plumbing specialty trade partner prices the heater that fits the closet, the fuel, and the code edition on the permit.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does it cost to replace a water heater in Tampa Bay?',
-    answer: 'Replacement cost follows the type of heater and the code work around it, not a single gallon-size chart. A like-for-like tank in the same garage spot is the smaller project. A heat-pump tank needs room air and usually a 240-volt circuit. A tankless unit is a different machine, with its own gas or electric upgrade, and that deep dive is on a separate page. In Hillsborough, Pinellas, Pasco, Manatee, and Sarasota the heater is installed by a licensed plumbing specialty trade partner. Brothers Remodelers coordinates the permit and the schedule under Florida license CGC1542451. The number you compare is the line-item proposal.',
+    answer: 'Replacing a tank water heater in Florida averages $1,216, according to a published 2025 cost guide, compared with $1,396 nationally. Tankless models cost roughly twice as much. A heat-pump tank, a new circuit, or code updates such as a pan or a relief-valve drain can raise the price. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: '0.63–0.95', label: 'Uniform Energy Factor range ENERGY STAR gives for most traditional heaters' },
+        { num: '$1,216', label: 'Published Florida average to replace a tank heater' },
         { num: '3.3–4.1', label: 'Typical UEF range ENERGY STAR cites for certified heat-pump heaters' },
         { num: '18 in.', label: 'Garage ignition-source height in the 9th Edition residential code, unless the unit is listed otherwise' },
         { num: '2 years', label: 'Workmanship warranty on the installation' },
     ],
     sections: [
+        waterHeaterPrices,
         {
             h2: 'Tank, heat pump, or tankless: pick the machine first',
             blocks: [
@@ -136,7 +139,7 @@ export const waterHeaterPage = {
     quoteText: 'Tell us gas or electric, and whether the heater is in a garage, a closet, or an attic. The plumbing partner looks at the pan, the relief pipe, and the fuel. You get a written scope.',
     cta: 'Request a plumbing estimate',
     faqs: [
-        { q: 'What does water heater replacement cost in Tampa Bay?', a: 'It costs whatever the written scope costs after the plumbing partner sees the heater. A same-spot tank is a different project from a heat pump that needs a new circuit, and both are different from tankless. We do not print a price by gallon size. The proposal is the price, under CGC1542451.' },
+        { q: 'What does water heater replacement cost in Tampa Bay?', a: 'Replacing a tank water heater in Florida averages $1,216, according to a published 2025 cost guide, compared with $1,396 nationally. Tankless models cost roughly twice as much. A heat-pump tank, a new circuit, or code updates such as a pan or a relief-valve drain can raise the price. These are published market prices, not a Brothers Remodelers quote.' },
         { q: 'Is it cheaper to repair a water heater than replace it?', a: 'A leaking shell is a replacement. A failed electric element, thermostat, or gas igniter can be a repair when the tank is still sound and the part is available. We do not use an age cutoff from an ad. The person who looks at the heater says which path it is.' },
         { q: 'How do I choose between a tank, a heat pump, and tankless?', a: 'Choose a tank for a straight swap in a working closet. Choose a heat pump when you want the high Uniform Energy Factor and you have air volume and a condensate path. Choose tankless when you do not want stored water and the gas line or the panel can feed it. The tankless page goes deep on that third choice.' },
         { q: 'What is a heat pump water heater Uniform Energy Factor?', a: 'ENERGY STAR describes certified heat-pump heaters as often landing around 3.3 to 4.1, against about 0.63 to 0.95 for most traditional heaters. The certification floor for an integrated unit is 3.30, with a lower floor for some 120-volt models. Higher means more efficient inside the same usage bin. It is not a dollar quote.' },
