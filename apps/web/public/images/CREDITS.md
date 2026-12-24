@@ -7,6 +7,7 @@ Each file is a resized copy of `https://images.unsplash.com/photo-<id>`:
 | File | Unsplash photo id |
 | --- | --- |
 | `about-plans.jpg` | `1503387762-592deb58ef4e` |
+| `plans-table.webp` (crop of `about-plans`) | `1503387762-592deb58ef4e` |
 | `bathroom.jpg` | `1584622650111-993a426fbf0a` |
 | `construction-site.jpg` | `1541888946425-d81bb19240f5` |
 | `founder-hardhat.jpg` | `1621905252507-b35492cc74b4` |

@@ -285,48 +285,50 @@ export const HubDepth = ({ slug }) => {
     if (!blocks) return null;
     return (
         <div className="hub-depth">
-            <h2 className="font-display">{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
-            <p className="mt-4 text-sm leading-relaxed text-neutral-600">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
-            <div className="key-facts mt-6 border-2 border-[var(--navy)] bg-[var(--paper)] p-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-[var(--bronze)]">Key facts</p>
+            <h2 className="t-h2">{openers[slug]?.[0] || 'What does Florida change about this work?'}</h2>
+            <p className="t-body mt-4">{openers[slug]?.[1] || 'The rules below are the ones that change a remodel in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota.'}</p>
+            <div className="panel mt-6">
+                <p className="t-label">Key facts</p>
                 <dl className="mt-3 grid gap-4 sm:grid-cols-2">
                     {facts[slug].map(([term, text]) => (
                         <div key={term}>
-                            <dt className="font-display text-sm font-bold uppercase">{term}</dt>
-                            <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</dd>
+                            <dt className="t-label">{term}</dt>
+                            <dd className="t-body mt-1">{text}</dd>
                         </div>
                     ))}
                 </dl>
             </div>
             {blocks.map(([title, ...paras]) => (
                 <div key={title}>
-                    <h2 className="font-display">{title.endsWith('?') ? title : `${title}?`}</h2>
-                    {paras.map((p) => <p key={p.slice(0, 40)} className="mt-4 text-sm leading-relaxed text-neutral-700">{p}</p>)}
+                    <h2 className="t-h2">{title.endsWith('?') ? title : `${title}?`}</h2>
+                    {paras.map((p) => <p key={p.slice(0, 40)} className="t-body mt-4">{p}</p>)}
                 </div>
             ))}
-            <h2 className="font-display">What are the steps?</h2>
+            <h2 className="t-h2">What are the steps?</h2>
             <ol className="mt-4 space-y-4">
                 {steps[slug].map(([title, text], i) => (
-                    <li key={title} className="border-t-2 border-[var(--navy)] pt-3">
-                        <p className="font-display text-sm font-bold uppercase tracking-widest text-[var(--bronze)]">0{i + 1}</p>
-                        <h3 className="font-display mt-1 text-xl font-bold uppercase">{title}</h3>
-                        <p className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</p>
+                    <li key={title} className="flex gap-5 border-t border-neutral-300 pt-5">
+                        <span className="step-num shrink">{i + 1}</span>
+                        <div>
+                            <h3 className="t-h4">{title}</h3>
+                            <p className="t-body mt-1">{text}</p>
+                        </div>
                     </li>
                 ))}
             </ol>
-            <h2 className="font-display">What changes the cost?</h2>
+            <h2 className="t-h2">What changes the cost?</h2>
             <dl className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                 {costs[slug].map(([term, text]) => (
                     <div key={term} className="py-4">
-                        <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                        <dd className="mt-1 text-sm leading-relaxed text-neutral-700">{text}</dd>
+                        <dt className="t-h4">{term}</dt>
+                        <dd className="t-body mt-1">{text}</dd>
                     </div>
                 ))}
             </dl>
-            <h2 className="font-display">Which pages are related?</h2>
+            <h2 className="t-h2">Which pages are related?</h2>
             <ul className="mt-4 flex flex-wrap gap-2">
                 {links[slug].map(([to, label]) => (
-                    <li key={to}><Link className="inline-block border border-neutral-300 px-3 py-2 text-xs font-bold uppercase tracking-widest" to={to}>{label}</Link></li>
+                    <li key={to}><Link className="chip" to={to}>{label}</Link></li>
                 ))}
             </ul>
         </div>

@@ -159,7 +159,7 @@ const LocalServicePage = () => {
                             <ol>
                                 {essay.steps.map((step, index) => (
                                     <li key={step.title}>
-                                        <span className="n">0{index + 1}</span>
+                                        <span className="n">{index + 1}</span>
                                         <h3>{step.title}</h3>
                                         <p>{step.text}</p>
                                     </li>
@@ -189,7 +189,7 @@ const LocalServicePage = () => {
                     <aside className="city-aside">
                         <GetEstimateCTA heading="Get an Estimate" text={`Two-year workmanship warranty. Written price for ${trade.name} in ${city.name}.`} />
                         <div>
-                            <p className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">Same trade nearby</p>
+                            <p className="t-label">Same trade nearby</p>
                             <ul className="mt-3 space-y-2">
                                 {nearbyShown.map((c) => (
                                     <li key={c.slug}>
@@ -199,7 +199,7 @@ const LocalServicePage = () => {
                             </ul>
                         </div>
                         <div>
-                            <p className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">Other trades in {city.name}</p>
+                            <p className="t-label">Other trades in {city.name}</p>
                             <ul className="mt-3 space-y-2">
                                 {otherTrades.map((t) => (
                                     <li key={t.slug}>
@@ -223,13 +223,13 @@ export const LocalCityLinks = ({ slug }) => {
     if (!trade) return null;
     return (
         <>
-            <h3 className="font-display mt-12 text-2xl font-bold uppercase">{trade.name} by city</h3>
-            <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+            <h3 className="t-h3 mt-12">{trade.name} by city</h3>
+            <ul className="link-list mt-4">
                 {tradePageCities.map((c) => (
                     <li key={c.slug}>
-                        <Link to={`/services/${slug}/${c.slug}/`} className="group flex items-center justify-between border border-neutral-200 px-4 py-3 text-sm font-semibold hover:border-[hsl(var(--brand))]">
+                        <Link to={`/services/${slug}/${c.slug}/`} className="link-row">
                             {trade.name} in {c.name}
-                            <ArrowRight className="h-4 w-4 text-neutral-400 group-hover:text-[hsl(var(--brand))]" />
+                            <ArrowRight className="link-row-arrow" />
                         </Link>
                     </li>
                 ))}

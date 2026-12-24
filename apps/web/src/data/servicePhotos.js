@@ -107,7 +107,7 @@ export const servicePhotos = {
     },
     'general-contracting': {
         lead: {
-            src: '/images/about-plans.webp',
+            src: '/images/plans-table.webp',
             alt: 'Drawings spread on a table, the pre-construction set a Florida general contractor prices before a remodel starts.',
             w: 1600,
             h: 1000,

@@ -10,17 +10,17 @@ const BrandsSection = ({ slug, title }) => {
 
     return (
         <>
-            <h3 className="font-display mt-12 text-2xl font-bold uppercase">Brands we install</h3>
-            <p className="mt-3 text-sm leading-relaxed text-neutral-600">
+            <h3 className="t-h3 mt-12">Brands we install</h3>
+            <p className="t-body mt-3">
                 These are the {lowerTitle(title)} brands we install most often in the Tampa Bay and Sarasota region.
             </p>
             <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                 {groups.map(([category, names]) => (
                     <div key={category} className="py-4">
-                        <dt className="font-display text-sm font-bold uppercase tracking-wide text-neutral-500">{category}</dt>
+                        <dt className="t-label">{category}</dt>
                         <dd className="mt-2 flex flex-wrap gap-2">
                             {names.map((name) => (
-                                <span key={name} className="border border-neutral-300 px-3 py-1 text-sm font-semibold text-[hsl(var(--ink))]">
+                                <span key={name} className="chip">
                                     {name}
                                 </span>
                             ))}

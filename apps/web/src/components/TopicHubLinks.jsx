@@ -8,13 +8,13 @@ const TopicHubLinks = ({ id, heading }) => {
     if (!group) return null;
     return (
         <>
-            <h3 className="font-display mt-12 text-2xl font-bold uppercase">{heading || group.heading}</h3>
-            <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+            <h3 className="t-h3 mt-12">{heading || group.heading}</h3>
+            <ul className="link-list mt-4">
                 {group.links.map((item) => (
                     <li key={item.to} className="min-w-0">
-                        <Link to={item.to} className="group flex min-w-0 items-center justify-between gap-3 border border-neutral-200 px-4 py-3 text-sm font-semibold hover:border-[hsl(var(--brand))]">
+                        <Link to={item.to} className="link-row min-w-0">
                             <span className="min-w-0 break-words">{item.label}</span>
-                            <ArrowRight className="h-4 w-4 shrink-0 text-neutral-400 group-hover:text-[hsl(var(--brand))]" />
+                            <ArrowRight className="link-row-arrow" />
                         </Link>
                     </li>
                 ))}
@@ -28,13 +28,13 @@ export const CityTopicLinks = ({ citySlug }) => {
     if (!links?.length) return null;
     return (
         <>
-            <h3 className="font-display mt-12 text-2xl font-bold uppercase">Local project pages</h3>
-            <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+            <h3 className="t-h3 mt-12">Local project pages</h3>
+            <ul className="link-list mt-4">
                 {links.map((item) => (
                     <li key={item.to} className="min-w-0">
-                        <Link to={item.to} className="group flex min-w-0 items-center justify-between gap-3 border border-neutral-200 px-4 py-3 text-sm font-semibold hover:border-[hsl(var(--brand))]">
+                        <Link to={item.to} className="link-row min-w-0">
                             <span className="min-w-0 break-words">{item.label}</span>
-                            <ArrowRight className="h-4 w-4 shrink-0 text-neutral-400 group-hover:text-[hsl(var(--brand))]" />
+                            <ArrowRight className="link-row-arrow" />
                         </Link>
                     </li>
                 ))}

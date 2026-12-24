@@ -5,8 +5,8 @@ import { LocalCityLinks } from '@/pages/LocalServicePage';
 import { brandSchemaFor } from '@/data/brands';
 import { serviceHubGraph } from '@/data/schema';
 import { Link } from 'react-router-dom';
-import { Check, Clock, Droplets, FileCheck, Layers, Ruler, ShieldCheck, Wrench } from 'lucide-react';
-import SiteLayout, { CtaBand, Eyebrow, PageHero, Section } from '@/components/SiteLayout';
+import { Check, Droplets, FileCheck, Layers, Ruler, Wrench } from 'lucide-react';
+import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import TopicHubLinks from '@/components/TopicHubLinks';
 import { company } from '@/data/site';
@@ -145,11 +145,10 @@ const BathroomRemodelingPage = () => (
             <AnswerBlock slug="bathroom-remodeling" />
             <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
                 <div>
-                    <Eyebrow>Overview</Eyebrow>
-                    <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">
+                    <h2 className="t-h2">
                         A bathroom built to stay dry, code-compliant and usable for decades
                     </h2>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
+                    <div className="t-body mt-4 space-y-4">
                         <p>
                             Bathrooms fail at the waterproofing, not at the tile. A full bathroom remodel touches
                             demolition, rough plumbing, electrical, waterproofing, tile setting, cabinetry, stone and
@@ -166,8 +165,8 @@ const BathroomRemodelingPage = () => (
                     </div>
                     <LeadPhoto slug="bathroom-remodeling" />
 
-                    <div className="mt-8 border-l-2 border-[hsl(var(--brand))] bg-neutral-50 p-5">
-                        <p className="text-sm font-bold uppercase tracking-widest text-neutral-500">At a glance</p>
+                    <div className="panel mt-8">
+                        <p className="t-label">At a glance</p>
                         <dl className="mt-3 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
                             <div>
                                 <dt className="font-semibold text-neutral-800">Typical timeline</dt>
@@ -188,41 +187,36 @@ const BathroomRemodelingPage = () => (
                         </dl>
                     </div>
 
-                    <h3 className="font-display mt-10 text-2xl font-bold uppercase">What a bathroom remodel includes</h3>
+                    <h3 className="t-h3 mt-10">What a bathroom remodel includes</h3>
                     <ul className="mt-4 grid gap-3 sm:grid-cols-2">
                         {scope.map((item) => (
-                            <li key={item} className="flex gap-2 border border-neutral-200 p-3 text-sm text-neutral-700">
-                                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />
+                            <li key={item} className="check-item">
+                                <Check className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true" />
                                 {item}
                             </li>
                         ))}
                     </ul>
 
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Our bathroom remodeling process</h3>
+                    <h3 className="t-h3 mt-12">Our bathroom remodeling process</h3>
                     <ol className="mt-6 grid gap-6 sm:grid-cols-2">
-                        {processSteps.map(({ icon: Icon, title, text }, i) => (
-                            <li key={title} className="border-t-2 border-[hsl(var(--brand))] pt-4">
-                                <div className="flex items-center gap-3">
-                                    <Icon className="h-5 w-5 text-[hsl(var(--brand))]" strokeWidth={2} />
-                                    <span className="font-display text-sm font-bold uppercase tracking-widest text-neutral-500">
-                                        Step 0{i + 1}
-                                    </span>
-                                </div>
-                                <h4 className="font-display mt-2 text-lg font-bold uppercase">{title}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{text}</p>
+                        {processSteps.map(({ title, text }, i) => (
+                            <li key={title} className="border-t border-neutral-300 pt-4">
+                                <span className="step-num">{i + 1}</span>
+                                <h4 className="t-h4 mt-2">{title}</h4>
+                                <p className="t-body mt-2">{text}</p>
                             </li>
                         ))}
                     </ol>
 
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">What affects the cost of a bathroom remodel</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
+                    <h3 className="t-h3 mt-12">What affects the cost of a bathroom remodel</h3>
+                    <p className="t-body mt-3">
                         A bathroom estimate is the pan, the valve, the slab, and the finish. Those lines are how you compare a bath bid.
                     </p>
                     <dl className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
                         {costFactors.map(([term, desc]) => (
                             <div key={term} className="py-5">
-                                <dt className="font-display text-lg font-bold uppercase">{term}</dt>
-                                <dd className="mt-2 text-sm leading-relaxed text-neutral-600">{desc}</dd>
+                                <dt className="t-h4">{term}</dt>
+                                <dd className="t-body mt-2">{desc}</dd>
                             </div>
                         ))}
                     </dl>
@@ -234,13 +228,13 @@ const BathroomRemodelingPage = () => (
 
                     <TopicHubLinks id="bathroom" />
 
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Related services</h3>
+                    <h3 className="t-h3 mt-12">Related services</h3>
                     <div className="mt-4 flex flex-wrap gap-2">
                         {relatedServices.map((s) => (
                             <Link
                                 key={s.slug}
                                 to={`/services/${s.slug}`}
-                                className="border border-neutral-300 px-4 py-2 text-xs font-bold uppercase tracking-widest hover:border-[hsl(var(--brand))] hover:text-[hsl(var(--brand))]"
+                                className="chip"
                             >
                                 {s.label}
                             </Link>
@@ -249,33 +243,33 @@ const BathroomRemodelingPage = () => (
 
                     <PhotoStrip slug="bathroom-remodeling" />
                     <HubDepth slug="bathroom-remodeling" />
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Questions we get asked</h3>
+                    <h3 className="t-h3 mt-12">Questions we get asked</h3>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                         {faqs.map(([q, a]) => (
                             <div key={q} className="py-5">
-                                <h4 className="font-display text-lg font-bold uppercase">{q}</h4>
-                                <p className="mt-2 text-sm leading-relaxed text-neutral-600">{a}</p>
+                                <h4 className="t-h4">{q}</h4>
+                                <p className="t-body mt-2">{a}</p>
                             </div>
                         ))}
                     </div>
 
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Plan your bathroom project</h3>
-                    <div className="mt-4 space-y-4 leading-relaxed text-neutral-600">
+                    <h3 className="t-h3 mt-12">Plan your bathroom project</h3>
+                    <div className="t-body mt-4 space-y-4">
                         <p>
                             A bathroom visit records the pan, the valve, and the fan, then comes back as a line-item proposal.{' '}
-                            <Link to="/quote/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Ask for the bathroom proposal</Link>.
+                            <Link to="/quote/" className="link">Ask for the bathroom proposal</Link>.
                         </p>
                     </div>
 
-                    <h3 className="font-display mt-12 text-2xl font-bold uppercase">Where we build bathrooms</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600">
+                    <h3 className="t-h3 mt-12">Where we build bathrooms</h3>
+                    <p className="t-body mt-3">
                         We remodel bathrooms across the Tampa Bay and Sarasota region, including{' '}
-                        <Link to="/areas-we-serve/hillsborough/tampa/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Tampa</Link>,{' '}
-                        <Link to="/areas-we-serve/pinellas/st-petersburg/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">St. Petersburg</Link>,{' '}
-                        <Link to="/areas-we-serve/pasco/wesley-chapel/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Wesley Chapel</Link>,{' '}
-                        <Link to="/areas-we-serve/sarasota/sarasota/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Sarasota</Link>{' '}
+                        <Link to="/areas-we-serve/hillsborough/tampa/" className="link">Tampa</Link>,{' '}
+                        <Link to="/areas-we-serve/pinellas/st-petersburg/" className="link">St. Petersburg</Link>,{' '}
+                        <Link to="/areas-we-serve/pasco/wesley-chapel/" className="link">Wesley Chapel</Link>,{' '}
+                        <Link to="/areas-we-serve/sarasota/sarasota/" className="link">Sarasota</Link>{' '}
                         and{' '}
-                        <Link to="/areas-we-serve/manatee/bradenton/" className="font-semibold underline decoration-[hsl(var(--brand))] underline-offset-2 hover:text-[hsl(var(--brand))]">Bradenton</Link>.{' '}
+                        <Link to="/areas-we-serve/manatee/bradenton/" className="link">Bradenton</Link>.{' '}
                     </p>
                 </div>
 

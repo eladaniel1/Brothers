@@ -130,7 +130,7 @@ const Numbered = ({ items }) => (
     <ol className="mt-4 space-y-3">
         {items.map((it, i) => (
             <li key={i} className="flex gap-3 leading-relaxed text-neutral-600">
-                <span className="font-display font-bold text-[hsl(var(--brand))]">{i + 1}.</span>
+                <span className="t-label">{i + 1}.</span>
                 <span>{it}</span>
             </li>
         ))}
@@ -159,15 +159,15 @@ const Fema50PercentRuleGuidePage = () => (
             <div className="mx-auto max-w-[44rem]">
                 <p className="text-lg leading-relaxed text-neutral-700">{intro1}</p>
                 <p className="mt-5 text-lg leading-relaxed text-neutral-700">{intro2}</p>
-                <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-neutral-500">Last reviewed October 2026</p>
+                <p className="t-label mt-4">Last reviewed October 2026</p>
 
                 <nav className="mt-10 border border-neutral-200 bg-neutral-50 p-6" aria-label="Table of contents">
-                    <p className="font-display text-sm font-bold uppercase tracking-widest text-[hsl(var(--ink))]">On this page</p>
+                    <p className="t-label">On this page</p>
                     <ol className="mt-3 space-y-2">
                         {toc.map((item, i) => (
                             <li key={item.id} className="flex gap-3 text-sm">
-                                <span className="font-semibold text-[hsl(var(--brand))]">{String(i + 1).padStart(2, '0')}</span>
-                                <a href={`#${item.id}`} className="text-neutral-700 underline decoration-neutral-300 underline-offset-2 hover:text-[hsl(var(--brand))] hover:decoration-[hsl(var(--brand))]">
+                                <span className="font-semibold text-[hsl(var(--brand))]">{i + 1}</span>
+                                <a href={`#${item.id}`} className="link">
                                     {item.label}
                                 </a>
                             </li>
@@ -176,9 +176,9 @@ const Fema50PercentRuleGuidePage = () => (
                 </nav>
 
                 <section id="what-the-50-rule-is" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">What the 50% rule is</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">The rule comes from the National Flood Insurance Program (NFIP). Florida cities and counties that take part in the NFIP enforce it through their floodplain ordinances and the Florida Building Code. Your local building department, through its floodplain administrator, decides whether your project is a substantial improvement.</p>
-                    <p className="mt-4 leading-relaxed text-neutral-600">Two terms come up again and again:</p>
+                    <h2 className="t-h2">What the 50% rule is</h2>
+                    <p className="t-body mt-4">The rule comes from the National Flood Insurance Program (NFIP). Florida cities and counties that take part in the NFIP enforce it through their floodplain ordinances and the Florida Building Code. Your local building department, through its floodplain administrator, decides whether your project is a substantial improvement.</p>
+                    <p className="t-body mt-4">Two terms come up again and again:</p>
                     <ul className="mt-4 space-y-3">
                         {terms.map(([term, def]) => (
                             <Bullet key={term}>
@@ -189,77 +189,77 @@ const Fema50PercentRuleGuidePage = () => (
                 </section>
 
                 <section id="does-the-rule-apply-to-your-home" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">Does the rule apply to your home?</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">The rule applies to homes in a Special Flood Hazard Area. These are the zones on the FEMA flood map that begin with A or V, such as AE or VE. Homes in X zones generally aren&apos;t subject to it, but your city or county can set stricter rules, so confirm with your building department.</p>
-                    <p className="mt-4 leading-relaxed text-neutral-600">To check your home:</p>
+                    <h2 className="t-h2">Does the rule apply to your home?</h2>
+                    <p className="t-body mt-4">The rule applies to homes in a Special Flood Hazard Area. These are the zones on the FEMA flood map that begin with A or V, such as AE or VE. Homes in X zones generally aren&apos;t subject to it, but your city or county can set stricter rules, so confirm with your building department.</p>
+                    <p className="t-body mt-4">To check your home:</p>
                     <Numbered items={checkHome} />
                 </section>
 
                 <section id="how-the-50-is-calculated" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">How the 50% is calculated</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">The calculation is simple: the cost of the improvement divided by the market value of the structure before work starts. If the result is 50% or more, the project is a substantial improvement.</p>
+                    <h2 className="t-h2">How the 50% is calculated</h2>
+                    <p className="t-body mt-4">The calculation is simple: the cost of the improvement divided by the market value of the structure before work starts. If the result is 50% or more, the project is a substantial improvement.</p>
 
-                    <h3 className="font-display mt-8 text-xl font-bold text-[hsl(var(--ink))]">What counts toward the cost</h3>
+                    <h3 className="t-h4 mt-8">What counts toward the cost</h3>
                     <ul className="mt-4 space-y-3">
                         {costCounts.map((item) => <Bullet key={item}>{item}</Bullet>)}
                     </ul>
 
-                    <h3 className="font-display mt-8 text-xl font-bold text-[hsl(var(--ink))]">What usually doesn&apos;t count</h3>
+                    <h3 className="t-h4 mt-8">What usually doesn&apos;t count</h3>
                     <ul className="mt-4 space-y-3">
                         {costExcludes.map((item) => <Bullet key={item}>{item}</Bullet>)}
                     </ul>
 
-                    <h3 className="font-display mt-8 text-xl font-bold text-[hsl(var(--ink))]">How market value is set</h3>
-                    <p className="mt-4 leading-relaxed text-neutral-600">Market value means the structure only, not the land and not what you paid for the house. Communities accept different sources, often an independent appraisal or an adjusted value from the county property appraiser. Ask your building department which source it accepts before you pay for an appraisal.</p>
+                    <h3 className="t-h4 mt-8">How market value is set</h3>
+                    <p className="t-body mt-4">Market value means the structure only, not the land and not what you paid for the house. Communities accept different sources, often an independent appraisal or an adjusted value from the county property appraiser. Ask your building department which source it accepts before you pay for an appraisal.</p>
 
-                    <h3 className="font-display mt-8 text-xl font-bold text-[hsl(var(--ink))]">A worked example</h3>
-                    <p className="mt-4 leading-relaxed text-neutral-600">Say the house, not the lot, has a market value of $320,000. Half of that is $160,000. A kitchen remodel, two bathroom remodels and a small addition priced at $175,000 comes to about 55%, so it is a substantial improvement. If the scope is reduced to $150,000, it comes to about 47% and is not. These figures show how the math works. They are not pricing.</p>
+                    <h3 className="t-h4 mt-8">A worked example</h3>
+                    <p className="t-body mt-4">Say the house, not the lot, has a market value of $320,000. Half of that is $160,000. A kitchen remodel, two bathroom remodels and a small addition priced at $175,000 comes to about 55%, so it is a substantial improvement. If the scope is reduced to $150,000, it comes to about 47% and is not. These figures show how the math works. They are not pricing.</p>
                 </section>
 
                 <section id="what-happens-if-your-project-is-a-substantial-improvement" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">What happens if your project is a substantial improvement</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">The entire building has to be brought up to current floodplain requirements. That usually means:</p>
+                    <h2 className="t-h2">What happens if your project is a substantial improvement</h2>
+                    <p className="t-body mt-4">The entire building has to be brought up to current floodplain requirements. That usually means:</p>
                     <ul className="mt-4 space-y-3">
                         {substantialMeans.map((item) => <Bullet key={item}>{item}</Bullet>)}
                     </ul>
-                    <p className="mt-4 leading-relaxed text-neutral-600">For many older Florida homes built of concrete block on a slab, elevating the house costs more than the remodel itself. In practice, the decision is often about scope.</p>
+                    <p className="t-body mt-4">For many older Florida homes built of concrete block on a slab, elevating the house costs more than the remodel itself. In practice, the decision is often about scope.</p>
                 </section>
 
                 <section id="watch-for-cumulative-rules" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">Watch for cumulative rules</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">Some Florida communities add up improvements over a set number of years instead of looking at one permit at a time. Where that applies, a kitchen remodel finished a few years ago can count toward today&apos;s 50%. Ask your building department whether it uses a cumulative period before you set your budget.</p>
+                    <h2 className="t-h2">Watch for cumulative rules</h2>
+                    <p className="t-body mt-4">Some Florida communities add up improvements over a set number of years instead of looking at one permit at a time. Where that applies, a kitchen remodel finished a few years ago can count toward today&apos;s 50%. Ask your building department whether it uses a cumulative period before you set your budget.</p>
                 </section>
 
                 <section id="how-to-plan-a-remodel-around-the-rule" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">How to plan a remodel around the rule</h2>
+                    <h2 className="t-h2">How to plan a remodel around the rule</h2>
                     <Numbered items={planSteps} />
                 </section>
 
                 <section id="how-brothers-remodelers-handles-the-50-rule" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">How Brothers Remodelers handles the 50% rule</h2>
-                    <p className="mt-4 leading-relaxed text-neutral-600">During pre-construction we check your flood zone, ask for your Elevation Certificate if you have one, and price the work line by line. You can see where your project falls against the 50% threshold before anything is permitted. If your project is a substantial improvement, we tell you before you commit and set out your options. The rule comes up most often in coastal Pinellas, Manatee and Sarasota counties.</p>
+                    <h2 className="t-h2">How Brothers Remodelers handles the 50% rule</h2>
+                    <p className="t-body mt-4">During pre-construction we check your flood zone, ask for your Elevation Certificate if you have one, and price the work line by line. You can see where your project falls against the 50% threshold before anything is permitted. If your project is a substantial improvement, we tell you before you commit and set out your options. The rule comes up most often in coastal Pinellas, Manatee and Sarasota counties.</p>
                     <div className="mt-5 flex flex-col gap-2 text-sm">
-                        <Link to="/services/home-additions/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">home additions</Link>
-                        <Link to="/services/general-contracting/" className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">whole-home remodeling and general contracting</Link>
+                        <Link to="/services/home-additions/" className="link">home additions</Link>
+                        <Link to="/services/general-contracting/" className="link">whole-home remodeling and general contracting</Link>
                     </div>
                 </section>
 
                 <section id="faq" className="mt-12 scroll-mt-28">
-                    <h2 className="font-display text-2xl font-bold text-[hsl(var(--ink))] md:text-3xl">FAQ</h2>
+                    <h2 className="t-h2">FAQ</h2>
                     <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
                         {faqs.map((f) => (
                             <div key={f.q} className="py-5">
-                                <h3 className="font-display text-lg font-bold text-[hsl(var(--ink))]">{f.q}</h3>
-                                <p className="mt-2 leading-relaxed text-neutral-600">{f.a}</p>
+                                <h3 className="t-h4">{f.q}</h3>
+                                <p className="t-body mt-2">{f.a}</p>
                             </div>
                         ))}
                     </div>
                 </section>
 
-                <div className="mt-14 bg-[hsl(var(--brand))] p-8 md:p-10">
-                    <h2 className="font-display text-2xl font-bold uppercase text-[hsl(var(--brand-foreground))] md:text-3xl">Find out where your project stands</h2>
-                    <p className="mt-3 max-w-xl leading-relaxed text-[hsl(var(--brand-foreground))]/85">Send us your address and what you&apos;re planning. We&apos;ll check your flood zone and tell you whether the 50% rule is likely to affect your remodel.</p>
-                    <Link to="/quote/" className="mt-6 inline-flex min-h-[44px] items-center bg-[hsl(var(--ink))] px-6 text-sm font-bold uppercase tracking-wide text-white transition-transform hover:-translate-y-px active:translate-y-0">
+                <div className="bg-navy mt-14 p-8 md:p-10">
+                    <h2 className="t-h2">Find out where your project stands</h2>
+                    <p className="t-body mt-3 max-w-xl">Send us your address and what you&apos;re planning. We&apos;ll check your flood zone and tell you whether the 50% rule is likely to affect your remodel.</p>
+                    <Link to="/quote/" className="btn btn-primary mt-6">
                         Request a Free Quote
                     </Link>
                 </div>

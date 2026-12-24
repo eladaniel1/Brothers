@@ -25,10 +25,20 @@ export const legalName = 'Republic Renovations Inc';
 
 export const heroImage = '/images/hero-carpenter.webp';
 export const kitchenImage = '/images/kitchen.webp';
-export const founderImage = '/images/about-plans.webp';
+export const founderImage = '/images/plans-table.webp';
 export const concreteImage = '/images/construction-site.webp';
 export const brownstoneImage = '/images/whole-home.webp';
 export const officeImage = '/images/office.webp';
+
+// One house photo per county, used by the county page and its city pages.
+const countyImages = {
+    hillsborough: '/images/odessa-house.webp',
+    pinellas: '/images/garage-palms.webp',
+    pasco: '/images/service-garage-doors.webp',
+    sarasota: '/images/palms-drive.webp',
+    manatee: '/images/palm-entry.webp',
+};
+export const cityImage = (countySlug) => countyImages[countySlug] || countyImages.hillsborough;
 
 import { additionalServices } from './additionalServices';
 import { tradeServices } from './tradeServices';
@@ -156,7 +166,7 @@ export const areas = [
         city: 'Hillsborough County',
         region: 'Hillsborough County, FL',
         blurb: 'Residential remodeling and general contracting services throughout Hillsborough County, Florida. We help homeowners with kitchen remodeling, bathroom remodeling, home additions, whole-home remodeling, concrete services, and general contracting projects.',
-        image: kitchenImage,
+        image: countyImages.hillsborough,
         neighborhoods: ['Tampa', 'Brandon', 'Riverview', 'Westchase', 'Lutz', 'Odessa', 'FishHawk / Lithia', 'Mango', 'Lake Magdalene', 'Temple Terrace', 'Carrollwood / Northdale', "Town 'n' Country", 'Seffner', 'Gibsonton', 'Citrus Park', 'Valrico / Bloomingdale', 'Thonotosassa', 'Apollo Beach', 'Keystone', 'Dover', 'Ruskin', 'Plant City', 'Sun City Center', 'Wimauma', 'Balm'],
         notes: 'From Tampa’s historic bungalows in Seminole Heights to the growing subdivisions of Riverview, Westchase and FishHawk, Hillsborough County housing ranges from 1920s block construction to brand-new builds. As a Hillsborough County remodeling contractor, we coordinate city of Tampa and unincorporated-county permitting, wind-rated glazing and the flood-zone foundation details that come with Tampa Bay living. Tampa home remodeling clients get the same written scope we use in every county we serve.',
     },
@@ -165,7 +175,7 @@ export const areas = [
         city: 'Pinellas County',
         region: 'Pinellas County, FL',
         blurb: 'Home remodels, kitchen and bath renovations, additions and concrete work across St. Petersburg, Clearwater, Largo, Palm Harbor and the Pinellas beach communities.',
-        image: officeImage,
+        image: countyImages.pinellas,
         neighborhoods: ['St. Petersburg', 'Clearwater', 'Largo', 'Palm Harbor', 'Pinellas Park', 'Dunedin', 'Tarpon Springs', 'Safety Harbor', 'Seminole', 'Treasure Island', 'St. Pete Beach', 'Madeira Beach', 'Gulfport', 'South Pasadena', 'Indian Rocks Beach', 'Indian Shores', 'Clearwater Beach', 'Tierra Verde', 'Oldsmar', 'East Lake', 'Kenneth City', 'Belleair'],
         notes: 'Pinellas County spans dense older housing stock in St. Petersburg and Clearwater to barrier-island homes from Treasure Island to Clearwater Beach. We plan around flood-zone elevation requirements, wind-rated glazing and the access and parking rules that come with barrier-island work.',
     },
@@ -174,7 +184,7 @@ export const areas = [
         city: 'Pasco County',
         region: 'Pasco County, FL',
         blurb: 'Residential remodeling and general contracting services throughout Pasco County, from Wesley Chapel and Land O\' Lakes to New Port Richey and Zephyrhills.',
-        image: concreteImage,
+        image: countyImages.pasco,
         neighborhoods: ['Wesley Chapel', "Land O' Lakes", 'Trinity', 'New Port Richey', 'Zephyrhills', 'Holiday', 'San Antonio', 'Port Richey'],
         notes: 'Pasco County is one of the fastest-growing counties in the region. We coordinate Pasco County and municipal permitting, and tailor foundation and drainage details for both older Gulf-coast homes and new subdivision builds.',
     },
@@ -183,7 +193,7 @@ export const areas = [
         city: 'Sarasota County',
         region: 'Sarasota County, FL',
         blurb: 'Whole-home renovations, kitchen and bath remodels, additions and concrete work across Sarasota, Venice, North Port, Siesta Key and Lakewood Ranch.',
-        image: brownstoneImage,
+        image: countyImages.sarasota,
         neighborhoods: ['Sarasota', 'Venice', 'North Port', 'Siesta Key', 'Longboat Key', 'Lakewood Ranch', 'Osprey', 'Nokomis', 'Englewood', 'Fruitville', 'Bee Ridge', 'University Park', 'Laurel', 'South Venice', 'Lido Key', 'Warm Mineral Springs'],
         notes: 'Sarasota County projects often move through HOA architectural review and coastal construction rules, especially on the keys. We file correctly the first time and keep boards comfortable.',
     },
@@ -192,7 +202,7 @@ export const areas = [
         city: 'Manatee County',
         region: 'Manatee County, FL',
         blurb: 'Home remodels, kitchen and bath renovations, additions and concrete work across Bradenton, Palmetto, Parrish, Ellenton and Anna Maria Island.',
-        image: heroImage,
+        image: countyImages.manatee,
         neighborhoods: ['Bradenton', 'Lakewood Ranch', 'Palmetto', 'Parrish', 'Ellenton', 'Bradenton Beach', 'Holmes Beach', 'Anna Maria', 'Cortez', 'Myakka City'],
         notes: 'Manatee County mixes 1950s-era Bradenton housing with rapid growth in Parrish and Lakewood Ranch. We tailor assemblies for coastal exposure on Anna Maria Island and inland humidity alike.',
     },

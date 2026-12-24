@@ -25,14 +25,14 @@ const Rich = ({ parts }) => {
         if (typeof part === 'string') return <React.Fragment key={index}>{part}</React.Fragment>;
         if (part.href) {
             return (
-                <a key={index} href={part.href} className="font-semibold underline decoration-neutral-300 underline-offset-2 hover:text-[hsl(var(--brand))]" rel="noopener noreferrer">
+                <a key={index} href={part.href} className="link" rel="noopener noreferrer">
                     {part.t}
                 </a>
             );
         }
         const to = part.to.endsWith('/') ? part.to : `${part.to}/`;
         return (
-            <Link key={index} to={to} className="font-semibold text-[hsl(var(--ink))] underline decoration-[hsl(var(--brand))] underline-offset-4 hover:text-[hsl(var(--brand))]">
+            <Link key={index} to={to} className="link">
                 {part.t}
             </Link>
         );
@@ -40,12 +40,12 @@ const Rich = ({ parts }) => {
 };
 
 const LinkGrid = ({ links }) => (
-    <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+    <ul className="link-list mt-4">
         {links.map((item) => (
             <li key={item.to} className="min-w-0">
-                <Link to={item.to} className="group flex min-w-0 items-center justify-between gap-3 border border-neutral-200 px-4 py-3 text-sm font-semibold hover:border-[hsl(var(--brand))]">
+                <Link to={item.to} className="link-row min-w-0">
                     <span className="min-w-0 break-words">{item.label}</span>
-                    <ArrowRight className="h-4 w-4 shrink-0 text-neutral-400 group-hover:text-[hsl(var(--brand))]" />
+                    <ArrowRight className="link-row-arrow" />
                 </Link>
             </li>
         ))}
@@ -57,9 +57,9 @@ const DataTable = ({ table }) => (
         <div className="grid gap-3 md:hidden">
             {table.rows.map((row) => (
                 <article key={row[0]} className="min-w-0 border border-neutral-200 p-4">
-                    <h3 className="font-display break-words text-lg font-bold uppercase">{row[0]}</h3>
+                    <h3 className="t-h4 break-words">{row[0]}</h3>
                     {row.slice(1).map((cell, index) => (
-                        <p key={table.columns[index + 1]} className="mt-2 text-sm leading-relaxed text-neutral-700">
+                        <p key={table.columns[index + 1]} className="t-body mt-2">
                             <span className="font-semibold text-neutral-900">{table.columns[index + 1]}. </span>
                             {cell}
                         </p>
@@ -68,12 +68,12 @@ const DataTable = ({ table }) => (
             ))}
         </div>
         <div className="hidden max-w-full overflow-x-auto md:block">
-            <table className="w-full table-fixed border-collapse text-left text-sm">
+            <table className="w-full table-auto border-collapse text-left text-sm">
                 <caption className="sr-only">{table.caption}</caption>
                 <thead className="bg-neutral-50">
                     <tr>
                         {table.columns.map((column) => (
-                            <th key={column} scope="col" className="border-b border-neutral-200 px-3 py-3 font-display text-xs font-bold uppercase tracking-wide text-neutral-700">{column}</th>
+                            <th key={column} scope="col" className="t-label border-b border-neutral-200 px-3 py-3">{column}</th>
                         ))}
                     </tr>
                 </thead>
@@ -96,7 +96,7 @@ const DataTable = ({ table }) => (
 const Blocks = ({ blocks }) => blocks.map((block, index) => {
     if (block.p) {
         return (
-            <p key={index} id={block.id} className="mt-4 break-words leading-relaxed text-neutral-700">
+            <p key={index} id={block.id} className="t-body mt-4 break-words">
                 <Rich parts={block.p} />
             </p>
         );
@@ -105,7 +105,7 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
         return (
             <ul key={index} className="mt-4 space-y-3">
                 {block.ul.map((item) => (
-                    <li key={item} className="flex gap-3 break-words leading-relaxed text-neutral-700">
+                    <li key={item} className="t-body flex gap-3 break-words">
                         <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[hsl(var(--brand))]" />
                         <span>{item}</span>
                     </li>
@@ -118,10 +118,10 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
             <div key={index} className="mt-6 grid gap-4 md:grid-cols-2">
                 {block.cards.map((card) => (
                     <article key={card.name} className="flex min-w-0 flex-col border border-neutral-200 p-4">
-                        <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--brand))]">{card.tag}</p>
-                        <h3 className="font-display mt-2 break-words text-lg font-bold uppercase">{card.name}</h3>
-                        <p className="mt-2 text-sm leading-relaxed text-neutral-700">{card.fact}</p>
-                        <p className="mt-3 text-sm leading-relaxed text-neutral-600">{card.note}</p>
+                        <p className="t-label">{card.tag}</p>
+                        <h3 className="t-h4 mt-2 break-words">{card.name}</h3>
+                        <p className="t-body mt-2">{card.fact}</p>
+                        <p className="t-body mt-3">{card.note}</p>
                     </article>
                 ))}
             </div>
@@ -140,7 +140,7 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
                     loading="lazy"
                     className="aspect-[3/2] w-full max-w-full object-cover"
                 />
-                {fig.caption ? <figcaption className="mt-2 break-words text-sm leading-relaxed text-neutral-600">{fig.caption}</figcaption> : null}
+                {fig.caption ? <figcaption className="t-body mt-2 break-words">{fig.caption}</figcaption> : null}
             </figure>
         );
     }
@@ -148,8 +148,8 @@ const Blocks = ({ blocks }) => blocks.map((block, index) => {
         return (
             <ul key={index} className="mt-4 space-y-2">
                 {block.sources.map((source) => (
-                    <li key={source.href} className="min-w-0 break-words text-sm leading-relaxed">
-                        <a href={source.href} className="font-semibold underline decoration-neutral-300 underline-offset-2 hover:text-[hsl(var(--brand))]" rel="noopener noreferrer">
+                    <li key={source.href} className="t-body min-w-0 break-words">
+                        <a href={source.href} className="link" rel="noopener noreferrer">
                             {source.label}
                         </a>
                     </li>
@@ -268,9 +268,9 @@ const TopicPage = () => {
             />
             <Section>
                 <p className="text-sm font-semibold text-neutral-700">Licensed Florida Certified General Contractor, CGC1542451</p>
-                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">Active Florida DBPR license CGC1542451 for Republic Renovations Inc, doing business as Brothers Remodelers.</p>
-                {page.bylineNote ? <p className="mt-2 max-w-3xl text-sm leading-relaxed text-neutral-600">{page.bylineNote}</p> : null}
-                {page.hero ? <p className="mt-4 max-w-3xl break-words leading-relaxed text-neutral-700">{page.hero}</p> : null}
+                <p className="t-body mt-2 max-w-3xl">Active Florida DBPR license CGC1542451 for Republic Renovations Inc, doing business as Brothers Remodelers.</p>
+                {page.bylineNote ? <p className="t-body mt-2 max-w-3xl">{page.bylineNote}</p> : null}
+                {page.hero ? <p className="t-body mt-4 max-w-3xl break-words">{page.hero}</p> : null}
                 {page.photo ? (
                     <img
                         src={page.photo}
@@ -284,22 +284,22 @@ const TopicPage = () => {
                 {page.stats?.length ? (
                     <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                         {page.stats.map((stat) => (
-                            <div key={stat.label} className="min-w-0 border border-neutral-200 bg-[var(--cream)] p-4">
-                                <p className="font-display break-words text-[1.7rem] font-bold leading-none text-[var(--navy)]">{stat.num}</p>
-                                <p className="mt-2 text-xs font-semibold uppercase leading-snug tracking-wide text-neutral-600">{stat.label}</p>
+                            <div key={stat.label} className="min-w-0 border border-neutral-200 bg-neutral-50 p-5">
+                                <p className="t-h3 break-words">{stat.num}</p>
+                                <p className="mt-2 text-sm text-neutral-600">{stat.label}</p>
                             </div>
                         ))}
                     </div>
                 ) : null}
                 {page.sections.map((section) => (
-                    <section key={section.h2} id={section.id} className="mt-12 scroll-mt-28">
-                        <h2 className="font-display break-words text-3xl font-bold uppercase md:text-4xl">{section.h2}</h2>
-                        <Blocks blocks={section.blocks} />
+                    <section key={section.h2} id={section.id} className="topic-sec scroll-mt-28">
+                        <h2 className="t-h3 break-words">{section.h2}</h2>
+                        <div className="min-w-0"><Blocks blocks={section.blocks} /></div>
                     </section>
                 ))}
             </Section>
-            <section id="quote" className="bg-[var(--paper)]">
-                <div className="wrap py-6 lg:py-7">
+            <section id="quote" className="bg-tint">
+                <div className="wrap py-14 lg:py-20">
                     <QuoteForm
                         variant="tight"
                         defaultService={page.serviceName}
@@ -308,35 +308,34 @@ const TopicPage = () => {
                         budgetOptions={budgetForPath(page.path)}
                         aside={(
                             <>
-                                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--bronze)]">Free estimate</p>
-                                <h2 className="font-display mt-1 break-words font-bold uppercase text-[#111]" style={{ fontSize: '1.7rem', lineHeight: 1.02 }}>{page.quoteHeading}</h2>
-                                <p className="mt-2 break-words text-sm leading-snug text-neutral-700">{page.quoteText}</p>
-                                <dl className="mt-3 grid gap-2 border-y border-neutral-300 py-2.5 sm:grid-cols-3">
+                                <h2 className="t-h2 break-words">{page.quoteHeading}</h2>
+                                <p className="lead mt-4 break-words">{page.quoteText}</p>
+                                <dl className="mt-8 grid gap-4 border-y border-neutral-300 py-5 sm:grid-cols-3">
                                     <div>
-                                        <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">License</dt>
-                                        <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">{company.licenseNumber}</dd>
+                                        <dt className="t-label">License</dt>
+                                        <dd className="t-h4">{company.licenseNumber}</dd>
                                     </div>
                                     <div>
-                                        <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Warranty</dt>
-                                        <dd className="font-display text-lg font-bold leading-none text-[var(--navy)]">2-year workmanship</dd>
+                                        <dt className="t-label">Warranty</dt>
+                                        <dd className="t-h4">2-year workmanship</dd>
                                     </div>
                                     <div>
-                                        <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">Call</dt>
-                                        <dd className="font-display text-lg font-bold leading-none">
+                                        <dt className="t-label">Call</dt>
+                                        <dd className="t-h4">
                                             <a className="text-[var(--navy)]" href={company.phoneHref}>{company.phone}</a>
                                         </dd>
                                     </div>
                                 </dl>
-                                <ul className="mt-2.5 space-y-1.5">
+                                <ul className="mt-6 space-y-3">
                                     {[
                                         'Measure on site, then a written scope',
                                         'Line-item written proposal',
                                         'Changes are written change orders before the work',
                                     ].map((item) => (
-                                        <li key={item} className="flex items-start gap-2 text-sm leading-snug text-neutral-800">
-                                            <svg viewBox="0 0 16 16" className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true">
-                                                <rect width="16" height="16" fill="#0f223d" />
-                                                <path d="M3.5 8.2 6.4 11l6.1-6.2" fill="none" stroke="#F3EEE4" strokeWidth="1.8" />
+                                        <li key={item} className="flex items-start gap-3 text-neutral-700">
+                                            <svg viewBox="0 0 16 16" className="mt-1.5 h-4 w-4 shrink-0" aria-hidden="true">
+                                                <rect width="16" height="16" fill="#0B1F4A" />
+                                                <path d="M3.5 8.2 6.4 11l6.1-6.2" fill="none" stroke="#fff" strokeWidth="1.8" />
                                             </svg>
                                             <span>{item}</span>
                                         </li>
@@ -348,28 +347,30 @@ const TopicPage = () => {
                 </div>
             </section>
             <Section>
-                <h2 className="font-display break-words text-3xl font-bold uppercase md:text-4xl">Where we work</h2>
-                <p className="mt-4 max-w-3xl leading-relaxed text-neutral-700">
+                <h2 className="t-h2 break-words">Where we work</h2>
+                <p className="t-body mt-4 max-w-3xl">
                     Brothers Remodelers serves Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties. The office is at {company.address}.
                 </p>
                 <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
                     {areas.map((area) => (
                         <Link key={area.slug} to={`/areas-we-serve/${area.slug}/`} className="min-w-0 border border-neutral-200 p-4 hover:border-[hsl(var(--brand))]">
-                            <h3 className="font-display break-words text-lg font-bold uppercase">{area.city.replace(' County', '')}</h3>
-                            <p className="mt-2 text-sm leading-relaxed text-neutral-600">{area.neighborhoods.slice(0, 4).join(', ')}</p>
+                            <h3 className="t-h4 break-words">{area.city.replace(' County', '')}</h3>
+                            <p className="t-body mt-2">{area.neighborhoods.slice(0, 4).join(', ')}</p>
                         </Link>
                     ))}
                 </div>
-                <h2 className="font-display mt-12 break-words text-3xl font-bold uppercase md:text-4xl">Questions homeowners ask</h2>
-                <div className="mt-4 divide-y divide-neutral-200 border-y border-neutral-200">
+                <section className="topic-sec">
+                <h2 className="t-h3 break-words">Questions homeowners ask</h2>
+                <div className="min-w-0 divide-y divide-neutral-200 border-b border-neutral-200">
                     {page.faqs.map((faq) => (
-                        <div key={faq.q} className="py-5">
-                            <h3 className="font-display break-words text-lg font-bold uppercase">{faq.q}</h3>
-                            <p className="mt-2 break-words text-sm leading-relaxed text-neutral-700">{faq.a}</p>
+                        <div key={faq.q} className="py-5 first:pt-0">
+                            <h3 className="t-h4 break-words">{faq.q}</h3>
+                            <p className="t-body mt-2 break-words">{faq.a}</p>
                         </div>
                     ))}
                 </div>
-                <h2 className="font-display mt-12 break-words text-3xl font-bold uppercase md:text-4xl">Related pages</h2>
+                </section>
+                <h2 className="t-h2 mt-12 break-words">Related pages</h2>
                 <LinkGrid links={page.related} />
             </Section>
             <CtaBand heading={page.cta} />
