@@ -21,6 +21,7 @@ const byPath = {
     '/guides/walk-in-tub-cost-florida/': mid,
     '/guides/whole-house-generator-cost-florida/': mid,
     '/guides/foundation-repair-cost-florida/': mid,
+    '/guides/florida-room-vs-sunroom-vs-lanai/': mid,
     '/guides/inground-pool-cost-florida/': major,
     '/services/accessory-dwelling-units/in-law-suites/': major,
     '/services/kitchen-remodeling/cabinet-installation/': mid,

@@ -402,6 +402,7 @@ export const servicePages = [
             { label: 'Outdoor kitchens', to: '/services/outdoor-kitchens/' },
             { label: 'Hurricane impact window installation', to: '/services/windows/impact-windows/' },
             { label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/' },
+            { label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/' },
         ],
     },
     {

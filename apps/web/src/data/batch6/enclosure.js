@@ -113,6 +113,7 @@ export const enclosurePage = {
     ],
     related: [
         { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
+        { label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/' },
         { label: 'Pools', to: '/services/pools/' },
         { label: 'Inground pool cost', to: '/guides/inground-pool-cost-florida/' },
         { label: 'Paver patios', to: '/services/driveways/paver-patios/' },

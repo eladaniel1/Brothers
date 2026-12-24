@@ -7,8 +7,11 @@
 // Invoked from the package.json `build` script and apps/web/vercel.json.
 import path from 'node:path';
 import fs from 'node:fs/promises';
-import { existsSync, statSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { createServer } from 'vite';
+
+// Pages with a noindex tag stay crawlable but are left out of the sitemap.
+const NOINDEX_ROUTES = new Set(['/sitemap', '/projects', '/reviews']);
 
 const root = process.cwd();
 // PRERENDER_OUT_DIR lets a host build into its own folder (Vercel uses apps/web/dist).
@@ -165,67 +168,29 @@ try {
     }
 
     // ---- sitemap.xml ----
-    // Generated from the same route list used for prerendering, so every live
-    // page is listed. Every URL uses a trailing slash (the homepage keeps its
+    // Generated from the same route list used for prerendering, minus the pages
+    // that carry a noindex tag. Every URL uses a trailing slash (the homepage keeps its
     // single slash) so it matches the canonical tag exactly.
-    // lastmod is derived from the mtime of the source file(s) that produce each
-    // route's content — not today's date for every entry. No changefreq/priority.
+    // lastmod is the page's own content date. Pages without one omit it, because
+    // a build-time date would claim every page changed on every deploy.
     try {
-        const routeSourceFiles = (route) => {
-            const files = [];
-            if (route === '/') {
-                files.push('src/pages/HomePage.jsx', 'src/components/Seo.jsx');
-            } else if (route === '/services/kitchen-remodeling') {
-                files.push('src/pages/KitchenRemodelingPage.jsx');
-            } else if (route === '/services/bathroom-remodeling') {
-                files.push('src/pages/BathroomRemodelingPage.jsx');
-            } else if (route === '/services/general-contracting') {
-                files.push('src/pages/GeneralContractingPage.jsx');
-            } else if (route === '/services/home-additions') {
-                files.push('src/pages/HomeAdditionsPage.jsx');
-            } else if (route.startsWith('/guides/kitchen-remodel-cost') || route.startsWith('/guides/bathroom-remodel-cost') || route.startsWith('/services/cabinet-refacing') || route.startsWith('/services/outdoor-kitchens') || route.startsWith('/services/sunrooms-lanais') || route.startsWith('/services/garage-conversions') || route.startsWith('/services/whole-home-remodeling') || route.startsWith('/services/windows/impact-windows') || route.startsWith('/services/home-additions/tampa') || route.startsWith('/services/home-additions/st-petersburg') || route.startsWith('/services/kitchen-remodeling/venice') || route.startsWith('/services/kitchen-remodeling/palm-harbor') || route.startsWith('/services/bathroom-remodeling/venice') || route.startsWith('/services/accessory-dwelling-units/tampa') || route.startsWith('/services/stucco/tampa') || route.startsWith('/services/flooring/tampa') || route.startsWith('/services/painting/tampa') || route.startsWith('/services/bathroom-remodeling/tub-to-shower') || route.startsWith('/services/bathroom-remodeling/walk-in')) {
-                files.push('src/pages/TopicPage.jsx', 'src/data/topicPages.js');
-            } else if (route.startsWith('/services/bathroom-remodeling/bathtub-replacement') || route.startsWith('/guides/driveway-cost-florida') || route.startsWith('/guides/epoxy-garage-floor-cost-florida') || route.startsWith('/guides/ac-replacement-cost-florida') || route.startsWith('/guides/walk-in-tub-cost-florida')) {
-                files.push('src/pages/TopicPage.jsx', 'src/data/topicPages.js');
-            } else if (/^\/services\/[^/]+\/[^/]+$/.test(route)) {
-                files.push('src/pages/LocalServicePage.jsx', 'src/data/localTrades.js', 'src/data/localCities.js');
-            } else if (route === '/services' || route.startsWith('/services/')) {
-                files.push('src/pages/Pages.jsx', 'src/data/site.js');
-            } else if (route === '/areas-we-serve' || /^\/areas-we-serve\/(hillsborough|pinellas|pasco|sarasota|manatee)$/.test(route)) {
-                files.push('src/pages/Pages.jsx', 'src/data/site.js');
-            } else if (route === '/areas-we-serve/hillsborough/tampa') {
-                files.push('src/pages/TampaPage.jsx');
-            } else if (route === '/areas-we-serve/hillsborough/brandon') {
-                files.push('src/pages/BrandonPage.jsx');
-            } else if (route.startsWith('/areas-we-serve/hillsborough/')) {
-                files.push('src/pages/HillsboroughCityPage.jsx', 'src/data/cities.js');
-            } else if (route.startsWith('/areas-we-serve/')) {
-                files.push('src/pages/CityPage.jsx', 'src/data/allCities.js');
-            } else if (route.startsWith('/guides/')) {
-                files.push('src/pages/Fema50PercentRuleGuidePage.jsx', 'src/pages/RemodelingPermitsGuidePage.jsx', 'src/pages/RemodelingCostGuidePage.jsx');
-            } else {
-                files.push('src/pages/Pages.jsx');
-            }
-            return files;
-        };
+        const { getTopicPage } = await vite.ssrLoadModule('/src/data/topicPages.js');
+        const { LAST_UPDATED_ISO } = await vite.ssrLoadModule('/src/data/essays/index.js');
+        const { localTrades } = await vite.ssrLoadModule('/src/data/localTrades.js');
+        const { tradePageCities } = await vite.ssrLoadModule('/src/data/localCities.js');
+        const tradeCityRoutes = new Set(localTrades.flatMap((trade) => tradePageCities.map((city) => `/services/${trade.slug}/${city.slug}`)));
 
         const lastmodFor = (route) => {
-            const files = routeSourceFiles(route);
-            let max = 0;
-            for (const rel of files) {
-                try {
-                    const st = statSync(path.join(root, rel));
-                    if (st.mtimeMs > max) max = st.mtimeMs;
-                } catch { /* ignore missing */ }
-            }
-            if (!max) return new Date().toISOString().slice(0, 10);
-            return new Date(max).toISOString().slice(0, 10);
+            const topic = getTopicPage(route);
+            if (topic?.date) return topic.date;
+            if (tradeCityRoutes.has(route)) return LAST_UPDATED_ISO;
+            return null;
         };
 
-        const sitemapEntries = routes.filter((route) => route !== '/sitemap').map((route) => {
+        const sitemapEntries = routes.filter((route) => !NOINDEX_ROUTES.has(route)).map((route) => {
             const url = route === '/' ? 'https://brothersremodelers.com/' : `https://brothersremodelers.com${route.endsWith('/') ? route : `${route}/`}`;
             const lastmod = lastmodFor(route);
-            return `  <url><loc>${url}</loc><lastmod>${lastmod}</lastmod></url>`;
+            return `  <url><loc>${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`;
         });
 
         const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries.join('\n')}\n</urlset>\n`;

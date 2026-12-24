@@ -6,7 +6,7 @@ import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout'
 import GetEstimateCTA from '@/components/GetEstimateCTA';
 import { brandSchemaFor } from '@/data/brands';
 import { CONTRACTOR_ID, ORGANIZATION_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
-import { LAST_UPDATED, getCityEssay } from '@/data/essays';
+import { LAST_UPDATED, LAST_UPDATED_ISO, getCityEssay } from '@/data/essays';
 import { getLocalCity, isTradePageCity, tradePageCities } from '@/data/localCities';
 import { getLocalTrade, localTrades } from '@/data/localTrades';
 import { company, services } from '@/data/site';
@@ -54,7 +54,7 @@ const LocalServicePage = () => {
                 url,
                 name: essay.title,
                 description: essay.description,
-                dateModified: '2026-11-19',
+                dateModified: LAST_UPDATED_ISO,
                 isPartOf: { '@id': WEBSITE_ID },
                 about: { '@id': `${url}#service` },
                 publisher: { '@id': ORGANIZATION_ID },

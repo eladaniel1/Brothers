@@ -22,10 +22,11 @@ import { TradeCopy } from '@/components/TradeCopy';
 import { cityPageByNeighborhood } from '@/data/cities';
 import { neighborhoodToCity } from '@/data/allCities';
 
-const Meta = ({ title, description }) => (
+const Meta = ({ title, description, noindex = false }) => (
     <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
+        {noindex && <meta name="robots" content="noindex, follow" />}
     </Helmet>
 );
 
@@ -641,6 +642,7 @@ export const AboutPage = () => (
                 ))}
             </ul>
             <p>We work with top vendors and installers we trust, and you'll always know who's responsible for your job and how to reach them.</p>
+            <p>Read <Link className="font-semibold underline" to="/process/">how a job runs from first visit to walkthrough</Link>, see <Link className="font-semibold underline" to="/faq/">answers to common questions</Link>, or look at <Link className="font-semibold underline" to="/careers/">open roles with us</Link>.</p>
         </div></section>
 
         <section className="sec about-area"><div className="wrap">
@@ -684,7 +686,7 @@ export const ProcessPage = () => (
 
 export const ProjectsPage = () => (
     <SiteLayout>
-        <Meta title="Projects | Brothers Remodelers" description="Project photos from Brothers Remodelers will be published when they can be verified. Request an estimate in the meantime." />
+        <Meta noindex title="Projects | Brothers Remodelers" description="Project photos from Brothers Remodelers will be published when they can be verified. Request an estimate in the meantime." />
         <PageHero title="Projects" subtitle="Call or send the estimate form and we will talk through the job." image="/images/kitchen.webp" crumbs={[{ label: 'Projects' }]} />
         <CtaBand />
     </SiteLayout>
@@ -692,7 +694,7 @@ export const ProjectsPage = () => (
 
 export const ReviewsPage = () => (
     <SiteLayout>
-        <Meta title="Reviews | Brothers Remodelers" description="Brothers Remodelers does not publish reviews it cannot link to a public source. Request an estimate instead." />
+        <Meta noindex title="Reviews | Brothers Remodelers" description="Brothers Remodelers does not publish reviews it cannot link to a public source. Request an estimate instead." />
         <PageHero title="Reviews" subtitle="Call or send the estimate form and we will talk through the job." image="/images/kitchen.webp" crumbs={[{ label: 'Reviews' }]} />
         <CtaBand />
     </SiteLayout>
@@ -1057,7 +1059,7 @@ export const PrivacyPage = () => (
             <Prose>
                 <p>We collect only the details you submit through our quote and contact forms: name, email, phone, project location and project description. We use them to prepare your estimate and to contact you about your project.</p>
                 <p>We do not sell or rent your information. We share it only with team members and trade partners who need it to price or perform your work.</p>
-                <p>To request deletion of your information, email <a className="font-semibold underline" href={`mailto:${company.email}`}>{company.email}</a>.</p>
+                <p>To request deletion of your information, email <a className="font-semibold underline" href={`mailto:${company.email}`}>{company.email}</a>. Use of this website is covered by our <Link className="font-semibold underline" to="/terms/">terms of service</Link>.</p>
                 <h2 id="information-we-collect" className="!mt-10 text-3xl font-bold leading-tight">Information we collect and how we use it</h2>
                 <p>We collect the name, phone, email, ZIP or project location, and project details you submit. We use that information only to contact you about your request, schedule estimates, and provide our services. We do not sell, rent, or trade your personal information, and we do not share your phone number or text-messaging consent with third parties or affiliates for their marketing.</p>
                 <h2 id="calls-and-text-messages" className="!mt-10 text-3xl font-bold leading-tight">Calls and text messages</h2>
