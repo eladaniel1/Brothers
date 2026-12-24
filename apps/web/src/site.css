@@ -125,15 +125,6 @@
   .h-chapter ul{margin-bottom:30px;border-top:1px solid var(--rule)}
   .h-chapter li a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;color:var(--navy)}
   .h-chapter li a:hover{color:var(--red)}
-  .h-license{background:var(--sand);color:var(--ink);padding-block:96px 100px}
-  .h-license h2{font-size:40px}
-  .h-license-num{margin:18px 0 44px;font-size:min(13.6vw,196px);line-height:.95;font-weight:800;letter-spacing:-.055em;margin-left:-.05em;white-space:nowrap;color:var(--navy)}
-  .h-license-foot{display:grid;grid-template-columns:4fr 8fr;gap:72px}
-  .h-license .lead,.h-license dd{color:#3E4757}
-  .h-license dl{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-  .h-license dl > div{padding-top:16px;border-top:1px solid var(--sand-rule)}
-  .h-license dt{color:var(--navy);font-size:20px;font-weight:700;margin-bottom:6px}
-  .h-license dd{font-size:16px;line-height:1.5}
   .h-all{padding-block:96px;background:var(--navy);color:var(--on-navy)}
   .h-all :is(h2,h3){color:#fff}
   .h-all .directory{margin-top:48px}
@@ -151,6 +142,12 @@
   .h-process li h3{font-size:30px}
   .h-process li p{margin-top:8px;font-size:18px;color:var(--slate)}
   .h-cost{padding-block:var(--sec);background:var(--tint)}
+  .h-terms{background:var(--sand);padding-block:var(--sec)}
+  .h-terms h2{font-size:52px;line-height:1.04;letter-spacing:-.028em}
+  .h-terms ul{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+  .h-terms li{padding-top:24px;border-top:3px solid var(--navy)}
+  .h-terms h3{font-size:30px;letter-spacing:-.015em}
+  .h-terms li p{margin-top:10px;font-size:18px;color:#3E4757}
   .h-guides{display:grid;grid-template-columns:repeat(3,1fr);gap:0 var(--gap);margin-top:56px}
   .h-guides li{padding:22px 0 26px;border-top:1px solid var(--rule)}
   .h-guides p{margin-top:4px;font-size:16px;line-height:1.5;color:var(--slate)}
@@ -512,7 +509,7 @@
     .h-hero h1{font-size:60px}
     .h-chapter h3,.h-process h2,.h-cost h2,.h-areas h2,.h-all h2{font-size:42px}
     .h-chapter-photo img{height:540px}
-    .h-process,.h-license-foot{gap:48px}
+    .h-process{gap:48px}
   }
   @media (max-width:1020px){
     .glance{grid-template-columns:1fr 1fr;gap:24px 32px}
@@ -523,7 +520,7 @@
     .scope-list{grid-template-columns:1fr 1fr}
     .hub > .svc-gallery .svc-photo{height:360px}
     .h-chapters{gap:72px;padding-block:84px}
-    .h-chapter,.h-chapter:nth-of-type(even),.h-license-foot,.h-process,.h-areas{grid-template-columns:minmax(0,1fr)}
+    .h-chapter,.h-chapter:nth-of-type(even),.h-process,.h-areas{grid-template-columns:minmax(0,1fr)}
     .h-chapter:nth-of-type(even) .h-chapter-photo{order:0}
     .h-chapter .h-chapter-copy,.h-chapter:nth-of-type(even) .h-chapter-copy{padding:28px var(--pad) 0}
     .h-chapter-photo img{height:440px}
@@ -573,17 +570,16 @@
     .h-hero{align-items:flex-end;min-height:min(640px,86vh)}
     .h-hero-photo img{object-position:58% 50%}
     .h-hero-photo::after{background:linear-gradient(180deg,rgba(8,23,54,0) 0,rgba(8,23,54,.72) 38%,rgba(8,23,54,.94) 100%)}
+    .h-terms ul,.h-guides{grid-template-columns:minmax(0,1fr)}
+    .h-terms h2{font-size:31px}
+    .h-terms h3{font-size:24px}
+    .h-terms ul{gap:28px;margin-top:30px}
     .h-hero-copy{padding:190px 0 40px}
     .h-hero h1{font-size:43px}
     .h-hero .lead{margin:18px 0 26px}
     .h-chapters{gap:56px;padding-block:60px}
     .h-chapter-photo img{height:290px}
     .h-chapter h3,.h-process h2,.h-cost h2,.h-areas h2,.h-all h2{font-size:36px}
-    .h-license{padding-block:60px}
-    .h-license h2{font-size:28px}
-    .h-license-num{margin-block:14px 28px}
-    .h-license dl,.h-guides{grid-template-columns:minmax(0,1fr)}
-    .h-license dl{gap:20px}
     .h-all{padding-block:60px}
     .h-process li{grid-template-columns:64px 1fr;padding:24px 0}
     .h-process li > span{font-size:56px}

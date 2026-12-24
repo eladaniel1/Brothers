@@ -152,7 +152,7 @@ const Header = () => {
         <>
             <div className="util">
                 <div className="wrap">
-                    <span>Florida Certified General Contractor <a href={LICENSE_URL}>{company.licenseNumber}</a></span>
+                    <span>Serving Tampa Bay and Sarasota</span>
                     <span>{company.hours}</span>
                     <a href={`mailto:${company.email}`}>{company.email}</a>
                 </div>

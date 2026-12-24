@@ -14,7 +14,7 @@ const EstimateBand = ({ heading = 'Get a written price', text, ...form }) => (
                         <h2 className="t-h2 break-words">{heading}</h2>
                         <p className="lead mt-5 break-words">{text}</p>
                         <dl className="hub-proof">
-                            <div><dt>License</dt><dd>{company.licenseNumber}</dd></div>
+                            <div><dt>Contractor</dt><dd>State certified</dd></div>
                             <div><dt>Workmanship warranty</dt><dd>Two years</dd></div>
                             <div><dt>Call</dt><dd><a href={company.phoneHref}>{company.phone}</a></dd></div>
                             <div><dt>Hours</dt><dd>{company.hours}</dd></div>

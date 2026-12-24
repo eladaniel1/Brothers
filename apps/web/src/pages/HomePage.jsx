@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
-import SiteLayout, { CtaBand, LICENSE_URL } from '@/components/SiteLayout';
+import SiteLayout, { CtaBand } from '@/components/SiteLayout';
 import { FaqColumns } from '@/components/HubBlocks';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
 import { company } from '@/data/site';
@@ -67,12 +67,12 @@ const guides = [
 ];
 
 const faqs = [
-    ['Are you a licensed contractor?', 'Yes. Licensed Florida Certified General Contractor, CGC1542451. Verify it on the Florida DBPR license search at myfloridalicense.com.'],
     ['Which areas do you serve?', 'Hillsborough, Pinellas, Pasco, Manatee and Sarasota counties. Our office is at 13542 N Florida Ave, Tampa, FL 33613.'],
     ['Do you pull the permits?', 'Yes. We prepare and file the permit applications with your city or county and schedule the inspections the job needs.'],
     ['Will I get a written contract?', 'Yes. Every job has a written contract with the scope of work, the price and the payment schedule. If something changes, it goes on a signed change order before the work is done.'],
     ['Can I finance my project?', 'Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval.'],
     ['How do I get an estimate?', 'Call (855) 445-2551 or send the estimate form. We set up a visit to see the space, then send you a written proposal.'],
+    ['Are you a licensed contractor?', 'Yes. Licensed Florida Certified General Contractor, CGC1542451. Verify it on the Florida DBPR license search at myfloridalicense.com.'],
 ];
 
 const HomePage = () => (
@@ -128,17 +128,13 @@ const HomePage = () => (
             ))}
         </section>
 
-        <section className="h-license"><div className="wrap">
-            <h2>Look us up before you call us.</h2>
-            <p className="h-license-num"><a href={LICENSE_URL}>{company.licenseNumber}</a></p>
-            <div className="h-license-foot">
-                <p className="lead">That is our Florida Certified General Contractor license. Type it into the <a className="link" href={LICENSE_URL}>state license search</a> and read the record yourself.</p>
-                <dl>
-                    <div><dt>Two-year warranty</dt><dd>On our workmanship, on top of the manufacturer’s coverage.</dd></div>
-                    <div><dt>Itemized price</dt><dd>A line-item scope you can compare against any other bid.</dd></div>
-                    <div><dt>Signed changes</dt><dd>Any change is written and priced before the work is done.</dd></div>
-                </dl>
-            </div>
+        <section className="h-terms"><div className="wrap">
+            <h2>What you get in writing</h2>
+            <ul>
+                <li><h3>Two-year warranty</h3><p>On our workmanship, on top of the manufacturer’s coverage.</p></li>
+                <li><h3>Itemized price</h3><p>A line-item scope you can compare against any other bid.</p></li>
+                <li><h3>Signed changes</h3><p>Any change is written and priced before the work is done.</p></li>
+            </ul>
         </div></section>
 
         <section className="h-all"><div className="wrap">
