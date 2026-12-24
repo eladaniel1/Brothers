@@ -5,8 +5,10 @@ import { FaqColumns } from '@/components/HubBlocks';
 import SiteLayout, { PageHero } from '@/components/SiteLayout';
 import Seo from '@/components/Seo';
 import { company } from '@/data/site';
+import { BUSINESS_IMAGE, ORGANIZATION_ID } from '@/data/schema';
 
-const today = new Date().toISOString().slice(0, 10);
+const DATE_PUBLISHED = '2026-10-28';
+const DATE_MODIFIED = '2026-12-11';
 
 const ORG_URL = 'https://brothersremodelers.com/';
 const GUIDE_URL = 'https://brothersremodelers.com/guides/remodeling-cost-tampa-bay/';
@@ -64,10 +66,11 @@ const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'What Affects Remodeling Costs in Tampa Bay & Sarasota',
-    datePublished: today,
-    dateModified: today,
-    author: { '@type': 'Organization', name: 'Brothers Remodelers', url: ORG_URL },
-    publisher: { '@type': 'Organization', name: 'Brothers Remodelers', url: ORG_URL },
+    datePublished: DATE_PUBLISHED,
+    dateModified: DATE_MODIFIED,
+    image: BUSINESS_IMAGE,
+    author: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Brothers Remodelers', url: ORG_URL },
+    publisher: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Brothers Remodelers', url: ORG_URL },
     mainEntityOfPage: { '@type': 'WebPage', '@id': GUIDE_URL },
 };
 

@@ -268,8 +268,6 @@ export const nav = [
         children: [
             { label: 'About Us', to: '/about' },
             { label: 'Our Process', to: '/process' },
-            { label: 'Projects', to: '/projects' },
-            { label: 'Reviews', to: '/reviews' },
             { label: 'Safety & Insurance', to: '/safety' },
             { label: 'Financing', to: '/financing' },
             { label: 'Careers', to: '/careers' },

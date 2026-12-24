@@ -116,7 +116,8 @@ const KitchenRemodelingPage = () => (
                 <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
             </Helmet>
         )}
-        title="Kitchen Remodeling"
+        title="Kitchen Remodeling in Tampa Bay & Sarasota"
+        crumb="Kitchen Remodeling"
         subtitle="Full kitchen rebuilds — relocated plumbing, custom cabinetry, stone counters and lighting — managed from permit to final inspection by one licensed Florida contractor."
         image={kitchenImage}
         heading="A kitchen built around how you actually cook"

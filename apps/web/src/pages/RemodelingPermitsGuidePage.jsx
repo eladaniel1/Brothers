@@ -5,8 +5,10 @@ import { FaqColumns } from '@/components/HubBlocks';
 import SiteLayout, { PageHero } from '@/components/SiteLayout';
 import Seo from '@/components/Seo';
 import { company } from '@/data/site';
+import { BUSINESS_IMAGE, ORGANIZATION_ID } from '@/data/schema';
 
-const today = new Date().toISOString().slice(0, 10);
+const DATE_PUBLISHED = '2026-10-28';
+const DATE_MODIFIED = '2026-11-29';
 
 const ORG_URL = 'https://brothersremodelers.com/';
 const GUIDE_URL = 'https://brothersremodelers.com/guides/remodeling-permits-tampa-bay-sarasota/';
@@ -83,10 +85,11 @@ const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Remodeling Permits in Tampa Bay & Sarasota: City or County?',
-    datePublished: today,
-    dateModified: today,
-    author: { '@type': 'Organization', name: 'Brothers Remodelers', url: ORG_URL },
-    publisher: { '@type': 'Organization', name: 'Brothers Remodelers', url: ORG_URL },
+    datePublished: DATE_PUBLISHED,
+    dateModified: DATE_MODIFIED,
+    image: BUSINESS_IMAGE,
+    author: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Brothers Remodelers', url: ORG_URL },
+    publisher: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Brothers Remodelers', url: ORG_URL },
     mainEntityOfPage: { '@type': 'WebPage', '@id': GUIDE_URL },
 };
 
@@ -130,7 +133,7 @@ const Numbered = ({ items }) => (
 const RemodelingPermitsGuidePage = () => (
     <SiteLayout>
         <Helmet>
-            <title>Remodeling Permits in Tampa Bay & Sarasota: City or County? | Brothers Remodelers</title>
+            <title>Remodeling Permits in Tampa Bay & Sarasota | Brothers Remodelers</title>
             <meta name="description" content="Who issues your remodeling permit depends on whether your home is inside city limits. How to check, county by county, across Tampa Bay and Sarasota." />
             <link rel="canonical" href={GUIDE_URL} />
             <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
@@ -138,7 +141,7 @@ const RemodelingPermitsGuidePage = () => (
             <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         </Helmet>
         <Seo
-            title="Remodeling Permits in Tampa Bay & Sarasota: City or County? | Brothers Remodelers"
+            title="Remodeling Permits in Tampa Bay & Sarasota | Brothers Remodelers"
             description="Who issues your remodeling permit depends on whether your home is inside city limits. How to check, county by county, across Tampa Bay and Sarasota."
             url={GUIDE_URL}
             siteName={company.name}

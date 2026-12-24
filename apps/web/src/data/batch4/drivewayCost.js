@@ -18,6 +18,7 @@ import {
     TAMPA_TTM,
     byline,
 } from './sources.js';
+import { PRICES_CHECKED, drivewayPrices } from '../marketPrices.js';
 
 const sources = [
     { href: TAMPA_INSPECT, label: 'City of Tampa residential inspection list, driveway apron and sidewalks' },
@@ -42,9 +43,10 @@ export const drivewayCostPage = {
     path: '/guides/driveway-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Driveway Cost in Florida: Concrete vs Pavers for Tampa Bay & Sarasota',
-    metaTitle: 'Driveway Cost in Tampa Bay & Sarasota: Concrete vs Pavers | Brothers Remodelers',
-    metaDescription: 'Concrete, paver, and asphalt driveway cost drivers in Tampa Bay and Sarasota, including right-of-way aprons. The written proposal is the price.',
+    metaTitle: 'Concrete vs Paver Driveway Cost in Tampa Bay | Brothers Remodelers',
+    metaDescription: 'Concrete driveways in Tampa average $16.30 per square foot in published prices. Compare paver costs, street apron rules and permits in Tampa Bay.',
     serviceType: 'Driveway replacement',
     serviceName: 'Driveways',
     defaultCity: 'Hillsborough County',
@@ -58,16 +60,16 @@ export const drivewayCostPage = {
     ],
     hero: 'A pricing guide for poured concrete, pavers, and asphalt on lots in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. The apron in the public right of way is not the same slab as the parking pad.',
     byline,
-    bylineNote: 'This page does not publish a price per square foot. No table we trust turns a short Clearwater apron and a Lakewood Ranch motor court into one number. The written proposal is the price. The install scope lives on the driveways service.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does a driveway cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the line-item proposal after the lot is measured. A driveway in Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota is two surfaces that get priced apart: the apron in the public right of way, and the pad on your lot. In the City of Tampa, apron forms are inspected at 6 inches minimum, the subgrade is compacted and density tested, and reinforcement is not allowed in that apron or in the sidewalk. The city’s right-of-way review is quoted at about 12 to 15 business days, and a flare cannot start closer than 1 foot from the extended side property line at the edge of pavement. Other cities and counties write their own apron rules. Concrete, pavers, and asphalt then diverge on base, joints, and how the surface lives with sandy soil, tree roots, and summer rain. Brothers Remodelers coordinates the project under CGC1542451. The workmanship warranty is two years.',
+    answer: 'A concrete driveway in Tampa averages $16.30 per square foot in published prices, or about $8,148 for 500 square feet. Concrete pavers in Florida run $12 to $25 per square foot, or about $6,000 to $12,500 for the same size. Demolition, drainage and the apron at the street can add to that. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: '6 in', label: 'Minimum City of Tampa driveway apron thickness at the pre-pour inspection' },
+        { num: '$16.30 / sq ft', label: 'Published Tampa average for a concrete driveway' },
         { num: '1 ft', label: 'Minimum residential flare setback from the side line, at the pavement, in Tampa' },
         { num: '12–15 days', label: 'City of Tampa’s stated right-of-way permit review, not a construction duration' },
-        { num: 'Written bid', label: 'The only local price. This page does not invent a square-foot rate' },
     ],
     sections: [
+        drivewayPrices,
         {
             h2: 'Concrete, pavers, and asphalt are not one product',
             blocks: [
@@ -148,7 +150,7 @@ export const drivewayCostPage = {
     quoteText: 'Tell us the city and whether the apron at the street is part of the work. We measure, check the right-of-way rules for that desk, and send a line-item proposal that separates the apron, the pad, the base, and the permits.',
     cta: 'Request a driveway estimate',
     faqs: [
-        { q: 'How much does a concrete driveway cost in Tampa Bay?', a: 'The local price is the written proposal after the pad and the apron are measured. Demolition, base, thickness, joints, and whether the right-of-way apron is in the scope move it. We do not publish a dollar per square foot for a short Largo drive and a motor court in Lakewood Ranch. Compare quotes on the sketch, the base, and the permits, not on a single rate.' },
+        { q: 'How much does a concrete driveway cost in Tampa Bay?', a: 'A concrete driveway in Tampa averages $16.30 per square foot in published prices, or about $8,148 for 500 square feet. Concrete pavers in Florida run $12 to $25 per square foot, or about $6,000 to $12,500 for the same size. Demolition, drainage and the apron at the street can add to that. These are published market prices, not a Brothers Remodelers quote.' },
         { q: 'Are pavers cheaper than concrete?', a: 'Not as a rule. Pavers buy units, edge restraint, bedding sand, and a compacted base. Concrete buys a formed slab, joints, and, in a City of Tampa apron, a 6-inch minimum section with a density test and no reinforcement in that apron. A decorative border or a complicated pattern can put pavers above a plain pour. A plain pour with a failed base is not a bargain. The proposal prices the one you are actually building.' },
         { q: 'Is asphalt a normal residential driveway here?', a: 'It can be, where the equipment can reach the pad and the right-of-way desk accepts it at the street. Many city aprons are inspected as concrete. We do not pave an asphalt apron into a jurisdiction that is looking for the concrete section on its inspection list. The proposal names the surface on each side of the property line.' },
         { q: 'Do I need a permit to replace a driveway?', a: 'In the City of Tampa, work in the right of way needs a right-of-way permit, and the city also has a residential driveway permit path for the drive itself. Other cities and counties in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota write their own. Section 553.79 is the statewide permit duty when the building official treats the work as an alteration. We file what that desk requires. We do not start on a verbal “driveways are exempt.”' },

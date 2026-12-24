@@ -84,7 +84,7 @@ const hAreaParasFor = (name, locationDesc, permitJurisdiction, isCity, coastal) 
 const buildHillsboroughCity = ({ slug, name, locationDesc, permitJurisdiction, isCity, coastal, kitchenText, whyIntro }) => ({
     slug,
     name,
-    metaTitle: `${name} Home Remodeling & General Contractor | Brothers Remodelers`,
+    metaTitle: name.length > 16 ? `${name} Home Remodeling | Brothers Remodelers` : `${name} Home Remodeling & General Contractor | Brothers Remodelers`,
     metaDescription: `Brothers Remodelers serves ${name}, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.`,
     heroIntro: hHeroIntro(name),
     quickAnswer: hQuickAnswer(name, locationDesc, permitJurisdiction, isCity),

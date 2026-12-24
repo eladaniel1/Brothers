@@ -17,6 +17,7 @@ import {
     USGS_WSP,
     byline,
 } from './sources.js';
+import { PRICES_CHECKED, foundationPrices } from '../marketPrices.js';
 
 const sources = [
     { href: USGS_KARST, label: 'USGS Circular 1182, Sinkholes, West-Central Florida' },
@@ -40,9 +41,10 @@ export const foundationCostPage = {
     path: '/guides/foundation-repair-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Foundation Repair Cost in Florida: Slab, Sinkhole & Settlement Pricing for Tampa Bay & Sarasota',
     metaTitle: 'Foundation Repair Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Foundation repair cost drivers in Tampa Bay: sandy soil, karst, Florida sinkhole testing, and engineer-sealed repairs. The bid is written.',
+    metaDescription: 'Foundation repair in Florida averages $8,500 in published prices. See Tampa price ranges by severity, sinkhole testing rules and what changes the cost.',
     serviceType: 'Foundation repair',
     serviceName: 'Concrete & Foundations',
     defaultCity: 'Hillsborough County',
@@ -56,16 +58,17 @@ export const foundationCostPage = {
     ],
     hero: 'What drives the price of a slab or settlement repair on houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. There is no honest statewide rate.',
     byline,
-    bylineNote: 'This page does not publish a price per pier or a price per crack. No Cost vs. Value row we rely on is a foundation repair. The price is the engineer-sealed scope, in a line-item proposal, after the cause is known.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does foundation repair cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the written proposal after the cause is known, not a rate per crack and not a rate per pier. Houses here sit on sandy soil over limestone. The U.S. Geological Survey describes west-central Florida as mantled karst, where sinkholes are a common landform because groundwater dissolves the limestone and the cover moves into the voids. A crack can be ordinary shrinkage, a plumbing leak under the slab, a tree, or true sinkhole activity. Those are different repairs. Florida law separates a narrow catastrophic ground-cover collapse, which property policies must cover, from optional sinkhole-loss coverage, and it says settling or cracking alone is not the catastrophic collapse. Testing, when a sinkhole question is real, follows the statute and is signed by a professional engineer or a professional geologist. Brothers Remodelers builds the repair that sealed plan describes, under CGC1542451. We do not seal the geology report. The workmanship warranty on our installation is two years.',
+    answer: 'Foundation repair in Florida averages $8,500 in published prices, and most homeowners spend between $4,000 and $13,500. In Tampa, the same source lists minor repairs at $1,900 to $5,200 and major repairs at $15,000 to $29,000 or more. The cause of the damage and the repair method decide where a house falls. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: 'Karst', label: 'The limestone geology USGS describes under west-central Florida' },
+        { num: '$8,500', label: 'Published Florida average for foundation repair' },
         { num: '627.706', label: 'Florida statute that defines sinkhole loss and catastrophic collapse' },
         { num: 'Engineer', label: 'The seal on the repair design, which is not our contractor license' },
         { num: '2 years', label: 'Workmanship warranty on the installation we perform' },
     ],
     sections: [
+        foundationPrices,
         {
             h2: 'Sandy soil, limestone, and what a crack is allowed to mean',
             blocks: [
@@ -111,7 +114,7 @@ export const foundationCostPage = {
         {
             h2: 'What actually changes the price',
             blocks: [
-                { p: 'There is no Sarasota market row for foundation repair in the cost tables we cite on other guides, and we will not borrow a kitchen number and pretend. These are the lines that move a Hillsborough, Pinellas, Pasco, Manatee, or Sarasota proposal. You see them after someone qualified has said what the crack is.' },
+                { p: 'These are the lines that move a Hillsborough, Pinellas, Pasco, Manatee, or Sarasota proposal. You see them after someone qualified has said what the crack is.' },
                 {
                     table: {
                         caption: 'Cost drivers for slab and settlement repair in Tampa Bay and Sarasota',
@@ -153,14 +156,14 @@ export const foundationCostPage = {
     quoteText: 'Tell us the city and what the crack or the floor is doing. If the cause is structural, the next step is an engineer. We price the repair that plan describes. We do not price a pier from a photograph.',
     cta: 'Request a concrete and foundation estimate',
     faqs: [
-        { q: 'How much does foundation repair cost in Florida?', a: 'The price is the proposal after the cause is known. There is no honest rate per crack or per pier on this page. Engineering, access, the method on the sealed plan, permits, and finish restoration are the lines that move a Tampa Bay or Sarasota number. A cosmetic patch and underpinning are not the same contract.' },
-        { q: 'How much does slab foundation repair cost?', a: 'A slab crack that is stable and non-structural is a different scope from a slab that has lost support. We do not publish a slab price. If a plumbing leak is the cause, a licensed plumbing specialty trade partner repairs the pipe and the slab is patched after. If an engineer specifies piers or grouting, that sealed plan is what we price.' },
+        { q: 'How much does foundation repair cost in Florida?', a: 'Foundation repair in Florida averages $8,500 in published prices, and most homeowners spend between $4,000 and $13,500. In Tampa, the same source lists minor repairs at $1,900 to $5,200 and major repairs at $15,000 to $29,000 or more. The cause of the damage and the repair method decide where a house falls. These are published market prices, not a Brothers Remodelers quote.' },
+        { q: 'How much does slab foundation repair cost?', a: 'A slab crack that is stable and non-structural is a different scope from a slab that has lost support. Published Florida prices for slab jacking run $700 to $2,500, and piering runs $6,500 to $28,000 or more. If a plumbing leak is the cause, a licensed plumbing specialty trade partner repairs the pipe and the slab is patched after. If an engineer specifies piers or grouting, that sealed plan is what we price.' },
         { q: 'Are cracks in a Florida slab normal?', a: 'Hairline shrinkage cracks are common on slabs poured on grade in a hot climate. A crack that is widening, a door that suddenly will not close, a floor that is newly wet, or a depression in the yard is not something to paint over. Those signs need a cause. USGS describes real karst under west-central Florida, and it also does not make every crack a sinkhole.' },
         { q: 'What is the difference between settlement and a sinkhole?', a: 'Settlement is the building moving because support changed. Sinkhole activity, in section 627.706, is settlement or weakening only when soil or rock is moving now into voids created by water dissolving limestone or similar rock. A tree, a dry spell, a poor fill, or a leak can settle a house without being a sinkhole. The statute definition is the one that matters for insurance, not a contractor nickname.' },
         { q: 'Does homeowners insurance cover foundation repair?', a: 'A catastrophic ground-cover collapse, as section 627.706 defines it, is coverage property insurers must provide. It requires an abrupt collapse, a visible depression, structural damage including the foundation, and the building condemned and ordered vacated. Settling or cracking alone is not that collapse. Broader sinkhole-loss coverage is optional and costs an additional premium. We do not tell you a crack is covered.' },
         { q: 'Who is allowed to test for a sinkhole?', a: 'Section 627.7072 is the testing standard, and section 627.706 defines the professional engineer and the professional geologist who do this work. Brothers Remodelers does not seal that report. A letter from a contractor is not the test the statute describes.' },
         { q: 'Do I need an engineer before a repair?', a: 'Yes when the repair is structural. The pier layout, the grouting, or the decision to monitor comes from a Florida professional engineer. We build that plan under CGC1542451. We do not draw a structural repair and ask the building department to accept it without the seal.' },
-        { q: 'What are helical piers and underpinning?', a: 'They are ways to carry the house load past weak soil to a deeper stratum, when the sealed plan specifies them. A helical pier is turned into the ground. Underpinning transfers the load to new support. Grouting fills voids when the borings say that is the repair. We do not choose among them from a catalog, and we do not publish a price per pier.' },
+        { q: 'What are helical piers and underpinning?', a: 'They are ways to carry the house load past weak soil to a deeper stratum, when the sealed plan specifies them. A helical pier is turned into the ground. Underpinning transfers the load to new support. Grouting fills voids when the borings say that is the repair. We do not choose among them from a catalog.' },
         { q: 'Can a plumbing leak look like foundation failure?', a: 'Yes. A wet carpet, a hot spot in the slab, or a water bill that jumped can be a supply or drain line under the house. That pipe is a licensed plumbing specialty trade partner. Pinning the house before anyone finds the leak is the expensive way to miss the cause.' },
         { q: 'Do I need a permit for foundation repair?', a: 'Structural repair is permitted by the city or the county that owns the parcel. Tampa, St. Petersburg, and Sarasota city limits are city desks. Brandon, Riverview, Wesley Chapel, and many Lakewood Ranch lots are county desks. We submit the sealed drawings. A cosmetic patch that does not alter the structure is described that way on the proposal.' },
         { q: 'Does a flood zone change the repair?', a: 'It can. In a Special Flood Hazard Area, a large repair combined with other work can trip the substantial-improvement rule. Check the panel on the FEMA Flood Map Service Center, and read our FEMA 50 percent guide before you stack a foundation repair with a renovation in the same year.' },

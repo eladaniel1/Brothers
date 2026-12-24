@@ -39,7 +39,7 @@ const LocalServicePage = () => {
 
     const essay = getCityEssay(slug, city.slug);
     if (!essay) return <Navigate to={`/services/${slug}/`} replace />;
-    const h1 = `${trade.name} in ${city.name}, FL`;
+    const h1 = essay.title.split(' | ')[0];
     const plannerRoom = plannerRooms[slug];
     const permitLabel = city.permitOffice.replace(/^the /i, '').replace(/\.$/, '');
     const permitHead = city.permitOffice.split(/,| for /)[0];

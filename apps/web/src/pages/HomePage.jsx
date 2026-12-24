@@ -78,18 +78,18 @@ const faqs = [
 const HomePage = () => (
     <SiteLayout>
         <Helmet>
-            <title>Tampa Bay Remodeling | Brothers Remodelers</title>
+            <title>Home Remodeling in Tampa Bay & Sarasota | Brothers Remodelers</title>
             <meta name="description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <link rel="canonical" href="https://brothersremodelers.com/" />
             <link rel="preload" as="image" href="/images/hero-great-room-768.webp" fetchpriority="high" />
-            <meta property="og:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
+            <meta property="og:title" content="Home Remodeling in Tampa Bay & Sarasota | Brothers Remodelers" />
             <meta property="og:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta property="og:url" content="https://brothersremodelers.com/" />
             <meta property="og:type" content="website" />
             <meta property="og:site_name" content="Brothers Remodelers" />
             <meta property="og:image" content="https://brothersremodelers.com/images/hero-great-room.webp" />
             <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
+            <meta name="twitter:title" content="Home Remodeling in Tampa Bay & Sarasota | Brothers Remodelers" />
             <meta name="twitter:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta name="twitter:image" content="https://brothersremodelers.com/images/hero-great-room.webp" />
             <script type="application/ld+json">{JSON.stringify(homeGraph())}</script>

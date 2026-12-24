@@ -14,6 +14,7 @@ import {
     TAMPA,
     byline,
 } from './sources.js';
+import { PRICES_CHECKED, epoxyPrices } from '../marketPrices.js';
 
 const sources = [
     { href: BSC_WATER, label: 'Building Science Corporation, slab moisture tests including ASTM F1869 and ASTM F2170' },
@@ -34,9 +35,10 @@ export const epoxyCostPage = {
     path: '/guides/epoxy-garage-floor-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Epoxy Garage Floor Cost in Florida: Prices for Tampa Bay & Sarasota Garages',
     metaTitle: 'Epoxy Garage Floor Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Epoxy versus polyaspartic garage floor cost drivers on Tampa Bay slabs: moisture, grinding, and hot tires. The proposal is the price.',
+    metaDescription: 'Epoxy garage floors run $3 to $12 per square foot in published prices. See Tampa two-car garage costs, prep work and moisture testing.',
     serviceType: 'Garage floor coating',
     serviceName: 'Epoxy Garage Floors',
     defaultCity: 'Hillsborough County',
@@ -50,16 +52,16 @@ export const epoxyCostPage = {
     ],
     hero: 'A pricing guide for coating a garage slab in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. The kit price on a shelf is not the cost of a floor that stays stuck in August.',
     byline,
-    bylineNote: 'This page does not publish a price per square foot. A two-car garage in Brandon and a three-car garage on a damp Sarasota slab are not the same job. The written proposal is the price. The coating service is the epoxy flooring page.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does an epoxy garage floor cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the line-item proposal after the slab is tested, not the price on a box kit. A garage in Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota sits on a concrete slab that can still be giving off moisture years after it was poured. Building Science Corporation describes two tests the flooring trade uses: a calcium-chloride dome test, ASTM F1869, which can swing with temperature and old coatings, and an in-slab relative-humidity test, ASTM F2170. A coating that ignores that moisture peels. The rest of the price is the prep the product sheet actually requires, usually diamond grinding rather than an acid etch on a hard-troweled slab, then the film itself: a 100-percent-solids epoxy, a polyaspartic, or a system that uses both. Hot tires and a west-facing door decide whether a soft or sun-sensitive film survives. Brothers Remodelers coordinates the work under CGC1542451. The workmanship warranty is two years.',
+    answer: 'A professional epoxy floor costs $3 to $12 per square foot in published national prices. In Tampa, a polyaspartic coating for a two-car garage is listed at $1,500 to $4,000, and grinding with crack repair adds $400 to $900. The size of the garage, the condition of the slab and moisture decide the final price. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: 'F2170', label: 'In-slab relative humidity test Building Science names for concrete moisture' },
+        { num: '$3–$12 / sq ft', label: 'Published national range for professional epoxy' },
         { num: 'F1869', label: 'Calcium-chloride vapor test, which the same article calls erratic' },
         { num: '100% solids', label: 'A product-sheet claim we require in writing, not a slogan on a kit' },
-        { num: 'Written bid', label: 'The only local price. This page does not invent a square-foot rate' },
     ],
     sections: [
+        epoxyPrices,
         {
             h2: 'Polyaspartic, 100-percent-solids epoxy, and a box kit',
             blocks: [
@@ -141,7 +143,7 @@ export const epoxyCostPage = {
     quoteText: 'Tell us the city and how many bays. We look at the slab, test moisture, and send a line-item proposal that names the prep, the resin, and when a car can return.',
     cta: 'Request a garage floor estimate',
     faqs: [
-        { q: 'How much does an epoxy garage floor cost in Florida?', a: 'The local price is the written proposal after the slab is measured and the moisture is tested. Area, grinding, patches, a 100-percent-solids body, flake or a solid color, and a polyaspartic topcoat are the lines. A box-kit price is material in a can. It is not this job. We do not publish one square-foot rate for a Brandon two-car and a Sarasota three-car.' },
+        { q: 'How much does an epoxy garage floor cost in Florida?', a: 'A professional epoxy floor costs $3 to $12 per square foot in published national prices. In Tampa, a polyaspartic coating for a two-car garage is listed at $1,500 to $4,000, and grinding with crack repair adds $400 to $900. The size of the garage, the condition of the slab and moisture decide the final price. These are published market prices, not a Brothers Remodelers quote.' },
         { q: 'Is polyaspartic better than epoxy?', a: 'It is different. A 100-percent-solids epoxy builds film and can amber in direct sun if it is the resin that ambers. A polyaspartic is faster and is often the UV-stable topcoat, or the whole system. On a hot slab the faster resin has less working time. The proposal names which product is the body and which is the top. “Better” is the one whose data sheet matches the sun, the tires, and the cure you can live with.' },
         { q: 'What does 100 percent solids mean?', a: 'The data sheet says the resin you spread is the film you keep, without a large share of water or solvent leaving as it cures. A kit that will not state solids is not described as a high-build floor. Thickness is why a thin film prints a hot tire. We attach the sheet. We do not take the percentage from a sales card.' },
         { q: 'Can I use a DIY epoxy kit on a Florida slab?', a: 'You can buy one. The slab still has to be dry enough and profiled enough for whatever is in the can. Acid on a hard-troweled garage slab often does not open the surface, and a thin film is the one that peels or picks up under a hot tire. If you want us to coat it, we price the system on the proposal, not the kit you already opened.' },

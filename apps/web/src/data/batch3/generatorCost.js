@@ -19,6 +19,7 @@ import {
     TECO,
     byline,
 } from './sources.js';
+import { PRICES_CHECKED, generatorPrices } from '../marketPrices.js';
 
 const sources = [
     { href: DOE_STANDBY, label: 'U.S. Department of Energy, standby generator and automatic transfer switch summaries' },
@@ -44,9 +45,10 @@ export const generatorCostPage = {
     path: '/guides/whole-house-generator-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Whole-House Generator Cost in Florida: Installed Prices for Tampa Bay & Sarasota',
     metaTitle: 'Whole-House Generator Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Whole-house generator cost in Tampa Bay and Sarasota: fuel, transfer switch, flood elevation, and permits. The written proposal is the price.',
+    metaDescription: 'Whole-house generators run $7,000 to $15,000 installed in published national prices. See what fuel, flood height and permits add in Tampa Bay.',
     serviceType: 'Whole-house generator',
     serviceName: 'Electrical',
     defaultCity: 'Hillsborough County',
@@ -60,16 +62,16 @@ export const generatorCostPage = {
     ],
     hero: 'A pricing guide for standby generators on houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. The machine is one line. The transfer switch, the fuel, and the pad are the rest.',
     byline,
-    bylineNote: 'This page does not publish a local installed price. A catalog wattage is not a bid. The written proposal is the price. Electrical work and gas piping are performed by licensed specialty trade partners, coordinated under CGC1542451.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does a whole-house generator cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the line-item proposal after the panel and the yard are seen. A standby generator for a house in Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota starts itself when the utility drops and feeds the house through a transfer switch. The U.S. Department of Energy describes that switch as the device that moves the load to the generator without backfeeding the utility grid. The generator’s size comes from a load calculation under the National Electrical Code as the Florida Building Code adopts it, not from a slogan that says “whole house.” Natural gas and propane are different permits: a gas line versus a tank whose setback is the adopted fuel-gas table for that tank. NFPA 37, in the 2024 amendment we cite, places an outdoor engine at least 5 feet from openings in walls and at least 5 feet from combustible walls, with stated exceptions. In a flood zone the equipment has to sit where the local flood rule allows. Brothers Remodelers coordinates the project under CGC1542451. A licensed electrical specialty trade partner does the wiring and the transfer switch. A licensed gas specialty trade partner does the fuel piping. The workmanship warranty on the work we coordinate is two years.',
+    answer: 'A whole-house generator typically costs $7,000 to $15,000 installed, based on published national prices. Popular 22 kW models run $10,000 to $14,000. We found no dependable Tampa Bay average. The gas line or propane tank, the transfer switch, panel changes and a raised platform in a flood zone all affect the price. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: '5 ft', label: 'NFPA 37 clearance from wall openings and from combustible walls, with the exceptions in the standard' },
+        { num: '$7,000–$15,000', label: 'Published national range, installed' },
         { num: 'ATS', label: 'Automatic transfer switch, the DOE description of how the house stays off the utility lines' },
         { num: 'Dec 31, 2026', label: 'Florida Building Code 9th Edition effective date' },
-        { num: 'Written bid', label: 'The only local price. A wattage sticker is not an installed cost' },
     ],
     sections: [
+        generatorPrices,
         {
             h2: 'What “whole house” actually means on a bid',
             blocks: [
@@ -137,7 +139,7 @@ export const generatorCostPage = {
     quoteText: 'Tell us the city, whether the house has natural gas, and whether a flood zone is already on the survey. A licensed electrical specialty trade partner sizes the load. The proposal lists the machine, the switch, the fuel, and the pad as separate lines.',
     cta: 'Request an electrical estimate',
     faqs: [
-        { q: 'How much does a whole-house generator cost in Florida?', a: 'In Hillsborough, Pinellas, Pasco, Manatee, and Sarasota, the price is the written proposal after the panel and the yard are seen. The machine, the automatic transfer switch, the panel if it has to change, the gas line or the propane tank, the pad, the flood elevation, and the permit are separate lines. A wattage in a brochure is not an installed price. This page does not print a dollar we did not measure.' },
+        { q: 'How much does a whole-house generator cost in Florida?', a: 'A whole-house generator typically costs $7,000 to $15,000 installed, based on published national prices. Popular 22 kW models run $10,000 to $14,000. We found no dependable Tampa Bay average. The gas line or propane tank, the transfer switch, panel changes and a raised platform in a flood zone all affect the price. These are published market prices, not a Brothers Remodelers quote.' },
         { q: 'Does “whole house” include the air conditioner?', a: 'Only if the load calculation says the generator can start and run that condenser with the other loads you refused to shed. On a Florida house the air conditioner is usually the deciding motor. If it does not fit, the proposal says which circuits are on the generator and which are not. We do not use the phrase to paper over a machine that cannot start the cooling.' },
         { q: 'What does the automatic transfer switch do?', a: 'It moves the house from the utility to the generator when the utility fails, and it keeps the generator from backfeeding the utility lines. That is the description in the Department of Energy’s standby-generator and transfer-switch summaries. A cord plugged into an outlet is not a transfer switch. We will not describe a backfeed cord as an installation method.' },
         { q: 'Do I need a permit?', a: 'Yes. The electrical permit covers the generator connection and the transfer equipment. Gas or propane piping is a trade permit for that fuel. Florida Statutes section 553.79 is the permit statute. The city or the county that owns the parcel is the desk. A Brandon or Riverview address is Hillsborough County. The electric utility on the bill is notified as well. Tampa Electric and Duke Energy are the two we see most often. The bill names which one.' },

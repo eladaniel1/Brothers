@@ -126,7 +126,8 @@ const HomeAdditionsPage = () => (
                 <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
             </Helmet>
         )}
-        title="Home Additions & Extensions"
+        title="Home Additions & Extensions in Tampa Bay & Sarasota"
+        crumb="Home Additions & Extensions"
         subtitle="Rear additions, second-story builds and room expansions — engineered foundations, wind-code framing and roof tie-ins managed from permit to final inspection by one licensed Florida contractor."
         image={brownstoneImage}
         heading="New space, engineered to belong to the house"

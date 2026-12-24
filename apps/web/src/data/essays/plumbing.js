@@ -2,7 +2,7 @@
 
 export const plumbingEssays = {
     tampa: {
-        title: 'Plumbing in Tampa | Brothers Remodelers',
+        title: 'Plumbing in Tampa, FL | Brothers Remodelers',
         description:
             'Plumbing in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County outside the limits.',
         answer:
@@ -68,7 +68,7 @@ export const plumbingEssays = {
     },
 
     'st-petersburg': {
-        title: 'Plumbing in St. Petersburg | Brothers Remodelers',
+        title: 'Plumbing in St. Petersburg, FL | Brothers Remodelers',
         description:
             'Plumbing in St. Petersburg by Brothers Remodelers. City of St. Petersburg permits, license CGC1542451, two-year workmanship warranty.',
         answer:
@@ -134,7 +134,7 @@ export const plumbingEssays = {
     },
 
     clearwater: {
-        title: 'Plumbing in Clearwater | Brothers Remodelers',
+        title: 'Plumbing in Clearwater, FL | Brothers Remodelers',
         description:
             'Plumbing in Clearwater by Brothers Remodelers. City of Clearwater permits inside the limits. License CGC1542451.',
         answer:
@@ -200,7 +200,7 @@ export const plumbingEssays = {
     },
 
     sarasota: {
-        title: 'Plumbing in Sarasota | Brothers Remodelers',
+        title: 'Plumbing in Sarasota, FL | Brothers Remodelers',
         description:
             'Plumbing in Sarasota by Brothers Remodelers. City of Sarasota inside the limits, Sarasota County outside. CGC1542451.',
         answer:
@@ -266,7 +266,7 @@ export const plumbingEssays = {
     },
 
     bradenton: {
-        title: 'Plumbing in Bradenton | Brothers Remodelers',
+        title: 'Plumbing in Bradenton, FL | Brothers Remodelers',
         description:
             'Plumbing in Bradenton by Brothers Remodelers. City of Bradenton or Manatee County, by the address. CGC1542451.',
         answer:
@@ -332,7 +332,7 @@ export const plumbingEssays = {
     },
 
     brandon: {
-        title: 'Plumbing in Brandon | Brothers Remodelers',
+        title: 'Plumbing in Brandon, FL | Brothers Remodelers',
         description:
             'Plumbing in Brandon by Brothers Remodelers. Unincorporated Hillsborough County permits. License CGC1542451.',
         answer:
@@ -398,7 +398,7 @@ export const plumbingEssays = {
     },
 
     riverview: {
-        title: 'Plumbing in Riverview | Brothers Remodelers',
+        title: 'Plumbing in Riverview, FL | Brothers Remodelers',
         description:
             'Plumbing in Riverview by Brothers Remodelers. Hillsborough County permits only. License CGC1542451.',
         answer:
@@ -464,7 +464,7 @@ export const plumbingEssays = {
     },
 
     'wesley-chapel': {
-        title: 'Plumbing in Wesley Chapel | Brothers Remodelers',
+        title: 'Plumbing in Wesley Chapel, FL | Brothers Remodelers',
         description:
             'Plumbing in Wesley Chapel by Brothers Remodelers. Pasco County permits. License CGC1542451. Two-year workmanship warranty.',
         answer:
@@ -530,7 +530,7 @@ export const plumbingEssays = {
     },
 
     largo: {
-        title: 'Plumbing in Largo | Brothers Remodelers',
+        title: 'Plumbing in Largo, FL | Brothers Remodelers',
         description:
             'Plumbing in Largo by Brothers Remodelers. City of Largo inside the limits, Pinellas County outside. CGC1542451.',
         answer:
@@ -596,7 +596,7 @@ export const plumbingEssays = {
     },
 
     'lakewood-ranch': {
-        title: 'Plumbing in Lakewood Ranch | Brothers Remodelers',
+        title: 'Plumbing in Lakewood Ranch, FL | Brothers Remodelers',
         description:
             'Plumbing in Lakewood Ranch by Brothers Remodelers. Manatee or Sarasota County, by the address. CGC1542451.',
         answer:

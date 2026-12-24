@@ -2,6 +2,7 @@ import {
     DATE, DBPR, DOE_GUIDE, DOE_TANKLESS, ESTAR_UEF, FBC, FBC_REPORT, ICC_WH,
     PINELLAS, S553, SARASOTA_CITY, TAMPA, USGS_SPRING, byline,
 } from './sources.js';
+import { PRICES_CHECKED, tanklessPrices } from '../marketPrices.js';
 
 const sources = [
     { href: DOE_GUIDE, label: 'U.S. Department of Energy, Building America measure guideline, Transitioning to a Tankless Water Heater (September 2012)' },
@@ -19,9 +20,10 @@ export const tanklessPage = {
     path: '/guides/tankless-water-heater-cost-florida/',
     kind: 'guide',
     date: DATE,
+    updated: PRICES_CHECKED,
     h1: 'Tankless Water Heater Cost in Florida: Installed Prices for Tampa Bay & Sarasota',
     metaTitle: 'Tankless Water Heater Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'Tankless water heater cost in Tampa Bay and Sarasota: gas versus electric, warm inlet water, gas-line or panel work, and permits. The bid is written. CGC1542451.',
+    metaDescription: 'Tankless water heater cost: published prices average $2,527 installed nationally. See what gas lines, panels and permits add in Tampa Bay and Sarasota.',
     serviceType: 'Tankless water heater installation',
     serviceName: 'Plumbing',
     defaultCity: 'Hillsborough County',
@@ -35,16 +37,17 @@ export const tanklessPage = {
     ],
     hero: 'What a tankless water heater actually costs to install on a Gulf Coast house, once the gas line or the electric service is part of the sentence.',
     byline,
-    bylineNote: 'Published efficiency figures below are federal research and ENERGY STAR ratings. They are not a Brothers Remodelers bid. A 2012 Department of Energy comparison of equipment cost is labeled with that year on purpose. Your installed price is the line-item proposal after a licensed plumbing specialty trade partner sees the gas piping, the vent path, and the panel.',
+    bylineNote: 'The prices on this page are published market figures, with the source, area and date beside each one. They are not a Brothers Remodelers quote. Your price is the line-item proposal after the job is seen.',
     answerHeading: 'How much does a tankless water heater cost installed in Tampa Bay?',
-    answer: 'The honest installed price is the written proposal, not a national carton price. A tankless unit heats water only while a tap is open, so it does not keep a tank hot all day. That can cut operating cost. On a house in Tampa, St. Petersburg, Clearwater, Bradenton, or Sarasota the install often grows past the unit itself: a gas model may need a larger gas line, and an electric model may need a larger panel and new circuits. Brothers Remodelers coordinates that work. A licensed plumbing specialty trade partner installs the heater and the gas or water piping. A licensed electrical specialty trade partner does any new circuit or service change. License CGC1542451.',
+    answer: 'Published national prices put an installed tankless water heater between $1,333 and $3,721, with an average of $2,527. We found no dependable Tampa Bay average. A Florida guide says tankless costs roughly twice as much as a tank, which averages $1,216 to replace here. A larger gas line, a panel upgrade or new venting adds to the price. These are published market prices, not a Brothers Remodelers quote.',
     stats: [
-        { num: '0.82–0.94', label: 'Gas tankless energy factor in a 2012 DOE guide, not a 2026 bid' },
+        { num: '$1,333–$3,721', label: 'Published national range, installed' },
         { num: 'About 12%', label: 'Upper end of electric tankless energy savings vs an electric tank, same 2012 guide' },
         { num: '70–72°F', label: 'Floridan aquifer discharge on the Gulf Coast north of Tampa Bay, USGS' },
         { num: 'CGC1542451', label: 'Florida certified general contractor coordinating the permit' },
     ],
     sections: [
+        tanklessPrices,
         {
             h2: 'What you are buying when you say tankless',
             blocks: [
@@ -127,7 +130,7 @@ export const tanklessPage = {
     quoteText: 'Tell us gas or electric, and whether a tank is already in the garage. A plumbing specialty trade partner measures the line and the vent. You get a line-item proposal, not a carton price.',
     cta: 'Request a plumbing estimate',
     faqs: [
-        { q: 'How much does a tankless water heater cost to install in Florida?', a: 'The installed cost is the proposal after we see the gas line or the electric panel. A 2012 Department of Energy new-construction comparison put tankless equipment at about one and a half to two times a tank, with lower operating cost. That study is not a 2026 Tampa Bay bid. Gas-line upsizing or a panel change is what moves a local number.' },
+        { q: 'How much does a tankless water heater cost to install in Florida?', a: 'Published national prices put an installed tankless water heater between $1,333 and $3,721, with an average of $2,527. We found no dependable Tampa Bay average. A Florida guide says tankless costs roughly twice as much as a tank, which averages $1,216 to replace here. A larger gas line, a panel upgrade or new venting adds to the price. These are published market prices, not a Brothers Remodelers quote.' },
         { q: 'Is a tankless water heater worth it in Tampa Bay?', a: 'It is worth pricing when you want to stop storing 40 or 50 gallons of hot water and the gas line or the panel can feed the unit without a second project. It is a weak buy if the only goal is hot showers during a long outage, because the unit stops when its power or its gas controls stop. We price both the unit and the upgrade, then you can see the gap.' },
         { q: 'Should I choose a gas or an electric tankless heater?', a: 'Gas showed the larger operating-cost gap versus a tank in the 2012 DOE guideline. Electric tankless savings versus an electric tank were smaller in that guide, about 12 percent at the top. Electric is the path when the house has no gas and the electrical service can carry the load. We do not pick the fuel from a zip code.' },
         { q: 'Does warm Florida water make tankless work better?', a: 'A warmer inlet means less temperature rise, so the unit can deliver more flow at shower temperature than the same unit on colder groundwater. USGS reported Floridan aquifer discharge north of Tampa Bay at 70 to 72 degrees Fahrenheit. Your tap is not a lab instrument. We still size to the fixtures you run together.' },

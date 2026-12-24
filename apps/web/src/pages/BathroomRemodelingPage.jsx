@@ -123,7 +123,8 @@ const BathroomRemodelingPage = () => (
                 <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
             </Helmet>
         )}
-        title="Bathroom Remodeling"
+        title="Bathroom Remodeling in Tampa Bay & Sarasota"
+        crumb="Bathroom Remodeling"
         subtitle="Full bathroom rebuilds — waterproofed wet areas, tile and stone, plumbing and vanities — managed from permit to final inspection by one licensed Florida contractor."
         image={bathroomImage}
         heading="A bathroom built to stay dry, code-compliant and usable for decades"

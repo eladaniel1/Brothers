@@ -116,7 +116,8 @@ const GeneralContractingPage = () => (
                 <script type="application/ld+json">{JSON.stringify(hubSchema)}</script>
             </Helmet>
         )}
-        title="General Contracting"
+        title="General Contracting in Tampa Bay & Sarasota"
+        crumb="General Contracting"
         subtitle="Single-source management of whole-home renovations, additions and build-outs — from pre-construction budgeting through final inspection, under one licensed Florida contractor."
         image={heroImage}
         heading="One contractor accountable for the whole project"

@@ -60,6 +60,7 @@ export const topicRoutes = [
     '/services/whole-home-remodeling/lakewood-ranch',
     '/services/whole-home-remodeling/clearwater',
     '/services/doors/sarasota',
+    '/guides/florida-room-vs-sunroom-vs-lanai',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -107,6 +108,7 @@ export const topicIndex = [
     { group: 'Guides', label: 'Epoxy garage floor cost', to: '/guides/epoxy-garage-floor-cost-florida/', blurb: 'Moisture, grinding, and the difference between a solids epoxy and a polyaspartic.' },
     { group: 'Guides', label: 'AC replacement cost', to: '/guides/ac-replacement-cost-florida/', blurb: 'Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.' },
     { group: 'Guides', label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/', blurb: 'Fill, drain, and power versus a curbless shower. The proposal is the installed price.' },
+    { group: 'Guides', label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/', blurb: 'What each name means, and the five sunroom categories in the Florida code.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
