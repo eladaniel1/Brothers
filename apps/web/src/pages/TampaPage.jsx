@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 import { BadgeCheck, Calculator, CalendarClock, CalendarDays, Check, DraftingCompass, HardHat, Layers, MessagesSquare, Phone } from 'lucide-react';
 import SiteLayout, { CtaBand, Eyebrow, Section } from '@/components/SiteLayout';
 import GetEstimateCTA from '@/components/GetEstimateCTA';
-import { company, kitchenImage, projects } from '@/data/site';
+import { company, kitchenImage } from '@/data/site';
 import { SITE, areaGraph } from '@/data/schema';
 
 const crumbs = [
@@ -78,12 +78,6 @@ const process = [
     ['Estimate & Proposal', 'A line-item fixed-price proposal with allowances stated plainly, usually within five business days.'],
     ['Construction', 'The job runs on a live schedule, with weekly photo updates and protected work areas.'],
     ['Project Completion', 'Sign-offs, punch list, warranty documents and a clean handover you can move into.'],
-];
-
-const tampaRecentWork = [
-    { ...projects[0], image: '/images/project-kitchen-sink.webp' },
-    { ...projects[1], image: '/images/project-bath.webp' },
-    { ...projects[4], image: '/images/project-kitchen-island.webp' },
 ];
 
 const faqItems = [    ['What remodeling services does Brothers Remodelers provide in Tampa?', 'Brothers Remodelers provides kitchen remodeling, bathroom remodeling, home additions, whole-home remodeling, concrete services, and general contracting for homeowners in Tampa and throughout Hillsborough County. Every project starts with a free site walkthrough and a written line-item proposal.'],
@@ -304,33 +298,6 @@ const TampaPage = () => (
             </ol>
         </Section>
 
-        {/* Projects */}
-        <Section width="wide">
-            <Eyebrow>Recent work</Eyebrow>
-            <h2 className="font-display mt-4 text-3xl font-bold uppercase md:text-4xl">Remodeling Projects</h2>
-            <p className="mt-4 leading-relaxed text-neutral-600">
-                Stock photos for layout only. These are not photos of Brothers Remodelers jobs, and project prices are not shown.
-            </p>
-            <div className="mt-10 grid gap-6 md:grid-cols-3">
-                {tampaRecentWork.map((p) => (
-                    <article key={p.title} className="border border-neutral-200">
-                        <img src={p.image} alt={`${p.scope.split(',')[0]} project by Brothers Remodelers`} className="h-56 w-full object-cover" />
-                        <div className="p-5">
-                            <p className="text-xs font-bold uppercase tracking-widest text-neutral-500">{p.place}</p>
-                            <h3 className="font-display mt-1 text-xl font-bold uppercase">{p.title}</h3>
-                            <p className="mt-2 text-sm text-neutral-600">{p.scope}</p>
-                        </div>
-                    </article>
-                ))}
-            </div>
-            <Link
-                to="/projects/"
-                className="mt-8 inline-flex min-h-[44px] items-center bg-[hsl(var(--ink))] px-5 text-xs font-bold uppercase tracking-widest text-white"
-            >
-                View the full project gallery
-            </Link>
-        </Section>
-
         {/* Trust */}
         <Section width="wide" className="bg-[hsl(var(--ink))] text-white">
             <Eyebrow className="text-white/60">Why homeowners choose us</Eyebrow>
@@ -342,8 +309,7 @@ const TampaPage = () => (
                 <li className="flex gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--brand))]" />Two-year workmanship warranty plus manufacturer warranties, documented at closeout.</li>
             </ul>
             <p className="mt-8 text-sm text-white/60">
-                Read <Link to="/reviews/" className="font-semibold underline hover:text-[hsl(var(--brand))]">client reviews</Link>, learn
-                more <Link to="/about/" className="font-semibold underline hover:text-[hsl(var(--brand))]">about our company</Link>, or
+                Learn more <Link to="/about/" className="font-semibold underline hover:text-[hsl(var(--brand))]">about our company</Link> or
                 review our <Link to="/safety/" className="font-semibold underline hover:text-[hsl(var(--brand))]">licensing and insurance documentation</Link>.
             </p>
         </Section>

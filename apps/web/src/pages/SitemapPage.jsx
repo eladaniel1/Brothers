@@ -27,8 +27,6 @@ const SitemapPage = () => {
         { label: 'Home', to: '/' },
         { label: 'About Us', to: '/about' },
         { label: 'Our Process', to: '/process' },
-        { label: 'Project Gallery', to: '/projects' },
-        { label: 'Client Reviews', to: '/reviews' },
         { label: 'Safety & Insurance', to: '/safety' },
         { label: 'Financing', to: '/financing' },
         { label: 'Careers', to: '/careers' },

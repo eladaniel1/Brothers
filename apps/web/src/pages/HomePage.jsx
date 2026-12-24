@@ -54,18 +54,18 @@ const faqs = [
 const HomePage = () => (
     <SiteLayout>
         <Helmet>
-            <title>Tampa Bay Remodeling | Brothers Remodelers</title>
+            <title>Home Remodeling in Tampa Bay & Sarasota | Brothers Remodelers</title>
             <meta name="description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <link rel="canonical" href="https://brothersremodelers.com/" />
             <link rel="preload" as="image" href="/images/hero-great-room-768.webp" fetchpriority="high" />
-            <meta property="og:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
+            <meta property="og:title" content="Home Remodeling in Tampa Bay & Sarasota | Brothers Remodelers" />
             <meta property="og:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta property="og:url" content="https://brothersremodelers.com/" />
             <meta property="og:type" content="website" />
             <meta property="og:site_name" content="Brothers Remodelers" />
             <meta property="og:image" content="https://brothersremodelers.com/images/hero-great-room.webp" />
             <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="Tampa Bay Remodeling | Brothers Remodelers" />
+            <meta name="twitter:title" content="Home Remodeling in Tampa Bay & Sarasota | Brothers Remodelers" />
             <meta name="twitter:description" content="Remodeling in Tampa Bay and Sarasota by Brothers Remodelers. License CGC1542451. Kitchens, baths, and additions. Two-year workmanship warranty." />
             <meta name="twitter:image" content="https://brothersremodelers.com/images/hero-great-room.webp" />
             <script type="application/ld+json">{JSON.stringify(homeGraph())}</script>
@@ -75,8 +75,8 @@ const HomePage = () => (
             <LcpImage className="hero-img" src="/images/hero-great-room.webp" alt="Bright double-height great room with a white kitchen behind" fetchPriority="high" decoding="sync" width="1440" height="810" />
             <div className="wrap">
                 <div className="hero-body">
-                    <Eyebrow>Luxury remodeling · Tampa Bay &amp; Sarasota</Eyebrow>
-                    <h1 className="hero-h1">Where<br className="br-m" /> <span className="accent">elegance</span><br className="br-d" /> and<br className="br-m" /> precision meet.</h1>
+                    <Eyebrow>Where elegance and precision meet</Eyebrow>
+                    <h1 className="hero-h1"><span className="accent">Home remodeling</span> in Tampa Bay &amp; Sarasota</h1>
                     <p className="lead">Custom kitchens, baths and additions across Tampa Bay and Sarasota, by one licensed contractor.</p>
                     <div className="btns">
                         <Link className="btn btn-primary" to="/contact/">Get a Free Estimate</Link>

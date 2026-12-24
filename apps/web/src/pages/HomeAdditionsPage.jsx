@@ -137,7 +137,7 @@ const HomeAdditionsPage = () => (
         </Helmet>
 
         <PageHero
-            title="Home Additions & Extensions"
+            title="Home Additions & Extensions in Tampa Bay & Sarasota"
             subtitle="Rear additions, second-story builds and room expansions — engineered foundations, wind-code framing and roof tie-ins managed from permit to final inspection by one licensed Florida contractor."
             image={brownstoneImage}
             crumbs={[{ label: 'Services', to: '/services' }, { label: 'Home Additions & Extensions' }]}

@@ -126,7 +126,7 @@ const GeneralContractingPage = () => (
         </Helmet>
 
         <PageHero
-            title="General Contracting"
+            title="General Contracting in Tampa Bay & Sarasota"
             subtitle="Single-source management of whole-home renovations, additions and build-outs — from pre-construction budgeting through final inspection, under one licensed Florida contractor."
             image={heroImage}
             crumbs={[{ label: 'Services', to: '/services' }, { label: 'General Contracting' }]}

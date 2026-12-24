@@ -110,7 +110,7 @@ const tradeServicesRaw = [
         title: 'Garage Doors',
         summary: 'Wind-rated and impact garage doors for Tampa Bay and Sarasota, specified to the design pressure at the address, with a Florida product approval and a permit.',
         image: '/images/service-garage-doors.webp',
-        metaTitle: 'Impact & Wind-Rated Garage Doors in Tampa Bay | Brothers Remodelers',
+        metaTitle: 'Wind-Rated Garage Doors in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Wind-rated and impact garage doors in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Florida product approval for the design pressure at your address. Permits and inspections.',
         intro: 'A garage door is usually the largest opening in the house, so Florida treats it as structure. Brothers Remodelers replaces and repairs garage doors in Tampa Bay and Sarasota. The new door is wind-rated for the design pressure at the address. In a wind-borne debris region it is also impact-rated, or protected another way the code allows. The product needs a Florida product approval, and we file the permit.',
         scope: [
@@ -159,7 +159,7 @@ const tradeServicesRaw = [
         title: 'Electrical',
         summary: 'Panel upgrades, rewiring, lighting, EV chargers and generator hookups by licensed electricians, coordinated with your remodel and permits.',
         image: '/images/service-electrical.webp',
-        metaTitle: 'Electrical Contractor in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Electrical Work in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Panel upgrades, rewiring, lighting, EV chargers and generator hookups in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties, by licensed electricians. Permitted and inspected.',
         intro: 'A licensed electrical contractor does the wiring on a Tampa Bay or Sarasota house. Brothers Remodelers coordinates that work with the rest of the remodel so a new circuit, a panel change, or a generator connection is permitted and inspected before the wall closes.',
         scope: [

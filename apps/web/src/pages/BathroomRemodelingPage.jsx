@@ -135,7 +135,7 @@ const BathroomRemodelingPage = () => (
         </Helmet>
 
         <PageHero
-            title="Bathroom Remodeling"
+            title="Bathroom Remodeling in Tampa Bay & Sarasota"
             subtitle="Full bathroom rebuilds — waterproofed wet areas, tile and stone, plumbing and vanities — managed from permit to final inspection by one licensed Florida contractor."
             image={bathroomImage}
             crumbs={[{ label: 'Services', to: '/services' }, { label: 'Bathroom Remodeling' }]}

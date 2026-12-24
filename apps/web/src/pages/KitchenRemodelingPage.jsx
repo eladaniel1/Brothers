@@ -128,7 +128,7 @@ const KitchenRemodelingPage = () => (
         </Helmet>
 
         <PageHero
-            title="Kitchen Remodeling"
+            title="Kitchen Remodeling in Tampa Bay & Sarasota"
             subtitle="Full kitchen rebuilds — relocated plumbing, custom cabinetry, stone counters and lighting — managed from permit to final inspection by one licensed Florida contractor."
             image={kitchenImage}
             crumbs={[{ label: 'Services', to: '/services' }, { label: 'Kitchen Remodeling' }]}

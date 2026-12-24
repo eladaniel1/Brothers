@@ -35,7 +35,7 @@ export const localPages = [
         path: '/services/cabinet-refacing/tampa/',
         kind: 'city',
         date: DATE,
-        h1: 'Cabinet Refacing in Tampa',
+        h1: 'Cabinet Refacing in Tampa, FL',
         metaTitle: 'Cabinet Refacing in Tampa, FL | Brothers Remodelers',
         metaDescription: 'Cabinet refacing in Tampa, FL, for city and unincorporated county houses. Sound boxes get new doors. Swollen boxes are replaced. License CGC1542451.',
         serviceType: 'Cabinet refacing',

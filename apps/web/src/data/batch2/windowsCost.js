@@ -44,7 +44,7 @@ export const windowsCostPage = {
     kind: 'guide',
     date: DATE,
     h1: 'Window Replacement Cost in Florida: What Impact Windows Really Cost in Tampa Bay & Sarasota',
-    metaTitle: 'Window Replacement Cost in Florida: Impact Window Prices | Brothers Remodelers',
+    metaTitle: 'Window Replacement Cost in Florida | Brothers Remodelers',
     metaDescription: 'Window replacement cost in Tampa Bay and Sarasota, and why a 2025 vinyl benchmark is not an impact-window price. The bid is written.',
     serviceType: 'Window replacement',
     serviceName: 'Windows',

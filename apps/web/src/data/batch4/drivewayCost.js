@@ -43,7 +43,7 @@ export const drivewayCostPage = {
     kind: 'guide',
     date: DATE,
     h1: 'Driveway Cost in Florida: Concrete vs Pavers for Tampa Bay & Sarasota',
-    metaTitle: 'Driveway Cost in Tampa Bay & Sarasota: Concrete vs Pavers | Brothers Remodelers',
+    metaTitle: 'Concrete vs Paver Driveway Cost in Tampa Bay | Brothers Remodelers',
     metaDescription: 'Concrete, paver, and asphalt driveway cost drivers in Tampa Bay and Sarasota, including right-of-way aprons. The written proposal is the price.',
     serviceType: 'Driveway replacement',
     serviceName: 'Driveways',

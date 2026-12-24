@@ -405,6 +405,11 @@ try {
                 if (title && !html.includes('property="og:title"')) bits.push(`<meta property="og:title" content="${title}">`);
                 if (desc && !html.includes('property="og:description"')) bits.push(`<meta property="og:description" content="${desc}">`);
                 if (canonical && !html.includes('property="og:url"')) bits.push(`<meta property="og:url" content="${canonical}">`);
+                // Pages without their own share image use their hero photo, then the homepage's.
+                if (!html.includes('property="og:image"')) {
+                    const photo = (html.match(/<img\b[^>]*\ssrc="(\/images\/(?!logo)[^"]+\.(?:webp|jpe?g|png))"/i) || [, '/images/hero-great-room.webp'])[1];
+                    bits.push(`<meta property="og:image" content="https://brothersremodelers.com${photo}">`);
+                }
                 if (!html.includes('property="og:type"')) bits.push('<meta property="og:type" content="website">');
                 if (!html.includes('property="og:site_name"')) bits.push('<meta property="og:site_name" content="Brothers Remodelers">');
                 if (title && !html.includes('name="twitter:title"')) bits.push(`<meta name="twitter:title" content="${title}">`);
