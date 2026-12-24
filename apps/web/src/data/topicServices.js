@@ -192,6 +192,7 @@ export const servicePages = [
             { q: 'What is the warranty?', a: 'Two years on workmanship, license CGC1542451, plus manufacturer warranties on the valve, the membrane system, and the glass.' },
         ],
         related: [
+            { label: 'Tub to shower conversion cost', to: '/guides/tub-to-shower-conversion-cost-florida/' },
             { label: 'Bathroom remodeling', to: '/services/bathroom-remodeling/' },
             { label: 'Walk-in showers', to: '/services/bathroom-remodeling/walk-in-showers/' },
             { label: 'Walk-in tubs', to: '/services/bathroom-remodeling/walk-in-tubs/' },
@@ -403,6 +404,7 @@ export const servicePages = [
             { label: 'Hurricane impact window installation', to: '/services/windows/impact-windows/' },
             { label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/' },
             { label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/' },
+            { label: 'Sunroom addition cost', to: '/guides/sunroom-lanai-addition-cost-florida/' },
         ],
     },
     {

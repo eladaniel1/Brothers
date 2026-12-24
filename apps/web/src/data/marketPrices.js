@@ -13,6 +13,13 @@ const SRC = {
     flooringClarity: { href: 'https://www.flooringclarity.com/?p=55637', label: 'Flooring Clarity, paver driveway cost in Florida (November 27, 2026)' },
     oldHouseEpoxy: { href: 'https://www.thisoldhouse.com/flooring/epoxy-floor-cost', label: 'This Old House, epoxy floor cost (national, March 13, 2026)' },
     blockGarage: { href: 'https://www.blockrenovation.com/guides/garage-renovation-in-tampa-fl-costs-tips-local-styles', label: 'Block Renovation, garage renovation in Tampa (April 2026)' },
+    angiSewer: { href: 'https://www.angi.com/articles/how-much-does-installing-sewer-line-cost/fl/tampa', label: 'Angi, sewer line installation cost in Tampa (checked December 2026)' },
+    oldHouseSewer: { href: 'https://www.thisoldhouse.com/plumbing/sewer-line-replacement-cost', label: 'This Old House, sewer line replacement cost (national, March 30, 2026)' },
+    blockAdditions: { href: 'https://www.blockrenovation.com/guides/tampa-home-additions-local', label: 'Block Renovation, home additions in Tampa (April 2026)' },
+    homeGuideSunroom: { href: 'https://homeguide.com/costs/florida-room-cost', label: 'HomeGuide, Florida room and sunroom cost (August 22, 2025)' },
+    costVsValue: { href: 'https://www.jlconline.com/cost-vs-value/2025/sarasota-fl/', label: 'Journal of Light Construction, 2025 Cost vs. Value Report, Sarasota' },
+    cmkShower: { href: 'https://www.cmkconstructioninc.com/tub-to-shower-conversion/', label: 'CMK Construction, tub-to-shower conversion prices in Tampa Bay (February 13, 2026)' },
+    angiShower: { href: 'https://www.angi.com/articles/how-much-does-shower-installation-cost/fl/tampa', label: 'Angi, shower installation cost in Tampa (checked December 2026)' },
 };
 
 const section = ({ h2, intro, caption, columns, rows, note, sources }) => ({
@@ -128,4 +135,66 @@ export const epoxyPrices = section({
     ],
     note: 'Slab moisture and old coatings are the usual reasons a price lands at the high end.',
     sources: [SRC.oldHouseEpoxy, SRC.blockGarage],
+});
+
+export const sewerPrices = section({
+    h2: 'Published sewer line prices in Tampa',
+    intro: 'Angi publishes a Tampa average. The prices by method are national, because we found no dependable local figure for them.',
+    caption: 'Published sewer line prices',
+    columns: ['Job', 'Published price', 'Area'],
+    rows: [
+        ['Sewer line installation', '$1,732 to $4,586, average $3,118', 'Tampa'],
+        ['Sewer line replacement', '$1,390 to $5,320, average $3,320', 'National'],
+        ['Dug trench, per foot', '$50 to $200', 'National'],
+        ['Trenchless, per foot', '$60 to $250', 'National'],
+    ],
+    note: 'Length changes the total quickly. At the national per-foot prices, 60 feet works out to $3,000 to $12,000 dug and $3,600 to $15,000 trenchless. Cutting a slab, repairing a driveway or working in the street can add to that.',
+    sources: [SRC.angiSewer, SRC.oldHouseSewer],
+});
+
+export const sunroomPrices = section({
+    h2: 'Published sunroom and Florida room prices',
+    intro: 'The Tampa figures come from one renovation guide. The HomeGuide figures cover sunrooms more broadly, and their low end is far lower.',
+    caption: 'Published sunroom, Florida room and lanai prices',
+    columns: ['Project', 'Tampa (Block Renovation)', 'HomeGuide'],
+    rows: [
+        ['Screened lanai, about 200 square feet', '$15,000 to $40,000', 'Not compared'],
+        ['Three-season sunroom', '$40,000 to $80,000', '$8,000 to $50,000, or $80 to $230 per square foot'],
+        ['Four-season room', 'Not published', '$20,000 to $80,000, or $200 to $400 per square foot'],
+        ['Fully enclosed Florida room', '$100 to $200 per square foot', '$80 to $400 per square foot for all types'],
+    ],
+    note: 'The two guides disagree because they describe different rooms. Compare the foundation, the glass and the cooling before you compare the totals.',
+    sources: [SRC.blockAdditions, SRC.homeGuideSunroom],
+});
+
+export const additionPrices = section({
+    h2: 'Published home addition prices in Tampa and Sarasota',
+    intro: 'The Tampa figures are ranges from a 2026 renovation guide. The Sarasota figures are job costs for three defined projects in the 2025 Cost vs. Value Report.',
+    caption: 'Published home addition prices',
+    columns: ['Project', 'Published price', 'Area'],
+    rows: [
+        ['Ground-floor addition, per square foot', '$120 to $250', 'Tampa'],
+        ['Second-story addition, per square foot', '$250 to $400 or more', 'Tampa'],
+        ['Primary suite with a bathroom', '$80,000 to $130,000', 'Tampa'],
+        ['Primary suite, midrange, 24 by 16 feet', '$165,185', 'Sarasota'],
+        ['Primary suite, upscale', '$339,565', 'Sarasota'],
+        ['Bathroom addition, midrange, 6 by 8 feet', '$59,424', 'Sarasota'],
+    ],
+    note: 'At the Tampa rate, a 400 square foot ground-floor addition works out to $48,000 to $100,000. A bathroom, a new electrical panel or a raised floor in a flood zone can push it higher.',
+    sources: [SRC.blockAdditions, SRC.costVsValue],
+});
+
+export const tubShowerPrices = section({
+    h2: 'Published tub-to-shower conversion prices in Tampa Bay',
+    intro: 'The tiers come from a Tampa Bay contractor that publishes its prices. The Angi range is a second Tampa figure to check them against.',
+    caption: 'Published tub-to-shower conversion prices',
+    columns: ['Conversion', 'Published price', 'Area'],
+    rows: [
+        ['Budget', '$3,500 to $6,000', 'Tampa Bay'],
+        ['Mid-range', '$6,000 to $12,000', 'Tampa Bay'],
+        ['Premium', '$12,000 to $18,000 or more', 'Tampa Bay'],
+        ['All conversions, second source', '$1,375 to $9,160', 'Tampa'],
+    ],
+    note: 'Moving the drain, custom tile and a shower with no curb are the usual reasons a job lands in the higher tiers.',
+    sources: [SRC.cmkShower, SRC.angiShower],
 });

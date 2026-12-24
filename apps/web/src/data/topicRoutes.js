@@ -61,6 +61,10 @@ export const topicRoutes = [
     '/services/whole-home-remodeling/clearwater',
     '/services/doors/sarasota',
     '/guides/florida-room-vs-sunroom-vs-lanai',
+    '/guides/sewer-line-replacement-cost-florida',
+    '/guides/sunroom-lanai-addition-cost-florida',
+    '/guides/home-addition-cost-florida',
+    '/guides/tub-to-shower-conversion-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -109,6 +113,10 @@ export const topicIndex = [
     { group: 'Guides', label: 'AC replacement cost', to: '/guides/ac-replacement-cost-florida/', blurb: 'Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.' },
     { group: 'Guides', label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/', blurb: 'Fill, drain, and power versus a curbless shower. The proposal is the installed price.' },
     { group: 'Guides', label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/', blurb: 'What each name means, and the five sunroom categories in the Florida code.' },
+    { group: 'Guides', label: 'Sewer line replacement cost', to: '/guides/sewer-line-replacement-cost-florida/', blurb: 'Published Tampa prices for a trench, a liner and pipe bursting.' },
+    { group: 'Guides', label: 'Sunroom addition cost', to: '/guides/sunroom-lanai-addition-cost-florida/', blurb: 'Published Tampa prices for lanais, Florida rooms and year-round sunrooms.' },
+    { group: 'Guides', label: 'Home addition cost', to: '/guides/home-addition-cost-florida/', blurb: 'Price per square foot, plus suites, bathrooms and second stories.' },
+    { group: 'Guides', label: 'Tub to shower conversion cost', to: '/guides/tub-to-shower-conversion-cost-florida/', blurb: 'Published Tampa Bay prices, from a ready-made base to custom tile.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -154,12 +162,15 @@ export const hubLinks = {
             link('Bathtub replacement', '/services/bathroom-remodeling/bathtub-replacement/'),
             link('Walk-in tub cost', '/guides/walk-in-tub-cost-florida/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
+            link('Tub to shower conversion cost', '/guides/tub-to-shower-conversion-cost-florida/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
         ],
     },
     additions: {
         heading: 'Addition pages',
         links: [
+            link('Home addition cost', '/guides/home-addition-cost-florida/'),
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Home additions in Tampa', '/services/home-additions/tampa/'),
             link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
@@ -253,6 +264,7 @@ export const hubLinks = {
     plumbing: {
         heading: 'Plumbing pages',
         links: [
+            link('Sewer line replacement cost', '/guides/sewer-line-replacement-cost-florida/'),
             link('Tankless water heater cost', '/guides/tankless-water-heater-cost-florida/'),
             link('Water heater replacement cost', '/guides/water-heater-replacement-cost-florida/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
@@ -311,6 +323,7 @@ export const hubLinks = {
     'sunrooms-lanais': {
         heading: 'Sunroom and lanai pages',
         links: [
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Pool enclosures', '/services/sunrooms-lanais/pool-enclosures-screen-rooms/'),
             link('Home additions', '/services/home-additions/'),
             link('Pools', '/services/pools/'),
