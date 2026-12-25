@@ -56,7 +56,7 @@ export const showerDoorPage = {
   kind: 'service',
   date: DATE,
   h1: 'Shower Door Installation in Tampa Bay & Sarasota: Frameless & Semi-Frameless',
-  metaTitle: 'Shower Door Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Shower Door Installation in Tampa Bay & Sarasota',
   metaDescription: 'Frameless, semi-frameless, and bypass shower doors in Tampa Bay and Sarasota. Tempered safety glass, coatings, and curb details. CGC1542451.',
   serviceType: 'Shower door installation',
   serviceName: 'Bathroom Remodeling',

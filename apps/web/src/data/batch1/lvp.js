@@ -29,7 +29,7 @@ export const lvpPage = {
   kind: 'service',
   date: DATE,
   h1: 'Luxury Vinyl Plank (LVP) Flooring in Tampa Bay & Sarasota',
-  metaTitle: 'Luxury Vinyl Plank Flooring in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Luxury Vinyl Plank Flooring in Tampa Bay & Sarasota',
   metaDescription: 'Luxury vinyl plank on Tampa Bay and Sarasota slabs: moisture tests, waterproof cores, heat at sliders, and condo sound rules. CGC1542451.',
   serviceType: 'Luxury vinyl plank flooring',
   serviceName: 'Flooring',

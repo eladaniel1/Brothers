@@ -39,9 +39,9 @@ export const clipTitle = (s) => {
 export const clipDescription = (s) => {
     const clean = s.replace(/\s+/g, ' ').trim();
     if (clean.length <= 155) return clean;
-    const cut = clean.slice(0, 155);
-    const space = cut.lastIndexOf(' ');
-    return (space > 80 ? cut.slice(0, space) : cut).trim();
+    // End on a full sentence. Search engines trim an overlong description themselves.
+    const end = clean.slice(0, 161).lastIndexOf('. ');
+    return end >= 80 ? clean.slice(0, end + 1) : clean;
 };
 
 const mod = (cityIndex, tradeIndex, prime) => (cityIndex + prime * tradeIndex) % 31;

@@ -65,7 +65,7 @@ export const poolsEssays = {
         ],
     },
     "st-petersburg": {
-        title: "Pool Repair & Equipment in St. Petersburg, FL | Brothers Remodelers",
+        title: "Pool Repair & Equipment in St. Petersburg, FL",
         description: "Surface, equipment, and deck work for St. Petersburg pools. Equipment and structural changes permitted with the city.",
         answer: "St. Petersburg pool work, as Brothers Remodelers does it, is the interior finish, the equipment, and the deck. The City of St. Petersburg permits equipment changes and structural repairs, and those are inspected. A barrier we work on must meet code height, gap, and self-closing gate rules. St. Petersburg is an incorporated coastal city in Pinellas County. License CGC1542451.",
         included: [
@@ -443,7 +443,7 @@ export const poolsEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Pool Repair & Equipment in Wesley Chapel, FL | Brothers Remodelers",
+        title: "Pool Repair & Equipment in Wesley Chapel, FL",
         description: "Wesley Chapel pool surfaces, equipment, and decks. Pasco County permits equipment changes and structural repairs.",
         answer: "Wesley Chapel is unincorporated Pasco County, and pool equipment changes are Pasco permits. Structural deck and shell repairs are too. Brothers Remodelers scopes surface work separately under CGC1542451. When a fence is the barrier, it is held to height, gap, and self-closing gate rules. A Hillsborough form is not reused here.",
         included: [
@@ -569,7 +569,7 @@ export const poolsEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Pool Repair & Equipment in Lakewood Ranch, FL | Brothers Remodelers",
+        title: "Pool Repair & Equipment in Lakewood Ranch, FL",
         description: "Lakewood Ranch pool surfaces, equipment, and decks. Manatee or Sarasota County permits the structural and equipment work. Not coastal.",
         answer: "Lakewood Ranch is unincorporated and not coastal. Pool equipment and structural repairs are permitted by Manatee County or Sarasota County, whichever side of the line the lot is on. Brothers Remodelers does the surface, the equipment, and the deck under CGC1542451. Barrier fences still follow height, gap, and self-closing gate rules.",
         included: [

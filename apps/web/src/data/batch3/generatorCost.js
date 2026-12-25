@@ -47,7 +47,7 @@ export const generatorCostPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Whole-House Generator Cost in Florida: Installed Prices for Tampa Bay & Sarasota',
-    metaTitle: 'Whole-House Generator Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Whole-House Generator Cost in Tampa Bay & Sarasota',
     metaDescription: 'Whole-house generators run $7,000 to $15,000 installed in published national prices. See what fuel, flood height and permits add in Tampa Bay.',
     serviceType: 'Whole-house generator',
     serviceName: 'Electrical',

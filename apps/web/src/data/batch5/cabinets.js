@@ -14,7 +14,7 @@ export const cabinetPage = {
     kind: 'service',
     date: DATE,
     h1: 'Cabinet Installation in Tampa Bay & Sarasota',
-    metaTitle: 'Cabinet Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Cabinet Installation in Tampa Bay & Sarasota',
     metaDescription: 'New cabinet installation in Tampa Bay and Sarasota: stock, semi-custom, and custom boxes, leveled and blocked. Distinct from refacing. CGC1542451.',
     serviceType: 'Cabinet installation',
     serviceName: 'Kitchen Remodeling',

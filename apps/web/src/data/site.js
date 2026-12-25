@@ -121,7 +121,7 @@ const coreServices = [
         title: 'Commercial Build-Outs',
         summary: 'Office, shop, and light tenant interiors in Tampa Bay and Sarasota, permitted with the city or county that has the address.',
         image: '/images/service-commercial.webp',
-        metaTitle: 'Commercial Build-Outs in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Commercial Build-Outs in Tampa Bay & Sarasota',
         metaDescription: 'Office, shop, and tenant build-outs in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Permitted under the Florida Building Code, with licensed electrical and air-conditioning partners.',
         intro: 'Commercial tenants are paying rent from day one. We plan build-outs around landlord rules, long-lead equipment and inspection sequencing so you open on the date you advertised.',
         scope: [
@@ -141,7 +141,7 @@ const coreServices = [
         title: 'Concrete & Foundations',
         summary: 'Footings and structural slabs in Tampa Bay and Sarasota, inspected before the pour under the Florida Building Code.',
         image: '/images/service-concrete.webp',
-        metaTitle: 'Concrete and Foundations in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Concrete and Foundations in Tampa Bay & Sarasota',
         metaDescription: 'Footings and structural slabs in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Reinforcement is inspected before the pour. Driveways have their own page.',
         intro: 'Concrete is unforgiving, so we document it: mix designs, slump and cylinder tests, rebar inspection photos and cure logs for every structural pour.',
         scope: [

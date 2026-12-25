@@ -23,7 +23,7 @@ export const paverPage = {
   kind: 'service',
   date: DATE,
   h1: 'Paver Patios & Pool Decks in Tampa Bay & Sarasota',
-  metaTitle: 'Paver Patios & Pool Decks in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Paver Patios & Pool Decks in Tampa Bay & Sarasota',
   metaDescription: 'Paver patios and pool decks in Tampa Bay and Sarasota: sandy base, drainage, heat, HOA review, and flood-zone grade. Line-item proposal. CGC1542451.',
   serviceType: 'Paver patio installation',
   serviceName: 'Driveways',
