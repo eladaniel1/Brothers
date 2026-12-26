@@ -65,7 +65,7 @@ export const windowsEssays = {
         ],
     },
     "st-petersburg": {
-        title: "Impact & Replacement Windows in St. Petersburg, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in St. Petersburg, FL",
         description: "St. Petersburg window replacement by Brothers Remodelers. Openings measured, flashed, and permitted with the City of St. Petersburg.",
         answer: "St. Petersburg window work starts with a tape on the existing opening and ends with a flashed unit and a city permit. Brothers Remodelers, license CGC1542451, writes the scope before glass is ordered. The City of St. Petersburg is the building department. Impact products are specified only when that department requires them for the lot.",
         included: [
@@ -128,7 +128,7 @@ export const windowsEssays = {
         ],
     },
     clearwater: {
-        title: "Impact & Replacement Windows in Clearwater, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Clearwater, FL",
         description: "Clearwater windows measured, flashed, and permitted with the City of Clearwater. Brothers Remodelers, license CGC1542451.",
         answer: "Clearwater replacements are scoped at the house by Brothers Remodelers under license CGC1542451. We measure the opening, specify the new window and its flashing, and file with the City of Clearwater. The city is incorporated and coastal, in Pinellas County. Impact-rated glass is a department decision for the address, not a blanket we throw over the city.",
         included: [
@@ -191,7 +191,7 @@ export const windowsEssays = {
         ],
     },
     sarasota: {
-        title: "Impact & Replacement Windows in Sarasota, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Sarasota, FL",
         description: "Sarasota window replacement, measured and flashed. City permits inside the limits, Sarasota County outside them. License CGC1542451.",
         answer: "Sarasota splits the paperwork before it splits the glass. A lot inside the municipal boundary is a City of Sarasota permit. Beyond that boundary the same spoken name can be Sarasota County. Brothers Remodelers measures the opening and flashes the new unit under CGC1542451. That department says whether impact-rated glass belongs on the address.",
         included: [
@@ -254,7 +254,7 @@ export const windowsEssays = {
         ],
     },
     bradenton: {
-        title: "Impact & Replacement Windows in Bradenton, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Bradenton, FL",
         description: "Bradenton windows measured and permitted with the city or Manatee County, depending on the lot. Flashing included in the written scope.",
         answer: "Bradenton window replacement follows the lot line first. Inside the city, the permit is the City of Bradenton's. An unincorporated address is Manatee County. Brothers Remodelers measures, flashes, and installs under license CGC1542451. Impact-rated products are ordered only after the reviewing department ties that requirement to the address.",
         included: [
@@ -380,7 +380,7 @@ export const windowsEssays = {
         ],
     },
     riverview: {
-        title: "Impact & Replacement Windows in Riverview, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Riverview, FL",
         description: "Riverview window work for unincorporated Hillsborough County, south of Brandon. Measured openings, flashing, and a county permit.",
         answer: "South of Brandon, still unincorporated Hillsborough, a Riverview window never sees a city counter. The county permit is the whole filing. Measurement and a written flashing sequence come before any glass is ordered. Brothers Remodelers holds license CGC1542451. Impact-rated glass is added only when the county's reading of that address demands it.",
         included: [
@@ -443,7 +443,7 @@ export const windowsEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Impact & Replacement Windows in Wesley Chapel, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Wesley Chapel, FL",
         description: "Wesley Chapel windows measured, flashed, and permitted with Pasco County. Brothers Remodelers, Florida license CGC1542451.",
         answer: "Pasco County, not a city hall, permits windows in unincorporated Wesley Chapel. The tape goes on each unit, the flashing is written, and only then does anyone talk about glass ratings. Whatever Pasco requires for the specific address is what gets ordered. Hillsborough habits stay in Hillsborough. The license on the card is CGC1542451.",
         included: [
@@ -569,7 +569,7 @@ export const windowsEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Impact & Replacement Windows in Lakewood Ranch, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Lakewood Ranch, FL",
         description: "Lakewood Ranch windows, permitted by Manatee or Sarasota County according to the lot. Measured and flashed, not a coastal specification.",
         answer: "There is no city permit in Lakewood Ranch, and no coastline to imitate. The lot is either Manatee County or Sarasota County, and that is the application we prepare. Openings are measured one by one, wide units included, and flashed when replaced. CGC1542451 is the license. Any impact rating is that county's call for the address.",
         included: [

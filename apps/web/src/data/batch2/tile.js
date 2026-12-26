@@ -23,7 +23,7 @@ export const tilePage = {
   kind: 'service',
   date: DATE,
   h1: 'Tile Floor Installation in Tampa Bay & Sarasota',
-  metaTitle: 'Tile Floor Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Tile Floor Installation in Tampa Bay & Sarasota',
   metaDescription: 'Porcelain and ceramic tile on Tampa Bay and Sarasota slabs, with crack isolation, lanai thresholds, and wet-area ratings. The proposal is the price.',
   serviceType: 'Tile floor installation',
   serviceName: 'Flooring',

@@ -45,7 +45,7 @@ export const drivewayCostPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Driveway Cost in Florida: Concrete vs Pavers for Tampa Bay & Sarasota',
-    metaTitle: 'Concrete vs Paver Driveway Cost in Tampa Bay | Brothers Remodelers',
+    metaTitle: 'Concrete vs Paver Driveway Cost in Tampa Bay',
     metaDescription: 'Concrete driveways in Tampa average $16.30 per square foot in published prices. Compare paver costs, street apron rules and permits in Tampa Bay.',
     serviceType: 'Driveway replacement',
     serviceName: 'Driveways',

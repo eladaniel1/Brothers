@@ -100,7 +100,7 @@ export const CitiesWeServe = () => (
 
 export const ServicesPage = () => (
     <SiteLayout>
-        <Meta title="Home Remodeling Services in Tampa Bay & Sarasota | Brothers Remodelers" description="Explore our home remodeling services: whole-home renovations, kitchen and bathroom remodeling, home additions, commercial build-outs, concrete and foundations across the Tampa Bay and Sarasota region." />
+        <Meta title="Home Remodeling Services in Tampa Bay & Sarasota" description="Explore our home remodeling services: whole-home renovations, kitchen and bathroom remodeling, home additions, commercial build-outs, concrete and foundations across the Tampa Bay and Sarasota region." />
         <Helmet>
             <script type="application/ld+json">{JSON.stringify(pageGraph({
                 url: `${SITE}/services/`,
@@ -280,7 +280,7 @@ export const AreaDetailPage = ({ slugOverride }) => {
     const area = areas.find((a) => a.slug === (slugOverride ?? slug));
     if (!area) return <Navigate to="/areas-we-serve/" replace />;
     const areaUrl = `${SITE}/areas-we-serve/${area.slug}/`;
-    const areaDescription = `Licensed home remodeler in ${area.city}, ${area.region}. Whole-home renovations, kitchens, bathrooms, additions and concrete work with free estimates.`;
+    const areaDescription = `Licensed home remodeler in ${area.city}, FL. Whole-home renovations, kitchens, bathrooms, additions and concrete work with free estimates.`;
     return (
         <SiteLayout>
             <Meta title={`Home Remodeling in ${area.city}, FL | Brothers Remodelers`} description={areaDescription} />

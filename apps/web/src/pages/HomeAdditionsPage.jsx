@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom';
 import { company, brownstoneImage } from '@/data/site';
 import { hubExtraFaqs } from '@/components/HubDepth';
 
-const META_TITLE = 'Home Additions & Extensions in Tampa Bay & Sarasota | Brothers Remodelers';
+const META_TITLE = 'Home Additions & Extensions in Tampa Bay & Sarasota';
 const META_DESC =
     'Licensed home addition contractor serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Rear additions, second-story builds and room expansions — engineered foundations, wind-code framing, roof tie-ins and permits managed end to end. Free estimates.';
 

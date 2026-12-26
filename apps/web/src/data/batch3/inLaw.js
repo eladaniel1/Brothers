@@ -74,7 +74,7 @@ export const inLawPage = {
   kind: 'service',
   date: DATE,
   h1: 'In-Law Suites in Tampa Bay & Sarasota: Attached, Detached & Garage Conversions',
-  metaTitle: 'In-Law Suites & Guest Suites in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'In-Law Suites & Guest Suites in Tampa Bay & Sarasota',
   metaDescription: 'In-law suites in Tampa Bay and Sarasota: attached or detached, kitchen rules, and aging-in-place layouts. Zoning is read before we draw.',
   serviceType: 'In-law suite',
   serviceName: 'Accessory Dwelling Units',

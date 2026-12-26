@@ -61,6 +61,14 @@ export const topicRoutes = [
     '/services/whole-home-remodeling/clearwater',
     '/services/doors/sarasota',
     '/guides/florida-room-vs-sunroom-vs-lanai',
+    '/guides/sewer-line-replacement-cost-florida',
+    '/guides/sunroom-lanai-addition-cost-florida',
+    '/guides/home-addition-cost-florida',
+    '/guides/tub-to-shower-conversion-cost-florida',
+    '/guides/pool-cage-cost-florida',
+    '/guides/garage-conversion-cost-florida',
+    '/guides/cost-to-add-a-bathroom-florida',
+    '/guides/paver-patio-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -109,6 +117,14 @@ export const topicIndex = [
     { group: 'Guides', label: 'AC replacement cost', to: '/guides/ac-replacement-cost-florida/', blurb: 'Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.' },
     { group: 'Guides', label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/', blurb: 'Fill, drain, and power versus a curbless shower. The proposal is the installed price.' },
     { group: 'Guides', label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/', blurb: 'What each name means, and the five sunroom categories in the Florida code.' },
+    { group: 'Guides', label: 'Sewer line replacement cost', to: '/guides/sewer-line-replacement-cost-florida/', blurb: 'Published Tampa prices for a trench, a liner and pipe bursting.' },
+    { group: 'Guides', label: 'Sunroom addition cost', to: '/guides/sunroom-lanai-addition-cost-florida/', blurb: 'Published Tampa prices for lanais, Florida rooms and year-round sunrooms.' },
+    { group: 'Guides', label: 'Home addition cost', to: '/guides/home-addition-cost-florida/', blurb: 'Price per square foot, plus suites, bathrooms and second stories.' },
+    { group: 'Guides', label: 'Tub to shower conversion cost', to: '/guides/tub-to-shower-conversion-cost-florida/', blurb: 'Published Tampa Bay prices, from a ready-made base to custom tile.' },
+    { group: 'Guides', label: 'Pool cage cost', to: '/guides/pool-cage-cost-florida/', blurb: 'Published Sarasota and Florida prices for a new cage, a rescreen and a repair.' },
+    { group: 'Guides', label: 'Garage conversion cost', to: '/guides/garage-conversion-cost-florida/', blurb: 'Price by room type, plus the flood and parking checks that come first.' },
+    { group: 'Guides', label: 'Cost to add a bathroom', to: '/guides/cost-to-add-a-bathroom-florida/', blurb: 'Published Tampa prices for a half bath, a full bath and an addition.' },
+    { group: 'Guides', label: 'Paver patio cost', to: '/guides/paver-patio-cost-florida/', blurb: 'Price per square foot, totals by size, and what is under the pavers.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -146,6 +162,7 @@ export const hubLinks = {
     bathroom: {
         heading: 'Bathroom projects',
         links: [
+            link('Cost to add a bathroom', '/guides/cost-to-add-a-bathroom-florida/'),
             link('Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'),
             link('Walk-in showers', '/services/bathroom-remodeling/walk-in-showers/'),
             link('Curbless and roll-in showers', '/services/bathroom-remodeling/curbless-roll-in-showers/'),
@@ -154,12 +171,16 @@ export const hubLinks = {
             link('Bathtub replacement', '/services/bathroom-remodeling/bathtub-replacement/'),
             link('Walk-in tub cost', '/guides/walk-in-tub-cost-florida/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
+            link('Tub to shower conversion cost', '/guides/tub-to-shower-conversion-cost-florida/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
         ],
     },
     additions: {
         heading: 'Addition pages',
         links: [
+            link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
+            link('Home addition cost', '/guides/home-addition-cost-florida/'),
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Home additions in Tampa', '/services/home-additions/tampa/'),
             link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
@@ -180,6 +201,7 @@ export const hubLinks = {
     'accessory-dwelling-units': {
         heading: 'Related living space',
         links: [
+            link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
             link('Garage conversions', '/services/garage-conversions/'),
             link('Home additions', '/services/home-additions/'),
             link('ADUs in Tampa', '/services/accessory-dwelling-units/tampa/'),
@@ -189,6 +211,7 @@ export const hubLinks = {
     pools: {
         heading: 'Pool pages',
         links: [
+            link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
             link('Inground pool cost', '/guides/inground-pool-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
@@ -253,6 +276,7 @@ export const hubLinks = {
     plumbing: {
         heading: 'Plumbing pages',
         links: [
+            link('Sewer line replacement cost', '/guides/sewer-line-replacement-cost-florida/'),
             link('Tankless water heater cost', '/guides/tankless-water-heater-cost-florida/'),
             link('Water heater replacement cost', '/guides/water-heater-replacement-cost-florida/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
@@ -281,6 +305,7 @@ export const hubLinks = {
     driveways: {
         heading: 'Driveway and patio pages',
         links: [
+            link('Paver patio cost', '/guides/paver-patio-cost-florida/'),
             link('Driveway cost', '/guides/driveway-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Pools', '/services/pools/'),
@@ -311,6 +336,8 @@ export const hubLinks = {
     'sunrooms-lanais': {
         heading: 'Sunroom and lanai pages',
         links: [
+            link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Pool enclosures', '/services/sunrooms-lanais/pool-enclosures-screen-rooms/'),
             link('Home additions', '/services/home-additions/'),
             link('Pools', '/services/pools/'),

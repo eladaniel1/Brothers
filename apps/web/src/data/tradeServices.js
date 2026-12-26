@@ -110,7 +110,7 @@ const tradeServicesRaw = [
         title: 'Garage Doors',
         summary: 'Wind-rated and impact garage doors for Tampa Bay and Sarasota, specified to the design pressure at the address, with a Florida product approval and a permit.',
         image: '/images/service-garage-doors.webp',
-        metaTitle: 'Wind-Rated Garage Doors in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Wind-Rated Garage Doors in Tampa Bay & Sarasota',
         metaDescription: 'Wind-rated and impact garage doors in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Florida product approval for the design pressure at your address. Permits and inspections.',
         intro: 'A garage door is usually the largest opening in the house, so Florida treats it as structure. Brothers Remodelers replaces and repairs garage doors in Tampa Bay and Sarasota. The new door is wind-rated for the design pressure at the address. In a wind-borne debris region it is also impact-rated, or protected another way the code allows. The product needs a Florida product approval, and we file the permit.',
         scope: [
@@ -257,7 +257,7 @@ const tradeServicesRaw = [
         title: 'Painting',
         summary: 'Interior and exterior painting with full prep, stucco crack repair and Florida-grade exterior coatings that stand up to sun, rain and humidity.',
         image: '/images/service-painting.webp',
-        metaTitle: 'Interior & Exterior Painting in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Interior & Exterior Painting in Tampa Bay & Sarasota',
         metaDescription: 'Interior and exterior house painting in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Pressure washing, stucco crack repair, premium coatings. Free estimates.',
         intro: 'Florida sun fades paint and Florida rain finds every crack, so an exterior paint job is mostly about the prep and the coating. Brothers Remodelers pressure washes, repairs stucco cracks and wood rot, primes where needed and applies coatings made for this climate, inside and out, under one Florida Certified General Contractor license.',
         scope: [

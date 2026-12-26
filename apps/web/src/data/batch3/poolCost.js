@@ -49,7 +49,7 @@ export const poolCostPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Inground Pool Cost in Florida: Construction Prices for Tampa Bay & Sarasota',
-    metaTitle: 'Inground Pool Cost in Tampa Bay & Sarasota (Florida) | Brothers Remodelers',
+    metaTitle: 'Inground Pool Cost in Tampa Bay & Sarasota (Florida)',
     metaDescription: 'An inground pool in Tampa averages $69,451 in published prices. Compare vinyl, fiberglass and concrete costs, plus deck, barrier and permit rules.',
     serviceType: 'Inground pool',
     serviceName: 'Pools',

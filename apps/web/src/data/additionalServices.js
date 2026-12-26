@@ -161,7 +161,7 @@ const additionalServicesRaw = [
         title: 'HVAC',
         summary: 'Air conditioning and HVAC system replacement and ductwork, coordinated with licensed mechanical subcontractors to Florida energy code.',
         image: '/images/service-hvac.webp',
-        metaTitle: 'HVAC & Air Conditioning in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'HVAC & Air Conditioning in Tampa Bay & Sarasota',
         metaDescription: 'HVAC and air conditioning replacement serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Coordinated with licensed mechanical subcontractors to Florida energy code. Free estimates.',
         intro: 'A Florida HVAC system runs hard for most of the year, and humidity control matters as much as temperature. Brothers Remodelers coordinates air conditioning and ductwork replacement. A licensed air-conditioning contractor does the mechanical work. Brothers coordinates the written scope, the permit path, and the schedule so the mechanical and electrical work land in the right sequence.',
         scope: [
@@ -259,7 +259,7 @@ const additionalServicesRaw = [
         title: 'Solar',
         summary: 'Residential solar installation coordinated with licensed subcontractors, including electrical interconnection.',
         image: '/images/service-solar.webp',
-        metaTitle: 'Solar Panel Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Solar Panel Installation in Tampa Bay & Sarasota',
         metaDescription: 'Residential solar installation in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Coordinated with licensed subcontractors. Free estimates.',
         intro: 'Florida sun makes solar practical, but a solar array is only as reliable as the roof it sits on and the electrical interconnection behind it. Brothers Remodelers coordinates residential solar installation under one Florida Certified General Contractor license, reviewing the roof structure, sequencing any needed roof or electrical work, and bringing in licensed subcontractors so the system is permitted, safe and tied in correctly.',
         scope: [
@@ -503,7 +503,7 @@ const additionalServicesRaw = [
         title: 'Accessory Dwelling Units (ADUs)',
         summary: 'Detached accessory dwelling units built to Florida Building Code, from foundation and framing to mechanical, plumbing and electrical rough-in.',
         image: '/images/service-adu.webp',
-        metaTitle: 'Accessory Dwelling Units in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Accessory Dwelling Units in Tampa Bay & Sarasota',
         metaDescription: 'Accessory dwelling units in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota, where the city or county allows them. Built under the Florida Building Code, separate from a room addition.',
         intro: 'An accessory dwelling unit is a second living unit with its own kitchen, bathroom, and sleeping area. Brothers Remodelers builds them in Tampa Bay and Sarasota only where that city or county allows the unit. It is a new structure under the Florida Building Code. Plumbing and electrical work is done by licensed trade partners. A room that stays part of the main house is a home addition, and that is a different page.',
         scope: [
@@ -552,7 +552,7 @@ const additionalServicesRaw = [
         title: 'Flooring',
         summary: 'Flooring installation and replacement \u2014 tile, luxury vinyl, laminate and hardwood \u2014 with moisture protection suited to Florida slab homes.',
         image: '/images/service-flooring.webp',
-        metaTitle: 'Flooring Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Flooring Installation in Tampa Bay & Sarasota',
         metaDescription: 'Flooring installation and replacement serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Tile, luxury vinyl, laminate and hardwood with moisture protection for Florida slab homes. Free estimates.',
         intro: 'Florida homes are built on concrete slabs in a humid climate, and that changes how flooring is installed. Brothers Remodelers installs and replaces flooring under one Florida Certified General Contractor license, preparing the subfloor, applying moisture protection, and setting tile, plank and sheet goods so the floor stays flat and dry for years.',
         scope: [
@@ -601,7 +601,7 @@ const additionalServicesRaw = [
         title: 'Stucco',
         summary: 'Stucco installation, repair and resurfacing for Florida homes, with proper moisture barrier, weep screeds and detailing for a humid climate.',
         image: '/images/service-stucco.webp',
-        metaTitle: 'Stucco Repair & Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Stucco Repair & Installation in Tampa Bay & Sarasota',
         metaDescription: 'Stucco installation, repair and resurfacing serving Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Proper moisture barrier, weep screeds and detailing for Florida humidity. Free estimates.',
         intro: 'Stucco is the most common exterior finish on Florida homes, and it fails when water gets behind it and cannot drain out. Brothers Remodelers installs, repairs and resurfaces stucco under one Florida Certified General Contractor license, installing the moisture barrier, weep screeds and flashing that let the wall breathe and drain, so the finish stays sound in a humid climate.',
         scope: [
@@ -650,7 +650,7 @@ const additionalServicesRaw = [
         title: 'Drywall',
         summary: 'Drywall installation, repair and finishing, including moisture- and mold-resistant board for Florida bathrooms, garages and flood-prone rooms.',
         image: '/images/service-drywall.webp',
-        metaTitle: 'Drywall Installation & Repair in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Drywall Installation & Repair in Tampa Bay & Sarasota',
         metaDescription: 'Licensed Florida contractor for drywall installation, repair and finishing in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Moisture-resistant board, smooth finishes, free estimates.',
         intro: 'Drywall is the surface every finish in the house sits on, and in Florida it also has to stand up to humidity, leaks and storm water. Brothers Remodelers hangs, tapes and finishes drywall under one Florida Certified General Contractor license, choosing the right board for each room, finding and fixing the cause of any water damage first, and leaving walls and ceilings ready for paint.',
         scope: [

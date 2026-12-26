@@ -29,7 +29,7 @@ export const shutterPage = {
   kind: 'service',
   date: DATE,
   h1: 'Hurricane Shutters vs Impact Windows: Cost, Code & Insurance in Tampa Bay & Sarasota',
-  metaTitle: 'Hurricane Shutters vs Impact Windows in Tampa Bay | Brothers Remodelers',
+  metaTitle: 'Hurricane Shutters vs Impact Windows in Tampa Bay',
   metaDescription: 'An honest comparison of hurricane shutters and impact windows for Tampa Bay and Sarasota: code, insurance credits, and cost. We install impact windows, not shutters.',
   serviceType: 'Impact window installation',
   serviceName: 'Impact windows',

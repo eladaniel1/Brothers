@@ -32,7 +32,7 @@ export const curblessPage = {
   kind: 'service',
   date: DATE,
   h1: 'Curbless & Roll-In Showers in Tampa Bay & Sarasota',
-  metaTitle: 'Curbless & Roll-In Showers in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Curbless & Roll-In Showers in Tampa Bay & Sarasota',
   metaDescription: 'Zero-threshold roll-in showers on Tampa Bay slabs: recess or ramp, linear drains, waterproofing, and grab-bar blocking. CGC1542451.',
   serviceType: 'Curbless roll-in shower',
   serviceName: 'Bathroom Remodeling',

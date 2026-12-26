@@ -8,7 +8,7 @@ import { Cells, FaqColumns } from '@/components/HubBlocks';
 import ProjectPlanner from '@/components/ProjectPlanner';
 import { cityImage, company } from '@/data/site';
 import { SITE, areaGraph } from '@/data/schema';
-import { getHillsboroughCity } from '@/data/cities';
+import { getHillsboroughCity, nearbyHillsborough } from '@/data/cities';
 
 const crumbs = (name) => [
     { label: 'Areas We Serve', to: '/areas-we-serve' },
@@ -42,6 +42,7 @@ const HillsboroughCityPage = () => {
     const city = getHillsboroughCity(citySlug);
     if (!city) return <Navigate to="/areas-we-serve/hillsborough/" replace />;
 
+    const nearby = nearbyHillsborough(city.slug);
     const cityUrl = `${SITE}/areas-we-serve/hillsborough/${city.slug}/`;
     const structuredData = [
         areaGraph({
@@ -138,12 +139,23 @@ const HillsboroughCityPage = () => {
                         See the full <Link to="/areas-we-serve/hillsborough/" className="link">Hillsborough County service area page</Link> or
                         browse all <Link to="/areas-we-serve/" className="link">areas we serve</Link> across the Tampa Bay and Sarasota region.
                     </p>
+                    {nearby.length > 0 && (
+                        <p>
+                            We also remodel homes in nearby{' '}
+                            {nearby.map((town, i) => (
+                                <React.Fragment key={town.slug}>
+                                    <Link to={`/areas-we-serve/hillsborough/${town.slug}/`} className="link">{town.name}</Link>
+                                    {i < nearby.length - 2 ? ', ' : i === nearby.length - 2 ? ' and ' : '.'}
+                                </React.Fragment>
+                            ))}
+                        </p>
+                    )}
                 </div>
             </Section>
 
             {/* Local homeowner information */}
             <Section width="wide" className="border-t border-neutral-200">
-                <h2 className="t-h2">What a {city.name} Homeowner Should Know Before Starting</h2>
+                <h2 className="t-h2">What {city.name} Homeowners Should Know Before Starting</h2>
                 <p className="t-body mt-4">
                     A successful remodel is decided before demolition starts. These are the eight things we tell every
                     homeowner to work through — with us or with any contractor.
@@ -192,7 +204,7 @@ const HillsboroughCityPage = () => {
             </Section>
 
             <LocalTradeLinks areaUrl={`/areas-we-serve/hillsborough/${citySlug}`} />
-            <CtaBand heading={`Planning a ${city.name} remodeling project?`} text="Send us your scope and we will come out, measure, and return a line-item proposal within five business days." />
+            <CtaBand heading={`Planning a remodeling project in ${city.name}?`} text="Send us your scope and we will come out, measure, and return a line-item proposal within five business days." />
         </SiteLayout>
     );
 };

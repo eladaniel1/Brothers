@@ -65,7 +65,7 @@ export const electricalEssays = {
         ],
     },
     "st-petersburg": {
-        title: "Electrical Work & Panels in St. Petersburg, FL | Brothers Remodelers",
+        title: "Electrical Work & Panels in St. Petersburg, FL",
         description: "Circuits, lighting, and panel work in St. Petersburg when the service is too small. Permitted with the city. License CGC1542451.",
         answer: "St. Petersburg electrical work follows the remodel, not a gadget list. New circuits, lighting, and outlets are permitted with the city and inspected. A like-for-like device in a sound box is often outside that filing. When the service cannot feed the new load, the panel joins the scope. The license is CGC1542451.",
         included: [
@@ -443,7 +443,7 @@ export const electricalEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Electrical Work & Panels in Wesley Chapel, FL | Brothers Remodelers",
+        title: "Electrical Work & Panels in Wesley Chapel, FL",
         description: "Wesley Chapel circuits and lighting permitted by Pasco County. Panel work only when the service cannot carry the remodel.",
         answer: "Wesley Chapel electrical permits are Pasco County permits, because the place is unincorporated. New circuits are inspected. So is a panel change, and that change is proposed only when the service cannot carry the remodel. Replacing a like-for-like device in the box it already occupies often needs no application. Brothers Remodelers files the permitted work under CGC1542451.",
         included: [
@@ -569,7 +569,7 @@ export const electricalEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Electrical Work & Panels in Lakewood Ranch, FL | Brothers Remodelers",
+        title: "Electrical Work & Panels in Lakewood Ranch, FL",
         description: "Lakewood Ranch lighting and circuits, permitted by Manatee or Sarasota County. Not coastal. Panel work only when the service is short.",
         answer: "Lakewood Ranch is unincorporated and not coastal, and the county line picks the electrical reviewer: Manatee on one side, Sarasota County on the other. New circuits are permitted and inspected there. A panel is changed only when the service cannot carry the remodel. A like-for-like device in its existing box often needs no permit. Brothers Remodelers files under CGC1542451.",
         included: [
