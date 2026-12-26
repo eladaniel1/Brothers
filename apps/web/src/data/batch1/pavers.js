@@ -153,7 +153,7 @@ export const paverPage = {
   cta: 'Request a patio estimate',
   faqs: [{
     q: 'How much does a paver patio cost per square foot in Florida?',
-    a: "A per-square-foot advertisement would hide the base. The paver itself is one line."
+    a: "Published Florida prices run $10 to $25 per square foot installed, with an average of $16. That is a market figure, not our quote. The base, the drainage and the access decide where a yard falls, and our paver patio cost guide shows each part."
   }, {
     q: 'Do pavers sink in Florida sand?',
     a: "They sink when the structural base was skipped and the units sit on loose sand, or when water washes the base out at an unrestrained edge."
@@ -198,6 +198,9 @@ export const paverPage = {
     a: "Financing is available through Service Finance, Ygrene, Renew Financial, and GreenSky, subject to credit approval. It pays the proposal. It does not change the base section or the drainage."
   }],
   related: [{
+    label: 'Paver patio cost',
+    to: '/guides/paver-patio-cost-florida/'
+  }, {
     label: 'Driveways',
     to: '/services/driveways/'
   }, {

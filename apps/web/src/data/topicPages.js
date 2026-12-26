@@ -52,6 +52,10 @@ import { sewerPage } from './batch5/sewer.js';
 import { sunroomCostPage } from './batch5/sunroom.js';
 import { additionCostPage } from './batch5/addition.js';
 import { tubShowerCostPage } from './batch5/tubShower.js';
+import { poolCageCostPage } from './batch10/poolCage.js';
+import { garageConversionCostPage } from './batch10/garageConversion.js';
+import { addBathroomCostPage } from './batch10/addBathroom.js';
+import { paverPatioCostPage } from './batch10/paverPatio.js';
 
 const mergeDepth = (...maps) => {
     const out = {};
@@ -83,7 +87,7 @@ const withDepth = (page) => {
     };
 };
 
-const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, cabinetPage, enclosurePage, paintingSarasotaPage, sliderPage, wholeHomeTampaPage, drywallTampaPage, refacingSarasotaPage, gcTampaPage, concreteTampaPage, concreteSarasotaPage, drywallBrandonPage, stuccoBradentonPage, stuccoSarasotaPage, wholeHomeLwrPage, wholeHomeClearwaterPage, doorsSarasotaPage, floridaRoomPage, sewerPage, sunroomCostPage, additionCostPage, tubShowerCostPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
+const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, cabinetPage, enclosurePage, paintingSarasotaPage, sliderPage, wholeHomeTampaPage, drywallTampaPage, refacingSarasotaPage, gcTampaPage, concreteTampaPage, concreteSarasotaPage, drywallBrandonPage, stuccoBradentonPage, stuccoSarasotaPage, wholeHomeLwrPage, wholeHomeClearwaterPage, doorsSarasotaPage, floridaRoomPage, sewerPage, sunroomCostPage, additionCostPage, tubShowerCostPage, poolCageCostPage, garageConversionCostPage, addBathroomCostPage, paverPatioCostPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];
