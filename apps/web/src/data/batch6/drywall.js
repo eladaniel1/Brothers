@@ -18,7 +18,7 @@ export const drywallTampaPage = {
     serviceName: 'Drywall',
     defaultCity: 'Hillsborough County',
     image: '/images/service-drywall.webp',
-    imageAlt: 'An interior wall prepared for drywall finish',
+    imageAlt: 'Pink insulation being fitted between wall studs before drywall',
     photo: '/images/hero-great-room.webp',
     photoAlt: 'A finished interior with smooth walls after drywall and paint',
     crumbs: [

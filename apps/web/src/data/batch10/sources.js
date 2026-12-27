@@ -1,4 +1,7 @@
 export const CHECKED = '2026-12-26';
+export const CHECKED_1227 = '2026-12-27';
+export const STPETE_EXEMPT = 'https://cms5.revize.com/revize/stpete/Business/Building%20Forms%20&%20Applications/list_of_exempted_permits.pdf';
+export const HILLS_ACCESSORY = 'https://hcfl.gov/businesses/hillsgovhub/residential-and-mobile-home-checklists/residential-accessory-structure-requirements';
 export const S515_27 = 'https://www.flsenate.gov/Laws/Statutes/2025/515.27';
 export const S515_29 = 'https://www.flsenate.gov/Laws/Statutes/2025/515.29';
 export const TAMPA_SCREEN = 'https://www.tampa.gov/sites/default/files/document/2026/new-permit_application_guide_residential_screen_enclosure_ada.pdf';

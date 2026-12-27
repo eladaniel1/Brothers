@@ -120,8 +120,8 @@ export const localPagesC = [
         serviceName: 'Stucco',
         defaultCity: 'Hillsborough County',
         areaServed: tampaArea,
-        image: '/images/service-stucco.webp',
-        imageAlt: 'Stucco wall on a Florida house',
+        image: '/images/stucco-arch.webp',
+        imageAlt: 'White stucco house with an arched window, a tile roof and palms',
         crumbs: [
             { label: 'Services', to: '/services' },
             { label: 'Stucco', to: '/services/stucco' },
@@ -206,7 +206,7 @@ export const localPagesC = [
         defaultCity: 'Hillsborough County',
         areaServed: tampaArea,
         image: '/images/service-flooring.webp',
-        imageAlt: 'Tile floor in a remodeled room',
+        imageAlt: 'Light wood-look plank floor in a hallway',
         crumbs: [
             { label: 'Services', to: '/services' },
             { label: 'Flooring', to: '/services/flooring' },
@@ -290,7 +290,7 @@ export const localPagesC = [
         defaultCity: 'Hillsborough County',
         areaServed: tampaArea,
         image: '/images/service-painting.webp',
-        imageAlt: 'Freshly painted exterior of a house',
+        imageAlt: 'Two people in work jeans holding a paint roller and brushes',
         crumbs: [
             { label: 'Services', to: '/services' },
             { label: 'Painting', to: '/services/painting' },

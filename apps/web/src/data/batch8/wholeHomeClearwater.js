@@ -22,9 +22,9 @@ export const wholeHomeClearwaterPage = {
     serviceName: 'Whole-home remodel',
     defaultCity: 'Pinellas County',
     image: '/images/whole-home.webp',
-    imageAlt: 'A remodeled interior in a single-story Florida house',
+    imageAlt: 'Shingle-sided house with a wraparound porch',
     photo: '/images/project-kitchen-sink.webp',
-    photoAlt: 'A kitchen opened to the rest of the house during a remodel',
+    photoAlt: 'Kitchen sink with a brass faucet and gray cabinets',
     crumbs: [
         { label: 'Whole-home remodeling', to: '/services/whole-home-remodeling' },
         { label: 'Clearwater' },

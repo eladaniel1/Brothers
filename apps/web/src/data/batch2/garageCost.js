@@ -55,7 +55,7 @@ export const garageCostPage = {
     image: '/images/garage-section.webp',
     imageAlt: 'Suburban house with a light-colored sectional garage door',
     photo: '/images/garage-palms.webp',
-    photoAlt: 'House with a garage and palm trees under a blue sky',
+    photoAlt: 'White coastal houses behind palms, with a garage door at the right',
     crumbs: [
         { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
         { label: 'Garage door replacement cost' },

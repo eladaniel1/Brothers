@@ -40,7 +40,7 @@ export const curblessPage = {
   image: '/images/walk-in-shower.webp',
   imageAlt: 'Tiled walk-in shower with a glass enclosure',
   photo: '/images/project-bath.webp',
-  photoAlt: 'Bathroom with a tiled shower opening',
+  photoAlt: 'Bright bathroom with a freestanding tub and a vanity',
   crumbs: [{
     label: 'Services',
     to: '/services'

@@ -23,7 +23,7 @@ export const wholeHomeTampaPage = {
     serviceName: 'Whole-home remodeling',
     defaultCity: 'Hillsborough County',
     image: '/images/whole-home.webp',
-    imageAlt: 'A renovated living area with large windows',
+    imageAlt: 'Shingle-sided house with a wraparound porch',
     photo: '/images/hero-great-room.webp',
     photoAlt: 'A bright great room after a whole-house renovation',
     crumbs: [

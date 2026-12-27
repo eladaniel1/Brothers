@@ -24,8 +24,8 @@ export const concreteSarasotaPage = {
     defaultCity: 'Sarasota County',
     image: '/images/concrete-footing.webp',
     imageAlt: 'A footing excavated before a residential concrete placement',
-    photo: '/images/service-concrete.webp',
-    photoAlt: 'Flatwork prepared beside a Florida house',
+    photo: '/images/concrete-rebar.webp',
+    photoAlt: 'Two workers tying steel reinforcement before a concrete pour',
     crumbs: [
         { label: 'Concrete and foundations', to: '/services/concrete-foundations' },
         { label: 'Sarasota' },

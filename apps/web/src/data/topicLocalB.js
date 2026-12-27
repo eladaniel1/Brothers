@@ -39,8 +39,8 @@ export const localPagesB = [
         serviceName: 'Accessory Dwelling Units (ADUs)',
         defaultCity: 'Hillsborough County',
         areaServed: tampaArea,
-        image: '/images/service-adu.webp',
-        imageAlt: 'Detached accessory dwelling beside a house',
+        image: '/images/palm-cottage.webp',
+        imageAlt: 'Small stucco cottage under a palm',
         crumbs: [
             { label: 'Services', to: '/services' },
             { label: 'Accessory dwelling units', to: '/services/accessory-dwelling-units' },

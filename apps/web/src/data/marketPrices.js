@@ -1,5 +1,5 @@
 // Published market prices for the cost guides, each read at its source on 2026-12-24,
-// or 2026-12-26 for pool cages, garage conversions, added bathrooms and paver patios.
+// or 2026-12-26 and 2026-12-27 for the guides in batch10.
 // These are other publishers' figures, never Brothers Remodelers' own prices.
 export const PRICES_CHECKED = '2026-12-24';
 
@@ -27,6 +27,14 @@ const SRC = {
     angiAddBath: { href: 'https://www.angi.com/articles/how-much-does-it-cost-add-bathroom/fl/tampa', label: 'Angi, cost to add a bathroom in Tampa (August 3, 2026)' },
     latestPavers: { href: 'https://latestcost.com/paver-cost-per-square-foot-florida/', label: 'LatestCost, paver cost per square foot in Florida (September 25, 2026)' },
     angiPatio: { href: 'https://www.angi.com/articles/how-much-does-it-cost-install-patio/fl/tampa', label: 'Angi, patio installation cost in Tampa (March 18, 2026)' },
+    homeGuideShower: { href: 'https://homeguide.com/costs/walk-in-shower-cost', label: 'HomeGuide, walk-in shower cost (national, article dated September 14, 2023)' },
+    angiRefacing: { href: 'https://www.angi.com/articles/how-much-does-cabinet-refacing-cost/fl/tampa', label: 'Angi, cabinet resurfacing cost in Tampa (March 27, 2026)' },
+    fixrRefacing: { href: 'https://www.fixr.com/costs/custom-cabinet-refacing', label: 'Fixr, cabinet refacing cost (national, January 26, 2026)' },
+    homeGuidePergola: { href: 'https://homeguide.com/costs/pergola-cost', label: 'HomeGuide, pergola cost (national, article dated October 1, 2024)' },
+    homeGuideLouvered: { href: 'https://www.homeguide.com/costs/louvered-pergola-cost', label: 'HomeGuide, louvered pergola cost (national, February 10, 2026)' },
+    angiStucco: { href: 'https://match.angi.com/tloc/Tampa-FL/Traditional-Stucco-Repair-or-Partially-Replace', label: 'Angi, stucco repair cost in Tampa (undated, checked December 2026)' },
+    homeGuideStucco: { href: 'https://homeguide.com/costs/stucco-repair-cost', label: 'HomeGuide, stucco repair cost (national, February 9, 2026)' },
+    oldHouseStucco: { href: 'https://www.thisoldhouse.com/siding/stucco-repair-cost', label: 'This Old House, stucco repair cost (national, June 5, 2026)' },
 };
 
 const section = ({ h2, intro, caption, columns, rows, note, sources }) => ({
@@ -274,4 +282,73 @@ export const paverPatioPrices = section({
     ],
     note: 'Angi’s average for a patio in Tampa is $3,344, but that includes gravel and plain concrete, so it is low for pavers.',
     sources: [SRC.latestPavers, SRC.angiPatio],
+});
+
+export const walkInShowerPrices = section({
+    h2: 'Published walk-in shower prices in Tampa',
+    intro: 'The Tampa figures come from Angi. The national figures from HomeGuide separate ready-made showers from custom tile.',
+    caption: 'Published walk-in shower prices, installed',
+    columns: ['Shower', 'Published price', 'Area'],
+    rows: [
+        ['All shower types', '$6,773 to $12,476, average $9,611', 'Tampa'],
+        ['Walk-in shower', '$1,315 to $9,160', 'Tampa'],
+        ['Tiled walk-in shower', '$2,400 to $20,040', 'Tampa'],
+        ['Accessible shower', '$2,005 to $9,830', 'Tampa'],
+        ['Prefab walk-in shower', '$1,000 to $8,000', 'National'],
+        ['Custom tile walk-in shower', '$3,500 to $15,000', 'National'],
+    ],
+    note: 'The low end of each range is a small ready-made unit on an existing drain. It is not the price of a tiled primary shower, so match the type before you compare a quote.',
+    sources: [SRC.angiShower, SRC.homeGuideShower, SRC.costVsValue],
+});
+
+export const cabinetRefacingPrices = section({
+    h2: 'Published cabinet refacing prices',
+    intro: 'Angi’s Tampa averages mix refacing with painting and refinishing, so its refacing row is the one to compare. Fixr’s figures are national and cover refacing alone.',
+    caption: 'Published cabinet refacing prices',
+    columns: ['Job', 'Published price', 'Source guide'],
+    rows: [
+        ['Refacing, new doors and veneer', '$4,250 to $14,300', 'Angi, Tampa'],
+        ['All cabinet resurfacing', '$3,059 to $8,057, average $5,532', 'Angi, Tampa'],
+        ['Resurfacing, per linear foot', '$160 to $475', 'Angi, Tampa'],
+        ['Refacing', '$3,000 to $13,500, average $8,250', 'Fixr, national'],
+        ['Refacing, per linear foot', '$100 to $450, average $275', 'Fixr, national'],
+        ['Refacing, average per door', '$435', 'Fixr, national'],
+    ],
+    note: 'Countertops, plumbing and appliances are not part of these figures.',
+    sources: [SRC.angiRefacing, SRC.fixrRefacing],
+});
+
+export const pergolaPrices = section({
+    h2: 'Published pergola prices by type',
+    intro: 'We found no dependable Tampa Bay average for pergolas, so these figures are national. The wood and kit prices are older, from 2024.',
+    caption: 'Published pergola prices, installed',
+    columns: ['Pergola', 'Published price', 'Area'],
+    rows: [
+        ['Prefab kit, per square foot', '$10 to $40', 'National'],
+        ['Custom built, per square foot', '$30 to $65', 'National'],
+        ['Louvered, manual, per square foot', '$45 to $110', 'National'],
+        ['Louvered, motorized, per square foot', '$55 to $125', 'National'],
+        ['Custom built, 12 by 12 feet', '$4,300 to $9,350', 'National'],
+        ['Louvered pergola, average project', '$6,500 to $18,000', 'National'],
+    ],
+    note: 'Treat these as a starting point for Florida. Engineering, deeper footings and stronger connectors for wind are often not in a national price.',
+    sources: [SRC.homeGuidePergola, SRC.homeGuideLouvered],
+});
+
+export const stuccoRepairPrices = section({
+    h2: 'Published stucco repair prices',
+    intro: 'Angi publishes one set of figures for Tampa. The prices by type of damage are national.',
+    caption: 'Published stucco repair prices',
+    columns: ['Repair', 'Published price', 'Area'],
+    rows: [
+        ['Typical repair', '$448 to $1,335, average $944', 'Tampa'],
+        ['Lowest and highest reported', '$250 to $2,800', 'Tampa'],
+        ['Typical repair', '$500 to $1,500, average $1,000', 'National'],
+        ['Repair, per square foot', '$8 to $50', 'National'],
+        ['Cracks on a 1,500 square foot house', '$400 to $1,500', 'National'],
+        ['Water damage', '$1,000 to $4,000', 'National'],
+        ['Extensive or water damage, per square foot', '$60 to $120', 'National'],
+    ],
+    note: 'This Old House also gives an average of $21,000, tied to a 1,500 square foot house. We left it out of the table because it is far above the other guides and does not describe a single damaged spot.',
+    sources: [SRC.angiStucco, SRC.homeGuideStucco, SRC.oldHouseStucco],
 });

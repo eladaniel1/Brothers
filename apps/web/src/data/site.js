@@ -140,7 +140,7 @@ const coreServices = [
         slug: 'concrete-foundations',
         title: 'Concrete & Foundations',
         summary: 'Footings and structural slabs in Tampa Bay and Sarasota, inspected before the pour under the Florida Building Code.',
-        image: '/images/service-concrete.webp',
+        image: '/images/concrete-footing.webp',
         metaTitle: 'Concrete and Foundations in Tampa Bay & Sarasota',
         metaDescription: 'Footings and structural slabs in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Reinforcement is inspected before the pour. Driveways have their own page.',
         intro: 'Concrete is unforgiving, so we document it: mix designs, slump and cylinder tests, rebar inspection photos and cure logs for every structural pour.',

@@ -25,8 +25,8 @@ export const concreteTampaPage = {
     serviceType: 'Concrete and foundations',
     serviceName: 'Concrete',
     defaultCity: 'Hillsborough County',
-    image: '/images/service-concrete.webp',
-    imageAlt: 'A concrete slab prepared for a residential pour',
+    image: '/images/service-general-contracting.webp',
+    imageAlt: 'Two workers in hard hats on a concrete slab with steel reinforcement',
     photo: '/images/concrete-rebar.webp',
     photoAlt: 'Reinforcing steel set before a residential concrete pour',
     crumbs: [

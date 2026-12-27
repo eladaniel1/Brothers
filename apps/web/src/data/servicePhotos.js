@@ -86,7 +86,7 @@ export const servicePhotos = {
     'home-additions': {
         lead: {
             src: '/images/garage-palms.webp',
-            alt: 'A low coastal house under palms, with a hip roof and a garage door, the kind of wall a Florida addition has to tie into.',
+            alt: 'White coastal houses with balconies behind a row of palms.',
             w: 1600,
             h: 1066,
         },
@@ -98,10 +98,10 @@ export const servicePhotos = {
                 h: 1000,
             },
             {
-                src: '/images/service-concrete.webp',
-                alt: 'Concrete work for a new slab, the foundation step when an addition in Tampa Bay or Sarasota is tied to a slab house.',
+                src: '/images/concrete-rebar.webp',
+                alt: 'Two workers tying steel reinforcement for a footing, the first step when an addition is tied to a slab house.',
                 w: 1600,
-                h: 900,
+                h: 1068,
             },
         ],
     },
@@ -115,13 +115,13 @@ export const servicePhotos = {
         strip: [
             {
                 src: '/images/office.webp',
-                alt: 'An interior under construction, the kind of coordinated remodel a general contractor sequences across several trades.',
+                alt: 'A finished meeting room with a long table and tall dark-framed windows.',
                 w: 1600,
                 h: 1000,
             },
             {
                 src: '/images/service-commercial.webp',
-                alt: 'A finished interior after a build-out, the close of a project that started with permits and a written scope.',
+                alt: 'A bright office lounge with chairs, a sofa and glass-fronted rooms behind.',
                 w: 1600,
                 h: 900,
             },
@@ -207,7 +207,7 @@ export const servicePhotos = {
         strip: [
             {
                 src: '/images/founder-hardhat.webp',
-                alt: 'A builder in a hard hat at a workbench on a job site, marking lumber before it is cut.',
+                alt: 'A builder in a yellow hard hat and safety glasses, standing with arms crossed.',
                 w: 1000,
                 h: 1184,
             },
@@ -367,7 +367,7 @@ export const servicePhotos = {
         strip: [
             {
                 src: '/images/garage-palms.webp',
-                alt: 'A garage door on a low house under palms, the opening a Florida product approval has to match.',
+                alt: 'White coastal houses behind palms, with a garage door at the right.',
                 w: 1600,
                 h: 1066,
             },
@@ -431,7 +431,7 @@ export const servicePhotos = {
         strip: [
             {
                 src: '/images/garage-palms.webp',
-                alt: 'Palms in front of a low hip-roof house, the kind of eave a downspout has to move water away from.',
+                alt: 'Palms in front of a coastal house with a metal hip roof.',
                 w: 1600,
                 h: 1066,
             },

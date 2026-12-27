@@ -69,6 +69,10 @@ export const topicRoutes = [
     '/guides/garage-conversion-cost-florida',
     '/guides/cost-to-add-a-bathroom-florida',
     '/guides/paver-patio-cost-florida',
+    '/guides/walk-in-shower-cost-florida',
+    '/guides/cabinet-refacing-cost-florida',
+    '/guides/pergola-cost-florida',
+    '/guides/stucco-repair-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -125,6 +129,10 @@ export const topicIndex = [
     { group: 'Guides', label: 'Garage conversion cost', to: '/guides/garage-conversion-cost-florida/', blurb: 'Price by room type, plus the flood and parking checks that come first.' },
     { group: 'Guides', label: 'Cost to add a bathroom', to: '/guides/cost-to-add-a-bathroom-florida/', blurb: 'Published Tampa prices for a half bath, a full bath and an addition.' },
     { group: 'Guides', label: 'Paver patio cost', to: '/guides/paver-patio-cost-florida/', blurb: 'Price per square foot, totals by size, and what is under the pavers.' },
+    { group: 'Guides', label: 'Walk-in shower cost', to: '/guides/walk-in-shower-cost-florida/', blurb: 'Published Tampa prices for prefab and tile showers, plus what the extras cost.' },
+    { group: 'Guides', label: 'Cabinet refacing cost', to: '/guides/cabinet-refacing-cost-florida/', blurb: 'Refacing next to painting, refinishing and new cabinets, with prices per foot.' },
+    { group: 'Guides', label: 'Pergola cost', to: '/guides/pergola-cost-florida/', blurb: 'Kits, custom wood and louvered roofs by size, and what Florida wind adds.' },
+    { group: 'Guides', label: 'Stucco repair cost', to: '/guides/stucco-repair-cost-florida/', blurb: 'What cracks, holes and wet walls cost, and how to read a crack.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -147,6 +155,7 @@ export const hubLinks = {
     kitchen: {
         heading: 'More kitchen pages',
         links: [
+            link('Cabinet refacing cost', '/guides/cabinet-refacing-cost-florida/'),
             link('Cabinet refacing', '/services/cabinet-refacing/'),
             link('Kitchen remodel cost', '/guides/kitchen-remodel-cost/'),
             link('Kitchen remodeling in Venice, FL', '/services/kitchen-remodeling/venice/'),
@@ -162,6 +171,7 @@ export const hubLinks = {
     bathroom: {
         heading: 'Bathroom projects',
         links: [
+            link('Walk-in shower cost', '/guides/walk-in-shower-cost-florida/'),
             link('Cost to add a bathroom', '/guides/cost-to-add-a-bathroom-florida/'),
             link('Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'),
             link('Walk-in showers', '/services/bathroom-remodeling/walk-in-showers/'),
@@ -255,6 +265,7 @@ export const hubLinks = {
     stucco: {
         heading: 'Stucco pages',
         links: [
+            link('Stucco repair cost', '/guides/stucco-repair-cost-florida/'),
             link('Stucco in Tampa', '/services/stucco/tampa/'),
             link('Stucco repair in Bradenton', '/services/stucco/bradenton/'),
             link('Stucco repair in Sarasota', '/services/stucco/sarasota/'),
@@ -305,6 +316,7 @@ export const hubLinks = {
     driveways: {
         heading: 'Driveway and patio pages',
         links: [
+            link('Pergola cost', '/guides/pergola-cost-florida/'),
             link('Paver patio cost', '/guides/paver-patio-cost-florida/'),
             link('Driveway cost', '/guides/driveway-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
@@ -336,11 +348,21 @@ export const hubLinks = {
     'sunrooms-lanais': {
         heading: 'Sunroom and lanai pages',
         links: [
+            link('Pergola cost', '/guides/pergola-cost-florida/'),
             link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
             link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Pool enclosures', '/services/sunrooms-lanais/pool-enclosures-screen-rooms/'),
             link('Home additions', '/services/home-additions/'),
             link('Pools', '/services/pools/'),
+        ],
+    },
+    pergolas: {
+        heading: 'Pergola and patio pages',
+        links: [
+            link('Pergola cost', '/guides/pergola-cost-florida/'),
+            link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
+            link('Outdoor kitchens', '/services/outdoor-kitchens/'),
+            link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
         ],
     },
     'general-contracting': {

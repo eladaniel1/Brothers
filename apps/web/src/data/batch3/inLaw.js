@@ -79,8 +79,8 @@ export const inLawPage = {
   serviceType: 'In-law suite',
   serviceName: 'Accessory Dwelling Units',
   defaultCity: 'Hillsborough County',
-  image: '/images/service-adu.webp',
-  imageAlt: 'Small stucco cottage beside a larger house, the scale of a detached suite',
+  image: '/images/palm-cottage.webp',
+  imageAlt: 'Small stucco cottage under a palm, the scale of a detached suite',
   photo: '/images/palm-cottage.webp',
   photoAlt: 'A small stucco cottage under a palm on a Florida lot',
   crumbs: [{

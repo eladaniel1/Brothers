@@ -18,7 +18,7 @@ export const paintingSarasotaPage = {
     serviceName: 'Painting',
     defaultCity: 'Sarasota County',
     image: '/images/service-painting.webp',
-    imageAlt: 'Exterior of a house prepared for paint',
+    imageAlt: 'Two people in work jeans holding a paint roller and brushes',
     photo: '/images/stucco-texture.webp',
     photoAlt: 'Close view of a textured stucco wall, the surface most Sarasota repaints start on',
     crumbs: [

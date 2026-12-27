@@ -64,7 +64,7 @@ export const showerDoorPage = {
   image: '/images/walk-in-shower.webp',
   imageAlt: 'Glass walk-in shower enclosure with a wall valve and a tiled wet wall',
   photo: '/images/project-bath.webp',
-  photoAlt: 'Bathroom with a soaking tub and a glass opening toward the wet area',
+  photoAlt: 'Bright bathroom with a freestanding tub, a vanity and a narrow window',
   crumbs: [{
     label: 'Services',
     to: '/services'

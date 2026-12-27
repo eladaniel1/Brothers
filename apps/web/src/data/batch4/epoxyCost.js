@@ -123,7 +123,7 @@ export const epoxyCostPage = {
                 {
                     figure: {
                         src: '/images/garage-palms.webp',
-                        alt: 'Garage of a house with palms nearby',
+                        alt: 'White coastal houses with balconies behind a row of palms',
                         caption: 'A garage that stays open in the afternoon is the one where an epoxy resin can amber. Not a documented Brothers Remodelers project.',
                     },
                 },

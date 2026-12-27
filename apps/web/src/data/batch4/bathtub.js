@@ -53,7 +53,7 @@ export const bathtubPage = {
   serviceName: 'Bathroom Remodeling',
   defaultCity: 'Hillsborough County',
   image: '/images/project-bath.webp',
-  imageAlt: 'Soaking bathtub in a finished bathroom with a glass opening beside it',
+  imageAlt: 'Freestanding soaking tub beside a narrow window and a vanity',
   photo: '/images/bathroom.webp',
   photoAlt: 'Bathroom with a tub and a glass shower enclosure in the same room',
   crumbs: [{

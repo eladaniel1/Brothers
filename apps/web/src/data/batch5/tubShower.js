@@ -22,7 +22,7 @@ export const tubShowerCostPage = {
     image: '/images/walk-in-shower.webp',
     imageAlt: 'A tiled walk-in shower with a curb and a glass panel',
     photo: '/images/project-bath.webp',
-    photoAlt: 'A finished bathroom with tile around the wet area',
+    photoAlt: 'Bright bathroom with a freestanding tub and a vanity',
     crumbs: [
         { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
         { label: 'Tub to shower conversion cost' },

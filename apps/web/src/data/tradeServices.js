@@ -207,7 +207,7 @@ const tradeServicesRaw = [
         slug: 'epoxy-flooring',
         title: 'Epoxy Garage Floors',
         summary: 'Epoxy and polyaspartic garage and patio floor coatings with full diamond-grind prep, moisture testing and slip-resistant flake finishes.',
-        image: '/images/service-epoxy-flooring.webp',
+        image: '/images/epoxy-garage.webp',
         metaTitle: 'Epoxy Garage Floors in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Epoxy and polyaspartic garage floor coatings in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Diamond-grind prep, moisture testing, flake finishes. Free estimates.',
         intro: 'An epoxy floor is only as good as the concrete prep underneath it, and in Florida that also means dealing with moisture coming up through the slab. Brothers Remodelers grinds, repairs and moisture-tests the concrete before applying epoxy or polyaspartic coatings, so the floor bonds properly and does not peel under hot tires.',
