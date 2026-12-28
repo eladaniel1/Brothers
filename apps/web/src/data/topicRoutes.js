@@ -73,6 +73,10 @@ export const topicRoutes = [
     '/guides/cabinet-refacing-cost-florida',
     '/guides/pergola-cost-florida',
     '/guides/stucco-repair-cost-florida',
+    '/guides/adu-cost-florida',
+    '/guides/outdoor-kitchen-cost-florida',
+    '/guides/second-story-addition-cost-florida',
+    '/guides/pool-resurfacing-cost-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -133,6 +137,10 @@ export const topicIndex = [
     { group: 'Guides', label: 'Cabinet refacing cost', to: '/guides/cabinet-refacing-cost-florida/', blurb: 'Refacing next to painting, refinishing and new cabinets, with prices per foot.' },
     { group: 'Guides', label: 'Pergola cost', to: '/guides/pergola-cost-florida/', blurb: 'Kits, custom wood and louvered roofs by size, and what Florida wind adds.' },
     { group: 'Guides', label: 'Stucco repair cost', to: '/guides/stucco-repair-cost-florida/', blurb: 'What cracks, holes and wet walls cost, and how to read a crack.' },
+    { group: 'Guides', label: 'ADU cost', to: '/guides/adu-cost-florida/', blurb: 'Sarasota and Tampa prices by type, and the size limit in each city.' },
+    { group: 'Guides', label: 'Outdoor kitchen cost', to: '/guides/outdoor-kitchen-cost-florida/', blurb: 'Prices by size and by part, and the materials that survive Florida weather.' },
+    { group: 'Guides', label: 'Second-story addition cost', to: '/guides/second-story-addition-cost-florida/', blurb: 'Tampa prices per square foot, and what the house has to carry.' },
+    { group: 'Guides', label: 'Pool resurfacing cost', to: '/guides/pool-resurfacing-cost-florida/', blurb: 'Plaster, quartz, pebble and tile by price and by how long each lasts.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -188,6 +196,8 @@ export const hubLinks = {
     additions: {
         heading: 'Addition pages',
         links: [
+            link('Second-story addition cost', '/guides/second-story-addition-cost-florida/'),
+            link('ADU cost', '/guides/adu-cost-florida/'),
             link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
             link('Home addition cost', '/guides/home-addition-cost-florida/'),
             link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
@@ -211,6 +221,7 @@ export const hubLinks = {
     'accessory-dwelling-units': {
         heading: 'Related living space',
         links: [
+            link('ADU cost', '/guides/adu-cost-florida/'),
             link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
             link('Garage conversions', '/services/garage-conversions/'),
             link('Home additions', '/services/home-additions/'),
@@ -221,6 +232,7 @@ export const hubLinks = {
     pools: {
         heading: 'Pool pages',
         links: [
+            link('Pool resurfacing cost', '/guides/pool-resurfacing-cost-florida/'),
             link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
             link('Inground pool cost', '/guides/inground-pool-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
@@ -359,6 +371,7 @@ export const hubLinks = {
     pergolas: {
         heading: 'Pergola and patio pages',
         links: [
+            link('Outdoor kitchen cost', '/guides/outdoor-kitchen-cost-florida/'),
             link('Pergola cost', '/guides/pergola-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Outdoor kitchens', '/services/outdoor-kitchens/'),

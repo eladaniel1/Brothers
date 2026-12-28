@@ -1,5 +1,6 @@
 // Published market prices for the cost guides, each read at its source on 2026-12-24,
-// or 2026-12-26 and 2026-12-27 for the guides in batch10.
+// 2026-12-26 and 2026-12-27 for the guides in batch10,
+// or 2026-12-28 for the guides in batch11.
 // These are other publishers' figures, never Brothers Remodelers' own prices.
 export const PRICES_CHECKED = '2026-12-24';
 
@@ -34,6 +35,16 @@ const SRC = {
     homeGuideLouvered: { href: 'https://www.homeguide.com/costs/louvered-pergola-cost', label: 'HomeGuide, louvered pergola cost (national, February 10, 2026)' },
     angiStucco: { href: 'https://match.angi.com/tloc/Tampa-FL/Traditional-Stucco-Repair-or-Partially-Replace', label: 'Angi, stucco repair cost in Tampa (undated, checked December 2026)' },
     homeGuideStucco: { href: 'https://homeguide.com/costs/stucco-repair-cost', label: 'HomeGuide, stucco repair cost (national, February 9, 2026)' },
+    costBuildAdu: { href: 'https://www.costtobuildhouse.com/adu-cost-in-florida', label: 'Cost to Build House, ADU cost in Florida (labeled 2027 data)' },
+    homeGuideAdu: { href: 'https://homeguide.com/costs/adu-cost', label: 'HomeGuide, ADU cost (national, article dated November 13, 2023)' },
+    angiOutdoorKitchen: { href: 'https://www.angi.com/articles/how-much-does-outdoor-kitchen-cost.htm', label: 'Angi, outdoor kitchen cost (national, undated, checked December 2026)' },
+    homeGuideOutdoorKitchen: { href: 'https://homeguide.com/costs/outdoor-kitchen-cost', label: 'HomeGuide, outdoor kitchen cost (national, December 31, 2025)' },
+    fixrOutdoorKitchen: { href: 'https://www.fixr.com/costs/outdoor-kitchen', label: 'Fixr, outdoor kitchen cost (national, February 7, 2025)' },
+    angiSecondStory: { href: 'https://www.angi.com/articles/cost-add-second-story.htm', label: 'Angi, second-story addition cost (national, September 21, 2026)' },
+    homeGuideSecondStory: { href: 'https://homeguide.com/costs/cost-to-add-a-second-story', label: 'HomeGuide, cost to add a second story (national, article dated October 13, 2023)' },
+    angiPoolRemodel: { href: 'https://www.angi.com/articles/pool-remodel-cost/fl/tampa', label: 'Angi, pool remodel cost in Tampa (undated, checked December 2026)' },
+    angiResurface: { href: 'https://www.angi.com/articles/how-much-does-it-cost-resurface-swimming-pool.htm', label: 'Angi, pool resurfacing cost (national, October 23, 2026)' },
+    homeGuideResurface: { href: 'https://homeguide.com/costs/pool-resurfacing-cost', label: 'HomeGuide, pool resurfacing cost (national, April 25, 2025)' },
     oldHouseStucco: { href: 'https://www.thisoldhouse.com/siding/stucco-repair-cost', label: 'This Old House, stucco repair cost (national, June 5, 2026)' },
 };
 
@@ -351,4 +362,72 @@ export const stuccoRepairPrices = section({
     ],
     note: 'This Old House also gives an average of $21,000, tied to a 1,500 square foot house. We left it out of the table because it is far above the other guides and does not describe a single damaged spot.',
     sources: [SRC.angiStucco, SRC.homeGuideStucco, SRC.oldHouseStucco],
+});
+
+export const aduPrices = section({
+    h2: 'Published ADU prices in Sarasota and Tampa',
+    intro: 'The Sarasota figure is the job cost of one defined project, so it is the most useful one here. The Tampa figures come from a cost guide that does not explain how it worked them out.',
+    caption: 'Published accessory dwelling unit prices',
+    columns: ['Unit', 'Published price', 'Area'],
+    rows: [
+        ['Detached, one bedroom, 660 square feet', '$160,428', 'Sarasota'],
+        ['Detached, 600 square feet, basic', '$88,000', 'Tampa'],
+        ['Detached, 600 square feet, mid-range', '$134,000', 'Tampa'],
+        ['Detached, 600 square feet, high-end', '$210,000', 'Tampa'],
+        ['Any type, 600 square feet', '$60,000 to $180,000', 'National'],
+        ['Any type, 1,000 square feet', '$100,000 to $300,000', 'National'],
+    ],
+    note: 'The Sarasota project is a one-story cottage on a slab with a bedroom suite, a bath, a kitchen, a living room, a mini-split and a parking space. It does not include land or a long utility run.',
+    sources: [SRC.costVsValue, SRC.costBuildAdu, SRC.homeGuideAdu],
+});
+
+export const outdoorKitchenPrices = section({
+    h2: 'Published outdoor kitchen prices by size',
+    intro: 'We found no independent average for Tampa Bay, so these figures are national.',
+    caption: 'Published outdoor kitchen prices, installed',
+    columns: ['Kitchen', 'Published price', 'Source guide'],
+    rows: [
+        ['Most projects', '$6,310 to $26,903, average $16,425', 'Angi'],
+        ['Small grill island', '$4,000 to $10,000', 'Angi'],
+        ['Medium, with prep space and one or two appliances', '$10,000 to $20,000', 'Angi'],
+        ['Large, with a bar and several appliances', '$20,000 to $50,000 or more', 'Angi'],
+        ['Prefab modular kit', '$7,000 to $16,000', 'HomeGuide'],
+        ['Custom built', '$10,000 to $35,000', 'HomeGuide'],
+        ['100 square feet', '$4,000 to $13,000, average $7,500', 'Fixr'],
+    ],
+    note: 'A patio, a roof and a long gas or water line are usually extra.',
+    sources: [SRC.angiOutdoorKitchen, SRC.homeGuideOutdoorKitchen, SRC.fixrOutdoorKitchen],
+});
+
+export const secondStoryPrices = section({
+    h2: 'Published second-story prices by size',
+    intro: 'The Tampa rate comes from a 2026 renovation guide. The Tampa totals are our multiplication of that rate. The national figures are from HomeGuide and Angi.',
+    caption: 'Published second-story addition prices',
+    columns: ['Addition', 'Published price', 'Area'],
+    rows: [
+        ['Second story, per square foot', '$250 to $400 or more', 'Tampa'],
+        ['500 square feet at that rate', '$125,000 to $200,000', 'Tampa'],
+        ['1,000 square feet at that rate', '$250,000 to $400,000', 'Tampa'],
+        ['Second story, per square foot', '$200 to $500', 'National'],
+        ['1,000 square feet', '$200,000 to $500,000', 'National'],
+        ['Average project', '$175,000, most $100,000 to $250,000', 'National'],
+    ],
+    note: 'The guides disagree. Angi lists $100 to $300 per square foot nationally, below both the Tampa rate and HomeGuide. For a house here, start from the Tampa figure.',
+    sources: [SRC.blockAdditions, SRC.angiSecondStory, SRC.homeGuideSecondStory],
+});
+
+export const poolResurfacingPrices = section({
+    h2: 'Published pool resurfacing prices',
+    intro: 'Angi publishes a Tampa range as part of its local pool remodeling guide. The national figures are for resurfacing alone.',
+    caption: 'Published pool resurfacing prices',
+    columns: ['Job', 'Published price', 'Area'],
+    rows: [
+        ['Pool resurfacing', '$4,000 to $10,000', 'Tampa'],
+        ['Concrete or plaster, per square foot', '$5 to $7', 'Tampa'],
+        ['Retiling a pool', '$3,000 to $16,000', 'Tampa'],
+        ['Pool remodel, all kinds', '$5,419 to $14,595, average $9,681', 'Tampa'],
+        ['Pool resurfacing', '$6,000 to $15,000, average $11,000', 'National'],
+    ],
+    note: 'Repairs, new tile, lights, water and start-up chemicals can all sit outside these prices.',
+    sources: [SRC.angiPoolRemodel, SRC.angiResurface, SRC.homeGuideResurface],
 });

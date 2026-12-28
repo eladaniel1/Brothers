@@ -118,6 +118,7 @@ export const localPagesB = [
             { q: 'When is the notice of commencement required?', a: 'When the direct contract is greater than $5,000, under Fla. Stat. § 713.135, before the first inspection.' },
         ],
         related: [
+            { label: 'ADU cost', to: '/guides/adu-cost-florida/' },
             { label: 'Accessory dwelling units', to: '/services/accessory-dwelling-units/' },
             { label: 'Garage conversions', to: '/services/garage-conversions/' },
             { label: 'Home additions in Tampa', to: '/services/home-additions/tampa/' },
@@ -172,9 +173,9 @@ export const localPagesB = [
                 ],
             },
             {
-                h2: 'There is no Sarasota outdoor-kitchen price on this page',
+                h2: 'What sets the price of a Sarasota outdoor kitchen',
                 blocks: [
-                    { p: 'The 2025 Cost vs. Value Report\'s Sarasota table does not publish a row we will treat as an outdoor kitchen. Gas, electric, a sink, the counter material, and whether a new cover is required are the drivers. You get a line-item proposal after the visit. A number borrowed from an indoor kitchen would be the wrong project.' },
+                    { p: ['We found no published Sarasota average for outdoor kitchens. Nationally, Angi lists an average of $16,425, with most projects between $6,310 and $26,903. Gas, electric, a sink, the counter material, and whether a new cover is required move the number. The ', { t: 'outdoor kitchen cost guide', to: '/guides/outdoor-kitchen-cost-florida/' }, ' gives prices by size and by part. You get a line-item proposal after the visit.'] },
                     { p: 'The workmanship warranty is two years under CGC1542451. Manufacturer warranties on the grill and the other equipment are separate and are in the closeout. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval.' },
                 ],
             },
@@ -206,13 +207,14 @@ export const localPagesB = [
             { q: 'Do associations review outdoor kitchens?', a: 'Often. Fla. Stat. § 720.3035 limits the board to the recorded standards. A visible grill or a new cover is a common architectural review even when the cabinet box itself is not.' },
             { q: 'Can a condo balcony get a built-in grill?', a: 'Only if the association documents allow it. Fla. Stat. § 718.113 covers material alterations of common elements. Many associations prohibit grills on balconies.' },
             { q: 'What code edition is in effect?', a: 'The City of Sarasota permitting page says the 8th Edition (2023) applies until the 9th Edition takes effect on December 31, 2026.' },
-            { q: 'Why is there no price range on this page?', a: 'The Sarasota Cost vs. Value table does not have a row we will treat as an outdoor kitchen. The price is the line-item proposal after we see the slab, the gas, and the cover.' },
+            { q: 'How much does an outdoor kitchen cost in Sarasota?', a: 'We found no published Sarasota average. Angi lists $16,425 as the national average, with most projects between $6,310 and $26,903. Your price is the line-item proposal after we see the slab, the gas, and the cover.' },
             { q: 'Who pulls the permit?', a: 'Brothers Remodelers files it, with the city or the county that owns the parcel. License CGC1542451.' },
             { q: 'What warranty applies?', a: 'Two years on workmanship, plus the manufacturer warranties on the grill and the other installed equipment.' },
             { q: 'When is the notice of commencement required?', a: 'When the direct contract is greater than $5,000, under Fla. Stat. § 713.135, before the first inspection.' },
             { q: 'Do you work only in Sarasota?', a: 'This page is the Sarasota address. The company also serves Hillsborough, Pinellas, Pasco, and Manatee. We do not take work outside those five counties.' },
         ],
         related: [
+            { label: 'Outdoor kitchen cost', to: '/guides/outdoor-kitchen-cost-florida/' },
             { label: 'Outdoor kitchens', to: '/services/outdoor-kitchens/' },
             { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
             { label: 'Sarasota service area', to: '/areas-we-serve/sarasota/sarasota/' },

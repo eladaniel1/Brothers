@@ -1,0 +1,10 @@
+export const CHECKED = '2026-12-28';
+export const SARASOTA_ZONING_FAQ = 'https://www.scgov.net/home/showpublisheddocument/55815/638942242254800000';
+export const SARASOTA_IMPACT_FEES = 'https://www.scgov.net/home/showpublisheddocument/67021/639096121013470000';
+export const SARASOTA_CITY_ADU = 'https://sarasotafl.gov/home/showpublisheddocument/11236/638066279643730000';
+export const STPETE_ADU = 'https://www.stpete.org/residents/housing/homeowners/accessory_dwelling_units.php';
+export const CVV_ADU = 'https://www.jlconline.com/cvv-project-type/accessory-dwelling-unit/';
+export const TAMPA_ADDITION = 'https://www.tampa.gov/sites/default/files/document/2026/new-permit_application_guide_residential_addition_ada.pdf';
+export const HILLS_ADDITION = 'https://hcfl.gov/businesses/hillsgovhub/residential-and-mobile-home-checklists/residential-single-family-addition-requirements/single-family-addition-building-plan-reviews';
+export const PINELLAS_PERMITS = 'https://pinellas.gov/residential-permits/';
+export const S489_105 = 'https://www.flsenate.gov/Laws/Statutes/2025/489.105';
