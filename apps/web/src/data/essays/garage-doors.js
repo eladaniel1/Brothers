@@ -165,7 +165,7 @@ export const garageDoorEssays = {
         ],
         cost: [
             "The number depends on which parts failed and whether the door is leaving. A wind-rated replacement is priced after Clearwater defines it, so you are not holding a guess. The visit is what makes the figure real.",
-            "Jamb repair, a new angle, and a low-headroom kit are included only when the opening demands them. City fees, if any, are called city fees. There is no flat Clearwater door price on this page.",
+            "Jamb repair, a new angle, and a low-headroom kit are included only when the opening demands them. City fees, if any, are called city fees. Our Clearwater price follows the measured opening, not a flat rate.",
         ],
         faqs: [
             {
@@ -220,7 +220,7 @@ export const garageDoorEssays = {
         permits: [
             "Inside Sarasota city limits, a door replacement that needs a permit is a City of Sarasota matter. Outside the limits it is Sarasota County. The trigger is the replacement and the wind rating the department assigns to the opening. Brothers Remodelers confirms it before the order, under CGC1542451.",
             "Springs, track, panels, and openers are maintenance of a door you are keeping. They are not filed under a replacement permit to look thorough, and a replacement is not filed as maintenance to look light.",
-            "City or county, a garage-door submittal in their hands through December 30, 2026 follows the 8th Edition (2023), effective December 31, 2023. The 9th Edition waits until December 31, 2026.",
+            "City or county, a garage-door submittal in their hands through December 30, 2026 follows the 8th Edition (2023), effective December 31, 2023. The 9th Edition starts December 31, 2026.",
         ],
         local: [
             "Sarasota is coastal. That sends us to the department for the address, and it sends us to look at exterior hardware. It does not let us announce a rating for every garage in the mailing area.",

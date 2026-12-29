@@ -48,7 +48,7 @@ export const localPagesC = [
                 blocks: [
                     { p: ['The city\'s building-permits page is the public description of how a project is filed, including plan review and the online portal. It is ', { t: 'Building Permits', href: STPETE }, '. The same page describes a state exemption, effective July 1, 2026, for some single-family work under $7,500 that is outside a flood hazard area and is not structural, mechanical, electrical, plumbing, or gas. An addition is structural. It is not that exemption.'] },
                     { p: ['Pinellas County\'s ', { t: 'building-departments list', href: PIN }, ' tells you to use the city department when the house is inside a city the county does not serve. St. Petersburg is one of those cities. Filing at the county for a city lot is the wrong desk.'] },
-                    { p: ['Constructing or enlarging a building requires a permit under ', { t: 'Fla. Stat. § 553.79', href: S553 }, '. The Florida Building Code edition in force is the 8th Edition (2023) until the 9th Edition takes effect on December 31, 2026, per the ', { t: 'Florida Building Commission', href: FBC }, '. St. Petersburg is outside the high-velocity hurricane zone. The addition is still designed for the wind speed on that lot, including the connection to the existing house.'] },
+                    { p: ['Constructing or enlarging a building requires a permit under ', { t: 'Fla. Stat. § 553.79', href: S553 }, '. Under the Florida Building Code, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026), per the ', { t: 'Florida Building Commission', href: FBC }, '. St. Petersburg is outside the high-velocity hurricane zone. The addition is still designed for the wind speed on that lot, including the connection to the existing house.'] },
                     { p: noc },
                 ],
             },
@@ -91,7 +91,7 @@ export const localPagesC = [
             { q: 'Are Shore Acres and Old Northeast the same kind of addition?', a: 'No. Old Northeast is often a small-lot bungalow or block house. Shore Acres and Snell Isle are low-lying canal neighborhoods where flood rules can control the floor height.' },
             { q: 'What if the house is in a flood zone?', a: 'The flood rules for that mapped zone apply, and a substantial improvement can require more than the new room. We do not set a floor elevation without the survey and the city\'s flood review.' },
             { q: 'Is St. Petersburg in the high-velocity hurricane zone?', a: 'No. That zone is Miami-Dade and Broward. The addition is still designed to the Florida Building Code wind speed for the lot, including the tie-in to the existing house.' },
-            { q: 'Which code edition applies?', a: 'The 8th Edition (2023) until the 9th Edition takes effect on December 31, 2026.' },
+            { q: 'Which code edition applies?', a: 'The filing date decides. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
             { q: 'Can you add a room behind a Kenwood bungalow?', a: 'Often, if the setback and the existing structure allow it. The connection is designed for the house that is there, wood frame or block, not for a generic plan.' },
             { q: 'Do you open a concrete-block wall?', a: 'When the plan needs an opening, yes, with a lintel sized for that wall. We do not cut a block wall and hope the courses stay put.' },
             { q: 'Are the Sarasota addition prices a St. Petersburg bid?', a: 'No. $59,424 and $165,185 are the report\'s Sarasota market figures for a defined midrange bathroom addition and a defined midrange primary suite. Your price is the proposal for this lot.' },
@@ -136,7 +136,7 @@ export const localPagesC = [
                 h2: 'City wall or county wall',
                 blocks: [
                     { p: tampaDesk },
-                    { p: ['Florida law requires a permit to construct, alter, or repair a building. That is ', { t: 'Fla. Stat. § 553.79', href: S553 }, '. A hairline crack that is sealed may stay a repair. A wall that is stripped back to the lath, or a new stucco system on an addition, is a building-code job and is filed. We name which one it is in the proposal. The Florida Building Code edition is the 8th Edition (2023) until December 31, 2026, per the ', { t: 'Florida Building Commission', href: FBC }, '.'] },
+                    { p: ['Florida law requires a permit to construct, alter, or repair a building. That is ', { t: 'Fla. Stat. § 553.79', href: S553 }, '. A hairline crack that is sealed may stay a repair. A wall that is stripped back to the lath, or a new stucco system on an addition, is a building-code job and is filed. We name which one it is in the proposal. Under the Florida Building Code, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026), per the ', { t: 'Florida Building Commission', href: FBC }, '.'] },
                 ],
             },
             {
@@ -181,7 +181,7 @@ export const localPagesC = [
             { q: 'Will paint fix a wet wall?', a: 'No. Paint over a damp crack hides the stain until it returns. If the wall is wet, the stucco scope comes first.' },
             { q: 'Do associations pick the color?', a: 'When the recorded standards say so. Fla. Stat. § 720.3035 limits the board to those standards. We do not order a color the documents forbid.' },
             { q: 'Can you repair condo stucco?', a: 'Only when the association authorizes work on what is usually a common element, under Fla. Stat. § 718.113. We do not coat a building the association has not released.' },
-            { q: 'Which building code applies?', a: 'The Florida Building Code, 8th Edition (2023), until the 9th Edition on December 31, 2026. Tampa is outside the high-velocity hurricane zone. Wind-driven rain is still the design problem.' },
+            { q: 'Which building code applies?', a: 'The Florida Building Code. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026). Tampa is outside the high-velocity hurricane zone. Wind-driven rain is still the design problem.' },
             { q: 'Why is there no price range?', a: 'A patch, a wall, and a full system are different jobs. No Florida report we will cite prices them as one number. The proposal is the price.' },
             { q: 'What warranty applies?', a: 'Two years on workmanship under license CGC1542451. A coating manufacturer\'s warranty, if one is part of the specified product, is in the closeout.' },
             { q: 'When is the notice of commencement required?', a: 'When the direct contract is greater than $5,000, under Fla. Stat. § 713.135, before the first inspection.' },

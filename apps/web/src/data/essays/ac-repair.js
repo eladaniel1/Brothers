@@ -358,7 +358,7 @@ export const acRepairEssays = {
         ],
         permits: [
             'Brandon is unincorporated Hillsborough County and inland. It has no municipal building counter of its own. Hillsborough County is the sole authority for a residential permit here.',
-            'Do not expect an early jump to the 9th Edition. Filings through December 30, 2026 remain under the 8th Edition, the 2023 Florida Building Code, effective December 31, 2023. The newer edition\'s first day is December 31, 2026.',
+            'Filings through December 30, 2026 remain under the 8th Edition, the 2023 Florida Building Code, effective December 31, 2023. The newer edition\'s first day is December 31, 2026.',
             'Clearing a drain, replacing a capacitor, or replacing a contactor is ordinarily done without a permit. A full equipment change is what Hillsborough County must permit, and that mechanical application is submitted first.',
         ],
         local: [
@@ -423,7 +423,7 @@ export const acRepairEssays = {
         ],
         permits: [
             'Riverview is unincorporated Hillsborough County, south of Brandon, and inland. County permits are the only permits. There is no city counter, and Brandon\'s name on a nearby sign does not move the file.',
-            'The edition effective December 31, 2023 is still the one a reviewer opens for an application dated December 30, 2026 or earlier. It is the 8th Edition (2023). The 9th Edition waits until December 31, 2026.',
+            'The edition effective December 31, 2023 is still the one a reviewer opens for an application dated December 30, 2026 or earlier. It is the 8th Edition (2023). The 9th Edition starts December 31, 2026.',
             'Drain work, a float, a capacitor, and a contactor are typically unpermitted repairs. Replacing the system crosses the line into a mechanical permit with Hillsborough County, and that application leads the work.',
         ],
         local: [

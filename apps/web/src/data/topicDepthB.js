@@ -66,7 +66,7 @@ export const depthB = {
         faqs: [
             { q: 'Does an outdoor kitchen need a gas permit?', a: 'Yes, when the grill is piped to the house gas system. A portable grill on its own cylinder is not that project.' },
             { q: 'Can you put the kitchen under a damaged screen cage?', a: 'No. We inspect the cage first. A racked beam is not a place to hang cabinets.' },
-            { q: 'Which code edition applies right now?', a: 'The Florida Building Code, 8th Edition (2023), is the edition in force until the 9th Edition takes effect on December 31, 2026, per the Florida Building Commission milestone record.' },
+            { q: 'Which code edition applies?', a: 'The filing date decides. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026), per the Florida Building Commission milestone record.' },
             { q: 'Do New Tampa and Lakewood Ranch boards review an outdoor kitchen?', a: 'When the work is visible outside, yes. Fla. Stat. § 720.3035 is the architectural-control statute. We submit the recorded standards they actually adopted.' },
             { q: 'Is there a Sarasota market price for an outdoor kitchen?', a: 'No. The 2025 Cost vs. Value Sarasota table does not include that project. The proposal after the visit is the price.' },
             { q: 'Who verifies CGC1542451?', a: 'The Florida DBPR license search. Licensed Florida Certified General Contractor, CGC1542451, for Republic Renovations Inc d/b/a Brothers Remodelers.' },
@@ -120,7 +120,7 @@ export const depthB = {
             { q: 'Can the fan dump into the attic?', a: 'No. Shower vapor has to leave the house. A duct that ends in the attic is corrected as part of the job.' },
             { q: 'Will one bathroom trip the flood rule?', a: 'Rarely by itself. Combined with other work in a Special Flood Hazard Area, it can. We check before scopes are stacked.' },
             { q: 'Do you cut post-tension slabs in condos?', a: 'No. Those slabs are scanned. A missed tendon is structural. Many conversions stay in the existing chase for that reason.' },
-            { q: 'Which edition of the code is the pan built to?', a: 'The Florida Building Code edition in force for the application. The 8th Edition (2023) runs until the 9th Edition effective date of December 31, 2026.' },
+            { q: 'Which edition of the code is the pan built to?', a: 'The Florida Building Code edition in force for the application. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
             { q: 'Is the $26,113 figure your conversion price?', a: 'No. That is the Sarasota market midrange bath in the Cost vs. Value Report, and that project still has a tub.' },
         ],
     },

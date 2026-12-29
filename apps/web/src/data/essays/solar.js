@@ -38,7 +38,7 @@ export const solarEssays = {
             "The utility that serves the house is the utility on the interconnection. We do not guess a second company for convenience. Workmanship on the array and the electrical path we install is warranted for two years.",
         ],
         cost: [
-            "There is no price on this page. The proposal, after the roof is seen, reflects the layout, the electrical path, and whether the service can take it. A roof that cannot carry the array stops the number. We will not price modules for a roof we would have to decline.",
+            "The table above is the market, not our quote. Our proposal, after the roof is seen, reflects the layout, the electrical path, and whether the service can take it. A roof that cannot carry the array stops the number. We will not price modules for a roof we would have to decline.",
             "Permit fees are the city's or the county's, named. Utility interconnection is not given a fake allowance. If the service must change before an array is honest, that limit is a line, not a surprise on install morning.",
         ],
         faqs: [
@@ -164,13 +164,13 @@ export const solarEssays = {
             "Our office is in Tampa at 13542 N Florida Ave. The permit is Clearwater's. The utility is whoever serves the meter. Workmanship coverage, if the array is built, is two years.",
         ],
         cost: [
-            "We do not publish a Clearwater solar price. After a roof that qualifies, the proposal reflects layout and electrical path. A roof that does not qualify produces no module number at all.",
+            "The table above is the market, not a Clearwater quote. After a roof that qualifies, the proposal reflects layout and electrical path. A roof that does not qualify produces no module number at all.",
             "City fees are listed as city fees. Interconnection is not priced as if it were a piece of hardware. A service limitation is explained before it can become an extra on the day of delivery.",
         ],
         faqs: [
             {
                 q: "Does the solar price include a new roof?",
-                a: "There is no price here, and there is no roof replacement. If the existing roof cannot carry the array, we say so before scheduling and we stop.",
+                a: "Our price comes after the roof is seen, and it does not include a roof replacement. If the existing roof cannot carry the array, we say so before scheduling and we stop.",
             },
             {
                 q: "Where is the Clearwater array permitted?",
@@ -227,7 +227,7 @@ export const solarEssays = {
             "13542 N Florida Ave in Tampa is our office. It does not decide city versus county, and it does not interconnect the meter. Workmanship on a completed installation is warranted for two years.",
         ],
         cost: [
-            "No dollar figure is stated. A qualifying roof produces a proposal based on layout and electrical path. A roof that cannot carry modules produces a clear no, which is cheaper than a drawing of a job we should not build.",
+            "A qualifying roof produces a proposal based on layout and electrical path. A roof that cannot carry modules produces a clear no, which is cheaper than a drawing of a job we should not build.",
             "Fees are named for the city or the county. Utility steps are named as utility steps. A required change at the service is written before it can hide inside the array.",
         ],
         faqs: [
@@ -245,7 +245,7 @@ export const solarEssays = {
             },
             {
                 q: "Are savings estimated on this page?",
-                a: "No. We do not publish a price or a savings claim. The visit and the utility path come first.",
+                a: "No. We do not quote a price or claim a saving first. The visit and the utility path come first.",
             },
             {
                 q: "What warranty covers the install?",
@@ -542,7 +542,7 @@ export const solarEssays = {
             "The Tampa office at 13542 N Florida Ave coordinates the paperwork. The inspection is local, city or county. Workmanship coverage is two years on the work we install.",
         ],
         cost: [
-            "A Largo solar figure exists only as a proposal after a qualified roof, and it is built from layout and electrical path. This page has no price. An unqualified roof ends in a no, without a module allowance to soften it.",
+            "A Largo solar figure exists only as a proposal after a qualified roof, and it is built from layout and electrical path. The figures above are the market, not that proposal. An unqualified roof ends in a no, without a module allowance to soften it.",
             "Fees follow the city or Pinellas County. Interconnection is its own named step. Service constraints are disclosed while there is still time to stop ordering.",
         ],
         faqs: [
@@ -623,7 +623,7 @@ export const solarEssays = {
             },
             {
                 q: "Will I see a price before the visit?",
-                a: "No. We do not publish a price or a savings claim ahead of the roof and the service.",
+                a: "No. We do not quote a price or claim a saving before we have seen the roof and the service.",
             },
             {
                 q: "What covers the installation labor?",

@@ -596,7 +596,7 @@ export const servicePages = [
             { q: 'Do shutters count instead?', a: 'Yes, when they are an approved impact-resistant covering and the permit uses that path. Brothers Remodelers installs impact windows and does not install hurricane shutters. The comparison page explains the choice.' },
             { q: 'Is this the High-Velocity Hurricane Zone?', a: 'No. The High-Velocity Hurricane Zone is Miami-Dade and Broward. We do not work there. Tampa Bay and Sarasota openings are reviewed under the code that applies outside that zone.' },
             { q: 'Do replacement windows need a permit?', a: 'Yes. We file it with the city or the county and meet the inspection.' },
-            { q: 'Why is there no impact-window price on this page?', a: 'The Sarasota market window prices in the Cost vs. Value Report are for vinyl and wood replacements, at $20,688 and $25,754, not for impact glass. An impact price without your opening sizes would be a guess. The proposal is the price.' },
+            { q: 'How much do impact windows cost?', a: 'Angi’s national guide lists $700 to $2,875 per impact window, with labor of $100 to $300 per window. That is a market figure, not our quote. The Cost vs. Value prices for the Sarasota market, $20,688 for vinyl and $25,754 for wood, are for standard windows. Our window replacement cost guide breaks both down.' },
             { q: 'What warranty covers the installation?', a: 'Two years on workmanship under CGC1542451, plus the manufacturer warranty on the window.' },
         ],
         related: [

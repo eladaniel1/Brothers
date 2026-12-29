@@ -1,10 +1,10 @@
 // Published market prices for the cost guides, each read at its source on 2026-12-24,
 // 2026-12-26 and 2026-12-27 for the guides in batch10,
-// or 2026-12-28 for the guides in batch11.
+// 2026-12-28 for the guides in batch11, or 2026-12-29 for AC, impact windows, fences, panels and solar.
 // These are other publishers' figures, never Brothers Remodelers' own prices.
 export const PRICES_CHECKED = '2026-12-24';
 
-const SRC = {
+export const SRC = {
     bobVila: { href: 'https://bobvila.com/articles/tankless-water-heater-cost', label: 'Bob Vila, tankless water heater cost (national, modified October 31, 2023)' },
     homeServe: { href: 'https://www.homeserve.com/blog/cost-guide/florida-water-heater-costs', label: 'HomeServe, Florida water heater costs (September 1, 2025)' },
     modernize: { href: 'https://modernize.com/foundations/repair-cost/florida', label: 'Modernize, foundation repair cost in Florida (August 26, 2026)' },
@@ -46,6 +46,17 @@ const SRC = {
     angiResurface: { href: 'https://www.angi.com/articles/how-much-does-it-cost-resurface-swimming-pool.htm', label: 'Angi, pool resurfacing cost (national, October 23, 2026)' },
     homeGuideResurface: { href: 'https://homeguide.com/costs/pool-resurfacing-cost', label: 'HomeGuide, pool resurfacing cost (national, April 25, 2025)' },
     oldHouseStucco: { href: 'https://www.thisoldhouse.com/siding/stucco-repair-cost', label: 'This Old House, stucco repair cost (national, June 5, 2026)' },
+    angiAc: { href: 'https://www.angi.com/articles/how-much-does-installing-new-ac-cost/fl/tampa', label: 'Angi, AC replacement cost in Tampa (undated, checked December 2026)' },
+    homeGuideAc: { href: 'https://homeguide.com/costs/furnace-and-ac-replacement-cost-tampa', label: 'HomeGuide, furnace and AC replacement cost in Tampa (November 19, 2026)' },
+    angiAcRepair: { href: 'https://match.angi.com/tloc/TAMPA-FL/Central-A-C-Service-or-Repair', label: 'Angi, central AC repair cost in Tampa (undated, checked December 2026)' },
+    hvacCom: { href: 'https://www.hvac.com/expert-advice/air-conditioner-repair-cost-tampa', label: 'HVAC.com, AC repair cost in Tampa (July 31, 2023)' },
+    angiWindows: { href: 'https://www.angi.com/articles/how-much-does-window-replacement-cost/fl/tampa', label: 'Angi, window replacement cost in Tampa (undated, checked December 2026)' },
+    angiImpact: { href: 'https://www.angi.com/articles/impact-windows-cost.htm', label: 'Angi, impact window cost (national, October 19, 2026)' },
+    angiGarageDoor: { href: 'https://www.angi.com/articles/garage-door-replacement-cost/fl/tampa', label: 'Angi, garage door replacement cost in Tampa (undated, checked December 2026)' },
+    angiVinylFence: { href: 'https://www.angi.com/articles/vinyl-fence-cost/fl/tampa', label: 'Angi, vinyl fence cost in Tampa (undated, checked December 2026)' },
+    homeGuideFence: { href: 'https://www.homeguide.com/costs/fence-installation-cost', label: 'HomeGuide, fence installation cost (national, February 3, 2026)' },
+    angiPanel: { href: 'https://www.angi.com/articles/cost-replace-circuit-breaker-box/fl/tampa', label: 'Angi, electrical panel replacement cost in Tampa (undated, checked December 2026)' },
+    energySage: { href: 'https://www.energysage.com/local-data/solar-panel-cost/fl/hillsborough-county/tampa', label: 'EnergySage, cost of solar panels in Tampa (December 18, 2026)' },
 };
 
 const section = ({ h2, intro, caption, columns, rows, note, sources }) => ({
@@ -430,4 +441,36 @@ export const poolResurfacingPrices = section({
     ],
     note: 'Repairs, new tile, lights, water and start-up chemicals can all sit outside these prices.',
     sources: [SRC.angiPoolRemodel, SRC.angiResurface, SRC.homeGuideResurface],
+});
+
+export const acPrices = section({
+    h2: 'Published AC replacement prices in Tampa',
+    intro: 'Two publishers price a Tampa replacement, and their ranges differ. Angi gives a city average. HomeGuide lists installed ranges by type of system.',
+    caption: 'Published AC replacement prices in Tampa, installed',
+    columns: ['System', 'Published price', 'Source'],
+    rows: [
+        ['AC replacement, all types', '$4,100 to $7,003, average $5,552', 'Angi'],
+        ['Central split-system air conditioner', '$4,500 to $9,500', 'HomeGuide'],
+        ['Air-source heat pump', '$5,000 to $12,500', 'HomeGuide'],
+        ['Ductless mini-split', '$3,000 to $10,000', 'HomeGuide'],
+        ['Packaged unit', '$5,500 to $11,000', 'HomeGuide'],
+        ['Duct repair or partial replacement', '$1,500 to $5,000 extra', 'HomeGuide'],
+    ],
+    note: 'Ask whether a quote replaces the indoor and outdoor units together, and whether the permit, the pad, the drain pan and any duct work are included. Those are common reasons two quotes for the same house do not match.',
+    sources: [SRC.angiAc, SRC.homeGuideAc],
+});
+
+export const impactWindowPrices = section({
+    h2: 'Published impact window prices, next to standard windows',
+    intro: 'We found no dependable Tampa Bay average for impact glass alone, so that row is national. The standard-window rows are for Tampa and are not impact-rated.',
+    caption: 'Published window prices per window and per project',
+    columns: ['Window', 'Published price', 'Area'],
+    rows: [
+        ['Impact window, per window', '$700 to $2,875', 'National'],
+        ['Labor for an impact window, per window', '$100 to $300, up to $600 if hard to reach', 'National'],
+        ['Standard replacement window, per window', '$900 average', 'Tampa'],
+        ['Standard window replacement, whole project', '$4,720 to $13,960, average $9,330', 'Tampa'],
+    ],
+    note: 'The publisher is not clear on whether the impact range already includes labor, so allow for both lines. Large openings, a higher design pressure and stucco repair around the frame can add to these figures.',
+    sources: [SRC.angiImpact, SRC.angiWindows],
 });

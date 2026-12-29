@@ -132,7 +132,7 @@ export const epoxyEssays = {
             "Brothers Remodelers works from 13542 N Florida Ave, Tampa. That office files a Sarasota remodel with Sarasota's city or county, not with Tampa's Accela or ePermitHub. The two-year workmanship warranty is on the coating we were allowed to apply.",
         ],
         cost: [
-            "Area, crack patching, the coating selected, and the grind are the price. A moisture stop removes the coating from the scope rather than adding a mystery line. We do not keep a Sarasota price per square foot.",
+            "Area, crack patching, the coating selected, and the grind are the price. A moisture stop removes the coating from the scope rather than adding a mystery line. We do not quote Sarasota floors at a flat rate per square foot.",
             "The proposal shows whether any permit rides along and states the two-year workmanship warranty. You can compare two preparations. You cannot compare a preparation with a promise to roll something on.",
         ],
         faqs: [
@@ -283,7 +283,7 @@ export const epoxyEssays = {
             { q: "Does Pasco County permit a Wesley Chapel coating?", a: "A standalone coating on an existing slab usually does not need a building permit. When the floor is part of a larger remodel, it rides with the Pasco County permit. The community is unincorporated." },
             { q: "What is the order of work?", a: "Grind the concrete, patch the cracks, then apply the coating you select if moisture in the slab allows it. Moisture can stop the coating after the grind looks finished." },
             { q: "Are community rules a permit?", a: "No. Bring a written rule if you have one. Pasco County is the building department, and a coating alone usually does not reach it." },
-            { q: "What edition governs a Pasco remodel?", a: "Filings through December 30, 2026 use the 8th Edition (2023), effective December 31, 2023. The 9th Edition will be effective on December 31, 2026, and not a day earlier." },
+            { q: "What edition governs a Pasco remodel?", a: "Filings through December 30, 2026 use the 8th Edition (2023), effective December 31, 2023. The 9th Edition is effective on December 31, 2026." },
             { q: "What warranty is written?", a: "Two years on workmanship, from Brothers Remodelers, license CGC1542451." },
         ],
     },
@@ -312,7 +312,7 @@ export const epoxyEssays = {
             "Brothers Remodelers holds CGC1542451 at 13542 N Florida Ave, Tampa. Tampa portals are not how a Largo floor is filed. The two-year workmanship warranty follows the coating, city parcel or county parcel.",
         ],
         cost: [
-            "You are paying for area, grinding, crack repair, and the coating you chose. A moisture failure removes the coating from the price rather than hiding inside it. There is no standing Largo price per square foot.",
+            "You are paying for area, grinding, crack repair, and the coating you chose. A moisture failure removes the coating from the price rather than hiding inside it. The rates in the table are the market, not a standing Largo quote.",
             "The proposal states the permit truth, city, county, or none, and a two-year workmanship warranty. Compare that. A gallon price from a store is not preparation.",
         ],
         faqs: [
@@ -348,7 +348,7 @@ export const epoxyEssays = {
             "Tampa's Accela site and ePermitHub are not involved. Our address, 13542 N Florida Ave, explains where Brothers Remodelers is. CGC1542451 explains the license. The two-year workmanship warranty explains the coating. The county line explains the remodel, if there is one.",
         ],
         cost: [
-            "Area, grind, patches, and the coating you select are the price. The county line does not add a rate. Moisture that stops the film changes the scope before you are billed for a coating we refused to apply. No price per square foot is published for the ranch.",
+            "Area, grind, patches, and the coating you select are the price. The county line does not add a rate. Moisture that stops the film changes the scope before you are billed for a coating we refused to apply. The rates in the table are the market, not a quote for the ranch.",
             "The proposal carries the permit answer and a two-year workmanship warranty. A community color limit, if you have one in writing, can narrow the product. It does not replace the grind.",
         ],
         faqs: [

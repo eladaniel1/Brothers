@@ -38,7 +38,7 @@ export const poolsEssays = {
             "Decks that pitch back toward the house are a Tampa problem we fix in the repair, not with a speech about lifestyle. The barrier rules are the code's rules on height, gaps, and a gate that shuts itself. The workmanship warranty is two years.",
         ],
         cost: [
-            "The figure follows the interior area, the equipment being replaced, and whether the deck or the shell is structural. A waterline tile repair is not priced as a full resurface. No number is printed before we have seen the pool.",
+            "The figure follows the interior area, the equipment being replaced, and whether the deck or the shell is structural. A waterline tile repair is not priced as a full resurface. We quote our own price after we have seen the pool.",
             "Permit fees are the city's or the county's. A barrier correction, if the fence we are already in must be brought into line, is its own line. It is not sprinkled into the plaster.",
         ],
         faqs: [
@@ -192,7 +192,7 @@ export const poolsEssays = {
     },
     sarasota: {
         title: "Pool Repair & Equipment in Sarasota, FL | Brothers Remodelers",
-        description: "Sarasota pool finish, equipment, and deck repairs. City permits inside the limits, Sarasota County outside. No published price.",
+        description: "Sarasota pool finish, equipment, and deck repairs. City permits inside the limits, Sarasota County outside. Written, line-item proposal.",
         answer: "A Sarasota pool permit depends on the limits. The City of Sarasota reviews equipment changes and structural work inside the city. Sarasota County reviews them outside it. Brothers Remodelers also does surface and deck repairs under CGC1542451. A pool barrier we build or alter meets height, gap, and self-closing gate rules, with no invented code citation.",
         included: [
             "The interior is specified after the shell is sounded. A full finish is a large, quiet job and should not be sold for a band of failed tile. We will do the band, and we will say when the band is a waste because the field is gone. That sentence belongs in the proposal.",
@@ -354,7 +354,7 @@ export const poolsEssays = {
         ],
         cost: [
             "Equipment you keep is not billed as equipment you replaced. The proposal's silence on a heater means the heater stayed. Deck structure, when present, is a line you can decline only by changing the scope, and you will see it.",
-            "No published price. County fees are county fees. Finish allowances are described. A barrier repair is separated so a gate is not hiding inside plaster.",
+            "Our price is the written proposal. County fees are county fees. Finish allowances are described. A barrier repair is separated so a gate is not hiding inside plaster.",
         ],
         faqs: [
             {

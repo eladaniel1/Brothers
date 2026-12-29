@@ -4,14 +4,16 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SiteLayout, { CtaBand, PageHero, Section } from '@/components/SiteLayout';
 import { Cells, FaqColumns } from '@/components/HubBlocks';
+import DataTable from '@/components/DataTable';
 import EstimateBand from '@/components/EstimateBand';
 import ProjectPlanner from '@/components/ProjectPlanner';
 import { brandSchemaFor } from '@/data/brands';
 import { CONTRACTOR_ID, ORGANIZATION_ID, WEBSITE_ID, contractorNode, organizationNode, websiteNode } from '@/data/schema';
-import { LAST_UPDATED, getCityEssay } from '@/data/essays';
+import { LAST_UPDATED, LAST_UPDATED_ISO, getCityEssay } from '@/data/essays';
 import { getLocalCity, isTradePageCity, tradePageCities } from '@/data/localCities';
 import { getLocalTrade, localTrades } from '@/data/localTrades';
 import { company, services } from '@/data/site';
+import { getTradePrices } from '@/data/tradePrices';
 
 const SITE = 'https://brothersremodelers.com';
 
@@ -40,6 +42,7 @@ const LocalServicePage = () => {
     const essay = getCityEssay(slug, city.slug);
     if (!essay) return <Navigate to={`/services/${slug}/`} replace />;
     const h1 = essay.title.split(' | ')[0];
+    const prices = getTradePrices(slug, city);
     const plannerRoom = plannerRooms[slug];
     const permitLabel = city.permitOffice.replace(/^the /i, '').replace(/\.$/, '');
     const permitHead = city.permitOffice.split(/,| for /)[0];
@@ -65,7 +68,7 @@ const LocalServicePage = () => {
                 url,
                 name: essay.title,
                 description: essay.description,
-                dateModified: '2026-11-19',
+                dateModified: LAST_UPDATED_ISO,
                 isPartOf: { '@id': WEBSITE_ID },
                 about: { '@id': `${url}#service` },
                 publisher: { '@id': ORGANIZATION_ID },
@@ -175,9 +178,27 @@ const LocalServicePage = () => {
                     ? <ProjectPlanner room={plannerRoom} city={city.slug} heading={`See what a job like yours costs in ${city.name}`} />
                     : <EstimateBand text={`Written price for ${trade.name} in ${city.name}, line by line, after we see the job.`} defaultCity={city.county} />}
                 <Section>
-                    <h2>What affects the cost</h2>
+                    {prices && (
+                        <>
+                            <h2>{prices.question}</h2>
+                            <p className="t-body mt-8">{prices.answer} {prices.note}</p>
+                            <DataTable table={prices.table} />
+                            <p className="small mute mt-4">
+                                {'Published market prices, checked in December 2026. They are not a Brothers Remodelers quote. Sources: '}
+                                {prices.sources.map((source, index) => (
+                                    <React.Fragment key={source.href}>
+                                        {index > 0 && '; '}
+                                        <a href={source.href} target="_blank" rel="noopener noreferrer" className="underline">{source.label}</a>
+                                    </React.Fragment>
+                                ))}
+                                .
+                            </p>
+                        </>
+                    )}
+                    {prices ? <h3 className="t-h3 mt-10">What affects the cost</h3> : <h2>What affects the cost</h2>}
                     <Columns paragraphs={essay.cost} />
                     <p className="btns mt-10">
+                        {prices?.guides.map(([label, to]) => <Link key={to} className="btn btn-line" to={to}>{label}</Link>)}
                         <Link className="btn btn-navy" to={`/services/${slug}/`}>{trade.name} service details</Link>
                         <Link className="btn btn-line" to={city.areaUrl.endsWith('/') ? city.areaUrl : `${city.areaUrl}/`}>{city.name} service area</Link>
                     </p>

@@ -38,7 +38,7 @@ export const windowsEssays = {
             "A block wall and a later stucco patch can share a street and still want different frames. One opening may have a wood buck, the next a fin buried in foam. They are measured as separate holes. The two-year workmanship warranty covers the setting and the flashing. The manufacturer covers the unit itself.",
         ],
         cost: [
-            "The figure follows the count of openings, the sizes, the frame type, and any sill that has to be rebuilt. One odd unit can take longer to arrive than a run of standard sizes, and the proposal says that plainly. No price is printed before the house is seen.",
+            "The figure follows the count of openings, the sizes, the frame type, and any sill that has to be rebuilt. One odd unit can take longer to arrive than a run of standard sizes, and the proposal says that plainly. We quote our own price after the house is seen.",
             "A first-floor opening on a flat yard is a different day from a second-story unit over a planted bed. Casing that must be saved and put back is its own line. Permit fees belong to the city or the county, and they are identified instead of buried in a vague allowance.",
         ],
         faqs: [
@@ -94,7 +94,7 @@ export const windowsEssays = {
         permits: [
             "Replacing windows here is typically permitted work. The reviewing office is the City of St. Petersburg. Brothers Remodelers files that application and meets the inspection. There is no second story in which an unincorporated pocket uses a different portal. The city is the desk for addresses inside the limits.",
             "The department, not a map we draw, decides whether the address calls for impact-rated products. We ask that question from the lot and wait for the answer before the order. A coastal incorporated city can contain more than one exposure. Treating every street the same is how the wrong glass gets specified.",
-            "While the 8th Edition (2023) of the Florida Building Code remains the adopted text, a St. Petersburg window application received by December 30, 2026 is reviewed on it. The edition has been in force since December 31, 2023. The 9th Edition becomes the review text on December 31, 2026.",
+            "A St. Petersburg window application received by December 30, 2026 is reviewed on the 8th Edition (2023) of the Florida Building Code. That edition has been in force since December 31, 2023. The 9th Edition becomes the review text on December 31, 2026.",
         ],
         local: [
             "Pinellas salt does not stop at the glass. It sits in the track and on the screws. For a St. Petersburg house that actually takes that air, the proposal names hardware and a finish with that in mind. Inland-feeling blocks in the same city are not given a beach specification they do not need.",
@@ -220,7 +220,7 @@ export const windowsEssays = {
         permits: [
             "Window replacement is typically permitted in this region. A house inside Sarasota city limits is a City of Sarasota permit. A Sarasota-area address outside those limits is Sarasota County. Brothers Remodelers looks that up rather than asking you to guess from a mailing city.",
             "The coast does not give every lot the same product rule. Impact-rated windows are specified when the reviewing department requires them for the address on the application. We do not claim a rating for the city as a whole.",
-            "Submit the set by December 30, 2026 and the review, city or county, still runs on the Florida Building Code 8th Edition (2023). That edition became effective December 31, 2023. Wait until December 31, 2026 and the 9th Edition is the book the reviewer opens.",
+            "Submit the set by December 30, 2026 and the review, city or county, still runs on the Florida Building Code 8th Edition (2023). That edition became effective December 31, 2023. From December 31, 2026, the 9th Edition is the book the reviewer opens.",
         ],
         local: [
             "Sarasota is coastal. That fact changes finishes and sealants on houses that take the weather, and it changes nothing about a unit buried on a sheltered wall except the care of the joint. We specify the wall we are in, not a postcard of the city.",
@@ -228,7 +228,7 @@ export const windowsEssays = {
         ],
         cost: [
             "Custom sizes, coastal hardware, and sill repairs move the proposal more than a slogan about quality does. A house of twenty openings is not priced as twenty copies of the first one if the openings disagree. You see the differences line by line.",
-            "No dollar figure is offered before the visit. Lead time is part of the cost of choosing a special finish, and we would rather tell you the weeks than surprise you with them. Permit fees are the department's fees, identified as such.",
+            "Our own price comes after the visit. Lead time is part of the cost of choosing a special finish, and we would rather tell you the weeks than surprise you with them. Permit fees are the department's fees, identified as such.",
         ],
         faqs: [
             {
@@ -291,7 +291,7 @@ export const windowsEssays = {
         ],
         cost: [
             "Sill carpentry, custom sizes, and a required impact product move the proposal. So does the simple count of openings. We keep those lines apart so a repair at one window does not disappear into a lump sum for the elevation.",
-            "There is no price on this page because a price without a measure is a guess. After the visit you get a written figure. City or county fees are called fees. They are not disguised as part of the window.",
+            "The table above is the market. After we measure, you get our written figure for your openings. City or county fees are called fees. They are not disguised as part of the window.",
         ],
         faqs: [
             {
@@ -480,7 +480,7 @@ export const windowsEssays = {
         ],
         cost: [
             "The proposal moves with count, operation, story, and any opening that is not the house standard. A garden window or a tall stair unit is not priced like a bedroom single-hung. You will see that without a footnote.",
-            "We have no published price for Wesley Chapel windows, because the house sets the number. After the measure, the figure is written. Pasco fees are called Pasco fees. Lead time on a special laminate or color is stated in weeks, not in adjectives.",
+            "The table above is the market, and the house sets our number. After the measure, the figure is written. Pasco fees are called Pasco fees. Lead time on a special laminate or color is stated in weeks, not in adjectives.",
         ],
         faqs: [
             {

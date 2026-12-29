@@ -291,7 +291,7 @@ export const electricalEssays = {
         ],
         cost: [
             "A modest lighting circuit in a gutted bath is one kind of number. A service change that has to reach a mast or a meter is another, and only if the visit shows the service cannot carry the remodel. They are not averaged into a single electrical allowance.",
-            "No price is printed here. After the panel is seen, the proposal carries the figure, the city's or the county's fees by name, and any fixture allowance you still need to choose.",
+            "The table above is the market. After the panel is seen, our proposal carries the figure, the city's or the county's fees by name, and any fixture allowance you still need to choose.",
         ],
         faqs: [
             {
@@ -354,7 +354,7 @@ export const electricalEssays = {
         ],
         cost: [
             "A panel that must be changed dominates the proposal, so we do not hide it under lighting. Circuits fished through finished closets cost differently from circuits in a gutted room. You see the difference after we have been in the house. Not before.",
-            "County fees are a county line. Fixture choices you defer are allowances with a description. There is no street-side price for Brandon electrical work.",
+            "County fees are a county line. Fixture choices you defer are allowances with a description. We do not quote Brandon electrical work from the street.",
         ],
         faqs: [
             {

@@ -222,7 +222,7 @@ export const showerDoorPage = {
       p: ["We do not publish a dollar per door. Width, height, thickness, coating, and whether the wall has to be opened for blocking are the lines.", {
         t: 'DBPR record',
         href: DBPR
-      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) has been in effect since Dec 31, 2026. That date and the application-date rule are on the ', {
+      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026. That date and the application-date rule are on the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' site and in ', {

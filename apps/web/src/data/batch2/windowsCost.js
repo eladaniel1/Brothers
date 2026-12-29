@@ -1,3 +1,4 @@
+import { impactWindowPrices } from '../marketPrices.js';
 import {
     CVV,
     CVV_MEANING,
@@ -45,7 +46,7 @@ export const windowsCostPage = {
     date: DATE,
     h1: 'Window Replacement Cost in Florida: What Impact Windows Really Cost in Tampa Bay & Sarasota',
     metaTitle: 'Window Replacement Cost in Florida | Brothers Remodelers',
-    metaDescription: 'Window replacement cost in Tampa Bay and Sarasota, and why a 2025 vinyl benchmark is not an impact-window price. The bid is written.',
+    metaDescription: 'Window replacement averages $9,330 in Tampa, about $900 a window. Impact windows run $700 to $2,875 each. See what moves the price in Tampa Bay and Sarasota.',
     serviceType: 'Window replacement',
     serviceName: 'Windows',
     defaultCity: 'Hillsborough County',
@@ -59,16 +60,18 @@ export const windowsCostPage = {
     ],
     hero: 'A pricing guide for replacement windows on houses in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. The published benchmarks are not impact-glass prices.',
     byline,
-    bylineNote: 'Dollar figures below are the 2025 Cost vs. Value Report for the Sarasota, Florida market, published by the Journal of Light Construction. Each figure is that report price for one defined project. It is not a bid, and it is not an impact window. Your price is the line-item proposal after we measure the openings.',
+    bylineNote: 'Except where a table names another publisher, dollar figures below are the 2025 Cost vs. Value Report for the Sarasota, Florida market, published by the Journal of Light Construction. Each figure is that report price for one defined project. It is not a bid, and it is not an impact window. Your price is the line-item proposal after we measure the openings.',
     answerHeading: 'How much does window replacement cost in Tampa Bay and Sarasota?',
-    answer: 'The local price is the written proposal after the openings are measured. The 2025 Cost vs. Value Report, in its Sarasota market, prices a vinyl window replacement at $20,688 job cost, with a reported resale value of $17,508, which is 84.6 percent of that cost. The wood window replacement row is $25,754 job cost, resale value $19,258, which is 74.8 percent. Those rows are defined vinyl and wood projects. They are not laminated impact glass, and they are not a Florida product approval for the design pressure at your wall. Dividing either number by a guessed window count and calling the result an impact price is the mistake this page is here to stop. Brothers Remodelers installs impact windows under CGC1542451. The workmanship warranty is two years. Approved shutters are a code path we compare and do not install.',
+    answer: 'A standard replacement window averages $900 in Tampa, and a whole project averages $9,330. Impact windows run $700 to $2,875 each in national published prices, with labor of $100 to $300 per window. The 2025 Cost vs. Value Report, in its Sarasota market, prices a vinyl window replacement at $20,688 job cost, with a reported resale value of $17,508, which is 84.6 percent of that cost. The wood window replacement row is $25,754 job cost, resale value $19,258, which is 74.8 percent. Those rows are defined vinyl and wood projects. They are not laminated impact glass, and they are not a Florida product approval for the design pressure at your wall. Dividing either number by a guessed window count and calling the result an impact price is the mistake this page is here to stop. Brothers Remodelers installs impact windows under CGC1542451. The workmanship warranty is two years. Approved shutters are a code path we compare and do not install.',
     stats: [
         { num: '$20,688', label: 'Vinyl window row, Sarasota market, Cost vs. Value 2025' },
         { num: '84.6%', label: 'Of that vinyl cost the report shows recouped at resale' },
         { num: '$25,754', label: 'Wood window row, same Sarasota market and year' },
         { num: 'Dec 31, 2026', label: 'Florida Building Code 9th Edition effective date' },
     ],
+    updated: '2026-12-29',
     sections: [
+        impactWindowPrices,
         {
             h2: 'What the Sarasota benchmark actually prices',
             blocks: [
@@ -160,8 +163,8 @@ export const windowsCostPage = {
     quoteText: 'Tell us the city and roughly how many openings. We measure, match a product approval to the wall, and send the line-item proposal. This page is the cost guide. The install scope lives on the window service.',
     cta: 'Request a window estimate',
     faqs: [
-        { q: 'How much does it cost to replace windows in Florida?', a: 'The installed price is the proposal after the openings are measured. The 2025 Cost vs. Value Report prices a vinyl window replacement at $20,688 in the Sarasota market and a wood replacement at $25,754. Those are defined projects, not impact glass, and not a bid for your house.' },
-        { q: 'How much do impact windows cost in Tampa Bay?', a: 'We do not publish an impact price per opening. Impact glass, the design pressure, the product approval, and the condition of the opening are what move the number. Using the Sarasota vinyl row of $20,688 as an impact price would be wrong. You get the number in a line-item proposal under CGC1542451.' },
+        { q: 'How much does it cost to replace windows in Florida?', a: 'In Tampa, published prices average $9,330 for a project and $900 per window. The 2025 Cost vs. Value Report prices a vinyl window replacement at $20,688 in the Sarasota market and a wood replacement at $25,754. Those are defined projects, not impact glass, and not a bid for your house.' },
+        { q: 'How much do impact windows cost in Tampa Bay?', a: 'Angi’s national guide lists $700 to $2,875 per impact window, with labor of $100 to $300 per window. We found no dependable Tampa Bay average for impact glass. Those are market figures, not our quote. The design pressure, the product approval, and the condition of the opening move the number. The Sarasota vinyl row of $20,688 is not an impact price. You get the number in a line-item proposal under CGC1542451.' },
         { q: 'Is the $20,688 figure a whole house?', a: 'It is the Sarasota market job cost for the report vinyl window-replacement project. A June 20, 2025 midrange description on the same publisher site is ten 3-by-5-foot double-hung windows in insulated vinyl, with interior trim left in place. That description is not a Florida product approval, and it is not your opening list.' },
         { q: 'Do impact windows cost more than standard windows?', a: 'They are a different product. Laminated glass and a frame with a Florida product approval for the design pressure are not the insulated vinyl unit in the Cost vs. Value row. The gap shows up when both are specified for the same measured openings. We do not invent the gap in an ad.' },
         { q: 'Are impact windows required where I live?', a: 'If the address is in a wind-borne debris region, the Florida Building Code requires impact-rated glazing or an approved shutter. That region includes ultimate design wind speeds of 140 mph or greater, and coastal areas within one mile where the speed is 130 mph or greater. Tampa Bay and Sarasota are outside the High-Velocity Hurricane Zone. We confirm the lot. We do not work in Miami-Dade or Broward.' },

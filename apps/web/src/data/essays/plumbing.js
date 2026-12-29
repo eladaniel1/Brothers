@@ -436,7 +436,7 @@ export const plumbingEssays = {
             'South Hillsborough inspections are on our schedule once the permit is in. You are not asked to chase them. The Tampa office at 13542 N Florida Ave is where the Riverview set is drawn, and the county still owns the review.',
         ],
         cost: [
-            'A new bath costs according to the number of fixtures, the length of the drains, and the tie-in. A faucet on an existing sink does not. Fixture grade is the other lever. No dollar figure is printed on this page.',
+            'A new bath costs according to the number of fixtures, the length of the drains, and the tie-in. A faucet on an existing sink does not. Fixture grade is the other lever. Our own price comes after the visit.',
             'If the existing stack cannot accept the new bath, the revision is priced before we pretend the first drawing still works. The workmanship warranty remains two years.',
         ],
         faqs: [
@@ -502,7 +502,7 @@ export const plumbingEssays = {
             'A heater decision made from a catalog photo is how the vent gets forgotten. We look at the closet, the attic path, and the panel before we specify tankless. Pasco County will ask about those same items if the diagram changed, so they belong in the proposal either way.',
         ],
         cost: [
-            'Same-spot replacement and a relocated tankless unit are different prices because the vent, the fuel, and the pad change. Fixture work elsewhere on the job is extra, not hidden in the heater. No rate card is published here.',
+            'Same-spot replacement and a relocated tankless unit are different prices because the vent, the fuel, and the pad change. Fixture work elsewhere on the job is extra, not hidden in the heater. We do not work from a flat rate card.',
             'If the closet cannot take the unit you wanted, we reprice the location before we order. Workmanship is covered for two years.',
         ],
         faqs: [
@@ -568,7 +568,7 @@ export const plumbingEssays = {
             'Once that is settled, the conversion is a normal sequence: protect the room, open what the drawing opens, pass inspection, then build the surround. Largo\'s desk, city or county, does not change the order. It changes who is invited to the rough.',
         ],
         cost: [
-            'Keeping the drain is cheaper than moving it, and keeping the valve is cheaper than opening a new wall. Those two choices dominate the price, ahead of the finish. No price list is offered here.',
+            'Keeping the drain is cheaper than moving it, and keeping the valve is cheaper than opening a new wall. Those two choices dominate the price, ahead of the finish. Our own price comes after the visit.',
             'Tile and glass can be allowances. A rotten subfloor under the tub is not an allowance. It is priced when found. Workmanship warranty: two years.',
         ],
         faqs: [

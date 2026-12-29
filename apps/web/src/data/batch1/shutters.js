@@ -13,7 +13,7 @@ const sources = [{
   label: 'Florida Building Commission annual report, FY 2025–2026'
 }, {
   href: ICC_FBC,
-  label: '2026 Florida Building Code, Building, Ninth Edition, in effect since Dec 31, 2026'
+  label: '2026 Florida Building Code, Building, Ninth Edition, effective December 31, 2026'
 }, {
   href: S553,
   label: 'Florida Statutes § 553.73'
@@ -92,7 +92,7 @@ export const shutterPage = {
         href: FBC
       }, '.']
     }, {
-      p: ["The 9th Edition (2026) has been in effect since Dec 31, 2026. The International Code Council listing for the 9th Edition building volume records that date, and the Florida Building Commission annual report for fiscal year 2025–2026 says the approved changes have been in effect since Dec 31, 2026.", {
+      p: ["The 9th Edition (2026) takes effect December 31, 2026. The International Code Council listing for the 9th Edition building volume records that date, and the Florida Building Commission annual report for fiscal year 2025–2026 gives the same date for the approved changes.", {
         t: 'section 553.73',
         href: S553
       }, '. Code notice: ', {
@@ -212,7 +212,7 @@ export const shutterPage = {
     a: "It is the approval the building department looks for on a window, a door, or a shutter, matched to the design pressure of the wall. A famous label from a different pressure is not a substitute."
   }, {
     q: 'Will the 2026 code change this choice?',
-    a: "The 9th Edition has been in effect since Dec 31, 2026. The edition on the permit application date governs that permit."
+    a: "The 9th Edition takes effect December 31, 2026. The edition on the permit application date governs that permit."
   }, {
     q: 'What is My Safe Florida Home right now?',
     a: "It is the state program for wind-mitigation help, and the applicant portal was open when this page was updated. Grants and rules change. Check mysafeflhome. com before you subtract a grant from a bid. We will not print a grant amount."
