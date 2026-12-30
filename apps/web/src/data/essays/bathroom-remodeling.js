@@ -7,7 +7,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County for unincorporated Tampa addresses.',
         answer:
-            'Brothers Remodelers rebuilds bathrooms in Tampa under license CGC1542451, from 13542 N Florida Ave. Inside the city, the permit is the Construction Services Center. Carrollwood, Town \'n\' Country, Westchase, and Lake Magdalene are Hillsborough County permits. Workmanship is warranted for two years. Tile goes on only after the waterproofing has been inspected, when the permit requires that inspection.',
+            "Brothers Remodelers remodels bathrooms in Tampa under one contract, from demolition and plumbing to tile, vanity and fan. We are a licensed Florida general contractor, CGC1542451, with an office at 13542 N Florida Ave. City addresses are permitted by Tampa’s Construction Services Center. Carrollwood, Town 'n' Country, Westchase and Lake Magdalene are permitted by Hillsborough County. Workmanship is warranted for two years.",
         included: [
             'A Tampa bathroom is planned from the wet area outward. We mark the shower or the tub, and we mark whether that drain stays. A tub that remains, with a new valve in the same wall, is a different scope from a shower that takes the tub\'s place and needs a new pan. The vanity is marked the same way: stay on the existing drain, or move.',
             'Waterproofing sits under the tile, and it is a layer you can see before any tile hides it. When the permit requires the inspection, that inspection happens at the membrane, not after the grout. The fan is sized to the room and ducted as its own item, so ventilation is not left as a grille with nowhere to go. Fixtures, including the valve and the toilet, are listed with the vanity.',
@@ -73,7 +73,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in St. Petersburg by Brothers Remodelers. City permits in this incorporated Pinellas city, license CGC1542451.',
         answer:
-            'A St. Petersburg bathroom is a City of St. Petersburg permit, filed by Brothers Remodelers under CGC1542451 when a wall opens or a fixture moves. The city is incorporated and coastal, in Pinellas County. The workmanship warranty is two years. Waterproofing under the tile is inspected before the tile, on any job where the permit calls for that inspection.',
+            "Brothers Remodelers remodels bathrooms in St. Petersburg, including tub-to-shower changes, new tile, vanities and moved plumbing. The City of St. Petersburg issues the permit when a wall is opened or a fixture moves, and we file it under license CGC1542451. The waterproofing goes in before the tile, and our workmanship is warranted for two years.",
         included: [
             'We start at the tub or the shower you have, not at a fixture catalog. If the tub stays, the valve can be replaced in the same bay and the surround rebuilt on new waterproofing. If the tub comes out and a shower goes in, the drain and the curb or the threshold are redesigned, and that is the scope we price.',
             'The fan is part of the room. A bathroom that fogs the mirror and has only a switch to a noisy grille gets a fan specified with a real path out of the room. We note whether the existing duct can stay. A new duct, or a new circuit for the fan, is written as its own line beside the tile.',
@@ -139,7 +139,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Clearwater by Brothers Remodelers. City of Clearwater permits, incorporated Pinellas, license CGC1542451.',
         answer:
-            'Clearwater bathrooms are City of Clearwater permits. Brothers Remodelers holds CGC1542451 and warrants workmanship for two years. The city is incorporated, in Pinellas County, and coastal. We set the shower or tub, the vanity, and the fan on a drawing before tile is chosen, and the waterproofing is inspected before that tile when the permit requires it.',
+            "Brothers Remodelers remodels bathrooms in Clearwater, from a new shower or tub to a full change of layout. We draw where the shower, vanity and fan go before you choose tile, because those positions decide the plumbing. The City of Clearwater issues the permit, and we file it under license CGC1542451. Workmanship is warranted for two years.",
         included: [
             'The vanity is often the part people pick first, and it is the part we draw second. First is the shower or the tub: does the fixture stay, and does the valve stay reachable from the front once the new wall is closed. A valve buried behind tile, with no access, is a callback waiting. We draw the access with the waterproofing.',
             'Tile comes after that drawing, as a material you may already know or as an allowance. The membrane underneath is specified either way. It runs across the wet walls and the pan or the tub deck, and it is the surface the inspector sees if the permit asks for that look before tile. Grout is not the waterproofing.',
@@ -205,7 +205,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Sarasota by Brothers Remodelers. City of Sarasota inside the limits, Sarasota County outside. License CGC1542451.',
         answer:
-            'The parcel decides the bathroom permit in Sarasota. On a city-limit parcel, the filing goes to the City of Sarasota under Brothers Remodelers. Outside them, the address is Sarasota County. The license is CGC1542451, and workmanship is warranted for two years. Whoever reviews the job is also who sees the waterproofing before the tile, when that inspection is required.',
+            "Brothers Remodelers remodels bathrooms in Sarasota, both inside the city and in the county around it. Homes inside the city limits are permitted by the City of Sarasota, and homes outside them by Sarasota County, even with a Sarasota mailing address. We check the address, file the right permit under license CGC1542451, and warrant our workmanship for two years.",
         included: [
             'The wet area is settled before the vanity is shopped. We mark the shower or the tub and say whether the drain stays. A shower that expands into the tub footprint is moved plumbing, drawn with a pan and a waterproofing line that the reviewer can find on the sheet. The valve is shown on the control wall.',
             'Ventilation is next, because a coastal bathroom that cannot clear humidity will show it at the ceiling. The fan, the duct, and the termination are specified. If the existing fan only recirculates, the new one leaves the room. That duct is coordinated with the ceiling so the waterproofing at a shower head wall is not fighting a soffit we forgot.',
@@ -272,7 +272,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Bradenton by Brothers Remodelers. City permits inside the limits, Manatee County outside. License CGC1542451.',
         answer:
-            'Inside the Bradenton city limits, a bathroom permit is the City of Bradenton. Outside them, Brothers Remodelers files with Manatee County under CGC1542451. The city is incorporated and coastal. Workmanship is covered for two years. A fixture that moves, or a wall that opens, is the permit. Waterproofing is inspected before tile when that permit requires it.',
+            "Brothers Remodelers remodels bathrooms in Bradenton, from replacing a tub or shower to moving walls and plumbing. A home inside the city limits needs a City of Bradenton permit. A home outside them goes to Manatee County. We file it under license CGC1542451 and warrant our workmanship for two years.",
         included: [
             'The usual Bradenton decision is the tub. Keeping it means a new valve, new waterproofing on the surround, and tile or another finish over that layer. Removing it means a shower, a pan, and a drain detail that the drawing shows before the tub leaves. Both are honest remodels. They are not the same permit weight.',
             'The vanity is the second decision, and it is independent. A new cabinet on the old drain, with the faucet in the old holes, can ride along with either wet-area plan. A vanity shifted to a different wall moves a fixture and joins the permit. The toilet is called the same way, stay or move, so nobody discovers the conflict at trim.',
@@ -338,7 +338,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Brandon by Brothers Remodelers. Hillsborough County permits only, unincorporated and not coastal. License CGC1542451.',
         answer:
-            'Brandon bathrooms are Hillsborough County permits, because Brandon is unincorporated and has no city building department. Brothers Remodelers files under CGC1542451. The area is not coastal. Workmanship is warranted for two years. Opening a wall or moving a fixture is what makes the permit. The county inspects waterproofing before tile when the permit calls for it.',
+            "Brothers Remodelers remodels bathrooms in Brandon, with the tile, plumbing, electrical work and permit under one contract. Brandon has no city building department, so Hillsborough County issues the permit when a wall is opened or a fixture moves. We file it under license CGC1542451, and our workmanship is warranted for two years.",
         included: [
             'Brandon baths are planned as the room in front of us, usually a tub and a vanity on a short wall. We mark both drains. If they stay, the work can be a new valve, new waterproofing, a new vanity cabinet on the old supply, and a fan that finally leaves the room. If the shower replaces the tub, the pan and the drain are a new drawing.',
             'Waterproofing is specified as a continuous layer under the tile at the shower or the tub surround. It is not paint on bare board described as "sealed." When Hillsborough County wants to see it, the tile waits. The fan is on the same proposal, with a note about the existing duct. Fixtures you have not chosen, the faucet and the towel bar and the tile, sit as allowances.',
@@ -404,7 +404,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Riverview by Brothers Remodelers. Unincorporated Hillsborough County, south of Brandon. License CGC1542451.',
         answer:
-            'Riverview sits south of Brandon in unincorporated Hillsborough County, so a bathroom there is a county permit. Brothers Remodelers files it under CGC1542451. There is no city reviewer, and the address is not coastal. The workmanship warranty is two years. If a fixture moves or a wall opens, waterproofing is inspected before tile when the county requires that look.',
+            "Brothers Remodelers remodels bathrooms in Riverview, including showers, tubs, vanities and changes to the layout. Riverview is in unincorporated Hillsborough County, so the county issues the permit and does the inspections. We file under license CGC1542451. You get a line-item proposal after a visit and a two-year workmanship warranty.",
         included: [
             'South of Brandon, a common request is the hall bath: keep the toilet, keep the vanity drain, and rebuild the shower or the tub so it is actually waterproof. We will draw exactly that. The toilet stays a fixture in place. The vanity cabinet can be new on the old supply. The wet wall is opened, waterproofed, and tiled after the county has seen the membrane when the permit says to.',
             'The fan matters in a small room more than people expect. We trace where it blows. If it blows into the attic or nowhere, the remodel includes a duct to the exterior and, when needed, a circuit. That line is separate from the tile allowance, so a nice surround is not standing in for ventilation.',
@@ -470,7 +470,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Wesley Chapel by Brothers Remodelers. Unincorporated Pasco County permits, license CGC1542451, two-year warranty.',
         answer:
-            'Wesley Chapel bathrooms are Pasco County permits. The community is unincorporated and not coastal, and Brothers Remodelers files under CGC1542451 with a two-year workmanship warranty. Replacing a tub with a shower usually moves the drain, and that is a permit. The waterproofing under the new shower is inspected before tile when the county asks to see it.',
+            "Brothers Remodelers remodels bathrooms in Wesley Chapel, and replacing a tub with a shower is a job we can take from drawing to final inspection. That change usually moves the drain, which means a Pasco County permit. We file it under license CGC1542451 and warrant our workmanship for two years.",
         included: [
             'The tub is the object we talk about first. Many of these bathrooms were built with a tub the household no longer uses. Taking it out and building a shower is a drain change, a pan, waterproofing on the walls, and usually glass. Keeping the tub and rebuilding only the surround is the smaller wet-area scope, and we will price it beside the shower if you want to see both.',
             'The vanity and the toilet stay on the drawing even when they are not the point. A free-standing vanity on the existing drain, with a new top, can be part of either version. Shifting the toilet to widen the shower is a second fixture move, and it has to be on the Pasco set, not discovered after the pan is ordered.',
@@ -536,7 +536,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Largo by Brothers Remodelers. City of Largo inside the limits, Pinellas County outside. License CGC1542451.',
         answer:
-            'A Largo bathroom is the City of Largo when the house is inside the limits, and Pinellas County when it is not. Brothers Remodelers files the correct desk under CGC1542451. Largo is incorporated and coastal. Workmanship is warranted for two years. The reviewer who issued the permit inspects the waterproofing before tile, when that inspection is required.',
+            "Brothers Remodelers remodels bathrooms in Largo, from a new shower to a full rebuild. If your home is inside the city limits, the City of Largo issues the permit. If it is outside them, Pinellas County does. We check which one applies, file under license CGC1542451, and warrant our workmanship for two years.",
         included: [
             'Once the desk is known, the bathroom is a straightforward wet room. We mark the shower or tub, the vanity, and the toilet. You say what stays. Waterproofing is drawn under the tile at whatever wet fixture remains or replaces the old one. The fan is traced. A duct that stops short of the exterior is redrawn.',
             'Small fixture shifts are treated as shifts. A vanity slid six inches to clear a door is a moved drain, permitted by the city or by Pinellas County, whichever has the parcel. A new top on an unmoved vanity is a finish. We would rather write the six inches now than argue about them after the cabinet is built.',
@@ -602,7 +602,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Lakewood Ranch by Brothers Remodelers. Manatee or Sarasota County by the address. License CGC1542451.',
         answer:
-            'A Lakewood Ranch bath is filed with whichever county actually contains the house, Manatee or Sarasota. Brothers Remodelers, CGC1542451, makes that lookup before tile is discussed. Neither side is a city, and neither side is on the bay. Workmanship coverage runs two years. The county that takes the file is also the one that can look at the membrane before the tile goes on.',
+            "Brothers Remodelers remodels bathrooms in Lakewood Ranch, with design choices, tile, plumbing and permits under one contract. The community sits in two counties, so your permit comes from either Manatee County or Sarasota County. We look up your address first and file under license CGC1542451. Workmanship is warranted for two years.",
         included: [
             'Measuring does not wait on the county. We record the shower or tub, the vanity, the toilet, and the fan, and you tell us what changes. Stay or move is marked on each fixture. Waterproofing is outlined on the wet walls. If you have chosen tile, it is named. If you have not, an allowance holds it, and the membrane is still specified.',
             'The fan and the vanity are written so either county can read them. A fan that needs a new duct is a duct. A vanity that stays on its drain is a cabinet and a top. A vanity that moves is plumbing. Mixing those into one vague line is how a review asks for a revision, so the proposal keeps them apart on both sides of the county line.',

@@ -30,6 +30,9 @@ const Columns = ({ paragraphs }) => (
     </div>
 );
 
+// "AC Replacement" reads as "AC replacement" mid-sentence, not "ac replacement".
+const lowerName = (name) => name.toLowerCase().replace(/\b(ac|hvac)\b/g, (m) => m.toUpperCase());
+
 const LocalServicePage = () => {
     const { slug, citySlug } = useParams();
     const trade = getLocalTrade(slug);
@@ -110,7 +113,7 @@ const LocalServicePage = () => {
             },
             {
                 '@type': 'HowTo',
-                name: `How ${trade.name.toLowerCase()} runs in ${city.name}`,
+                name: `How ${lowerName(trade.name)} runs in ${city.name}`,
                 step: essay.steps.map((step, index) => ({
                     '@type': 'HowToStep',
                     position: index + 1,
@@ -155,7 +158,7 @@ const LocalServicePage = () => {
                 </dl>
                 <Section>
                     <div className="lede-split">
-                        <h2>Who handles {trade.name.toLowerCase()} in {city.name}?</h2>
+                        <h2>Who handles {lowerName(trade.name)} in {city.name}?</h2>
                         <div>
                             <p id="aeo-answer" className="lead">{essay.answer}</p>
                             <p className="small mute mt-4">Last updated {LAST_UPDATED}</p>
@@ -163,7 +166,7 @@ const LocalServicePage = () => {
                     </div>
                 </Section>
                 <Section className="border-t">
-                    <h2>What the {trade.name.toLowerCase()} work includes</h2>
+                    <h2>What the {lowerName(trade.name)} work includes</h2>
                     <Columns paragraphs={essay.included} />
                 </Section>
                 <Section className="bg-navy">

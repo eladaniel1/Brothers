@@ -38,6 +38,8 @@ const byPath = {
     '/guides/outdoor-kitchen-cost-florida/': mid,
     '/guides/second-story-addition-cost-florida/': major,
     '/guides/pool-resurfacing-cost-florida/': small,
+    '/guides/load-bearing-wall/': small,
+    '/guides/my-safe-florida-home-grant/': mid,
     '/guides/inground-pool-cost-florida/': major,
     '/services/accessory-dwelling-units/in-law-suites/': major,
     '/services/kitchen-remodeling/cabinet-installation/': mid,

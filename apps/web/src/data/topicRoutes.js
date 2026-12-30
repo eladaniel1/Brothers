@@ -77,6 +77,8 @@ export const topicRoutes = [
     '/guides/outdoor-kitchen-cost-florida',
     '/guides/second-story-addition-cost-florida',
     '/guides/pool-resurfacing-cost-florida',
+    '/guides/load-bearing-wall',
+    '/guides/my-safe-florida-home-grant',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -141,6 +143,8 @@ export const topicIndex = [
     { group: 'Guides', label: 'Outdoor kitchen cost', to: '/guides/outdoor-kitchen-cost-florida/', blurb: 'Prices by size and by part, and the materials that survive Florida weather.' },
     { group: 'Guides', label: 'Second-story addition cost', to: '/guides/second-story-addition-cost-florida/', blurb: 'Tampa prices per square foot, and what the house has to carry.' },
     { group: 'Guides', label: 'Pool resurfacing cost', to: '/guides/pool-resurfacing-cost-florida/', blurb: 'Plaster, quartz, pebble and tile by price and by how long each lasts.' },
+    { group: 'Guides', label: 'Load-bearing walls', to: '/guides/load-bearing-wall/', blurb: 'How to tell if a wall holds up the house, and what removing it costs.' },
+    { group: 'Guides', label: 'My Safe Florida Home grant', to: '/guides/my-safe-florida-home-grant/', blurb: 'Who qualifies for up to $10,000, the income limits, and the steps in order.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -163,6 +167,7 @@ export const hubLinks = {
     kitchen: {
         heading: 'More kitchen pages',
         links: [
+            link('Is the wall load-bearing?', '/guides/load-bearing-wall/'),
             link('Cabinet refacing cost', '/guides/cabinet-refacing-cost-florida/'),
             link('Cabinet refacing', '/services/cabinet-refacing/'),
             link('Kitchen remodel cost', '/guides/kitchen-remodel-cost/'),
@@ -196,6 +201,7 @@ export const hubLinks = {
     additions: {
         heading: 'Addition pages',
         links: [
+            link('Is the wall load-bearing?', '/guides/load-bearing-wall/'),
             link('Second-story addition cost', '/guides/second-story-addition-cost-florida/'),
             link('ADU cost', '/guides/adu-cost-florida/'),
             link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
@@ -211,6 +217,7 @@ export const hubLinks = {
     windows: {
         heading: 'Window pages',
         links: [
+            link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
             link('Hurricane impact window installation', '/services/windows/impact-windows/'),
             link('Hurricane shutters vs impact windows', '/services/windows/hurricane-shutters-vs-impact-windows/'),
             link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
@@ -340,6 +347,7 @@ export const hubLinks = {
     doors: {
         heading: 'Door pages',
         links: [
+            link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
             link('Impact sliding glass doors', '/services/doors/impact-sliding-glass-doors/'),
             link('Door installation in Sarasota', '/services/doors/sarasota/'),
             link('Windows', '/services/windows/'),

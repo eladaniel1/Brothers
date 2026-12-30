@@ -7,7 +7,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County for unincorporated addresses.',
         answer:
-            'Brothers Remodelers remodels kitchens in Tampa under license CGC1542451, from 13542 N Florida Ave. Inside the city limits the permit goes to the Construction Services Center. A Tampa mailing address in Carrollwood, Town \'n\' Country, Westchase, or Lake Magdalene is a Hillsborough County permit. Workmanship carries a two-year warranty.',
+            "Brothers Remodelers remodels kitchens in Tampa under one contract, including cabinets, counters, plumbing, wiring and permits. We are a licensed Florida general contractor, CGC1542451, with an office at 13542 N Florida Ave. City addresses are permitted by Tampa’s Construction Services Center. Carrollwood, Town 'n' Country, Westchase and Lake Magdalene are permitted by Hillsborough County. Workmanship is warranted for two years.",
         included: [
             'The kitchen is priced from the measured layout. We mark the sink, the range, and the refrigerator as they sit, and you decide which of those stay. Cabinets are drawn to that decision. The counter is specified as far as you have chosen, and an open selection is an allowance written where you can see it.',
             'Plumbing follows the sink. A drain that stays is a fixture change. A sink that moves takes the supply and the drain with it, and that scope is on the proposal before anything comes out. A new small-appliance circuit, or a range that needs its own power, is electrical work on its own line.',
@@ -73,7 +73,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in St. Petersburg by Brothers Remodelers. City of St. Petersburg permits for this incorporated Pinellas city, license CGC1542451.',
         answer:
-            'A St. Petersburg kitchen is permitted by the City of St. Petersburg. Brothers Remodelers files it under CGC1542451 when the layout moves plumbing, adds a circuit, or opens a wall. The city is incorporated and coastal, in Pinellas County. The workmanship warranty is two years, and it is written in the proposal you sign.',
+            "Brothers Remodelers remodels kitchens in St. Petersburg, from new cabinets and counters to a full change of layout. The City of St. Petersburg issues a permit when the work moves plumbing, adds a circuit or opens a wall, and we file it under license CGC1542451. The two-year workmanship warranty is written into your proposal.",
         included: [
             'We start with the appliances already in the room. The sink, the dishwasher, and the range are either staying on their centers or they are moving, and those are different kitchens. If the dishwasher can remain on the supply and the drain it uses now, the drawing says so. If the new cabinet run puts it on another wall, the plumbing is redrawn before anyone discusses a door style.',
             'Cabinets are ordered from the signed drawing. The counter material is named when you have chosen it. When you have not, the proposal carries an allowance, and the edge profile stays open until the boxes are standing and the template is cut from them.',
@@ -139,7 +139,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Clearwater by Brothers Remodelers. City of Clearwater permits, Pinellas County, incorporated and coastal. License CGC1542451.',
         answer:
-            'If the house is in Clearwater, the kitchen permit belongs to the City of Clearwater. Brothers Remodelers carries license CGC1542451 and warrants workmanship for two years. The city is incorporated, in Pinellas County, and coastal. We draw the sink and the appliances before we talk about cabinet finishes, because those locations decide the plumbing and the circuits.',
+            "Brothers Remodelers remodels kitchens in Clearwater. We draw the sink and appliances first, because their positions decide the plumbing and the circuits, and then price cabinets and counters. The City of Clearwater issues the permit, and we file it under license CGC1542451. Workmanship is warranted for two years.",
         included: [
             'Clearwater kitchens are settled at the sink cutout. The counter opening and the drain under it are one decision. We measure that center, and you tell us whether the sink stays. A sink that stays can take a new faucet and a new bowl on the old plumbing. A sink that shifts, even by a couple of feet, is new supply and a new drain, drawn before the cabinet order.',
             'Appliance locations are the second sheet. The range, the refrigerator, and the dishwasher are marked stay or move. A refrigerator that slides to a new pantry run needs a look at the circuit already there. A range that changes from gas to electric, or the reverse, is its own scope. We write those moves as lines, with an allowance beside any finish you have not picked.',
@@ -205,7 +205,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Sarasota by Brothers Remodelers. City permits inside the limits, Sarasota County outside them, license CGC1542451.',
         answer:
-            'The first decision on a Sarasota kitchen is which building department will see it. Inside the city limits, Brothers Remodelers files with the City of Sarasota. Outside those limits a Sarasota address is Sarasota County. The license is CGC1542451. Workmanship is warranted for two years. The layout is drawn once that desk is known.',
+            "Brothers Remodelers remodels kitchens in Sarasota, inside the city and in the surrounding county. The City of Sarasota permits homes within its limits, and Sarasota County permits the rest. We confirm which one covers your home, then draw the layout and file under license CGC1542451. Workmanship is warranted for two years.",
         included: [
             'We measure the room, the ceiling height, and the run from the sink drain to the wall it sits on. The range, the refrigerator, and the dishwasher are marked as they stand. You say which stay. That measurement is the start of the sequence, and moving a drain you meant to keep is plumbing you did not ask for.',
             'Cabinets follow the drawing. New boxes are shown as runs, fillers, and the refrigerator panel. If the old boxes stay and only the doors and the counter change, the proposal says so, because the permit answer changes. A chosen counter is named. An unchosen counter is an allowance, edge included.',
@@ -272,7 +272,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Bradenton by Brothers Remodelers. City of Bradenton inside the limits, Manatee County outside. License CGC1542451.',
         answer:
-            'Bradenton kitchens divide on the city limit. Inside it, Brothers Remodelers files with the City of Bradenton under CGC1542451. Outside it, an address that still says Bradenton is Manatee County. The city is incorporated and coastal. Workmanship is covered for two years. The rest of the job is the layout: what stays, what moves, and which finishes are still allowances.',
+            "Brothers Remodelers remodels kitchens in Bradenton, with cabinets, counters, plumbing and electrical work on one line-item proposal. Homes inside the city limits are permitted by the City of Bradenton, and homes outside them by Manatee County. We file under license CGC1542451 and warrant our workmanship for two years.",
         included: [
             'Most of the planning is about the sink and whether a new island wants one. A sink that remains on the existing drain is a replacement. A sink cut into a new island is new plumbing, from the supply to the trap, and it is drawn that way.',
             'The refrigerator wall is the other quiet cost. If the refrigerator stays, the circuit it has is usually the circuit it keeps. If it moves to a taller pantry cabinet on another wall, we check that the new location has power before we promise the cabinet. The range is treated the same way. Stay or move is written next to each appliance.',
@@ -338,7 +338,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Brandon by Brothers Remodelers. Unincorporated Hillsborough County permits only, license CGC1542451, two-year warranty.',
         answer:
-            'Brandon has no city building department. Kitchen permits go to Hillsborough County, because Brandon is unincorporated. Brothers Remodelers files that county permit under CGC1542451 when the work moves plumbing, adds a circuit, or opens a wall. Brandon is not coastal. Workmanship is warranted for two years. The layout is measured at the house before any of that is priced.',
+            "Brothers Remodelers remodels kitchens in Brandon, and we measure at the house before we price anything. Hillsborough County issues the permit when the work moves plumbing, adds a circuit or opens a wall, because Brandon has no city building department. We file it under license CGC1542451. Workmanship is warranted for two years.",
         included: [
             'A Brandon kitchen is usually a question of the builder layout you have now. We measure it and mark the sink. If that sink stays, the plumbing scope is a new fixture on the old drain, and the cabinets can be refaced or replaced around it. If you want the sink in a different run, the drain moves, and the permit follows the drain.',
             'Refacing deserves a plain description. New doors, new drawer fronts, and a counter on boxes that remain, with pipes and walls left alone, often need no permit. The same refacing plus a disposal on a new circuit, or a hood that needs power the room does not have, becomes a permit. We split those two so you are not buying a filing you do not need, or skipping one you do.',
@@ -404,7 +404,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Riverview by Brothers Remodelers. Unincorporated Hillsborough County, south of Brandon. License CGC1542451.',
         answer:
-            'Riverview is unincorporated Hillsborough County, south of Brandon, and a kitchen there is a county permit. Brothers Remodelers files it under CGC1542451. There is no city desk. Riverview is not coastal. The workmanship warranty runs two years. We still measure the sink, the appliances, and the panel before we tell you whether the job is a filing or a refresh.',
+            "Brothers Remodelers remodels kitchens in Riverview, from a cabinet and counter update to an open layout. We check the sink, the appliances and the electrical panel first, because they decide whether you need a permit. That permit comes from Hillsborough County, and we file it under license CGC1542451. Workmanship is warranted for two years.",
         included: [
             'South of Brandon, the kitchens we are asked to fix are often a single working wall and a tight pantry. The useful change is sometimes a longer counter and a refrigerator that can open all the way. We draw that, and we check the circuit at the new refrigerator location before the cabinet depth is promised. If the sink stays on the existing drain, plumbing stays a fixture swap.',
             'A second cooking appliance is the electrical item that surprises people. A wall oven, a second small-appliance circuit along a longer counter, or a hood with a real duct and a dedicated circuit, each goes on the proposal as power. Ventilation for the new hood is part of the kitchen, and it is specified with the cabinet above the range so the two do not collide.',
@@ -470,7 +470,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Wesley Chapel by Brothers Remodelers. Unincorporated Pasco County permits, license CGC1542451, two-year workmanship warranty.',
         answer:
-            'Wesley Chapel is unincorporated Pasco County, so a kitchen permit here is a Pasco County permit. Brothers Remodelers files it under CGC1542451. The place is not coastal. Workmanship is warranted for two years. We draw the layout first, because an island sink or a new appliance circuit is what turns a finish upgrade into a filing.',
+            "Brothers Remodelers remodels kitchens in Wesley Chapel. New cabinets and counters alone are the simpler job. An island sink or a new appliance circuit adds a Pasco County permit, which we file under license CGC1542451. You see the layout and a line-item proposal before work starts, and our workmanship is warranted for two years.",
         included: [
             'The drawing starts at the island, if you have one or want one. An island that is cabinets and a counter, with the sink remaining on the perimeter, is a cabinet job. An island that receives the sink is a plumbing job, and the drain path is designed before the island dimensions are flattering. We mark both versions if you are deciding between them.',
             'Perimeter appliances stay or move on the same plan. A wall oven added beside the range, a refrigerator relocated to a pantry, a dishwasher shifted to the new sink: each one is labeled, and the circuit or the water line it needs is labeled with it. Allowances stand in for the counter, the backsplash material, and the hardware until you are ready to choose.',
@@ -536,7 +536,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Largo by Brothers Remodelers. City of Largo inside the limits, Pinellas County outside. License CGC1542451.',
         answer:
-            'Largo is two permit desks wearing one place name. Inside the city limits, Brothers Remodelers files a kitchen with the City of Largo under CGC1542451. Outside the limits, a Largo address is Pinellas County. The city is incorporated and coastal. Workmanship carries a two-year warranty. We confirm the desk from the parcel, then draw the sink and the appliances.',
+            "Brothers Remodelers remodels kitchens in Largo, including layout, cabinets, counters, plumbing and wiring. The City of Largo permits homes inside the city limits. Pinellas County permits homes outside them, even if the mailing address says Largo. We check that first, file under license CGC1542451, and warrant our workmanship for two years.",
         included: [
             'The kitchen work is conventional once the desk is known. We measure, and we mark the sink, the dishwasher, the range, and the refrigerator. You choose what stays. Cabinets are drawn to those marks. A counter you have selected is specified. A counter you are still considering is an allowance, so the proposal can be signed without a fictional slab.',
             'Plumbing is honest about small moves. A new sink in the old opening is a fixture. A sink shifted along the wall to make room for a better dishwasher landing is relocated plumbing, and it is permitted whether the reviewer is the city or the county. Electrical is the same kind of honesty: a new circuit is a line, a device swapped on an existing circuit is not dressed up as one.',
@@ -602,7 +602,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Lakewood Ranch by Brothers Remodelers. Manatee County or Sarasota County by address. License CGC1542451.',
         answer:
-            'Lakewood Ranch is unincorporated, and it is not a city. A kitchen permit is Manatee County or Sarasota County, depending on which side of the county line the address is on. Brothers Remodelers files the correct one under CGC1542451. The area is not coastal. Workmanship is warranted for two years. We ask for the address before we name the reviewer.',
+            "Brothers Remodelers remodels kitchens in Lakewood Ranch, from new cabinets and counters to removing a wall. Lakewood Ranch is not a city, so the permit comes from Manatee County or Sarasota County, depending on your address. We file it under license CGC1542451 and warrant our workmanship for two years.",
         included: [
             'The layout work waits on that county only for the filing, not for the measuring. We still come out, record the sink, the range, the refrigerator, and the dishwasher, and listen to what you want changed. Stay or move is marked on each. Cabinets are designed to the marks. If you know the counter material, it is specified. If you do not, an allowance holds the line.',
             'Plumbing and electrical are written the way the county will read them. A sink that stays is a fixture on the existing drain. A sink that moves is relocated plumbing. A new circuit for a range, a hood, or a refrigerator on a new wall is its own line.',

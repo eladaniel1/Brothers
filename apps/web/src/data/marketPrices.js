@@ -1,6 +1,7 @@
 // Published market prices for the cost guides, each read at its source on 2026-12-24,
 // 2026-12-26 and 2026-12-27 for the guides in batch10,
-// 2026-12-28 for the guides in batch11, or 2026-12-29 for AC, impact windows, fences, panels and solar.
+// 2026-12-28 for the guides in batch11, 2026-12-29 for AC, impact windows, fences, panels and solar,
+// or 2026-12-30 for wall removal.
 // These are other publishers' figures, never Brothers Remodelers' own prices.
 export const PRICES_CHECKED = '2026-12-24';
 
@@ -45,6 +46,8 @@ export const SRC = {
     angiPoolRemodel: { href: 'https://www.angi.com/articles/pool-remodel-cost/fl/tampa', label: 'Angi, pool remodel cost in Tampa (undated, checked December 2026)' },
     angiResurface: { href: 'https://www.angi.com/articles/how-much-does-it-cost-resurface-swimming-pool.htm', label: 'Angi, pool resurfacing cost (national, October 23, 2026)' },
     homeGuideResurface: { href: 'https://homeguide.com/costs/pool-resurfacing-cost', label: 'HomeGuide, pool resurfacing cost (national, April 25, 2025)' },
+    angiWall: { href: 'https://www.angi.com/articles/how-much-does-it-cost-remove-wall.htm', label: 'Angi, wall removal cost (national, titled 2025 data)' },
+    homeGuideWall: { href: 'https://homeguide.com/costs/cost-to-remove-a-wall', label: 'HomeGuide, cost to remove a wall (national, October 3, 2023)' },
     oldHouseStucco: { href: 'https://www.thisoldhouse.com/siding/stucco-repair-cost', label: 'This Old House, stucco repair cost (national, June 5, 2026)' },
     angiAc: { href: 'https://www.angi.com/articles/how-much-does-installing-new-ac-cost/fl/tampa', label: 'Angi, AC replacement cost in Tampa (undated, checked December 2026)' },
     homeGuideAc: { href: 'https://homeguide.com/costs/furnace-and-ac-replacement-cost-tampa', label: 'HomeGuide, furnace and AC replacement cost in Tampa (November 19, 2026)' },
@@ -473,4 +476,20 @@ export const impactWindowPrices = section({
     ],
     note: 'The publisher is not clear on whether the impact range already includes labor, so allow for both lines. Large openings, a higher design pressure and stucco repair around the frame can add to these figures.',
     sources: [SRC.angiImpact, SRC.angiWindows],
+});
+
+export const wallRemovalPrices = section({
+    h2: 'What it costs to remove a load-bearing wall',
+    intro: 'We found no independent average for Tampa Bay, so these figures are national. The two guides disagree by a wide margin.',
+    caption: 'Published wall removal prices',
+    columns: ['Job', 'Angi', 'HomeGuide'],
+    rows: [
+        ['Load-bearing wall, one-story house', '$1,200 to $5,000', '$4,000 to $10,000'],
+        ['Load-bearing wall, more than one story', '$3,000 to $10,000', '$9,000 to $15,000'],
+        ['Partition that holds up nothing', '$300 to $1,000', '$500 to $2,000'],
+        ['Structural engineer', '$200 to $1,400', '$300 to $1,000'],
+        ['Steel beam', '$1,300 to $5,000', '$1,000 to $4,000, installed'],
+    ],
+    note: 'Ask what a price leaves out. Engineering, the permit, moving wires or pipes, and new flooring are common extras. HomeGuide puts a partition at $1,500 to $3,500 once wiring or pipes have to move.',
+    sources: [SRC.angiWall, SRC.homeGuideWall],
 });
