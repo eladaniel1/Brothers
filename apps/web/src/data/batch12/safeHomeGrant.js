@@ -152,6 +152,8 @@ export const safeHomeGrantPage = {
         { q: 'Can Brothers Remodelers apply for me?', a: 'No. The application is yours and is signed under penalty of perjury. We can give you a written estimate, our license number, CGC1542451, and the permit and product documents for our work.' },
     ],
     related: [
+        { label: 'Wind mitigation inspection', to: '/guides/wind-mitigation-inspection-florida/' },
+        { label: 'Hurricane-proofing a house', to: '/guides/hurricane-proof-house-florida/' },
         { label: 'Impact windows', to: '/services/windows/impact-windows/' },
         { label: 'Window replacement cost', to: '/guides/window-replacement-cost-florida/' },
         { label: 'Hurricane shutters vs. impact windows', to: '/services/windows/hurricane-shutters-vs-impact-windows/' },

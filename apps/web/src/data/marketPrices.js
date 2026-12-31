@@ -1,7 +1,7 @@
 // Published market prices for the cost guides, each read at its source on 2026-12-24,
 // 2026-12-26 and 2026-12-27 for the guides in batch10,
 // 2026-12-28 for the guides in batch11, 2026-12-29 for AC, impact windows, fences, panels and solar,
-// or 2026-12-30 for wall removal.
+// 2026-12-30 for wall removal, or 2026-12-31 for wind mitigation inspections.
 // These are other publishers' figures, never Brothers Remodelers' own prices.
 export const PRICES_CHECKED = '2026-12-24';
 
@@ -48,6 +48,8 @@ export const SRC = {
     homeGuideResurface: { href: 'https://homeguide.com/costs/pool-resurfacing-cost', label: 'HomeGuide, pool resurfacing cost (national, April 25, 2025)' },
     angiWall: { href: 'https://www.angi.com/articles/how-much-does-it-cost-remove-wall.htm', label: 'Angi, wall removal cost (national, titled 2025 data)' },
     homeGuideWall: { href: 'https://homeguide.com/costs/cost-to-remove-a-wall', label: 'HomeGuide, cost to remove a wall (national, October 3, 2023)' },
+    angiWindInspection: { href: 'https://angi.com/articles/wind-mitigation-inspection-cost.htm', label: 'Angi, wind mitigation inspection cost (national, undated, checked December 2026)' },
+    kinWindInspection: { href: 'https://www.kin.com/blog/florida-wind-mitigation-requirements/', label: 'Kin, Florida wind mitigation requirements (July 27, 2026)' },
     oldHouseStucco: { href: 'https://www.thisoldhouse.com/siding/stucco-repair-cost', label: 'This Old House, stucco repair cost (national, June 5, 2026)' },
     angiAc: { href: 'https://www.angi.com/articles/how-much-does-installing-new-ac-cost/fl/tampa', label: 'Angi, AC replacement cost in Tampa (undated, checked December 2026)' },
     homeGuideAc: { href: 'https://homeguide.com/costs/furnace-and-ac-replacement-cost-tampa', label: 'HomeGuide, furnace and AC replacement cost in Tampa (November 19, 2026)' },
@@ -492,4 +494,34 @@ export const wallRemovalPrices = section({
     ],
     note: 'Ask what a price leaves out. Engineering, the permit, moving wires or pipes, and new flooring are common extras. HomeGuide puts a partition at $1,500 to $3,500 once wiring or pipes have to move.',
     sources: [SRC.angiWall, SRC.homeGuideWall],
+});
+
+export const windInspectionPrices = section({
+    h2: 'What a wind mitigation inspection costs',
+    intro: 'This is one of the cheaper inspections, and two publishers agree on the range.',
+    caption: 'Published wind mitigation inspection prices',
+    columns: ['Inspection', 'Published price', 'Area'],
+    rows: [
+        ['Wind mitigation alone', '$75 to $150', 'Florida'],
+        ['Combined with another inspection', '$150 to $250 total', 'Florida'],
+        ['Wind mitigation alone', '$75 to $150, average $100', 'National'],
+        ['Combined with a four-point inspection', '$150 to $200 total', 'National'],
+    ],
+    note: 'A larger house can cost more, because it takes longer to go through.',
+    sources: [SRC.kinWindInspection, SRC.angiWindInspection],
+});
+
+export const stormUpgradePrices = section({
+    h2: 'What the openings cost to protect',
+    intro: 'These are published prices for the openings, which is the part a remodeling contractor does. Roof work is priced by a roofer.',
+    caption: 'Published prices for storm upgrades to openings',
+    columns: ['Upgrade', 'Published price', 'Area'],
+    rows: [
+        ['Impact window, per window', '$700 to $2,875', 'National'],
+        ['Labor for an impact window, per window', '$100 to $300, up to $600 if hard to reach', 'National'],
+        ['Single garage door, 8 by 7 feet', '$900 to $2,600', 'Tampa'],
+        ['Double garage door, 16 by 7 feet', '$1,500 to $3,900', 'Tampa'],
+    ],
+    note: 'The garage door prices are not for a wind-rated door. The rating your address needs can add to them.',
+    sources: [SRC.angiImpact, SRC.angiGarageDoor],
 });

@@ -4,7 +4,8 @@ export const electricalEssays = {
     tampa: {
         title: "Electrical Work & Panels in Tampa, FL | Brothers Remodelers",
         description: "New circuits, lighting, and panel work in Tampa when the service cannot carry the remodel. City or county electrical permit.",
-        answer: "A Tampa remodel that needs new circuits, lighting, or outlets is scoped before the walls close. If the existing service cannot carry the added load, panel work is part of the same conversation. New circuits and panel changes need an electrical permit and an inspection. Swapping a like-for-like device in an existing box often does not. Brothers Remodelers holds CGC1542451.",
+        answer:
+            "Brothers Remodelers handles the electrical work in Tampa remodels, including new circuits, lighting, outlets and panel upgrades. A licensed electrician does the wiring. New circuits and panel changes need an electrical permit and an inspection. Replacing a device in the same box often does not. We check whether your panel can carry the new load before the walls close.",
         included: [
             "The visit reads the panel with the lights on. We list the circuits the remodel actually adds: a kitchen run that is no longer shared with a bedroom, lighting taken off a receptacle, an outlet moved before a backsplash covers the old box. Those are permit items. Replacing one device with the same kind of device, in the same box, usually is not a filing.",
             "The panel stays when the service can carry the work and a real space remains for the breaker. It changes when the load does not fit, when the directory is fiction, or when there is nowhere honest to land a new circuit. That change is inspected on its own, not slipped in on trim day. A licensed electrician pulls the wire. The permit sits under license CGC1542451.",
@@ -67,7 +68,8 @@ export const electricalEssays = {
     "st-petersburg": {
         title: "Electrical Work & Panels in St. Petersburg, FL",
         description: "Circuits, lighting, and panel work in St. Petersburg when the service is too small. Permitted with the city. License CGC1542451.",
-        answer: "St. Petersburg electrical work follows the remodel, not a gadget list. New circuits, lighting, and outlets are permitted with the city and inspected. A like-for-like device in a sound box is often outside that filing. When the service cannot feed the new load, the panel joins the scope. The license is CGC1542451.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in St. Petersburg, such as new circuits, lighting and outlets. A licensed electrician does the wiring, and the City of St. Petersburg permits and inspects it. If your panel cannot carry the new load, an upgrade is priced with the rest of the job, so it is not a surprise later.",
         included: [
             "We start in the rooms you are changing and walk back to the panel, which is the opposite of selling a service upgrade first. Undercabinet light, a dedicated small-appliance circuit, a switched vanity, an exterior receptacle that actually has a weather cover: each one is either a new run or it is not. The proposal uses those words.",
             "Salt air in this coastal city shows up on exterior devices and on any fitting left exposed. Interior switches do not need the same cover. If a remodel opens a wall and the existing box is cracked or buried, the repair is written. A straight device swap in a healthy box stays off the permit when the rules allow.",
@@ -130,7 +132,8 @@ export const electricalEssays = {
     clearwater: {
         title: "Electrical Work & Panels in Clearwater, FL | Brothers Remodelers",
         description: "Clearwater remodel electrical: new circuits, lighting, outlets, and a panel only if the service cannot carry the load.",
-        answer: "Clearwater lighting and new outlets are drawn room by room, then checked against the panel. New circuits and any panel change are permitted with the City of Clearwater and inspected. A matching device in the old box often skips that filing. Brothers Remodelers carries the permit under CGC1542451. The city is incorporated, coastal, and in Pinellas County.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Clearwater. We draw the lights and outlets room by room, then check that plan against your panel. A licensed electrician does the wiring. The City of Clearwater requires a permit and an inspection for new circuits and panel changes.",
         included: [
             "A remodel lighting plan is more than a can in the ceiling. We note switching, where a dimmer is wanted, and which runs are new rather than an existing switch leg with a new trim. The electrician installs what was drawn. Orphaned wires are not left as a future surprise.",
             "Panel work is the consequence of a load that does not fit, not a standard opening move. We would rather show you a panel that can take two new breakers than invent a service change. When the change is real, it is permitted, inspected, and labeled before the remodel calls itself finished.",
@@ -193,7 +196,8 @@ export const electricalEssays = {
     sarasota: {
         title: "Electrical Work & Panels in Sarasota, FL | Brothers Remodelers",
         description: "Sarasota circuits, lighting, and outlets, permitted by the city or Sarasota County. Panel work only when the service falls short.",
-        answer: "Sarasota electrical permits live in two places. Inside the city limits the City of Sarasota reviews them. Outside, Sarasota County does. New circuits and panel changes are inspected either way. A like-for-like device in the existing box often is not part of that permit. If the service cannot carry the remodel, the panel is in the scope under CGC1542451.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Sarasota, including lighting, outlets, new circuits and panels. A licensed electrician does the wiring. The City of Sarasota issues the permit inside the city limits, and Sarasota County does outside them. Both inspect new circuits and panel changes.",
         included: [
             "We draw the electrical scope from the remodel, not from a generic upgrade list. A bath that gains a dedicated circuit is a different sheet from a kitchen that gains three. Lighting is switching and boxes, not a mood. The proposal is dull on purpose, so you can see the work.",
             "The panel conversation is a fit conversation. Spare spaces that are already tandemed into a fiction do not count as room. If the service carries the load and the spaces are real, we stop. If it does not, the change is permitted before finish work pretends the problem was solved.",
@@ -256,7 +260,8 @@ export const electricalEssays = {
     bradenton: {
         title: "Electrical Work & Panels in Bradenton, FL | Brothers Remodelers",
         description: "Bradenton new circuits and lighting, with panel work only if the service cannot carry them. City or Manatee County permit.",
-        answer: "A Bradenton remodel gets new circuits only where the rooms need them, and a panel only where the service cannot keep up. Inside city limits the City of Bradenton permits that work. Unincorporated addresses go to Manatee County. Both paths inspect new circuits and panel changes. A like-for-like device often stays off the permit. The license is CGC1542451.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Bradenton. You get new circuits where the rooms need them, and a new panel only if the old one cannot keep up. A licensed electrician does the wiring. The permit comes from the City of Bradenton, or from Manatee County outside the city limits.",
         included: [
             "We count loads in the order they appear in the remodel: the circuit that must be dedicated, the lighting that should not share a receptacle, the outlet a cabinet will cover if we leave it. The list is short when the house is short. Padding it is how panels get replaced for sport.",
             "If the panel can accept the list, the work stops at the new breakers and the directory. If it cannot, the service change is designed, permitted, and inspected before anyone argues with a finish schedule. A licensed electrician does the installation under the Brothers Remodelers permit.",
@@ -319,7 +324,8 @@ export const electricalEssays = {
     brandon: {
         title: "Electrical Work & Panels in Brandon, FL | Brothers Remodelers",
         description: "Brandon remodel circuits, lighting, and outlets permitted only through Hillsborough County. Panel changes when the service cannot carry the work.",
-        answer: "Brandon has no city electrical counter. Hillsborough County permits new circuits and panel changes, and those are inspected. Brothers Remodelers writes that scope for the remodel under CGC1542451. A like-for-like device in the existing box often needs no filing. The panel is opened because the service might not have room, not because a panel sale is the starting point.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Brandon, from added outlets to a panel upgrade. A licensed electrician does the wiring. Hillsborough County issues the permit and inspects new circuits and panel changes. We open the panel to see whether it has room before we price the job.",
         included: [
             "Subdivision panels are often full in a way the door does not admit. Tandems, unlabeled doubles, and a spare that is already feeding a disposal are checked before we promise a new kitchen circuit. If the service carries the remodel, we use the space that is real. If it does not, the panel change is the work, and it is permitted.",
             "Lighting and outlets in the remodel are drawn to the rooms, with new runs identified. We do not add cans for symmetry and call them required. A device replaced in kind stays a device replaced in kind. A licensed electrician installs the permitted work.",
@@ -382,7 +388,8 @@ export const electricalEssays = {
     riverview: {
         title: "Electrical Work & Panels in Riverview, FL | Brothers Remodelers",
         description: "Riverview electrical for remodels, south of Brandon, permitted by Hillsborough County. New circuits inspected. Panel work only when required.",
-        answer: "Riverview is south of Brandon and just as unincorporated, so the electrical permit is Hillsborough County's and nobody else's. New lighting, new outlets, and new circuits are inspected. Panel work joins the remodel only when the service cannot carry it. A like-for-like device usually does not make the application. CGC1542451 is the license Brothers Remodelers files under.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Riverview, including lighting, outlets and circuits for new appliances. A licensed electrician does the wiring, and Hillsborough County permits and inspects it. A panel upgrade is added only if your service cannot carry the remodel.",
         included: [
             "Houses that still look new can have a panel spoken for by the original equipment. We do not assume spare capacity because the paint is fresh. The remodel's circuits are listed, the panel is read, and the proposal either uses a real space or changes the service. There is no third option whispered at trim.",
             "Lighting is specified as boxes, switching, and whether the run is new. Outlets are locations, not a vague promise of more plugs. Where a cabinet will land, the box moves before the backsplash, and that move is in the scope if it is more than a device swap.",
@@ -445,7 +452,8 @@ export const electricalEssays = {
     "wesley-chapel": {
         title: "Electrical Work & Panels in Wesley Chapel, FL",
         description: "Wesley Chapel circuits and lighting permitted by Pasco County. Panel work only when the service cannot carry the remodel.",
-        answer: "Wesley Chapel electrical permits are Pasco County permits, because the place is unincorporated. New circuits are inspected. So is a panel change, and that change is proposed only when the service cannot carry the remodel. Replacing a like-for-like device in the box it already occupies often needs no application. Brothers Remodelers files the permitted work under CGC1542451.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Wesley Chapel. A licensed electrician does the wiring. New circuits and panel changes need a Pasco County permit and an inspection, while swapping an old device for a matching one often does not. The proposal shows which parts of your job need the permit.",
         included: [
             "A large house can still be one circuit short in the room you are remodeling. We do not solve that by doubling up until the breaker complains. The new run is drawn, the panel is checked for a true space and for capacity, and the proposal picks the path that fits. Panel replacement is the path that remains when the others do not.",
             "Lighting zones are written as switches you will actually use. An outlet hidden behind a future sofa is moved while the wall is open, if the remodel has that wall open. If the wall is closed, fishing is a separate, honest line. A licensed electrician installs either one.",
@@ -508,7 +516,8 @@ export const electricalEssays = {
     largo: {
         title: "Electrical Work & Panels in Largo, FL | Brothers Remodelers",
         description: "Largo circuits and lighting filed with the city or Pinellas County, matching the lot. Panel work only if the service is short.",
-        answer: "Largo separates a tired device from a new circuit, and city from county. Inside the limits, the City of Largo reviews new circuits and panel changes. Outside them, Pinellas County does. Both inspect that work. A like-for-like swap in the existing box often is not filed. The service changes only when it cannot carry the remodel. License CGC1542451.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Largo, whether that is a few new outlets or a panel upgrade. A licensed electrician does the wiring. The City of Largo issues the permit for homes inside the city limits, and Pinellas County for homes outside them. New circuits and panel changes are inspected.",
         included: [
             "Older openings sometimes hold a box that has been asked to feed one more thing for years. We do not add another pigtail and call it a remodel. If the circuit is the right one and has room, we say so. If the remodel needs a new run, the run is permitted. A licensed electrician installs it, under the permit Brothers Remodelers files.",
             "Panel work is reserved for the service that cannot take the load or has no legitimate space. Coastal air affects exterior devices on the houses that have them exposed. It is specified there. Interior devices are chosen for daily use, not for a waterfront brochure.",
@@ -571,7 +580,8 @@ export const electricalEssays = {
     "lakewood-ranch": {
         title: "Electrical Work & Panels in Lakewood Ranch, FL",
         description: "Lakewood Ranch lighting and circuits, permitted by Manatee or Sarasota County. Not coastal. Panel work only when the service is short.",
-        answer: "Lakewood Ranch is unincorporated and not coastal, and the county line picks the electrical reviewer: Manatee on one side, Sarasota County on the other. New circuits are permitted and inspected there. A panel is changed only when the service cannot carry the remodel. A like-for-like device in its existing box often needs no permit. Brothers Remodelers files under CGC1542451.",
+        answer:
+            "Brothers Remodelers handles electrical work for remodels in Lakewood Ranch, including lighting, new circuits and panels. A licensed electrician does the wiring. The permit and the inspection come from Manatee County or Sarasota County, depending on your address. We check the panel first, so any upgrade is in the original price.",
         included: [
             "Wide houses collect lighting plans that look reasonable until they meet the panel. We count the new runs, including a room that wants its own switching, and we stop if the service can take them. The stop is written down. If the service cannot, the panel change is the first chapter of the scope, not a footnote after the fixtures are loved.",
             "Outlets are placed for the furniture and the remodel you described, not on a default grid. Where a wall is open, the box goes in the open wall and is inspected there. A licensed electrician does the installation. The two-year workmanship warranty covers that installation.",

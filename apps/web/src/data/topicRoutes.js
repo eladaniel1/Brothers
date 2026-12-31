@@ -79,6 +79,8 @@ export const topicRoutes = [
     '/guides/pool-resurfacing-cost-florida',
     '/guides/load-bearing-wall',
     '/guides/my-safe-florida-home-grant',
+    '/guides/wind-mitigation-inspection-florida',
+    '/guides/hurricane-proof-house-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -145,6 +147,8 @@ export const topicIndex = [
     { group: 'Guides', label: 'Pool resurfacing cost', to: '/guides/pool-resurfacing-cost-florida/', blurb: 'Plaster, quartz, pebble and tile by price and by how long each lasts.' },
     { group: 'Guides', label: 'Load-bearing walls', to: '/guides/load-bearing-wall/', blurb: 'How to tell if a wall holds up the house, and what removing it costs.' },
     { group: 'Guides', label: 'My Safe Florida Home grant', to: '/guides/my-safe-florida-home-grant/', blurb: 'Who qualifies for up to $10,000, the income limits, and the steps in order.' },
+    { group: 'Guides', label: 'Wind mitigation inspection', to: '/guides/wind-mitigation-inspection-florida/', blurb: 'What the 2026 state form checks, what a visit costs, and who can sign it.' },
+    { group: 'Guides', label: 'Hurricane-resistant house', to: '/guides/hurricane-proof-house-florida/', blurb: 'The order FEMA puts storm upgrades in, and what the openings cost.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -217,6 +221,8 @@ export const hubLinks = {
     windows: {
         heading: 'Window pages',
         links: [
+            link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
+            link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
             link('Hurricane impact window installation', '/services/windows/impact-windows/'),
             link('Hurricane shutters vs impact windows', '/services/windows/hurricane-shutters-vs-impact-windows/'),
@@ -316,6 +322,8 @@ export const hubLinks = {
     'garage-doors': {
         heading: 'Garage door pages',
         links: [
+            link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
+            link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('Garage door replacement cost', '/guides/garage-door-replacement-cost-florida/'),
             link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
             link('Epoxy garage floors', '/services/epoxy-flooring/'),
@@ -347,6 +355,8 @@ export const hubLinks = {
     doors: {
         heading: 'Door pages',
         links: [
+            link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
+            link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
             link('Impact sliding glass doors', '/services/doors/impact-sliding-glass-doors/'),
             link('Door installation in Sarasota', '/services/doors/sarasota/'),

@@ -11,7 +11,7 @@ import { imageSources } from '@/lib/images';
 import GulfCoastMap from '@/components/maps/GulfCoastMap';
 import HubPage from '@/components/HubPage';
 import EstimateBand from '@/components/EstimateBand';
-import { FaqColumns } from '@/components/HubBlocks';
+import { Cells, FaqColumns } from '@/components/HubBlocks';
 import ServiceCardGrid from '@/components/ServiceCardGrid';
 import { topicIndex } from '@/data/topicRoutes';
 import { areas, company, concreteImage, faqs, heroImage, kitchenImage, processSteps, services } from '@/data/site';
@@ -790,7 +790,23 @@ export const FaqPage = () => (
     </SiteLayout>
 );
 
-const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
+const quoteHelps = [
+    ['Photos of the room or the area', 'Take one from each corner, plus the electrical panel if the job adds appliances or lighting. You can attach them to the form.'],
+    ['Rough measurements', 'Length, width and ceiling height are enough. We measure properly at the visit.'],
+    ['What stays and what goes', 'Tell us if the sink, the shower, a wall or the floor is staying where it is. Moving them is what changes a price most.'],
+    ['The address or ZIP code', 'It tells us which city or county issues the permit, and whether a flood zone or wind rules apply.'],
+    ['A budget range', 'A range helps us suggest finishes that fit. Our cost guides show published market prices if you are not sure where to start.'],
+    ['Your timing', 'Mention a move, a sale or a guest arriving. It decides what has to be ordered first.'],
+];
+
+const quoteFaqs = [
+    ['Is the quote really free?', 'Yes. The visit and the written proposal cost nothing, and you do not have to go ahead.'],
+    ['Can you give me a price over the phone?', 'We can talk about published market ranges on the phone. Your price comes after we see the house, because what is behind the walls and what the permit asks for can change it.'],
+    ['What will the proposal show?', 'A price on each line, the allowances for finishes you still have to choose, and what is not included. That lets you compare it with another bid.'],
+    ['What if the scope changes after I sign?', 'Any change is written up as a change order, with its price, before that work is done.'],
+];
+
+const EstimatePage = ({ title, description, h1, crumb, path, pageType, lead, children = null }) => (
     <SiteLayout>
         <Meta title={title} description={description} />
         <Helmet>
@@ -811,7 +827,7 @@ const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
                 <div className="split contact">
                     <div>
                         <h1 className="page-h1">{h1}</h1>
-                        <p className="lead" style={{ marginBottom: 40 }}>Tell us a little about the job. We will call you back to set up a site visit, then send a written proposal.</p>
+                        <p className="lead" style={{ marginBottom: 40 }}>{lead}</p>
                         <QuoteForm bare />
                     </div>
                     <aside style={{ paddingTop: 8 }}>
@@ -827,6 +843,7 @@ const EstimatePage = ({ title, description, h1, crumb, path, pageType }) => (
                 </div>
             </div>
         </section>
+        {children}
     </SiteLayout>
 );
 
@@ -838,6 +855,7 @@ export const ContactPage = () => (
         crumb="Contact"
         path="/contact/"
         pageType="ContactPage"
+        lead="Call, email or send the form. It works for a new project, a question about a proposal, or a job already under way."
     />
 );
 
@@ -849,7 +867,15 @@ export const QuotePage = () => (
         crumb="Request a Quote"
         path="/quote/"
         pageType="WebPage"
-    />
+        lead="Tell us a little about the job. We will call you back to set up a site visit, then send a written proposal."
+    >
+        <Section>
+            <h2 className="t-h2">What helps us price your job</h2>
+            <Cells items={quoteHelps} />
+            <h2 className="t-h2 mt-16">Questions about the quote</h2>
+            <FaqColumns items={quoteFaqs} />
+        </Section>
+    </EstimatePage>
 );
 
 export const PrivacyPage = () => (

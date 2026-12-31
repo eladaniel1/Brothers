@@ -30,5 +30,5 @@ const byTrade = {
 
 export const getCityEssay = (tradeSlug, citySlug) => byTrade[tradeSlug]?.[citySlug] || null;
 
-export const LAST_UPDATED = 'December 30, 2026';
-export const LAST_UPDATED_ISO = '2026-12-30';
+export const LAST_UPDATED = 'December 31, 2026';
+export const LAST_UPDATED_ISO = '2026-12-31';

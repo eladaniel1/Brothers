@@ -208,22 +208,6 @@ export const areas = [
     },
 ];
 
-export const projects = [
-    { title: 'Tampa Whole-Home Renovation', place: 'Hillsborough, FL', scope: 'Full remodel, kitchen, three baths', value: '$742,000', image: brownstoneImage },
-    { title: 'Sarasota Kitchen & Baths', place: 'Sarasota, FL', scope: 'Kitchen, two baths, millwork', value: '$268,000', image: kitchenImage },
-    { title: 'Bradenton Office Build-Out', place: 'Manatee, FL', scope: '6,400 sq ft tenant improvement', value: '$1.1M', image: officeImage },
-    { title: 'Wesley Chapel Foundation & Driveway', place: 'Pasco, FL', scope: 'Footings, drainage, slab, driveway', value: '$186,000', image: concreteImage },
-    { title: 'St. Petersburg Second-Story Addition', place: 'Pinellas, FL', scope: 'Second-story addition, new mechanicals', value: '$524,000', image: heroImage },
-    { title: 'Venice Kitchen & Lanai Conversion', place: 'Sarasota, FL', scope: 'Kitchen remodel, lanai enclosure', value: '$213,000', image: kitchenImage },
-];
-
-export const testimonials = [
-    { quote: 'They gave us a schedule in week one and hit it within four days on a 19-week whole-home renovation. The site was swept every evening.', name: 'Dana R.', role: 'Homeowner, Tampa' },
-    { quote: 'Our lease clock was running. Brothers Remodelers worked nights, cleared inspections, and we opened the showroom on the advertised date.', name: 'Marcus H.', role: 'Retail Operations Director, St. Petersburg' },
-    { quote: 'The foundation work was documented better than anything my engineer had seen from a contractor this size.', name: 'Elena V.', role: 'Homeowner, Wesley Chapel' },
-    { quote: 'Change orders were priced before the work happened, in writing. That alone made them worth it.', name: 'Priya S.', role: 'Homeowner, Bradenton' },
-];
-
 export const processSteps = [
     ['Consultation', 'We walk the space, listen to the goal, and tell you honestly what it costs and what it does not.'],
     ['Estimate & scope', 'A line-item proposal with allowances stated plainly, so you can compare bids on equal terms.'],

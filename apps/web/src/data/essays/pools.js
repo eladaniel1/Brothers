@@ -4,7 +4,8 @@ export const poolsEssays = {
     tampa: {
         title: "Pool Repair & Equipment in Tampa, FL | Brothers Remodelers",
         description: "Pool surface work, equipment replacement, and deck repairs in Tampa. Permits for equipment and structural work. License CGC1542451.",
-        answer: "Pool work in Tampa means the surface, the equipment, and the deck. Equipment changes and structural repairs need a permit and an inspection. A fence that is also the barrier has to meet the Florida Building Code on height, gaps, and a self-closing gate. Brothers Remodelers holds CGC1542451.",
+        answer:
+            "Brothers Remodelers manages pool projects in Tampa, including new interior finishes, equipment replacement and deck repairs. A licensed pool contractor does the pool work. Equipment changes and structural repairs need a permit and an inspection. If the job includes the pool fence, its height, its gaps and its self-closing gate have to meet the Florida Building Code.",
         included: [
             "The surface is looked at wet and dry. Hollow plaster, a stained waterline, and a finish that has opened at the steps are different repairs. We say which one you have before a new interior is promised. Tile that is only tired is not described as a structural shell.",
             "Pumps, filters, heaters, and the pad they sit on are equipment. Replacing them is a permitted change, inspected, not a Saturday swap with the old pipe left crooked. If the deck around that pad has heaved, the deck repair is scoped with the equipment so the new pad is not poured onto a puddle.",
@@ -67,7 +68,8 @@ export const poolsEssays = {
     "st-petersburg": {
         title: "Pool Repair & Equipment in St. Petersburg, FL",
         description: "Surface, equipment, and deck work for St. Petersburg pools. Equipment and structural changes permitted with the city.",
-        answer: "St. Petersburg pool work, as Brothers Remodelers does it, is the interior finish, the equipment, and the deck. The City of St. Petersburg permits equipment changes and structural repairs, and those are inspected. A barrier we work on must meet code height, gap, and self-closing gate rules. St. Petersburg is an incorporated coastal city in Pinellas County. License CGC1542451.",
+        answer:
+            "Brothers Remodelers manages pool projects in St. Petersburg, from resurfacing to new equipment and deck repair. A licensed pool contractor does the pool work, and we coordinate it with the deck and the fence. The City of St. Petersburg permits and inspects equipment changes and structural repairs.",
         included: [
             "Coastal air is unkind to a heater cabinet and to the metal at a gate latch. We look at both. The waterline and the plaster are read for hollow spots, not just color. A stain is not automatically a resurface, and a hollow step is not a stain.",
             "Replacing a pump or a filter is plumbed and bonded as an equipment change, then inspected. We do not leave the old union half-threaded because the part arrived late. If the deck has cracked over the equipment pad, that repair is in the same proposal so the new equipment sits flat.",
@@ -130,7 +132,8 @@ export const poolsEssays = {
     clearwater: {
         title: "Pool Repair & Equipment in Clearwater, FL | Brothers Remodelers",
         description: "Clearwater pool surface, equipment replacement, and deck repair. City permits for equipment and structural work.",
-        answer: "Clearwater pools are repaired at the finish, the equipment, or the deck. The City of Clearwater permits equipment changes and structural work. Brothers Remodelers writes that scope under CGC1542451. If a fence is serving as the barrier, height, gaps, and a self-closing gate are part of doing it right. The city is coastal and incorporated, in Pinellas County.",
+        answer:
+            "Brothers Remodelers manages pool projects in Clearwater. That can be a worn finish, failing equipment or a cracked deck, and we price each one separately. A licensed pool contractor does the pool work. The City of Clearwater requires a permit for equipment changes and structural repairs.",
         included: [
             "Deck drains that stop at a low spot next to the house are a repair we would rather write than decorate over. Mudjacking is not promised. The deck is either sound and pitch-corrected in the area that failed, or it is removed where it has broken. The proposal picks one after the visit.",
             "Equipment replacement is specified as the pieces that failed: pump, filter, heater, or the valves between them. Piping that is brittle is replaced where we have to touch it, and left where it is sound. The permit covers the change. A licensed path of inspection follows.",
@@ -193,7 +196,8 @@ export const poolsEssays = {
     sarasota: {
         title: "Pool Repair & Equipment in Sarasota, FL | Brothers Remodelers",
         description: "Sarasota pool finish, equipment, and deck repairs. City permits inside the limits, Sarasota County outside. Written, line-item proposal.",
-        answer: "A Sarasota pool permit depends on the limits. The City of Sarasota reviews equipment changes and structural work inside the city. Sarasota County reviews them outside it. Brothers Remodelers also does surface and deck repairs under CGC1542451. A pool barrier we build or alter meets height, gap, and self-closing gate rules, with no invented code citation.",
+        answer:
+            "Brothers Remodelers manages pool projects in Sarasota, including resurfacing, equipment and deck repairs. A licensed pool contractor does the pool work. Permits for equipment and structural work come from the City of Sarasota inside the city limits and from Sarasota County outside them. We check which one covers your home first.",
         included: [
             "The interior is specified after the shell is sounded. A full finish is a large, quiet job and should not be sold for a band of failed tile. We will do the band, and we will say when the band is a waste because the field is gone. That sentence belongs in the proposal.",
             "Equipment is replaced as a permitted set: what failed, what piping must change, what can stay. Two offices mean we do not guess the form. Deck repairs that are structural ride with the permit. A crack that is only a crack is not inflated.",
@@ -256,7 +260,8 @@ export const poolsEssays = {
     bradenton: {
         title: "Pool Repair & Equipment in Bradenton, FL | Brothers Remodelers",
         description: "Bradenton pool surfaces, equipment, and decks. City or Manatee County permits equipment changes and structural repairs.",
-        answer: "Bradenton pool repairs stay specific: surface, equipment, or deck. Inside the city, equipment changes and structural work are permitted by the City of Bradenton. Unincorporated addresses use Manatee County. Brothers Remodelers carries CGC1542451. A fence used as the barrier is held to height, gap, and self-closing gate rules.",
+        answer:
+            "Brothers Remodelers manages pool projects in Bradenton, such as a new finish, a replacement pump or a repaired deck. A licensed pool contractor does the pool work. The City of Bradenton permits equipment and structural work inside the city limits. Manatee County does outside them.",
         included: [
             "We look at the water chemistry only as far as it explains the surface in front of us. Etched plaster, missing pebble, and a soft waterline are written separately from a pump that is loud. One visit can produce one line or three. It should not produce a new pool.",
             "Equipment changes are permitted and inspected, with the pad and the bonding included in the description. Deck repairs that rebuild structure go on that permit path. A coating on a sound deck does not pretend to be a structural set.",
@@ -319,7 +324,8 @@ export const poolsEssays = {
     brandon: {
         title: "Pool Repair & Equipment in Brandon, FL | Brothers Remodelers",
         description: "Brandon pool surface, equipment, and deck repairs permitted through Hillsborough County. Unincorporated, no city pool desk.",
-        answer: "Brandon pools are permitted by Hillsborough County alone, because the place is unincorporated. Brothers Remodelers replaces equipment and repairs structural decks on a county permit and an inspection. Surface work is scoped as surface work. A barrier fence in the job must meet height, gap, and self-closing rules. The license is CGC1542451.",
+        answer:
+            "Brothers Remodelers manages pool projects in Brandon, with the finish, the equipment and the deck on one proposal. A licensed pool contractor does the pool work. Hillsborough County permits and inspects equipment changes and structural repairs. A new finish on its own is priced as a separate, smaller job.",
         included: [
             "Subdivision pools often share a shape and not a condition. We sound yours. A soft spot at the shallow entry is not assumed to match the neighbor's resurface. Equipment is aged by how it runs, not by the year on the mailbox.",
             "A pump or filter change is county-permitted, bonded, and inspected. Deck repairs that replace structure go with that seriousness. A decorative crack fill does not. The proposal uses the plainer word when the plainer word is true.",
@@ -382,7 +388,8 @@ export const poolsEssays = {
     riverview: {
         title: "Pool Repair & Equipment in Riverview, FL | Brothers Remodelers",
         description: "Pool finish, equipment, and deck repairs in Riverview, south of Brandon. Hillsborough County permits equipment and structural work.",
-        answer: "Riverview sits south of Brandon, unincorporated, so a pool permit is a Hillsborough County permit. Brothers Remodelers handles surface work, equipment replacement, and deck repairs under CGC1542451. Equipment changes and structural repairs are inspected. Barrier fences in the scope follow height, gap, and self-closing gate rules.",
+        answer:
+            "Brothers Remodelers manages pool projects in Riverview, including resurfacing, equipment replacement and deck repairs. A licensed pool contractor does the pool work. Hillsborough County issues the permit for equipment and structural work. We look at how the deck is moving at the pool’s edge before we price a repair.",
         included: [
             "Younger pools fail at equipment and at deck edges more often than they fail romantically. We start the pump, look at the filter pressure, and walk the expansion joints. A resurface is recommended when the interior has earned it, not when the visit needs a larger total.",
             "Piping at the pad is replaced where it is chalked and left where it is solid. The equipment change is permitted. Deck concrete that has rocked at the water's edge is a structural conversation. A stain on a sound slab is not.",
@@ -445,7 +452,8 @@ export const poolsEssays = {
     "wesley-chapel": {
         title: "Pool Repair & Equipment in Wesley Chapel, FL",
         description: "Wesley Chapel pool surfaces, equipment, and decks. Pasco County permits equipment changes and structural repairs.",
-        answer: "Wesley Chapel is unincorporated Pasco County, and pool equipment changes are Pasco permits. Structural deck and shell repairs are too. Brothers Remodelers scopes surface work separately under CGC1542451. When a fence is the barrier, it is held to height, gap, and self-closing gate rules. A Hillsborough form is not reused here.",
+        answer:
+            "Brothers Remodelers manages pool projects in Wesley Chapel. A licensed pool contractor does the pool work. Pasco County requires a permit for new equipment and for structural repairs to the shell or deck. If a fence is your pool barrier, we check its height, its gaps and its self-closing gate as part of the job.",
         included: [
             "Large community pools at the house, not the amenity, are what we are talking about. The equipment pad may sit on the side yard with a long pipe run. We measure that run if we are replacing equipment, and we permit the change. A resurface is its own decision, made from the shell, not from the age of the neighborhood.",
             "Decks that have settled at a corner are not coated into compliance. Structural repair is described and permitted. A sound broom finish that looks plain is left plain unless you want a finish, and that want is written as a want.",
@@ -508,7 +516,8 @@ export const poolsEssays = {
     largo: {
         title: "Pool Repair & Equipment in Largo, FL | Brothers Remodelers",
         description: "Largo pool surface and equipment work, filed with the city or Pinellas County. Barrier gates must self-close. License CGC1542451.",
-        answer: "Largo pool permits split with the city limits. The City of Largo takes equipment changes and structural work inside them. Pinellas County takes the same work outside them. Brothers Remodelers also repairs surfaces and decks under CGC1542451. A pool-barrier fence in the scope meets height, gap, and self-closing rules. The setting is coastal.",
+        answer:
+            "Brothers Remodelers manages pool projects in Largo, from a new finish to new equipment and deck repair. A licensed pool contractor does the pool work. The permit for equipment or structural work comes from the City of Largo, or from Pinellas County if your home is outside the city limits.",
         included: [
             "Older equipment pads in this part of Pinellas often carry a stack of replaced valves. We sort what is leaking from what is ugly. The leaking part becomes a permitted equipment scope. Ugly and sound can stay. The interior finish is judged by sounding, including under a stain that photographs worse than it is.",
             "Decks that hold water against a lanai are pitched in the repair or replaced where the concrete has failed. We do not top a moving slab with a pretty coat and call it structure. The proposal says which path the slab earned.",
@@ -571,7 +580,8 @@ export const poolsEssays = {
     "lakewood-ranch": {
         title: "Pool Repair & Equipment in Lakewood Ranch, FL",
         description: "Lakewood Ranch pool surfaces, equipment, and decks. Manatee or Sarasota County permits the structural and equipment work. Not coastal.",
-        answer: "Lakewood Ranch is unincorporated and not coastal. Pool equipment and structural repairs are permitted by Manatee County or Sarasota County, whichever side of the line the lot is on. Brothers Remodelers does the surface, the equipment, and the deck under CGC1542451. Barrier fences still follow height, gap, and self-closing gate rules.",
+        answer:
+            "Brothers Remodelers manages pool projects in Lakewood Ranch, including the finish, the equipment and the deck. A licensed pool contractor does the pool work. Manatee County or Sarasota County issues the permit, depending on your address. We find out which one before we schedule equipment or structural work.",
         included: [
             "Not coastal means we do not specify salt-country hardware out of habit. It does not mean the plaster cannot be hollow or the pump cannot be done. The shell is sounded. The equipment is tested. The deck is walked for rock and for pitch back to the house.",
             "The county on the permit is not a style choice. A Manatee equipment change and a Sarasota County equipment change are different filings for the same kind of machine. We prepare the one the parcel requires, and we inspect against it. Surface products are chosen for the shell, not for the county name.",
