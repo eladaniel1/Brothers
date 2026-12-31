@@ -34,7 +34,7 @@ export const windowsEssays = {
             "Flood and wind are read from the address by the building department. We do not paint a zone or a wind speed across the whole city, and impact-rated glass is not ordered until that reading is known. Paper accepted through December 30, 2026 is reviewed on the Florida Building Code, 8th Edition (2023), in effect since December 31, 2023. The 9th Edition takes the desk on December 31, 2026.",
         ],
         local: [
-            "Tampa is an incorporated coastal city in Hillsborough County. The company office is at 13542 N Florida Ave. That address does not turn a nearby unincorporated house into a city permit. Salt on a coastal lot shows up on aluminum hardware and on the sealant line, so the finish is named for the exposure the house actually has.",
+            "Tampa is an incorporated coastal city in Hillsborough County. The company office is at 1005 W Busch Blvd Ste 201D. That address does not turn a nearby unincorporated house into a city permit. Salt on a coastal lot shows up on aluminum hardware and on the sealant line, so the finish is named for the exposure the house actually has.",
             "A block wall and a later stucco patch can share a street and still want different frames. One opening may have a wood buck, the next a fin buried in foam. They are measured as separate holes. The two-year workmanship warranty covers the setting and the flashing. The manufacturer covers the unit itself.",
         ],
         cost: [
@@ -56,7 +56,7 @@ export const windowsEssays = {
             },
             {
                 q: "Who stands behind the installation?",
-                a: "Brothers Remodelers warrants workmanship for two years under license CGC1542451. The maker warrants the window. Both papers are in the closeout set once the inspection is signed. The office is 13542 N Florida Ave.",
+                a: "Brothers Remodelers warrants workmanship for two years under license CGC1542451. The maker warrants the window. Both papers are in the closeout set once the inspection is signed. The office is 1005 W Busch Blvd Ste 201D.",
             },
             {
                 q: "Can you replace a single failed window?",
@@ -161,7 +161,7 @@ export const windowsEssays = {
         ],
         local: [
             "Being on the coast changes the joint more than it changes the speech about the joint. Sealant has to be the right product for the finish, tooled, and stopped where the pan can still weep. We would rather specify a quieter color that holds than a bright one that chalks.",
-            "The company office at 13542 N Florida Ave in Tampa is where the paperwork is based. The permit is still Clearwater's. Distance is a scheduling fact. It is not a reason to thin the flashing or to skip the city inspection.",
+            "The company office at 1005 W Busch Blvd Ste 201D in Tampa is where the paperwork is based. The permit is still Clearwater's. Distance is a scheduling fact. It is not a reason to thin the flashing or to skip the city inspection.",
         ],
         cost: [
             "What moves the figure is the number of openings, whether stucco has to be cut and patched, and whether any buck is soft. Standard sizes that match the holes cost less time than custom. The proposal separates those so you can see the difference.",
@@ -224,7 +224,7 @@ export const windowsEssays = {
         ],
         local: [
             "Sarasota is coastal. That fact changes finishes and sealants on houses that take the weather, and it changes nothing about a unit buried on a sheltered wall except the care of the joint. We specify the wall we are in, not a postcard of the city.",
-            "Two permits offices mean two habits of review. We do not dress a county set up as a city set, or the reverse. The Tampa office at 13542 N Florida Ave is ours. The stamp you need is Sarasota's, from the correct department.",
+            "Two permits offices mean two habits of review. We do not dress a county set up as a city set, or the reverse. The Tampa office at 1005 W Busch Blvd Ste 201D is ours. The stamp you need is Sarasota's, from the correct department.",
         ],
         cost: [
             "Custom sizes, coastal hardware, and sill repairs move the proposal more than a slogan about quality does. A house of twenty openings is not priced as twenty copies of the first one if the openings disagree. You see the differences line by line.",
@@ -287,7 +287,7 @@ export const windowsEssays = {
         ],
         local: [
             "Coastal hardware and inland hardware should not be copied from each other just because both owners say Bradenton. We look at the wall, the exposure, and the department's note. The specification stays as narrow as the facts.",
-            "Manatee County and the city do not share one counter. If your mailing address says Bradenton and the parcel does not, the county paper is the honest one. Brothers Remodelers is licensed as CGC1542451, with an office at 13542 N Florida Ave in Tampa, and the local permit is still filed where the lot lives.",
+            "Manatee County and the city do not share one counter. If your mailing address says Bradenton and the parcel does not, the county paper is the honest one. Brothers Remodelers is licensed as CGC1542451, with an office at 1005 W Busch Blvd Ste 201D in Tampa, and the local permit is still filed where the lot lives.",
         ],
         cost: [
             "Sill carpentry, custom sizes, and a required impact product move the proposal. So does the simple count of openings. We keep those lines apart so a repair at one window does not disappear into a lump sum for the elevation.",
@@ -413,7 +413,7 @@ export const windowsEssays = {
         ],
         local: [
             "These are working family houses, many of them two stories, with openings over stairs and over lanais. The measure includes how a unit comes in and how a person stands to flash the head. A beautiful specification that cannot be installed from a real ladder is not a specification.",
-            "The Tampa office at 13542 N Florida Ave is a drive away, not a different license. CGC1542451 is the license on the county form. The inspector you meet is a Hillsborough County inspector.",
+            "The Tampa office at 1005 W Busch Blvd Ste 201D is a drive away, not a different license. CGC1542451 is the license on the county form. The inspector you meet is a Hillsborough County inspector.",
         ],
         cost: [
             "Story height, stucco patching, and the number of custom sizes are the usual reasons one Riverview proposal does not look like another. Standard sliders in repeating sizes are simpler. We show that simplicity as its own lines, not as a discount you have to decode.",
@@ -475,7 +475,7 @@ export const windowsEssays = {
             "Pasco County can accept a Wesley Chapel window set through December 30, 2026 and review it on the 8th Edition (2023). The Florida Building Code edition in that sentence has been effective since December 31, 2023. On December 31, 2026 the 9th Edition is the one that applies.",
         ],
         local: [
-            "The drive from 13542 N Florida Ave in Tampa ends in a different county's inspection culture. We write the Pasco forms as Pasco forms. The license number does not change. The cover sheet does.",
+            "The drive from 1005 W Busch Blvd Ste 201D in Tampa ends in a different county's inspection culture. We write the Pasco forms as Pasco forms. The license number does not change. The cover sheet does.",
             "Two-story stucco is a ladder and a weather-barrier problem more than it is a style problem. We plan the head flashing where a person can actually install it, and we say so in the scope when an opening needs more than a short ladder.",
         ],
         cost: [
@@ -539,7 +539,7 @@ export const windowsEssays = {
         ],
         local: [
             "A coastal incorporated city with a county fringe means two inspectors can be correct for two different Largo addresses. We do not smooth that into one story. Your paperwork names the desk that matches the lot.",
-            "Older single-story block and later additions can share a roof and not share a window detail. The addition's flange and the original buck are specified separately. The office at 13542 N Florida Ave is in Tampa. The work is still Largo's inspection.",
+            "Older single-story block and later additions can share a roof and not share a window detail. The addition's flange and the original buck are specified separately. The office at 1005 W Busch Blvd Ste 201D is in Tampa. The work is still Largo's inspection.",
         ],
         cost: [
             "Undoing a poor prior replacement can be more work than a first replacement. The proposal shows that labor if we find it. Clean openings, standard sizes, and saved interior trim read as simpler lines, because they are.",
@@ -602,7 +602,7 @@ export const windowsEssays = {
         ],
         local: [
             "The useful local fact is the county line, not a clubhouse. We will tell you which side your permit is on, in writing, before you approve a proposal that depends on it. Mixing the counties is a resubmittal, and it is avoidable.",
-            "Our office is at 13542 N Florida Ave in Tampa. The inspector is not. Manatee or Sarasota County inspects, and the flashing schedule is built for that inspection. The license on the card is CGC1542451 either way.",
+            "Our office is at 1005 W Busch Blvd Ste 201D in Tampa. The inspector is not. Manatee or Sarasota County inspects, and the flashing schedule is built for that inspection. The license on the card is CGC1542451 either way.",
         ],
         cost: [
             "Mulled assemblies, second-story access, and stucco closure move a Lakewood Ranch proposal more than the community name does. Repeating bedroom units are the simpler lines. You can read which is which.",

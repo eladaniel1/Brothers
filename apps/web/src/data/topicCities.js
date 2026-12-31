@@ -102,7 +102,7 @@ export const cityPages = [
         quoteText: 'We walk the house, confirm city versus county, and send a line-item proposal with a two-year workmanship warranty.',
         cta: 'Request a Tampa addition estimate',
         faqs: [
-            { q: 'Who builds home additions in Tampa?', a: 'Brothers Remodelers, license CGC1542451, from the office at 13542 N Florida Ave. The service area includes the city and the rest of Hillsborough County.' },
+            { q: 'Who builds home additions in Tampa?', a: 'Brothers Remodelers, license CGC1542451, from the office at 1005 W Busch Blvd Ste 201D. The service area includes the city and the rest of Hillsborough County.' },
             { q: 'Who permits a home addition in Tampa?', a: 'The City of Tampa, through Accela, when the lot is inside the city limits. Hillsborough County, when the lot is unincorporated. The mailing city is not the test.' },
             { q: 'How much does a home addition in Tampa cost?', a: 'The Cost vs. Value Report\'s midrange primary-suite addition is $165,185 in the Sarasota market, and that is a defined project, not your footprint. Your price is the line-item proposal after we walk the lot.' },
             { q: 'Do Tampa additions need impact windows?', a: 'New glazed openings need impact-rated glass or an approved covering when the lot is in the wind-borne debris region. We confirm that for the address before the windows are ordered.' },

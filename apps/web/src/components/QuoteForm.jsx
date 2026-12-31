@@ -219,7 +219,7 @@ const QuoteForm = ({ defaultService = '', defaultCity = '', compact = false, bar
                 <div><label htmlFor="qf-name">Full name</label><input id="qf-name" required value={form.name} onChange={set('name')} placeholder="First and last name" /></div>
                 <div><label htmlFor="qf-phone">Phone</label><input id="qf-phone" required value={form.phone} onChange={set('phone')} placeholder="(000) 000-0000" /></div>
                 <div><label htmlFor="qf-email">Email</label><input id="qf-email" type="email" required value={form.email} onChange={set('email')} placeholder="you@email.com" /></div>
-                <div><label htmlFor="qf-city">ZIP code</label><input id="qf-city" value={form.city} onChange={set('city')} placeholder="33613" /></div>
+                <div><label htmlFor="qf-city">ZIP code</label><input id="qf-city" value={form.city} onChange={set('city')} placeholder="33612" /></div>
                 <ProjectTypes selected={form.service} onSelect={(type) => setForm((current) => ({ ...current, service: type }))} />
                 <div>
                     <label htmlFor="qf-timeline">When do you want to start?</label>

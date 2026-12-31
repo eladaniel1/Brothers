@@ -2,7 +2,7 @@ export const fencingEssays = {
     tampa: {
         title: "Fence Installation in Tampa, FL | Brothers Remodelers",
         description: "Tampa fence layout from your survey, with posts, panels, and gates. City or county permit. Brothers Remodelers, CGC1542451.",
-        answer: "Brothers Remodelers lays out a Tampa fence from the survey you bring, then sets the posts, hangs the panels, and builds the gates. Most new fences need a permit and must stand on your side of the property line. License CGC1542451. The office is at 13542 N Florida Ave. Workmanship is warranted for two years.",
+        answer: "Brothers Remodelers lays out a Tampa fence from the survey you bring, then sets the posts, hangs the panels, and builds the gates. Most new fences need a permit and must stand on your side of the property line. License CGC1542451. The office is at 1005 W Busch Blvd Ste 201D. Workmanship is warranted for two years.",
         included: [
             "Bring the survey before anyone picks a panel. We walk the pins that are still in the ground and the corners that have to be measured, then mark the run on your side of the property line. An old fence is a clue, not a boundary. If the boards drifted, the new posts do not follow them.",
             "The build is posts, panels, and gates. You choose the material. We set the posts, hang the panels, and fit each gate to the way the yard is actually used, including the gate at the drive if that leaf is part of the run. Where the fence is the pool barrier, height, gaps, and a self-closing, self-latching gate come from the Florida Building Code.",
@@ -21,7 +21,7 @@ export const fencingEssays = {
         ],
         local: [
             "Tampa yards change the fence more than the panel style does. A tight side yard changes the gate swing. A deep rear yard changes the post count. The survey is how those dimensions get into the proposal instead of being discovered after the first hole.",
-            "Along the bay, flood and wind enter the file only when the department requires them, and they come from the address under review. Inland of that, the same company still builds from the survey. The office is at 13542 N Florida Ave, Tampa, under license CGC1542451.",
+            "Along the bay, flood and wind enter the file only when the department requires them, and they come from the address under review. Inland of that, the same company still builds from the survey. The office is at 1005 W Busch Blvd Ste 201D, Tampa, under license CGC1542451.",
         ],
         cost: [
             "Length, material, gate count, and old-post removal are what move the price. A pool-barrier gate adds the closing and latching hardware the code requires. The number is written after the survey is measured.",
@@ -58,7 +58,7 @@ export const fencingEssays = {
         ],
         local: [
             "Salt air on a Pinellas peninsula lot is a reason to choose the material with your eyes open. It is not a reason to skip the survey or to set posts before the city permit. The coast changes the exposure. The building department still changes the schedule.",
-            "Brothers Remodelers files and builds the fence under CGC1542451. The Tampa office, 13542 N Florida Ave, is where the license holder works from. The St. Petersburg permit is still a city file, reviewed in St. Petersburg, not a Hillsborough County file with a different city's name on the mail.",
+            "Brothers Remodelers files and builds the fence under CGC1542451. The Tampa office, 1005 W Busch Blvd Ste 201D, is where the license holder works from. The St. Petersburg permit is still a city file, reviewed in St. Petersburg, not a Hillsborough County file with a different city's name on the mail.",
         ],
         cost: [
             "A longer run, a heavier material, another gate, or posts that have to be pulled all change the written price. Pool-barrier hardware changes it again. We measure those items off the survey and the walk, then price the job once.",
@@ -94,7 +94,7 @@ export const fencingEssays = {
         ],
         local: [
             "Clearwater runs from inland blocks to lots with a coastal exposure. The inland fence and the waterfront fence use the same survey rule and the same city counter when both parcels are inside the limits. Exposure changes the material conversation. It does not change who permits the posts.",
-            "Brothers Remodelers holds CGC1542451 and keeps an office at 13542 N Florida Ave in Tampa. The Clearwater file is still a City of Clearwater file. Distance from the office is not a reason to skip the permit or to build across the line.",
+            "Brothers Remodelers holds CGC1542451 and keeps an office at 1005 W Busch Blvd Ste 201D in Tampa. The Clearwater file is still a City of Clearwater file. Distance from the office is not a reason to skip the permit or to build across the line.",
         ],
         cost: [
             "Price follows the measured run, the material, each gate, and the labor of pulling old posts when they go. Barrier hardware is its own cost because the closer and the latch are part of the code, not a trim upgrade.",
@@ -130,7 +130,7 @@ export const fencingEssays = {
         ],
         local: [
             "The practical Sarasota mistake is filing the city for a county parcel, or the reverse, because the postal name matched. We would rather spend the visit on the parcel than spend a week in the wrong queue. The fence itself is still a surveyed line of posts, panels, and gates.",
-            "Coastal exposure is real here, and the department decides whether this address owes flood and wind information. Brothers Remodelers builds under CGC1542451 from the Tampa office at 13542 N Florida Ave. The local file stays with Sarasota's city or with Sarasota County.",
+            "Coastal exposure is real here, and the department decides whether this address owes flood and wind information. Brothers Remodelers builds under CGC1542451 from the Tampa office at 1005 W Busch Blvd Ste 201D. The local file stays with Sarasota's city or with Sarasota County.",
         ],
         cost: [
             "The written price moves with run length, material, gates, old-fence removal, and barrier hardware when a pool is involved. Which office reviews the permit can change the paperwork. It does not become a price per foot.",
@@ -166,7 +166,7 @@ export const fencingEssays = {
         ],
         local: [
             "The Manatee County coast and the blocks farther from the water do not share one exposure, and they do not always share one building counter. What they share is the survey. We use it in both places, and we say in the proposal which office will see the permit.",
-            "Brothers Remodelers is based at 13542 N Florida Ave, Tampa, and holds CGC1542451. Building in Bradenton does not move the permit to Tampa. The city or Manatee County keeps the file.",
+            "Brothers Remodelers is based at 1005 W Busch Blvd Ste 201D, Tampa, and holds CGC1542451. Building in Bradenton does not move the permit to Tampa. The city or Manatee County keeps the file.",
         ],
         cost: [
             "Measured length, the material you select, the gates, and removal of an old fence set the price. Barrier hardware is added only when the fence is the pool barrier. The figure is a proposal, not a price per foot.",
@@ -202,7 +202,7 @@ export const fencingEssays = {
         ],
         local: [
             "Brandon's fence problems are usually length and gates: a long side line, a pool enclosure, a gate at the driveway. They are not a split between a city hall and a county hall. One county counter, one survey, one line on your side of the pins.",
-            "The company office is in Tampa at 13542 N Florida Ave. The Brandon permit is not a City of Tampa permit, and it is not filed through Tampa's Accela or ePermitHub rooms. License CGC1542451 still covers the workmanship, warranted for two years.",
+            "The company office is in Tampa at 1005 W Busch Blvd Ste 201D. The Brandon permit is not a City of Tampa permit, and it is not filed through Tampa's Accela or ePermitHub rooms. License CGC1542451 still covers the workmanship, warranted for two years.",
         ],
         cost: [
             "A longer subdivision line, more gates, pool-barrier hardware, and the removal of old posts are the items that change the price. Material is your choice and it is priced as that choice. Nothing on the proposal is a published price per foot.",
@@ -213,7 +213,7 @@ export const fencingEssays = {
             { q: "What should the survey decide?", a: "The property line, and therefore which side is yours. Posts, panels, and gates are laid out on your side. We need the survey at the visit." },
             { q: "Are pool fences a different code item?", a: "Yes. A pool-barrier fence must meet Florida Building Code height, gap, and self-closing, self-latching gate rules. We specify that hardware instead of a yard latch." },
             { q: "Will you use Tampa's permit portal?", a: "No. Tampa's Accela site and ePermitHub are for City of Tampa parcels. A Brandon fence goes to Hillsborough County." },
-            { q: "What warranty is included?", a: "Two years of workmanship from Brothers Remodelers, Florida CGC1542451, with the office at 13542 N Florida Ave, Tampa." },
+            { q: "What warranty is included?", a: "Two years of workmanship from Brothers Remodelers, Florida CGC1542451, with the office at 1005 W Busch Blvd Ste 201D, Tampa." },
         ],
     },
     riverview: {
@@ -239,7 +239,7 @@ export const fencingEssays = {
         ],
         local: [
             "Riverview and Brandon share a county and do not share a city. South of Brandon is still Hillsborough County, with the same kind of county fence file and the same need for your survey. The yards differ. The counter does not.",
-            "Brothers Remodelers will build the fence from the Tampa office at 13542 N Florida Ave under CGC1542451. We will not route a Riverview permit through the City of Tampa's Accela or ePermitHub systems. Those belong to parcels inside Tampa.",
+            "Brothers Remodelers will build the fence from the Tampa office at 1005 W Busch Blvd Ste 201D under CGC1542451. We will not route a Riverview permit through the City of Tampa's Accela or ePermitHub systems. Those belong to parcels inside Tampa.",
         ],
         cost: [
             "The price is the measured run, the material, the gates, and whether the builder fence and its posts are removed. Barrier closers and latches are included when the fence is the pool barrier. The proposal states those pieces. It does not state a price per foot.",
@@ -250,7 +250,7 @@ export const fencingEssays = {
             { q: "The builder fence is already there. Is this still a permit?", a: "When we set new posts or establish a new line, treat it as a new fence. Most new fences need a Hillsborough County permit. The proposal will say if the posts are truly staying." },
             { q: "How do you place the line?", a: "From your survey, on your side of the property line. Bring the survey. We do not inherit the builder's boards as the boundary." },
             { q: "What goes into a pool gate here?", a: "A self-closing, self-latching gate, with height and gaps that meet the Florida Building Code. We do not make up a local height number for Riverview." },
-            { q: "Who stands behind the work?", a: "Brothers Remodelers, CGC1542451, with a two-year workmanship warranty. The office is at 13542 N Florida Ave, Tampa." },
+            { q: "Who stands behind the work?", a: "Brothers Remodelers, CGC1542451, with a two-year workmanship warranty. The office is at 1005 W Busch Blvd Ste 201D, Tampa." },
         ],
     },
     "wesley-chapel": {
@@ -275,7 +275,7 @@ export const fencingEssays = {
         ],
         local: [
             "The useful local fact is jurisdictional. Wesley Chapel is Pasco, not Hillsborough, even when a drive south reaches Tampa quickly. Filing the wrong county wastes the survey work we just did. We name Pasco County in the proposal so the permit address and the physical address match.",
-            "Brothers Remodelers works from 13542 N Florida Ave in Tampa under CGC1542451. That office does not make a Wesley Chapel fence a Tampa permit, and it is not submitted through Tampa's Accela or ePermitHub. The two-year workmanship warranty travels with the contract anyway.",
+            "Brothers Remodelers works from 1005 W Busch Blvd Ste 201D in Tampa under CGC1542451. That office does not make a Wesley Chapel fence a Tampa permit, and it is not submitted through Tampa's Accela or ePermitHub. The two-year workmanship warranty travels with the contract anyway.",
         ],
         cost: [
             "Run length, material, gate count, old-fence removal, and pool-barrier hardware set the price. A community rule that limits color or style can limit the options. It does not replace the measured quantities. We do not price the fence per foot in advance.",
@@ -311,7 +311,7 @@ export const fencingEssays = {
         ],
         local: [
             "The local distinction that matters is the municipal boundary. Two fences a short drive apart can be a city file and a county file. We will not smooth that over by picking the counter that answered the phone first. The survey and the parcel decide.",
-            "Pinellas County is the county in both cases. Only one of them is the City of Largo. Brothers Remodelers holds CGC1542451 and works from 13542 N Florida Ave, Tampa. The warranty on the workmanship is two years, whichever Pinellas office reviews the posts.",
+            "Pinellas County is the county in both cases. Only one of them is the City of Largo. Brothers Remodelers holds CGC1542451 and works from 1005 W Busch Blvd Ste 201D, Tampa. The warranty on the workmanship is two years, whichever Pinellas office reviews the posts.",
         ],
         cost: [
             "Length, material, gates, removal, and barrier hardware drive the written price. The difference between a city filing and a Pinellas County filing is part of the scope you can read. It is not converted into a price per foot.",
@@ -348,7 +348,7 @@ export const fencingEssays = {
         ],
         local: [
             "People treat Lakewood Ranch as one place, and for a school or a grocery it behaves that way. For a fence permit it is a county line. We will tell you which county has your parcel in the proposal, in plain words, before an application is addressed to the wrong desk.",
-            "Brothers Remodelers is at 13542 N Florida Ave, Tampa, license CGC1542451. Neither fact turns the ranch into a Tampa or a Hillsborough permit. The two-year workmanship warranty is on the contract. The review stays in Manatee County or in Sarasota County.",
+            "Brothers Remodelers is at 1005 W Busch Blvd Ste 201D, Tampa, license CGC1542451. Neither fact turns the ranch into a Tampa or a Hillsborough permit. The two-year workmanship warranty is on the contract. The review stays in Manatee County or in Sarasota County.",
         ],
         cost: [
             "The price follows the length of your side of the line, the material, the gates, removal of what is there now, and barrier hardware if a pool is enclosed. Which county reviews the permit is identified. It is not a rate per foot.",

@@ -230,7 +230,7 @@ const page = {
         wikiUrl: 'https://en.wikipedia.org/wiki/Tampa,_Florida',
         cityName: 'Tampa',
         countyName: 'Hillsborough County, FL',
-        zipCodes: ['33602', '33603', '33604', '33606', '33607', '33609', '33611', '33613', '33616', '33629', '33647'],
+        zipCodes: ['33602', '33603', '33604', '33606', '33607', '33609', '33611', '33612', '33613', '33616', '33629', '33647'],
     },
     stats: [
         { display: 'CGC1542451', label: 'License named on the City of Tampa permit' },

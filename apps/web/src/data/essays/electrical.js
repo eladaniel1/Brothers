@@ -34,7 +34,7 @@ export const electricalEssays = {
             "If the address carries a flood or wind condition, the building department reads it. We do not publish a zone or a speed for the city. Electrical drawings submitted through December 30, 2026 are reviewed on the 8th Edition (2023), effective since December 31, 2023. The 9th Edition is the review edition beginning December 31, 2026.",
         ],
         local: [
-            "Tampa is incorporated, coastal, and in Hillsborough County, with the company office at 13542 N Florida Ave. Coastal lots chew on exterior covers and on any metal left proud of the wall. Interior circuits do not get a marine specification they do not need. The proposal says which devices are outside.",
+            "Tampa is incorporated, coastal, and in Hillsborough County, with the company office at 1005 W Busch Blvd Ste 201D. Coastal lots chew on exterior covers and on any metal left proud of the wall. Interior circuits do not get a marine specification they do not need. The proposal says which devices are outside.",
             "Service sizes differ from house to house, and we do not pretend one era of panel is the Tampa panel. The test is whether this service can carry this remodel. The two-year workmanship warranty covers the installation we perform, not the age of the gear we were able to leave in place.",
         ],
         cost: [
@@ -98,7 +98,7 @@ export const electricalEssays = {
         ],
         local: [
             "Coastal Pinellas is hard on an in-use cover that was cheap the day it was installed. Where the remodel includes exterior devices, the proposal names a cover that can live there. We do not specify that hardware for a hallway dimmer.",
-            "The office at 13542 N Florida Ave is in Tampa. The inspector for this permit is the city's. Scheduling assumes that drive and that counter, and the workmanship warranty is still two years on the installation.",
+            "The office at 1005 W Busch Blvd Ste 201D is in Tampa. The inspector for this permit is the city's. Scheduling assumes that drive and that counter, and the workmanship warranty is still two years on the installation.",
         ],
         cost: [
             "What changes the page is how many new runs, whether the panel is replaced, and whether the path is open studs or a finished chase. Exterior devices and weather covers are their own lines when they are in the remodel. Nothing is priced from a panel photo alone.",
@@ -161,7 +161,7 @@ export const electricalEssays = {
         ],
         local: [
             "An incorporated coastal city still has interior hallways. We specify for the wall we are on. Salt is a reason to choose an exterior cover, not a reason to narrate the whole service as waterfront equipment.",
-            "Tampa, at 13542 N Florida Ave, is the office. Clearwater is the inspection. The license number does not change between them. The form does, and we use the city's.",
+            "Tampa, at 1005 W Busch Blvd Ste 201D, is the office. Clearwater is the inspection. The license number does not change between them. The form does, and we use the city's.",
         ],
         cost: [
             "Circuit count, a possible panel, open versus closed walls, and the fixtures you actually select are the movers. A dimmer is not a service change. We keep those prices from blurring together by keeping the lines apart. The number itself waits for the visit.",
@@ -224,7 +224,7 @@ export const electricalEssays = {
         ],
         local: [
             "Coastal Sarasota puts weather on exterior devices and leaves the interior alone. The proposal follows the device, not the reputation of the city. A sheltered porch and an exposed wall are allowed to specify differently.",
-            "Our Tampa office is 13542 N Florida Ave. It does not choose your building department. The lot does. Workmanship coverage remains two years on the installation regardless of which Sarasota desk signed the card.",
+            "Our Tampa office is 1005 W Busch Blvd Ste 201D. It does not choose your building department. The lot does. Workmanship coverage remains two years on the installation regardless of which Sarasota desk signed the card.",
         ],
         cost: [
             "Two new circuits in open walls are not the same proposal as a service change with a fished path and a lighting package still on allowance. You will see those as separate lines after the visit. There is no number before that.",
@@ -287,7 +287,7 @@ export const electricalEssays = {
         ],
         local: [
             "Bradenton is coastal, which matters at an exterior box and does not rewrite the kitchen circuits. We keep that distinction visible in the specification so you are not buying weatherproof gear for a bedroom.",
-            "Manatee County and the city are different reviewers with different habits of correction. We file the set the lot requires. The Tampa office at 13542 N Florida Ave is where the company sits, not where this inspection happens.",
+            "Manatee County and the city are different reviewers with different habits of correction. We file the set the lot requires. The Tampa office at 1005 W Busch Blvd Ste 201D is where the company sits, not where this inspection happens.",
         ],
         cost: [
             "A modest lighting circuit in a gutted bath is one kind of number. A service change that has to reach a mast or a meter is another, and only if the visit shows the service cannot carry the remodel. They are not averaged into a single electrical allowance.",
@@ -350,7 +350,7 @@ export const electricalEssays = {
         ],
         local: [
             "Unincorporated Hillsborough is still a full inspection. We leave the rough where the inspector can see the splices and the support of the cable, and we do not close a wall on a verbal maybe.",
-            "The office is in Tampa at 13542 N Florida Ave, which tempts people to think the permit is Tampa's. It is not. Brandon stays with the county. The workmanship warranty is two years either way.",
+            "The office is in Tampa at 1005 W Busch Blvd Ste 201D, which tempts people to think the permit is Tampa's. It is not. Brandon stays with the county. The workmanship warranty is two years either way.",
         ],
         cost: [
             "A panel that must be changed dominates the proposal, so we do not hide it under lighting. Circuits fished through finished closets cost differently from circuits in a gutted room. You see the difference after we have been in the house. Not before.",
@@ -413,7 +413,7 @@ export const electricalEssays = {
         ],
         local: [
             "Two-story plans and a panel in a garage are a common pair, and the route from one to the other is part of the scope. We walk that route at the visit so a new circuit is not designed through a path nobody can drill.",
-            "Being south of Brandon does not change the county, and it does not make the work Tampa's. The office at 13542 N Florida Ave remains the company office. The inspector remains Hillsborough County. Workmanship coverage is two years.",
+            "Being south of Brandon does not change the county, and it does not make the work Tampa's. The office at 1005 W Busch Blvd Ste 201D remains the company office. The inspector remains Hillsborough County. Workmanship coverage is two years.",
         ],
         cost: [
             "Capacity is the expensive question, and it is answered before a lighting count is allowed to dominate the page. Open remodels are simpler paths than occupied rooms with finished stairs. The proposal separates them after the house is seen.",
@@ -476,7 +476,7 @@ export const electricalEssays = {
         ],
         local: [
             "Unincorporated Pasco means the inspector is the county's, even when the house feels like a private community. We build the rough for that inspection. Community rules about work hours, if you have them in writing, are respected as your rules. They are not the permit.",
-            "From 13542 N Florida Ave the drive is real, and the county is different. CGC1542451 travels. Hillsborough forms do not. The workmanship warranty at the end is two years on the installation.",
+            "From 1005 W Busch Blvd Ste 201D the drive is real, and the county is different. CGC1542451 travels. Hillsborough forms do not. The workmanship warranty at the end is two years on the installation.",
         ],
         cost: [
             "Service changes, when they are actually required, are the line that moves a Wesley Chapel electrical proposal. Extra lighting in an open room moves it less. We refuse to quote either one before the panel and the path have been seen.",
@@ -539,7 +539,7 @@ export const electricalEssays = {
         ],
         local: [
             "Two reviewers cover the word Largo. We do not average them. Your set names one. Exterior devices on a coastal lot are specified for that exposure. A house farther from the water is not given the same cover by default.",
-            "The company office is 13542 N Florida Ave, Tampa. The rough inspection is not. We schedule the city or the county, and the two-year workmanship warranty does not depend on which of them signed.",
+            "The company office is 1005 W Busch Blvd Ste 201D, Tampa. The rough inspection is not. We schedule the city or the county, and the two-year workmanship warranty does not depend on which of them signed.",
         ],
         cost: [
             "The cost of undoing a crowded box is different from the cost of a clean new circuit, and different again from a panel change. The visit tells us which of those you have. The proposal lists that one. It does not list all three just in case.",
@@ -602,7 +602,7 @@ export const electricalEssays = {
         ],
         local: [
             "The local fact that changes the paperwork is the county line. We put the county name on the proposal so you are not approving a Manatee scope for a Sarasota lot, or the reverse. The rest of the craft does not care which side of the line the stud is on.",
-            "Our office remains 13542 N Florida Ave in Tampa. The inspector does not. Whichever county signed the permit inspects it. License CGC1542451 and a two-year workmanship warranty are the same on both sides.",
+            "Our office remains 1005 W Busch Blvd Ste 201D in Tampa. The inspector does not. Whichever county signed the permit inspects it. License CGC1542451 and a two-year workmanship warranty are the same on both sides.",
         ],
         cost: [
             "A lighting-heavy remodel in a large house is priced from the circuits and the path, not from the square footage as a mood. A required panel change is shown alone so it cannot hide. The visit comes before any figure.",

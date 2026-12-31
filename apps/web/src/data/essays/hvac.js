@@ -10,7 +10,7 @@ export const hvacEssays = {
         included: [
             'The old cabinet rarely shares a footprint with the new one. Supply and return openings move an inch or two, and a crushed adapter is how a new system whistles and sweats. We rebuild the plenum and the first section of trunk so the metal meets the cabinet the manufacturer actually shipped. Flex that is torn at that joint is replaced there. The rest of a healthy duct system is left alone.',
             'Heating and cooling are both part of the same machine in these houses. The visit confirms the heat still answers, not only the cooling. If a repair of the existing equipment will honestly restore both, that smaller scope is written too. It does not inherit a duct rebuild or a permit it does not need.',
-            'Workmanship on what we install or reconnect is covered for two years. The license on a mechanical application is CGC1542451, and the office is 13542 N Florida Ave in Tampa. You approve one scope. We do not start demolition of the old cabinet on a hallway yes.',
+            'Workmanship on what we install or reconnect is covered for two years. The license on a mechanical application is CGC1542451, and the office is 1005 W Busch Blvd Ste 201D in Tampa. You approve one scope. We do not start demolition of the old cabinet on a hallway yes.',
         ],
         steps: [
             {
