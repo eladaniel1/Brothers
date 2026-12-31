@@ -7,7 +7,7 @@ export const kitchenEssays = {
         description:
             'Kitchen remodeling in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County for unincorporated addresses.',
         answer:
-            'Brothers Remodelers remodels kitchens in Tampa under license CGC1542451, from 13542 N Florida Ave. Inside the city limits the permit goes to the Construction Services Center. A Tampa mailing address in Carrollwood, Town \'n\' Country, Westchase, or Lake Magdalene is a Hillsborough County permit. Workmanship carries a two-year warranty.',
+            'Brothers Remodelers remodels kitchens in Tampa under license CGC1542451, from 1005 W Busch Blvd Ste 201D. Inside the city limits the permit goes to the Construction Services Center. A Tampa mailing address in Carrollwood, Town \'n\' Country, Westchase, or Lake Magdalene is a Hillsborough County permit. Workmanship carries a two-year warranty.',
         included: [
             'The kitchen is priced from the measured layout. We mark the sink, the range, and the refrigerator as they sit, and you decide which of those stay. Cabinets are drawn to that decision. The counter is specified as far as you have chosen, and an open selection is an allowance written where you can see it.',
             'Plumbing follows the sink. A drain that stays is a fixture change. A sink that moves takes the supply and the drain with it, and that scope is on the proposal before anything comes out. A new small-appliance circuit, or a range that needs its own power, is electrical work on its own line.',
@@ -38,7 +38,7 @@ export const kitchenEssays = {
         ],
         local: [
             'The city is incorporated and sits on the bay, so a kitchen that changes an exterior opening can pick up a flood or wind question, and a kitchen that stays indoors often does not. The department, city or county, reads the address when the work requires that reading. The proposal repeats what the department reads.',
-            'Brothers Remodelers works from 13542 N Florida Ave. The useful part of that address is simple: the Tampa office is close, and the permit still has to match the parcel. City Accela and Hillsborough County review different maps.',
+            'Brothers Remodelers works from 1005 W Busch Blvd Ste 201D. The useful part of that address is simple: the Tampa office is close, and the permit still has to match the parcel. City Accela and Hillsborough County review different maps.',
         ],
         cost: [
             'The number follows the layout. A sink and a range that stay ask for less new piping and fewer new circuits than a plan that moves both. Cabinet construction and the counter you select sit on top of that difference. The price is named after the room is measured.',
@@ -104,7 +104,7 @@ export const kitchenEssays = {
         ],
         local: [
             'Pinellas puts St. Petersburg on the water, and the houses are inside an incorporated city. A kitchen that never touches an outside wall is still a city permit if the plumbing or the electrical changes. A kitchen that does change an opening takes the address-specific flood and wind reading with it.',
-            'The company office is 13542 N Florida Ave in Tampa. The St. Petersburg job is a city filing, reviewed in St. Petersburg, with a two-year workmanship warranty.',
+            'The company office is 1005 W Busch Blvd Ste 201D in Tampa. The St. Petersburg job is a city filing, reviewed in St. Petersburg, with a two-year workmanship warranty.',
         ],
         cost: [
             'What changes the figure is whether the sink and the dishwasher stay on their present connections. A new wall for either of them is new plumbing. A hood or a range that the panel cannot feed is new electrical. Cabinet grade and the counter material come after those two facts.',
@@ -164,7 +164,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'Clearwater is an incorporated city in Pinellas County. A kitchen at an address inside the city is a City of Clearwater permit. Brothers Remodelers files that permit under CGC1542451. The office that builds the job is at 13542 N Florida Ave in Tampa, and the reviewer is still the city.',
+            'Clearwater is an incorporated city in Pinellas County. A kitchen at an address inside the city is a City of Clearwater permit. Brothers Remodelers files that permit under CGC1542451. The office that builds the job is at 1005 W Busch Blvd Ste 201D in Tampa, and the reviewer is still the city.',
             'The filing matches the drawing. Moved plumbing, added circuits, and an opened wall are the triggers. A counter and new doors on cabinets that stay, with the sink and the appliances on their old centers and no new circuit, often proceed without a permit. We say which one the bid is, in the same document.',
             'Because the city is coastal, flood zone and wind exposure are read from the address by the building department when the kitchen makes that question relevant. We do not assign either value ourselves. Clearwater reviews kitchen submittals on the Florida Building Code 8th Edition (2023) through December 30, 2026, an edition that has governed since December 31, 2023, with the 9th Edition becoming the review code on December 31, 2026.',
         ],
@@ -231,7 +231,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'Inside the City of Sarasota, Brothers Remodelers files the kitchen with the city. Outside the limits, a Sarasota address is Sarasota County. The license is CGC1542451, and the parcel is confirmed before the set leaves 13542 N Florida Ave in Tampa. The mailing city is not the test.',
+            'Inside the City of Sarasota, Brothers Remodelers files the kitchen with the city. Outside the limits, a Sarasota address is Sarasota County. The license is CGC1542451, and the parcel is confirmed before the set leaves 1005 W Busch Blvd Ste 201D in Tampa. The mailing city is not the test.',
             'Both desks use one test. Moved plumbing, an added circuit, or an opened wall is a permit. A new counter, new doors, paint, and hardware, with pipes and structure left alone, often proceed with no filing. The proposal records the desk and that result before demolition.',
             'Flood zone and wind exposure are read from the address by the city or the county when the work requires them. Whether the kitchen is filed with the City of Sarasota or with Sarasota County, a submittal through December 30, 2026 is read against the Florida Building Code, 8th Edition (2023), in effect since December 31, 2023, and both desks switch to the 9th Edition on December 31, 2026.',
         ],
@@ -262,7 +262,7 @@ export const kitchenEssays = {
             },
             {
                 q: 'Whose license is on the Sarasota application?',
-                a: 'Brothers Remodelers, CGC1542451, from 13542 N Florida Ave, Tampa. Workmanship on the kitchen is warranted for two years, whether the reviewing desk is the city or Sarasota County.',
+                a: 'Brothers Remodelers, CGC1542451, from 1005 W Busch Blvd Ste 201D, Tampa. Workmanship on the kitchen is warranted for two years, whether the reviewing desk is the city or Sarasota County.',
             },
         ],
     },
@@ -297,7 +297,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'The City of Bradenton permits kitchens inside the city limits. Unincorporated addresses that people still call Bradenton are Manatee County permits. Brothers Remodelers checks which side of that line the house is on, then files under CGC1542451 with that department. The Tampa office at 13542 N Florida Ave is where the drawings are prepared. It is not the reviewing office.',
+            'The City of Bradenton permits kitchens inside the city limits. Unincorporated addresses that people still call Bradenton are Manatee County permits. Brothers Remodelers checks which side of that line the house is on, then files under CGC1542451 with that department. The Tampa office at 1005 W Busch Blvd Ste 201D is where the drawings are prepared. It is not the reviewing office.',
             'A permit is required when the kitchen moves plumbing, adds circuits, or opens a wall. An island sink is relocated plumbing even when the cabinet looks simple. A cosmetic refresh that leaves pipes and structure alone often needs no permit, and the proposal says so when that is the job.',
             'Bradenton is incorporated and coastal, so flood zone and wind exposure can apply, and the building department reads both from the address when the work requires it. A Bradenton kitchen application accepted through December 30, 2026 is checked under the 8th Edition (2023) Florida Building Code, the book that took effect December 31, 2023, and on December 31, 2026 the 9th Edition becomes the code for new filings.',
         ],
@@ -369,7 +369,7 @@ export const kitchenEssays = {
         ],
         local: [
             'Because Brandon is unincorporated, the local fact that matters is the county. Neighbors share Hillsborough County reviewers. There is no separate city overlay to discover halfway through cabinet drawings. We say that at the first meeting so the schedule assumes one desk.',
-            'Brothers Remodelers is based at 13542 N Florida Ave in Tampa, which is a short trip, and the license on the county application is CGC1542451. The two-year workmanship warranty does not change because the house is outside a city limit.',
+            'Brothers Remodelers is based at 1005 W Busch Blvd Ste 201D in Tampa, which is a short trip, and the license on the county application is CGC1542451. The two-year workmanship warranty does not change because the house is outside a city limit.',
         ],
         cost: [
             'Refacing and new boxes are different prices, and so are a sink that stays and a sink that moves. Circuits are the third lever, mostly when the range or the refrigerator leaves its wall. The counter allowance becomes a real number when you choose a material. We measure before we put any of those figures down.',
@@ -429,7 +429,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'Riverview is south of Brandon and, like Brandon, unincorporated. The building department is Hillsborough County, and there is no city permit under the Riverview name. Brothers Remodelers, CGC1542451, files the kitchen with the county from 13542 N Florida Ave, Tampa. South of Brandon is still that same county.',
+            'Riverview is south of Brandon and, like Brandon, unincorporated. The building department is Hillsborough County, and there is no city permit under the Riverview name. Brothers Remodelers, CGC1542451, files the kitchen with the county from 1005 W Busch Blvd Ste 201D, Tampa. South of Brandon is still that same county.',
             'The county wants a permit when the kitchen moves plumbing, adds circuits, or opens a wall. A longer counter that needs another small-appliance circuit is enough. A new faucet in the old sink hole, on untouched pipes, is not. We match the application to the drawing so the inspector and the proposal describe one job.',
             'Riverview is not coastal, and we do not attach a bay flood or wind story to a kitchen here. The review is the county and the code. For a Riverview kitchen, any filing through December 30, 2026 is an 8th Edition (2023) Florida Building Code review, the edition applied since December 31, 2023, and the 9th Edition is the code beginning December 31, 2026.',
         ],
@@ -452,7 +452,7 @@ export const kitchenEssays = {
             },
             {
                 q: 'Where does the office file from?',
-                a: 'Brothers Remodelers prepares the set at 13542 N Florida Ave in Tampa and submits it to Hillsborough County under CGC1542451. The reviewer is the county, for a Riverview address.',
+                a: 'Brothers Remodelers prepares the set at 1005 W Busch Blvd Ste 201D in Tampa and submits it to Hillsborough County under CGC1542451. The reviewer is the county, for a Riverview address.',
             },
             {
                 q: 'Can I approve the kitchen before I pick a countertop?',
@@ -495,7 +495,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'There is no City of Wesley Chapel building department. The community is unincorporated Pasco County, and kitchen permits are county permits. That is a different desk from Hillsborough County, which is the point of checking the address rather than the region. Brothers Remodelers submits under CGC1542451. Drawings are prepared at 13542 N Florida Ave in Tampa and reviewed in Pasco.',
+            'There is no City of Wesley Chapel building department. The community is unincorporated Pasco County, and kitchen permits are county permits. That is a different desk from Hillsborough County, which is the point of checking the address rather than the region. Brothers Remodelers submits under CGC1542451. Drawings are prepared at 1005 W Busch Blvd Ste 201D in Tampa and reviewed in Pasco.',
             'Pasco County sees a permit application when the kitchen moves plumbing, adds a circuit, or opens a wall. The island sink is the frequent reason. A cosmetic refresh that leaves pipes and structure alone often does not require a permit, and we are glad to price that scope on its own page when it is the job you want.',
             'Wesley Chapel is not coastal. We do not write a flood-zone or wind-exposure narrative for these kitchens. The applicable review is the county code cycle. Pasco County uses the Florida Building Code, 8th Edition (2023), for Wesley Chapel kitchen filings through December 30, 2026, the edition that became effective December 31, 2023, and the 9th Edition is effective December 31, 2026.',
         ],
@@ -526,7 +526,7 @@ export const kitchenEssays = {
             },
             {
                 q: 'What license and warranty are on the Pasco filing?',
-                a: 'License CGC1542451, Brothers Remodelers, 13542 N Florida Ave, Tampa. Workmanship is warranted for two years, and that term is written in the proposal.',
+                a: 'License CGC1542451, Brothers Remodelers, 1005 W Busch Blvd Ste 201D, Tampa. Workmanship is warranted for two years, and that term is written in the proposal.',
             },
         ],
     },
@@ -561,7 +561,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'The City of Largo permits kitchens inside the city limits. Pinellas County permits kitchens on Largo addresses outside those limits. Brothers Remodelers sorts the parcel first, then files under CGC1542451 with the correct one. Drawings come from 13542 N Florida Ave in Tampa. Inspection comes from the desk that owns the address.',
+            'The City of Largo permits kitchens inside the city limits. Pinellas County permits kitchens on Largo addresses outside those limits. Brothers Remodelers sorts the parcel first, then files under CGC1542451 with the correct one. Drawings come from 1005 W Busch Blvd Ste 201D in Tampa. Inspection comes from the desk that owns the address.',
             'The trigger does not change at the city limit. Move the plumbing, add a circuit, or open a wall, and you have a permit. Leave pipes and structure alone, and new doors, a counter, paint, and hardware often do not. We will not move a sink two feet and call the packet a refresh because the mailing city made the jurisdiction confusing.',
             'Largo is incorporated and coastal. Flood zone and wind exposure, when the kitchen raises them, are read from the address by whichever department has the parcel. A Largo kitchen submitted through December 30, 2026 is reviewed on the 8th Edition (2023) of the Florida Building Code, effective since December 31, 2023, and filings that begin December 31, 2026 move to the 9th Edition.',
         ],
@@ -627,7 +627,7 @@ export const kitchenEssays = {
             },
         ],
         permits: [
-            'Lakewood Ranch crosses a county line. One side is Manatee County. The other side is Sarasota County. Both sides are unincorporated, so neither side is a city permit, and there is no Lakewood Ranch building department to split the difference. Brothers Remodelers looks up the address, names the county in the proposal, and files under CGC1542451. The office at 13542 N Florida Ave in Tampa is where the set is drawn.',
+            'Lakewood Ranch crosses a county line. One side is Manatee County. The other side is Sarasota County. Both sides are unincorporated, so neither side is a city permit, and there is no Lakewood Ranch building department to split the difference. Brothers Remodelers looks up the address, names the county in the proposal, and files under CGC1542451. The office at 1005 W Busch Blvd Ste 201D in Tampa is where the set is drawn.',
             'Both counties look for the same kind of kitchen scope. Moved plumbing, added circuits, and opened walls are filed. A cosmetic refresh that leaves pipes and structure alone generally is not. The address is still the first line we confirm, because the reviewers are not the same.',
             'The area is not coastal, and a Lakewood Ranch kitchen does not pick up a bay flood or wind file merely because Sarasota County is also a coastal county elsewhere. The review follows the parcel. On either side of the county line, a Lakewood Ranch kitchen filed through December 30, 2026 is reviewed under the Florida Building Code 8th Edition (2023), in force since December 31, 2023, and the 9th Edition applies to filings on and after December 31, 2026.',
         ],

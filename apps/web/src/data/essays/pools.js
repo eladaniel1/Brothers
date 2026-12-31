@@ -34,7 +34,7 @@ export const poolsEssays = {
             "Flood and wind, if they bear on the address, are read by the building department. We do not assign a zone or a speed. Pool filings accepted through December 30, 2026 are reviewed on the 8th Edition (2023), effective December 31, 2023. The 9th Edition begins December 31, 2026.",
         ],
         local: [
-            "Tampa is incorporated, coastal, and in Hillsborough County. Salt and sun show up on exterior equipment and on a waterline that faces the weather. A screened pool still gets an honest look at the plaster. The office is 13542 N Florida Ave.",
+            "Tampa is incorporated, coastal, and in Hillsborough County. Salt and sun show up on exterior equipment and on a waterline that faces the weather. A screened pool still gets an honest look at the plaster. The office is 1005 W Busch Blvd Ste 201D.",
             "Decks that pitch back toward the house are a Tampa problem we fix in the repair, not with a speech about lifestyle. The barrier rules are the code's rules on height, gaps, and a gate that shuts itself. The workmanship warranty is two years.",
         ],
         cost: [
@@ -98,7 +98,7 @@ export const poolsEssays = {
         ],
         local: [
             "A coastal Pinellas lot puts salt on exterior equipment and on gate hardware. Interior plaster fails from chemistry and age as much as from air. We specify the repair the shell needs, and the metal the gate needs, as separate facts.",
-            "The office at 13542 N Florida Ave is in Tampa. The pool inspection is in St. Petersburg. Workmanship coverage is two years on the surface, equipment, or deck work we performed.",
+            "The office at 1005 W Busch Blvd Ste 201D is in Tampa. The pool inspection is in St. Petersburg. Workmanship coverage is two years on the surface, equipment, or deck work we performed.",
         ],
         cost: [
             "Resurface area, the equipment list, and deck demolition are the movers. A latch kit is not a resurface, and a resurface is not a new barrier. Lines stay apart. The price arrives after the visit, not on this page.",
@@ -161,7 +161,7 @@ export const poolsEssays = {
         ],
         local: [
             "Sun on an open deck and weather on the equipment pad are local conditions, not copy. We look at both. A pool tucked under a screen is still checked for hollow plaster. Salt is specified onto metal that actually rusts, not onto every fitting.",
-            "Tampa's office at 13542 N Florida Ave does not pull a Clearwater pool away from the city inspector. The workmanship warranty is two years on the work we complete.",
+            "Tampa's office at 1005 W Busch Blvd Ste 201D does not pull a Clearwater pool away from the city inspector. The workmanship warranty is two years on the work we complete.",
         ],
         cost: [
             "Deck removal is the line that surprises people, so it is never implied. If the slab stays, the price is a repair. If it goes, you saw that choice in the proposal. Equipment is listed piece by piece. No price is given first.",
@@ -224,7 +224,7 @@ export const poolsEssays = {
         ],
         local: [
             "Sarasota is coastal. Equipment outdoors is specified with that exposure in mind when the pad is exposed. A resurface is still a shell decision. The two are not the same product and not the same permit behavior.",
-            "Our office is 13542 N Florida Ave in Tampa. The stamp is local, city or county. Workmanship is warranted for two years whether the water is inside the limits or just outside them.",
+            "Our office is 1005 W Busch Blvd Ste 201D in Tampa. The stamp is local, city or county. Workmanship is warranted for two years whether the water is inside the limits or just outside them.",
         ],
         cost: [
             "Partial tile, full interior, a pump, and a structural deck are four different proposals. Combining them without labels is how comparisons fail. You get labels after the visit. You do not get a price before it.",
@@ -287,7 +287,7 @@ export const poolsEssays = {
         ],
         local: [
             "Bradenton is coastal. That shows on equipment left in the weather and on latches. It does not decide whether your deck is structural. The slab decides that. The department decides the permit path from the lot line.",
-            "The Tampa office is 13542 N Florida Ave. Manatee inspections are not performed from that desk. Workmanship coverage is two years on surface, equipment, or deck work we complete.",
+            "The Tampa office is 1005 W Busch Blvd Ste 201D. Manatee inspections are not performed from that desk. Workmanship coverage is two years on surface, equipment, or deck work we complete.",
         ],
         cost: [
             "Three small repairs can cost less, and read more clearly, than a bundled resurface you do not need. We price the condition. Equipment brands you select can be allowances. The allowance says pump or heater, not miscellaneous.",
@@ -350,7 +350,7 @@ export const poolsEssays = {
         ],
         local: [
             "Unincorporated Hillsborough still inspects bonding and equipment. We leave the work visible for that. A resurface schedule is built around cure time, not around a weekend story.",
-            "The office at 13542 N Florida Ave can make a Brandon pool feel like a Tampa permit. It is not. County paper, two-year workmanship warranty, license CGC1542451.",
+            "The office at 1005 W Busch Blvd Ste 201D can make a Brandon pool feel like a Tampa permit. It is not. County paper, two-year workmanship warranty, license CGC1542451.",
         ],
         cost: [
             "Equipment you keep is not billed as equipment you replaced. The proposal's silence on a heater means the heater stayed. Deck structure, when present, is a line you can decline only by changing the scope, and you will see it.",
@@ -412,7 +412,7 @@ export const poolsEssays = {
             "If the county has the Riverview pool set by December 30, 2026, the 8th Edition (2023) is the review book. It has been effective since December 31, 2023. The 9th Edition is effective December 31, 2026.",
         ],
         local: [
-            "Being south of Brandon changes nothing about the county and something about the drive from 13542 N Florida Ave. The inspector is still Hillsborough County. The pools are still individual shells, not a community specification.",
+            "Being south of Brandon changes nothing about the county and something about the drive from 1005 W Busch Blvd Ste 201D. The inspector is still Hillsborough County. The pools are still individual shells, not a community specification.",
             "Deck edges at the coping are where we expect movement. The repair follows the movement we find. Workmanship is warranted for two years, license CGC1542451.",
         ],
         cost: [
@@ -476,7 +476,7 @@ export const poolsEssays = {
         ],
         local: [
             "Unincorporated Pasco is the paper. The physical work is still a particular pad, a particular shell, and a particular gate. Community architecture does not give them the same failure.",
-            "From 13542 N Florida Ave we are leaving Hillsborough to do the work. The license number stays. The form changes. The workmanship warranty is two years.",
+            "From 1005 W Busch Blvd Ste 201D we are leaving Hillsborough to do the work. The license number stays. The form changes. The workmanship warranty is two years.",
         ],
         cost: [
             "Pipe runs, equipment lists, and deck areas change the proposal more than the community name. We price what is in the side yard. A surface product you have not chosen can be an allowance with a name. No number is offered ahead of the visit.",
@@ -539,7 +539,7 @@ export const poolsEssays = {
         ],
         local: [
             "Two Pinellas desks cover one place name. We tell you which one before you approve a permitted equipment list. Salt is a specification for exposed metal, not a reason to replace a sound interior.",
-            "13542 N Florida Ave in Tampa is the office. Largo's inspector, city or county, is who sees the bonding and the gate. Workmanship coverage is two years.",
+            "1005 W Busch Blvd Ste 201D in Tampa is the office. Largo's inspector, city or county, is who sees the bonding and the gate. Workmanship coverage is two years.",
         ],
         cost: [
             "Valve-by-valve repairs are priced that way, which is often kinder than a package. A full equipment set is priced when the set has failed. Deck replacement is priced only for the area that has failed. The visit is required before any of those numbers exist.",
@@ -602,7 +602,7 @@ export const poolsEssays = {
         ],
         local: [
             "The county line is the fact that changes the header of the permit. The pool itself changes the scope. We refuse to let a community name do either job. Not coastal is noted so the hardware stays appropriate.",
-            "Office: 13542 N Florida Ave, Tampa. Inspector: the county that has the lot. Warranty: two years of workmanship on the pool work performed. License: CGC1542451.",
+            "Office: 1005 W Busch Blvd Ste 201D, Tampa. Inspector: the county that has the lot. Warranty: two years of workmanship on the pool work performed. License: CGC1542451.",
         ],
         cost: [
             "A long equipment run, a large interior, and a deck that must be cut out are the expensive truths, and only if they are true here. The proposal lists the true ones after the visit. There is no ranch-wide pool price.",

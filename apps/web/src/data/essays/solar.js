@@ -8,7 +8,7 @@ export const solarEssays = {
         included: [
             "Layout is drawn on the planes you have, with shade from the house itself noted, not from a hopeful aerial. Modules are grouped where the structure and the fire setbacks can both live. A pretty full roof that blocks a required path is not the layout we propose.",
             "The electrical path is the inverter or its equivalent, the disconnects, and the landing in the existing service. If the service cannot accept that landing, the limit is stated before equipment is ordered. A licensed electrician builds that path. The building permit covers the array on the roof.",
-            "Interconnection is the utility's process for the address, not a form we invent. We do not schedule an install on a roof we have already judged unfit. The two-year workmanship warranty covers the installation. Module warranties stay with the maker. The office is 13542 N Florida Ave.",
+            "Interconnection is the utility's process for the address, not a form we invent. We do not schedule an install on a roof we have already judged unfit. The two-year workmanship warranty covers the installation. Module warranties stay with the maker. The office is 1005 W Busch Blvd Ste 201D.",
         ],
         steps: [
             {
@@ -98,7 +98,7 @@ export const solarEssays = {
         ],
         local: [
             "Coastal wind and salt are reasons to detail attachments and flashings for the roof in front of us. They are not a reason to skip the structural look. The department reads the address. We do not publish a speed.",
-            "The Tampa office at 13542 N Florida Ave is not the St. Petersburg counter, and it is not the utility. Both of those are handled as themselves. Workmanship coverage is two years.",
+            "The Tampa office at 1005 W Busch Blvd Ste 201D is not the St. Petersburg counter, and it is not the utility. Both of those are handled as themselves. Workmanship coverage is two years.",
         ],
         cost: [
             "Layout size, electrical landing, and a service that cannot accept the array are what change a proposal. A roof we will not schedule has no module price attached, because there is no project. Nothing is quoted before the roof is seen.",
@@ -161,7 +161,7 @@ export const solarEssays = {
         ],
         local: [
             "Coastal flashings and interior electrical landings are specified separately. One is a roof detail. The other is a service detail. Salt does not redesign your panel, and a panel limit does not get solved by a thicker flashing.",
-            "Our office is in Tampa at 13542 N Florida Ave. The permit is Clearwater's. The utility is whoever serves the meter. Workmanship coverage, if the array is built, is two years.",
+            "Our office is in Tampa at 1005 W Busch Blvd Ste 201D. The permit is Clearwater's. The utility is whoever serves the meter. Workmanship coverage, if the array is built, is two years.",
         ],
         cost: [
             "We do not publish a Clearwater solar price. After a roof that qualifies, the proposal reflects layout and electrical path. A roof that does not qualify produces no module number at all.",
@@ -224,7 +224,7 @@ export const solarEssays = {
         ],
         local: [
             "Sarasota is coastal. Attachments and flashings follow the roof and the exposure we find. They do not follow a postcard. The department that has the lot is the one that will see the set.",
-            "13542 N Florida Ave in Tampa is our office. It does not decide city versus county, and it does not interconnect the meter. Workmanship on a completed installation is warranted for two years.",
+            "1005 W Busch Blvd Ste 201D in Tampa is our office. It does not decide city versus county, and it does not interconnect the meter. Workmanship on a completed installation is warranted for two years.",
         ],
         cost: [
             "No dollar figure is stated. A qualifying roof produces a proposal based on layout and electrical path. A roof that cannot carry modules produces a clear no, which is cheaper than a drawing of a job we should not build.",
@@ -287,7 +287,7 @@ export const solarEssays = {
         ],
         local: [
             "Bradenton is coastal. Flashings and exposed fittings are chosen for the roof we are on. The permit desk is still the city or Manatee County, and the utility is still the one on the bill. Those are three different addresses in the paperwork sense.",
-            "The company office is 13542 N Florida Ave, Tampa. Inspections are local. A completed installation carries a two-year workmanship warranty. An unscheduled unfit roof carries an honest no.",
+            "The company office is 1005 W Busch Blvd Ste 201D, Tampa. Inspections are local. A completed installation carries a two-year workmanship warranty. An unscheduled unfit roof carries an honest no.",
         ],
         cost: [
             "We have no printed Bradenton solar price. The proposal exists after a roof is accepted and describes layout and electrical path. A rejected roof does not get a consolation number for modules that will not be installed.",
@@ -350,7 +350,7 @@ export const solarEssays = {
         ],
         local: [
             "Unincorporated Hillsborough is the jurisdiction, even when daily life says Tampa. We will not file the array at the city counter. The roof is still judged as a structure, not as a subdivision type.",
-            "The office at 13542 N Florida Ave is in the city next door. The inspector is not. Workmanship coverage on an installation we complete is two years.",
+            "The office at 1005 W Busch Blvd Ste 201D is in the city next door. The inspector is not. Workmanship coverage on an installation we complete is two years.",
         ],
         cost: [
             "No Brandon solar price is published. After the roof qualifies, layout and electrical path set the proposal. If the roof does not qualify, you do not receive a module price for a job we have refused to schedule.",
@@ -412,7 +412,7 @@ export const solarEssays = {
             "Put the solar application in by December 30, 2026 and Hillsborough County reviews it on the 8th Edition (2023), in effect since December 31, 2023. The 9th Edition becomes effective December 31, 2026.",
         ],
         local: [
-            "South of Brandon is a direction, not a different code office. The county is the same. The roof is not the same as the one up the road, so the layout is not borrowed. From 13542 N Florida Ave the inspection is still the county's.",
+            "South of Brandon is a direction, not a different code office. The county is the same. The roof is not the same as the one up the road, so the layout is not borrowed. From 1005 W Busch Blvd Ste 201D the inspection is still the county's.",
             "Workmanship coverage is two years when we install. The manufacturer covers the modules. An early no on the roof is the other outcome, and it is a complete outcome.",
         ],
         cost: [
@@ -476,7 +476,7 @@ export const solarEssays = {
         ],
         local: [
             "The local distinction that matters is Pasco versus the Tampa office's home county. Forms are Pasco forms. The roof is still a particular roof. Large floor plans do not excuse a vague layout.",
-            "13542 N Florida Ave remains the office. It is not the interconnection desk and not the Pasco inspector. Workmanship on the finished installation is warranted for two years.",
+            "1005 W Busch Blvd Ste 201D remains the office. It is not the interconnection desk and not the Pasco inspector. Workmanship on the finished installation is warranted for two years.",
         ],
         cost: [
             "Path length and layout, on a roof we have accepted, are what the proposal contains. We do not price an array for a roof we have declined, and we do not price a roof at all. No figure appears before the visit.",
@@ -539,7 +539,7 @@ export const solarEssays = {
         ],
         local: [
             "Coastal Pinellas changes the flashing conversation on roofs that take the weather. It does not choose your building department. The limits do that. We will tell you which, in the proposal, before you rely on it.",
-            "The Tampa office at 13542 N Florida Ave coordinates the paperwork. The inspection is local, city or county. Workmanship coverage is two years on the work we install.",
+            "The Tampa office at 1005 W Busch Blvd Ste 201D coordinates the paperwork. The inspection is local, city or county. Workmanship coverage is two years on the work we install.",
         ],
         cost: [
             "A Largo solar figure exists only as a proposal after a qualified roof, and it is built from layout and electrical path. This page has no price. An unqualified roof ends in a no, without a module allowance to soften it.",
@@ -601,7 +601,7 @@ export const solarEssays = {
             "Either county, reviewing a solar submittal filed through December 30, 2026, uses the 8th Edition (2023). The Florida Building Code's effective date for that edition was December 31, 2023. The 9th Edition is effective December 31, 2026.",
         ],
         local: [
-            "The county line changes the permit header and nothing about our willingness to decline a weak roof. Hardware is specified for the house, not for a coast this community does not have. The office at 13542 N Florida Ave does not pick the county.",
+            "The county line changes the permit header and nothing about our willingness to decline a weak roof. Hardware is specified for the house, not for a coast this community does not have. The office at 1005 W Busch Blvd Ste 201D does not pick the county.",
             "Inspection is whichever county accepted the set. Workmanship is warranted for two years on the installation. The early refusal, when it happens, is part of doing the work correctly.",
         ],
         cost: [
