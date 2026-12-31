@@ -10,7 +10,7 @@ export const acRepairEssays = {
         included: [
             'The condenser is where that visit begins. Power comes off at the disconnect, the capacitor is discharged, and the meter reading is set against the rating printed on the can. A weak part leaves the fan idle while the cabinet buzzes. Burned contactor points are reported the same way, before anything is replaced.',
             'The condensate drain is handled in that same hour. A slow outlet, growth in the line, or a float that already opened the circuit will stop cooling just as surely as a bad electrical part. If those pieces test sound and the rooms still will not hold a temperature, the refrigerant circuit is checked for a leak.',
-            'You leave with a page, not a verbal shrug. The repair names the part and the drain work. When the equipment is tired enough that replacing the whole system is a fair alternative, that scope sits beside the repair so the two can be compared without a second appointment. Workmanship on the repair is covered for two years. A licensed air-conditioning contractor does the repair, coordinated by Brothers Remodelers, CGC1542451, from 13542 N Florida Ave in Tampa.',
+            'You leave with a page, not a verbal shrug. The repair names the part and the drain work. When the equipment is tired enough that replacing the whole system is a fair alternative, that scope sits beside the repair so the two can be compared without a second appointment. Workmanship on the repair is covered for two years. A licensed air-conditioning contractor does the repair, coordinated by Brothers Remodelers, CGC1542451, from 1005 W Busch Blvd Ste 201D in Tampa.',
         ],
         steps: [
             {

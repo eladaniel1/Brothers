@@ -499,7 +499,7 @@ export const servicePages = [
             {
                 h2: 'Who handles home remodeling in Tampa?',
                 blocks: [
-                    { p: 'For a Tampa house, Brothers Remodelers is the contractor. The office is at 13542 N Florida Ave, Tampa, FL 33613. If the lot is inside the city, the City of Tampa reviews the plans in Accela. If the lot is in unincorporated Hillsborough County, Hillsborough County reviews them. Home remodeling in Tampa is the same license and the same proposal standard we use in St. Petersburg, Sarasota, and Bradenton.' },
+                    { p: 'For a Tampa house, Brothers Remodelers is the contractor. The office is at 1005 W Busch Blvd Ste 201D, Tampa, FL 33612. If the lot is inside the city, the City of Tampa reviews the plans in Accela. If the lot is in unincorporated Hillsborough County, Hillsborough County reviews them. Home remodeling in Tampa is the same license and the same proposal standard we use in St. Petersburg, Sarasota, and Bradenton.' },
                     { p: ['Kitchens and bathrooms inside a whole-home project follow the same waterproofing and cabinet rules as the standalone services. Read ', { t: 'kitchen remodeling', to: '/services/kitchen-remodeling/' }, ' and ', { t: 'bathroom remodeling', to: '/services/bathroom-remodeling/' }, ' for those rooms, and ', { t: 'general contracting', to: '/services/general-contracting/' }, ' for how the permit set and the trades are managed. An addition that grows the footprint is ', { t: 'home additions', to: '/services/home-additions/' }, '.'] },
                 ],
             },

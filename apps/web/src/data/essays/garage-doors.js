@@ -35,7 +35,7 @@ export const garageDoorEssays = {
             "Flood and wind come from the address, read by the building department. We print neither a zone nor a speed. Door paperwork accepted through December 30, 2026 is reviewed on the 8th Edition (2023), in force since December 31, 2023. The 9th Edition is effective December 31, 2026.",
         ],
         local: [
-            "Incorporated Tampa is a coastal city inside Hillsborough County. The office is at 13542 N Florida Ave. Coastal hardware and an inland subdivision door are not given the same finish story. The department's note for the address is the story we order.",
+            "Incorporated Tampa is a coastal city inside Hillsborough County. The office is at 1005 W Busch Blvd Ste 201D. Coastal hardware and an inland subdivision door are not given the same finish story. The department's note for the address is the story we order.",
             "A single-car door and a double door do not share hardware, even on the same property. We measure the opening, the headroom, and the backroom for the opener. The workmanship warranty is two years on what we install or repair.",
         ],
         cost: [
@@ -100,7 +100,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Salt on hardware is a reason to look closely at springs, rollers, and the outside lock, if there is one. It is not a reason to replace a door that is still square. The proposal follows the metal we found.",
-            "The Tampa office at 13542 N Florida Ave does not change the counter. St. Petersburg inspects a permitted replacement. Workmanship coverage is two years on the work we did.",
+            "The Tampa office at 1005 W Busch Blvd Ste 201D does not change the counter. St. Petersburg inspects a permitted replacement. Workmanship coverage is two years on the work we did.",
         ],
         cost: [
             "A spring set is one number. Panels, track, and an opener are others. A rated replacement door, once the city has defined it, is another still. They are not averaged. Nothing is priced from a texted photo of a dent.",
@@ -164,7 +164,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Coastal hardware fails at the springs and the exterior lock more often than the middle of a panel does. We look there. A door on a dryer alley is not specified as if it faced open water.",
-            "Inspection, when a replacement needs it, is the city's. Our office is in Tampa at 13542 N Florida Ave. The workmanship warranty does not get shorter because of the drive. It is two years.",
+            "Inspection, when a replacement needs it, is the city's. Our office is in Tampa at 1005 W Busch Blvd Ste 201D. The workmanship warranty does not get shorter because of the drive. It is two years.",
         ],
         cost: [
             "The number depends on which parts failed and whether the door is leaving. A wind-rated replacement is priced after Clearwater defines it, so you are not holding a guess. The visit is what makes the figure real.",
@@ -228,7 +228,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Sarasota is coastal. That sends us to the department for the address, and it sends us to look at exterior hardware. It does not let us announce a rating for every garage in the mailing area.",
-            "The office at 13542 N Florida Ave is in Tampa. Your reviewer is Sarasota's, city or county. The two-year workmanship warranty is written the same way for a spring set and for a permitted door, because the labor is ours either way.",
+            "The office at 1005 W Busch Blvd Ste 201D is in Tampa. Your reviewer is Sarasota's, city or county. The two-year workmanship warranty is written the same way for a spring set and for a permitted door, because the labor is ours either way.",
         ],
         cost: [
             "Headroom hardware, spring size, and a department-required rating move the proposal in different directions. A panel match on an older door can take longer than a standard section. We say so after we have looked, and not with a number before.",
@@ -292,7 +292,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Bradenton is coastal, so exposed hardware is looked at with that in mind, and a protected garage is not. The department, not the water, assigns any wind rating to the opening.",
-            "We work from a Tampa office at 13542 N Florida Ave and file, when a filing exists, where the Bradenton lot actually sits. The workmanship warranty is two years on springs or on a full installation.",
+            "We work from a Tampa office at 1005 W Busch Blvd Ste 201D and file, when a filing exists, where the Bradenton lot actually sits. The workmanship warranty is two years on springs or on a full installation.",
         ],
         cost: [
             "Matched springs are priced as a set. A single panel is priced as a panel, including whether a match exists. A new door is priced after the rating question is answered, because the product is not knowable before that. No number precedes the visit.",
@@ -356,7 +356,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Unincorporated does not mean the opener can be hung any way that fits the afternoon. When a permit applies, the installation matches what was approved. When it does not, the door is still balanced and the hardware still matches the weight.",
-            "The company office at 13542 N Florida Ave is inside Tampa. It is a poor reason to file there. Brandon stays with Hillsborough County. The workmanship warranty is two years.",
+            "The company office at 1005 W Busch Blvd Ste 201D is inside Tampa. It is a poor reason to file there. Brandon stays with Hillsborough County. The workmanship warranty is two years.",
         ],
         cost: [
             "Standard spring sets on a common double door are a clearer line than a custom low-headroom replacement. We will not know which you are until the garage is open. The proposal comes after that, without a placeholder price.",
@@ -420,7 +420,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Garage bays here are often the front of the house, which makes a racked door obvious and a quiet spring failure easy to ignore. We look at the quiet one. The visible dent is not allowed to set the whole scope.",
-            "From the office at 13542 N Florida Ave this is a county inspection when an inspection applies. Workmanship coverage is two years on the repair or the installation we performed.",
+            "From the office at 1005 W Busch Blvd Ste 201D this is a county inspection when an inspection applies. Workmanship coverage is two years on the repair or the installation we performed.",
         ],
         cost: [
             "A spring set on a standard double door is not priced like a wind-rated replacement, and we will not know if you need the second until the county and the door have both been consulted. The visit starts that. The page does not invent a range.",
@@ -484,7 +484,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Unincorporated Pasco is the whole local rule that matters for the paper. Headroom in a two-story plan is the rule that matters for the hardware. We measure both and do not let one stand in for the other.",
-            "13542 N Florida Ave is the Tampa office, in a different county. The workmanship warranty is still two years. The inspector, when there is one, is Pasco's.",
+            "1005 W Busch Blvd Ste 201D is the Tampa office, in a different county. The workmanship warranty is still two years. The inspector, when there is one, is Pasco's.",
         ],
         cost: [
             "Door height changes spring and track cost more honestly than any community average could. We price the door in the room. A required rating, once Pasco states it, is part of that later figure. There is no advance price.",
@@ -548,7 +548,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "Two desks, one city name. We will tell you which desk is yours before a replacement is priced as a specific product. Exposed hardware gets a closer look on a coastal lot. A door under a deep eave is not romanticized into the same specification.",
-            "Tampa, 13542 N Florida Ave, is our office. It is not your building department. Workmanship coverage remains two years for the work performed in Largo.",
+            "Tampa, 1005 W Busch Blvd Ste 201D, is our office. It is not your building department. Workmanship coverage remains two years for the work performed in Largo.",
         ],
         cost: [
             "Undoing old patches can cost more than a straightforward spring set, and the proposal shows that labor if it is there. A rated door is priced only after the department names the requirement. No figure is offered blind.",
@@ -612,7 +612,7 @@ export const garageDoorEssays = {
         ],
         local: [
             "The county line is the local fact that changes the form. Headroom and door width are the facts that change the hardware. We write both down so a Manatee spring is not installed from a Sarasota assumption, or the reverse, on the wrong paperwork.",
-            "Our Tampa office is 13542 N Florida Ave. The inspector, when the scope has one, is the county inspector. Workmanship is warranted for two years on the work we did.",
+            "Our Tampa office is 1005 W Busch Blvd Ste 201D. The inspector, when the scope has one, is the county inspector. Workmanship is warranted for two years on the work we did.",
         ],
         cost: [
             "A wide door costs what its springs, track, and any required rating cost, not what a community brochure suggests. We measure first. The proposal is the only price. There is not a published one here.",

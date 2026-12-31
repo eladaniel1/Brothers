@@ -31,7 +31,7 @@ export const plumbingEssays = {
             },
         ],
         permits: [
-            'City-limit plumbing is reviewed by the City of Tampa Construction Services Center. The digital path is Accela Citizen Access, aca.tampagov.net, together with the ePermitHub plan room. Brothers Remodelers, CGC1542451, prepares that set from 13542 N Florida Ave.',
+            'City-limit plumbing is reviewed by the City of Tampa Construction Services Center. The digital path is Accela Citizen Access, aca.tampagov.net, together with the ePermitHub plan room. Brothers Remodelers, CGC1542451, prepares that set from 1005 W Busch Blvd Ste 201D.',
             'The mailing city is a poor test. Carrollwood, Town \'n\' Country, Westchase, and Lake Magdalene can say Tampa on the envelope and still be unincorporated Hillsborough County. Those permits are county permits. We ask which one the address is before we upload anything.',
             'A faucet in the same hole, pipes untouched, often needs no filing. A shower, tub, or water heater that changes the piping diagram does. Tampa is on the bay, so when the scope is the kind of work the flood rules cover, the Construction Services Center reads the flood zone and the wind exposure from the address. We do not guess either one. A Tampa plumbing application filed through December 30, 2026 is read on the Florida Building Code, 8th Edition (2023), in force since December 31, 2023. The 9th Edition begins December 31, 2026.',
         ],
@@ -433,7 +433,7 @@ export const plumbingEssays = {
         ],
         local: [
             'People group Riverview with Brandon because both are county. The paperwork is the same desk. The houses are not the same job. We price the pipes in front of us.',
-            'South Hillsborough inspections are on our schedule once the permit is in. You are not asked to chase them. The Tampa office at 13542 N Florida Ave is where the Riverview set is drawn, and the county still owns the review.',
+            'South Hillsborough inspections are on our schedule once the permit is in. You are not asked to chase them. The Tampa office at 1005 W Busch Blvd Ste 201D is where the Riverview set is drawn, and the county still owns the review.',
         ],
         cost: [
             'A new bath costs according to the number of fixtures, the length of the drains, and the tie-in. A faucet on an existing sink does not. Fixture grade is the other lever. Our own price comes after the visit.',
@@ -625,7 +625,7 @@ export const plumbingEssays = {
             },
         ],
         permits: [
-            'Neither side of Lakewood Ranch is a city. One side is reviewed by Manatee County. The other is reviewed by Sarasota County. Brothers Remodelers looks up the address and files with that county. CGC1542451 is the license, and the drawings are prepared at 13542 N Florida Ave, Tampa.',
+            'Neither side of Lakewood Ranch is a city. One side is reviewed by Manatee County. The other is reviewed by Sarasota County. Brothers Remodelers looks up the address and files with that county. CGC1542451 is the license, and the drawings are prepared at 1005 W Busch Blvd Ste 201D, Tampa.',
             'A new floor drain for a freestanding tub is filed. A faucet on a vanity that does not move usually is not. The proposal will not call both a remodel.',
             'The ranch is inland of the bay. We do not attach a coastal review because Sarasota County has a coastline somewhere else. The parcel is the test. Whichever county receives a Lakewood Ranch plumbing set through December 30, 2026 will review it on the 8th Edition (2023), effective since December 31, 2023. The 9th Edition becomes effective December 31, 2026 for both counties.',
         ],

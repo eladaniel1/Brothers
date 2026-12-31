@@ -7,7 +7,7 @@ export const bathroomEssays = {
         description:
             'Bathroom remodeling in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County for unincorporated Tampa addresses.',
         answer:
-            "Brothers Remodelers remodels bathrooms in Tampa under one contract, from demolition and plumbing to tile, vanity and fan. We are a licensed Florida general contractor, CGC1542451, with an office at 13542 N Florida Ave. City addresses are permitted by Tampa’s Construction Services Center. Carrollwood, Town 'n' Country, Westchase and Lake Magdalene are permitted by Hillsborough County. Workmanship is warranted for two years.",
+            "Brothers Remodelers remodels bathrooms in Tampa under one contract, from demolition and plumbing to tile, vanity and fan. We are a licensed Florida general contractor, CGC1542451, with an office at 1005 W Busch Blvd Ste 201D. City addresses are permitted by Tampa’s Construction Services Center. Carrollwood, Town 'n' Country, Westchase and Lake Magdalene are permitted by Hillsborough County. Workmanship is warranted for two years.",
         included: [
             'A Tampa bathroom is planned from the wet area outward. We mark the shower or the tub, and we mark whether that drain stays. A tub that remains, with a new valve in the same wall, is a different scope from a shower that takes the tub\'s place and needs a new pan. The vanity is marked the same way: stay on the existing drain, or move.',
             'Waterproofing sits under the tile, and it is a layer you can see before any tile hides it. When the permit requires the inspection, that inspection happens at the membrane, not after the grout. The fan is sized to the room and ducted as its own item, so ventilation is not left as a grille with nowhere to go. Fixtures, including the valve and the toilet, are listed with the vanity.',
@@ -38,7 +38,7 @@ export const bathroomEssays = {
         ],
         local: [
             'The city is incorporated and on the bay. A bathroom that changes an exterior window can pick up a flood or wind reading, and a bathroom that stays inside the existing walls often does not. The department reads the address. The proposal uses that reading.',
-            'Brothers Remodelers works from 13542 N Florida Ave. Proximity does not decide the permit. The parcel does, and then the waterproofing schedule follows whichever desk owns it.',
+            'Brothers Remodelers works from 1005 W Busch Blvd Ste 201D. Proximity does not decide the permit. The parcel does, and then the waterproofing schedule follows whichever desk owns it.',
         ],
         cost: [
             'The figure follows the wet area. A shower or tub that stays on its drain is a shorter plumbing scope than one that moves. A vanity that moves, a new fan circuit, and the tile you select come next. The price is named after the room is measured.',
@@ -104,7 +104,7 @@ export const bathroomEssays = {
         ],
         local: [
             'Pinellas places St. Petersburg on the water, inside an incorporated city. An interior bath with a moved shower is still a city permit. An interior bath that also changes a window takes the address reading for flood and wind along with the plumbing.',
-            'The office is 13542 N Florida Ave in Tampa. The reviewer for this bathroom is in St. Petersburg. The two-year workmanship warranty does not depend on which side of the bay the house sits on.',
+            'The office is 1005 W Busch Blvd Ste 201D in Tampa. The reviewer for this bathroom is in St. Petersburg. The two-year workmanship warranty does not depend on which side of the bay the house sits on.',
         ],
         cost: [
             'Keeping the tub is one number. Removing it for a shower is another, because the waterproofing, the drain, and often the glass all change. A fan that needs a new duct or circuit, and a vanity that leaves its drain, sit beside that choice. Tile is selected or carried as an allowance.',
@@ -164,7 +164,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'Clearwater is an incorporated city in Pinellas County, and a bathroom inside the city is a City of Clearwater permit. Brothers Remodelers files under CGC1542451. Drawings are prepared at 13542 N Florida Ave in Tampa. The city is who inspects.',
+            'Clearwater is an incorporated city in Pinellas County, and a bathroom inside the city is a City of Clearwater permit. Brothers Remodelers files under CGC1542451. Drawings are prepared at 1005 W Busch Blvd Ste 201D in Tampa. The city is who inspects.',
             'The permit triggers are an opened wall and a moved fixture. A longer vanity that pushes the toilet over is a moved fixture. New hardware and a new mirror, on untouched pipes, usually are not a permit. We name the trigger in the proposal so the filing matches the room.',
             'Because the city is coastal, the building department reads flood zone and wind exposure from the address when the bathroom requires it. We do not fill those values in from memory. Clearwater bathroom permits filed through December 30, 2026 follow the 8th Edition (2023) of the Florida Building Code, the rule since December 31, 2023, and a filing that starts on December 31, 2026 is a 9th Edition review.',
         ],
@@ -231,7 +231,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'A bathroom inside the City of Sarasota is a city permit. A Sarasota address outside the city limits is a Sarasota County permit. Brothers Remodelers, CGC1542451, confirms the parcel from 13542 N Florida Ave in Tampa and files with that desk. The waterproofing inspection, when required, is scheduled with the same desk. Sending the membrane call to the wrong office is a wasted day.',
+            'A bathroom inside the City of Sarasota is a city permit. A Sarasota address outside the city limits is a Sarasota County permit. Brothers Remodelers, CGC1542451, confirms the parcel from 1005 W Busch Blvd Ste 201D in Tampa and files with that desk. The waterproofing inspection, when required, is scheduled with the same desk. Sending the membrane call to the wrong office is a wasted day.',
             'Both desks treat an opened wall or a moved fixture as permit work. A new shower where a tub stood is a moved fixture. Paint, a mirror, and hardware on a bathroom whose pipes and walls stay put often need no permit. The proposal states the desk and the trigger together.',
             'Sarasota is incorporated and coastal. Flood zone and wind exposure are read from the address when the bathroom requires that reading. A Sarasota bathroom, city or county, filed through December 30, 2026 is measured against the Florida Building Code 8th Edition (2023), effective December 31, 2023, and the 9th Edition is the standard from December 31, 2026.',
         ],
@@ -262,7 +262,7 @@ export const bathroomEssays = {
             },
             {
                 q: 'What license is on the application?',
-                a: 'CGC1542451, Brothers Remodelers, 13542 N Florida Ave, Tampa. Workmanship is warranted for two years on a city bathroom and on a county bathroom.',
+                a: 'CGC1542451, Brothers Remodelers, 1005 W Busch Blvd Ste 201D, Tampa. Workmanship is warranted for two years on a city bathroom and on a county bathroom.',
             },
         ],
     },
@@ -297,7 +297,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'The City of Bradenton permits bathrooms inside the city limits. Unincorporated addresses that still say Bradenton are Manatee County permits. Brothers Remodelers checks the side of that line, then files under CGC1542451. The set is drawn at 13542 N Florida Ave in Tampa. Inspections belong to the desk that received the file.',
+            'The City of Bradenton permits bathrooms inside the city limits. Unincorporated addresses that still say Bradenton are Manatee County permits. Brothers Remodelers checks the side of that line, then files under CGC1542451. The set is drawn at 1005 W Busch Blvd Ste 201D in Tampa. Inspections belong to the desk that received the file.',
             'Opening a wall or moving a fixture requires the permit. A tub-to-shower change is a moved fixture, in the city and in the county. A new faucet in the existing vanity, walls unopened, often does not. We label the job so the two are not mixed in one casual description.',
             'Bradenton is incorporated and coastal. The building department reads flood zone and wind exposure from the address when the work requires it. Inside Bradenton city limits or out in Manatee County, a bathroom filed through December 30, 2026 is reviewed on the 8th Edition (2023) Florida Building Code, effective December 31, 2023, and the 9th Edition governs filings that begin December 31, 2026.',
         ],
@@ -369,7 +369,7 @@ export const bathroomEssays = {
         ],
         local: [
             'The local fact is the county. Brandon is unincorporated, so neighbors share Hillsborough County reviewers and there is no city counter to discover later. We say that at the first visit. The schedule assumes one desk.',
-            'Brothers Remodelers is at 13542 N Florida Ave in Tampa. The license on the county application is CGC1542451. The two-year workmanship warranty is the same warranty we write inside a city limit.',
+            'Brothers Remodelers is at 1005 W Busch Blvd Ste 201D in Tampa. The license on the county application is CGC1542451. The two-year workmanship warranty is the same warranty we write inside a city limit.',
         ],
         cost: [
             'A surround rebuilt on the existing tub is one scope. A shower in place of the tub is another. The vanity, if it stays, is mostly cabinetry and a top. If it moves, plumbing joins the price. Tile and glass are either chosen or allowed. We measure first.',
@@ -429,7 +429,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'Riverview is unincorporated Hillsborough County, south of Brandon. The bathroom permit is a county permit. There is no Riverview city desk and no Brandon city desk to confuse with it. Brothers Remodelers files from 13542 N Florida Ave in Tampa under CGC1542451, and Hillsborough County reviews.',
+            'Riverview is unincorporated Hillsborough County, south of Brandon. The bathroom permit is a county permit. There is no Riverview city desk and no Brandon city desk to confuse with it. Brothers Remodelers files from 1005 W Busch Blvd Ste 201D in Tampa under CGC1542451, and Hillsborough County reviews.',
             'The county expects a permit for an opened wall or a moved fixture. Rebuilding a shower surround is typically the first of those. A faucet swap at a vanity that stays put, walls closed, is typically not. The application and the proposal describe the same scope.',
             'Riverview is not coastal. We do not add a bay exposure to the bathroom permit. A Riverview bathroom permit filed through December 30, 2026 is reviewed as 8th Edition (2023) Florida Building Code work, the edition in use since December 31, 2023, and December 31, 2026 is the first day of 9th Edition review.',
         ],
@@ -495,7 +495,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'There is no City of Wesley Chapel. Bathrooms are permitted by Pasco County, which is not the Hillsborough County desk used in Brandon or Riverview. Brothers Remodelers submits under CGC1542451. The set is drawn at 13542 N Florida Ave in Tampa and reviewed in Pasco.',
+            'There is no City of Wesley Chapel. Bathrooms are permitted by Pasco County, which is not the Hillsborough County desk used in Brandon or Riverview. Brothers Remodelers submits under CGC1542451. The set is drawn at 1005 W Busch Blvd Ste 201D in Tampa and reviewed in Pasco.',
             'Pasco County wants a filing when a wall opens or a fixture moves. A tub replaced by a shower is the usual reason. Paint and a new mirror, pipes and walls untouched, often need no permit, and that scope can be priced on its own if it is truly the work.',
             'Wesley Chapel is not coastal, so the bathroom file does not carry a bay flood or wind narrative. Wesley Chapel bathroom work filed with Pasco County through December 30, 2026 is reviewed under the Florida Building Code 8th Edition (2023), which took effect December 31, 2023, and new filings on December 31, 2026 use the 9th Edition.',
         ],
@@ -526,7 +526,7 @@ export const bathroomEssays = {
             },
             {
                 q: 'What license and warranty are on the bath?',
-                a: 'License CGC1542451, Brothers Remodelers, 13542 N Florida Ave, Tampa. Workmanship is warranted for two years and written in the proposal.',
+                a: 'License CGC1542451, Brothers Remodelers, 1005 W Busch Blvd Ste 201D, Tampa. Workmanship is warranted for two years and written in the proposal.',
             },
         ],
     },
@@ -561,7 +561,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'The City of Largo permits bathrooms inside the city limits. Pinellas County permits bathrooms on Largo addresses outside those limits. Brothers Remodelers sorts the parcel, then files under CGC1542451. Drawings come from 13542 N Florida Ave in Tampa. The membrane inspection, when the permit requires one, is requested from the same department that holds the permit.',
+            'The City of Largo permits bathrooms inside the city limits. Pinellas County permits bathrooms on Largo addresses outside those limits. Brothers Remodelers sorts the parcel, then files under CGC1542451. Drawings come from 1005 W Busch Blvd Ste 201D in Tampa. The membrane inspection, when the permit requires one, is requested from the same department that holds the permit.',
             'The trigger is stable across the limit. Open a wall or move a fixture, and the bathroom is filed. Leave pipes and walls alone, and paint, hardware, and a mirror often are not. A sink moved along the vanity wall is a moved fixture on both sides of the limit.',
             'Largo is incorporated and coastal. Flood zone and wind exposure are read from the address by the city or the county, whichever has the parcel, when the bathroom raises the question. Whether a Largo bathroom is a City of Largo permit or a Pinellas County permit, a filing through December 30, 2026 uses the 8th Edition (2023) Florida Building Code, in effect since December 31, 2023, and the 9th Edition is the review code from December 31, 2026 forward.',
         ],
@@ -627,7 +627,7 @@ export const bathroomEssays = {
             },
         ],
         permits: [
-            'The ranch name covers houses in two counties and in no city at all. One address is reviewed in Manatee. The next street can be reviewed in Sarasota. Brothers Remodelers checks the parcel, writes that county on the proposal, and submits under CGC1542451 from the Tampa office at 13542 N Florida Ave.',
+            'The ranch name covers houses in two counties and in no city at all. One address is reviewed in Manatee. The next street can be reviewed in Sarasota. Brothers Remodelers checks the parcel, writes that county on the proposal, and submits under CGC1542451 from the Tampa office at 1005 W Busch Blvd Ste 201D.',
             'Both counties are after the same bathroom facts. An opened wall or a moved fixture is filed. A cosmetic refresh that leaves pipes and walls alone generally is not. The waterproofing inspection, when required, is performed by the county that issued the permit, which is why the address is confirmed before we ask anyone to visit.',
             'The area is not coastal, and a bathroom here does not inherit a bay review from the parts of Sarasota County that are on the water. The parcel governs. A Lakewood Ranch bathroom filed through December 30, 2026, in Manatee County or in Sarasota County, is reviewed on the Florida Building Code 8th Edition (2023), effective since December 31, 2023, and the 9th Edition starts December 31, 2026.',
         ],

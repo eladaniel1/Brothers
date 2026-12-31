@@ -6,7 +6,7 @@ export const drivewayEssays = {
         included: [
             "The private drive and the apron are one visit and two kinds of ground. On your lot we remove the old surface, compact the base, and place the concrete or the pavers you chose, pitched so water leaves the house. At the street, the apron is often public right of way. That piece is why a permit is in the scope instead of being treated as a courtesy call.",
             "Concrete and pavers are different finishes on the same preparation. Neither one is laid over a broken slab we hoped would disappear. The old surface comes out, the base is compacted, and the new surface is set to the slope we marked. A low spot that holds water against the garage is corrected before the finish goes down.",
-            "Inside the City of Tampa the apron filing goes to the Construction Services Center, through Accela at aca.tampagov.net and ePermitHub. We do not break out the public edge while that file is still unanswered. The office doing the work is at 13542 N Florida Ave, under CGC1542451.",
+            "Inside the City of Tampa the apron filing goes to the Construction Services Center, through Accela at aca.tampagov.net and ePermitHub. We do not break out the public edge while that file is still unanswered. The office doing the work is at 1005 W Busch Blvd Ste 201D, under CGC1542451.",
         ],
         steps: [
             { title: "Read the fall", text: "We walk the existing drive and see where water sits against the house. The new slope is planned to move water away before anyone talks about a broom finish or a paver color." },
@@ -32,7 +32,7 @@ export const drivewayEssays = {
             { q: "Why does the apron need a permit?", a: "The apron at the street is often public right of way, and that portion needs a permit. We file it before the public edge is broken out. The drive on your lot is prepared in the same project." },
             { q: "Which Tampa desk gets the file?", a: "The City of Tampa Construction Services Center, using Accela at aca.tampagov.net and ePermitHub, when the parcel is in the city. Carrollwood, Town 'n' Country, Westchase, and Lake Magdalene are Hillsborough County." },
             { q: "Do you price by the square foot?", a: "No. The price is a written proposal after the drive is measured, including removal, base, surface, and the apron filing. We do not offer a rate per square foot." },
-            { q: "What warranty covers the driveway?", a: "A two-year workmanship warranty from Brothers Remodelers, license CGC1542451. The office is at 13542 N Florida Ave, Tampa." },
+            { q: "What warranty covers the driveway?", a: "A two-year workmanship warranty from Brothers Remodelers, license CGC1542451. The office is at 1005 W Busch Blvd Ste 201D, Tampa." },
         ],
     },
     "st-petersburg": {
@@ -57,7 +57,7 @@ export const drivewayEssays = {
         ],
         local: [
             "Many city drives meet a sidewalk and a curb the owner does not control. That meeting is the apron. Replacing the slabs by the house and leaving a broken public edge unfinished is why the permit and the demolition are scheduled together.",
-            "Brothers Remodelers holds CGC1542451, with the office at 13542 N Florida Ave in Tampa. A St. Petersburg apron is still a city review. We do not send a Pinellas right-of-way file through Tampa's Accela or ePermitHub rooms because the office happens to sit in Tampa.",
+            "Brothers Remodelers holds CGC1542451, with the office at 1005 W Busch Blvd Ste 201D in Tampa. A St. Petersburg apron is still a city review. We do not send a Pinellas right-of-way file through Tampa's Accela or ePermitHub rooms because the office happens to sit in Tampa.",
         ],
         cost: [
             "The written price reflects area, concrete versus pavers, the old pavement that has to leave, and the apron in the right of way. Those are different amounts of work. They become one proposal, not a square-foot card.",
@@ -93,7 +93,7 @@ export const drivewayEssays = {
         ],
         local: [
             "A drive near the harbor and a drive well inland of it can share a city permit and still face different review questions. The harbor address may be asked for flood and wind from the address itself. The inland address usually is not. Both still need the water to leave the house.",
-            "The company office is 13542 N Florida Ave, Tampa. That does not move a Clearwater apron to Hillsborough County. City of Clearwater reviews city parcels. Brothers Remodelers builds them under CGC1542451.",
+            "The company office is 1005 W Busch Blvd Ste 201D, Tampa. That does not move a Clearwater apron to Hillsborough County. City of Clearwater reviews city parcels. Brothers Remodelers builds them under CGC1542451.",
         ],
         cost: [
             "Measured area, concrete or pavers, haul-away of the old surface, and the permitted apron set the written price. Nothing in that list is a standing price per square foot.",
@@ -129,7 +129,7 @@ export const drivewayEssays = {
         ],
         local: [
             "The mistake we see is a homeowner who files the city because the electric bill says Sarasota, then learns the apron is a county edge. We would rather lose an hour on the parcel than lose the schedule in the wrong queue. The drive still has to shed water.",
-            "Our office is at 13542 N Florida Ave in Tampa. The Sarasota file does not follow us home. It stays with the city or with Sarasota County. License CGC1542451 is what we build under, wherever the apron is reviewed.",
+            "Our office is at 1005 W Busch Blvd Ste 201D in Tampa. The Sarasota file does not follow us home. It stays with the city or with Sarasota County. License CGC1542451 is what we build under, wherever the apron is reviewed.",
         ],
         cost: [
             "Area, material, removal, and the right-of-way apron build the price. Which department reviews the permit is named so you can see the paperwork. None of this is offered as a price per square foot.",
@@ -165,7 +165,7 @@ export const drivewayEssays = {
         ],
         local: [
             "Lots nearer the water and lots farther east can share the Bradenton name and not share a building counter. We do not let the waterfront question decide the office. The limits do. The slope still has to leave the house on both kinds of lot.",
-            "Brothers Remodelers works from 13542 N Florida Ave, Tampa, under CGC1542451. A Bradenton apron stays with the city or with Manatee County. The two-year workmanship warranty is on our contract, not on a Tampa portal.",
+            "Brothers Remodelers works from 1005 W Busch Blvd Ste 201D, Tampa, under CGC1542451. A Bradenton apron stays with the city or with Manatee County. The two-year workmanship warranty is on our contract, not on a Tampa portal.",
         ],
         cost: [
             "The price gathers the measured area, your choice of concrete or pavers, removal, and the right-of-way apron. A city filing and a Manatee County filing are identified. Neither becomes a published price per square foot.",
@@ -186,7 +186,7 @@ export const drivewayEssays = {
         included: [
             "There is no City of Brandon to permit an apron. Brandon is unincorporated Hillsborough County, so the county sees the filing when the apron at the street is public right of way. We say that before we measure, so the schedule is not built around a city counter that does not exist.",
             "The drive itself is straightforward and physical. The old surface comes out. The base is compacted. Concrete or pavers go down, sloped away from the house. A replacement that keeps the old slab and only changes the look is not this scope. If that is all you want, the proposal will say so and will not pretend the base was rebuilt.",
-            "Subdivision drives here often run from a garage to a county-maintained edge or a public street. The length changes the area. It does not change the order of the work or the need to keep water off the garage. Brothers Remodelers, at 13542 N Florida Ave in Tampa, builds the job under CGC1542451.",
+            "Subdivision drives here often run from a garage to a county-maintained edge or a public street. The length changes the area. It does not change the order of the work or the need to keep water off the garage. Brothers Remodelers, at 1005 W Busch Blvd Ste 201D in Tampa, builds the job under CGC1542451.",
         ],
         steps: [
             { title: "County only", text: "The proposal names Hillsborough County as the permit authority. Brandon's unincorporated status is the reason. We do not draft a city application beside it." },
@@ -212,7 +212,7 @@ export const drivewayEssays = {
             { q: "What is rebuilt on the lot itself?", a: "We remove the old surface, compact the base, and place concrete or pavers sloped away from the house. The finish is your choice. The preparation is part of the scope." },
             { q: "Will this go through Tampa's Accela site?", a: "No. Accela at aca.tampagov.net and ePermitHub are City of Tampa tools. A Brandon apron is a Hillsborough County permit." },
             { q: "How is the price assembled?", a: "From the measured area, the material, the removal, and the apron. The result is a written proposal, not a rate per square foot." },
-            { q: "What warranty is on the contract?", a: "Two years of workmanship from Brothers Remodelers, CGC1542451, office at 13542 N Florida Ave, Tampa." },
+            { q: "What warranty is on the contract?", a: "Two years of workmanship from Brothers Remodelers, CGC1542451, office at 1005 W Busch Blvd Ste 201D, Tampa." },
         ],
     },
     riverview: {
@@ -237,7 +237,7 @@ export const drivewayEssays = {
         ],
         local: [
             "Sharing a county with Brandon does not make the drive identical. South of Brandon the houses are often newer, and the failure is still usually the base or the slope, not the age printed on a brochure. We measure the one in front of us.",
-            "The Tampa office at 13542 N Florida Ave does not pull this job into the City of Tampa. Accela and ePermitHub stay unused. License CGC1542451 covers the build. Hillsborough County covers the apron review.",
+            "The Tampa office at 1005 W Busch Blvd Ste 201D does not pull this job into the City of Tampa. Accela and ePermitHub stay unused. License CGC1542451 covers the build. Hillsborough County covers the apron review.",
         ],
         cost: [
             "Price follows area, the surface you select, the quantity of old pavement removed, and the right-of-way apron. A written proposal holds those figures. A flat rate per square foot does not, because the removal and the apron differ from house to house.",
@@ -273,7 +273,7 @@ export const drivewayEssays = {
         ],
         local: [
             "A short drive south feels like Tampa. The permit does not. Wesley Chapel aprons are Pasco County reviews. We will not send them through the City of Tampa's Accela site or ePermitHub, and we will not treat Hillsborough County as a convenience counter.",
-            "The office is at 13542 N Florida Ave in Tampa, and the license is CGC1542451. The two-year workmanship warranty is on our contract. The right-of-way approval is Pasco's. Both can be true without mixing the offices.",
+            "The office is at 1005 W Busch Blvd Ste 201D in Tampa, and the license is CGC1542451. The two-year workmanship warranty is on our contract. The right-of-way approval is Pasco's. Both can be true without mixing the offices.",
         ],
         cost: [
             "Length of the drive, concrete or pavers, removal, and the apron are the price. A community limit on color narrows the finish. It does not measure the base. We do not quote a price per square foot for Wesley Chapel.",
@@ -309,7 +309,7 @@ export const drivewayEssays = {
         ],
         local: [
             "Two neighboring drives can be a city apron and a county apron. Treating them as the same counter because both owners say Largo is how filings stall. We separate them at the visit. The water still has to leave each house.",
-            "Our Tampa office, 13542 N Florida Ave, is not a Pinellas permit counter, and Tampa's Accela and ePermitHub portals are not Largo's. CGC1542451 is the license. The review stays in the City of Largo or in Pinellas County.",
+            "Our Tampa office, 1005 W Busch Blvd Ste 201D, is not a Pinellas permit counter, and Tampa's Accela and ePermitHub portals are not Largo's. CGC1542451 is the license. The review stays in the City of Largo or in Pinellas County.",
         ],
         cost: [
             "Area, material, removal, and the permitted apron make the price. The difference between a city file and a Pinellas County file is written down. It is not turned into a price per square foot.",
@@ -330,7 +330,7 @@ export const drivewayEssays = {
         included: [
             "The ranch is unincorporated, and the county line decides the apron permit. One side is Manatee County. The other is Sarasota County. There is no city driveway counter to split the difference. We place your address on the correct side before we describe the public edge.",
             "The build does not split as neatly as the map, because the work is the same idea: remove the old surface, compact the base, install concrete or pavers, and slope water away from the house. If you have a written community rule about color or about widening, bring it. That rule is not the county permit.",
-            "The apron is often public right of way, so the permit is part of reaching the street. We file with the county that owns the parcel and we wait to open that edge. The office of Brothers Remodelers is 13542 N Florida Ave, Tampa. The license is CGC1542451. The warranty on workmanship is two years.",
+            "The apron is often public right of way, so the permit is part of reaching the street. We file with the county that owns the parcel and we wait to open that edge. The office of Brothers Remodelers is 1005 W Busch Blvd Ste 201D, Tampa. The license is CGC1542451. The warranty on workmanship is two years.",
         ],
         steps: [
             { title: "Stand on the right side", text: "We identify Manatee County or Sarasota County from the county line. The proposal uses that name. Lakewood Ranch is not written up as a city permit." },
@@ -345,7 +345,7 @@ export const drivewayEssays = {
         ],
         local: [
             "Owners talk about the ranch as a single place, which is fair until a permit is addressed. A Manatee parcel and a Sarasota parcel do not share a driveway counter. We will put the county in the proposal in words you can check against the address.",
-            "Nothing about our Tampa address, 13542 N Florida Ave, moves the review to Hillsborough or onto Accela and ePermitHub. Those tools are the City of Tampa's. CGC1542451 and the two-year workmanship warranty stay with the contract.",
+            "Nothing about our Tampa address, 1005 W Busch Blvd Ste 201D, moves the review to Hillsborough or onto Accela and ePermitHub. Those tools are the City of Tampa's. CGC1542451 and the two-year workmanship warranty stay with the contract.",
         ],
         cost: [
             "The written price is built from area, concrete or pavers, removal of the old surface, and the apron. The county is identified. A price per square foot is not part of the offer, and we will not improvise one.",

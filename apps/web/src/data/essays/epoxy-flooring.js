@@ -6,7 +6,7 @@ export const epoxyEssays = {
         included: [
             "The coating is the last thing that happens, and it is the thing people shop for first. We grind the concrete so the surface is open and clean, patch the cracks that would telegraph through a film, and only then apply the coating you already selected. Color and flake are your call. A slab we have not ground is not ready for either.",
             "Moisture inside the concrete can stop the coating after the grind looks perfect. We will say so and we will not lay a film over a wet slab to keep a date. That refusal is part of the work. A peeled floor six months later is a worse outcome than a delayed one.",
-            "A coating on the existing slab usually does not need a building permit of its own. When the floor is one room inside a larger remodel that does need a permit, the coating rides with that permit. It does not grow a second application. The office is at 13542 N Florida Ave, Tampa, license CGC1542451.",
+            "A coating on the existing slab usually does not need a building permit of its own. When the floor is one room inside a larger remodel that does need a permit, the coating rides with that permit. It does not grow a second application. The office is at 1005 W Busch Blvd Ste 201D, Tampa, license CGC1542451.",
         ],
         steps: [
             { title: "Look at the slab", text: "We read the concrete you want coated: cracks, patches already attempted, and any sign the slab is giving up moisture. The coating conversation waits on that reading." },
@@ -32,7 +32,7 @@ export const epoxyEssays = {
             { q: "What do you do to the concrete first?", a: "We grind it and patch the cracks. Then we apply the coating you selected. Moisture in the slab can stop us before that coating goes down." },
             { q: "Which office, if a remodel permit exists?", a: "City of Tampa Construction Services Center, through Accela at aca.tampagov.net and ePermitHub, for a city parcel. Carrollwood, Town 'n' Country, Westchase, and Lake Magdalene are Hillsborough County." },
             { q: "Will you coat a damp slab?", a: "No. Moisture in the slab can stop the coating. We would rather halt the finish than apply a film that the concrete will push off." },
-            { q: "What warranty is on the floor?", a: "Two years of workmanship from Brothers Remodelers, license CGC1542451, at 13542 N Florida Ave, Tampa." },
+            { q: "What warranty is on the floor?", a: "Two years of workmanship from Brothers Remodelers, license CGC1542451, at 1005 W Busch Blvd Ste 201D, Tampa." },
         ],
     },
     "st-petersburg": {
@@ -57,7 +57,7 @@ export const epoxyEssays = {
         ],
         local: [
             "Older slabs in the city often carry a coat of something already. Grinding is how we find out whether the crack pattern is honest. Moisture testing is how we find out whether a new film is even allowed to try. Both happen before the coating you picked is applied.",
-            "Brothers Remodelers is licensed as CGC1542451, with the office at 13542 N Florida Ave in Tampa. A St. Petersburg coating does not become a Tampa permit because of that address, and it does not become a city permit merely because the bay is nearby.",
+            "Brothers Remodelers is licensed as CGC1542451, with the office at 1005 W Busch Blvd Ste 201D in Tampa. A St. Petersburg coating does not become a Tampa permit because of that address, and it does not become a city permit merely because the bay is nearby.",
         ],
         cost: [
             "The written price follows the area, the crack repair, the coating you select, and the grind required to get past old paint or a failed film. If moisture stops the job, the coating line comes out of the scope. We do not keep a rate per square foot on the shelf.",
@@ -93,7 +93,7 @@ export const epoxyEssays = {
         ],
         local: [
             "Harbor lots and inland Clearwater blocks can share a garage coating and not share a flood question. The flood question shows up with a permitted remodel, from the address, when the department asks. The grind, the patch, and the moisture check show up either way.",
-            "Our office at 13542 N Florida Ave in Tampa does not turn a Clearwater floor into a Hillsborough permit. City of Clearwater holds a remodel file that includes the coating. A coating alone usually has no file. CGC1542451 is the license on both.",
+            "Our office at 1005 W Busch Blvd Ste 201D in Tampa does not turn a Clearwater floor into a Hillsborough permit. City of Clearwater holds a remodel file that includes the coating. A coating alone usually has no file. CGC1542451 is the license on both.",
         ],
         cost: [
             "Square footage matters, and so do crack repair, the coating you pick, and a grind heavy enough to remove what is already on the concrete. Moisture that stops the coating removes that finish from the price. None of this is quoted per square foot in advance.",
@@ -129,7 +129,7 @@ export const epoxyEssays = {
         ],
         local: [
             "The local error is assuming the city wants a permit for every garage floor, or assuming the county does. Neither is the usual rule for a coating on a slab that is staying. The rule that does travel is moisture. A wet slab in the city and a wet slab in the county both stop the coating.",
-            "Brothers Remodelers works from 13542 N Florida Ave, Tampa. That office files a Sarasota remodel with Sarasota's city or county, not with Tampa's Accela or ePermitHub. The two-year workmanship warranty is on the coating we were allowed to apply.",
+            "Brothers Remodelers works from 1005 W Busch Blvd Ste 201D, Tampa. That office files a Sarasota remodel with Sarasota's city or county, not with Tampa's Accela or ePermitHub. The two-year workmanship warranty is on the coating we were allowed to apply.",
         ],
         cost: [
             "Area, crack patching, the coating selected, and the grind are the price. A moisture stop removes the coating from the scope rather than adding a mystery line. We do not quote Sarasota floors at a flat rate per square foot.",
@@ -165,7 +165,7 @@ export const epoxyEssays = {
         ],
         local: [
             "The Bradenton name covers city lots and county lots. For a coating alone the difference barely matters, because there is usually no permit to place. For a coating inside a remodel the difference is the whole filing. We sort it before we describe the floor as included.",
-            "The company office remains 13542 N Florida Ave, Tampa. The Bradenton paper, when paper exists, stays with the city or with Manatee County. CGC1542451 is the license. Tampa's Accela and ePermitHub are not the path.",
+            "The company office remains 1005 W Busch Blvd Ste 201D, Tampa. The Bradenton paper, when paper exists, stays with the city or with Manatee County. CGC1542451 is the license. Tampa's Accela and ePermitHub are not the path.",
         ],
         cost: [
             "What you pay follows area, how many cracks get patched, the coating you select, and the grind. Moisture that stops the film takes the coating out of the proposal. We will not publish a price per square foot and then discover the slab.",
@@ -201,7 +201,7 @@ export const epoxyEssays = {
         ],
         local: [
             "The useful Brandon fact is negative and clear: no city hall, no Tampa portal, no separate coating permit in the usual case. What remains is the slab. Grinding and patching are how the coating you want gets a chance, and moisture is how that chance is withdrawn.",
-            "Brothers Remodelers keeps an office at 13542 N Florida Ave. The license is CGC1542451. Neither fact relocates a Brandon remodel to the City of Tampa. The two-year workmanship warranty covers the coating we were able to apply.",
+            "Brothers Remodelers keeps an office at 1005 W Busch Blvd Ste 201D. The license is CGC1542451. Neither fact relocates a Brandon remodel to the City of Tampa. The two-year workmanship warranty covers the coating we were able to apply.",
         ],
         cost: [
             "Area, crack repair, grind, and the coating you select build the written price. A moisture stop deletes the coating line. It does not become a made-up credit. We do not quote Brandon floors by the square foot before we see the slab.",
@@ -237,7 +237,7 @@ export const epoxyEssays = {
         ],
         local: [
             "Riverview and Brandon share the county and the coating rule. South of Brandon is not a different chemistry. What changes from house to house is the crack map and the moisture. We price and we prepare the slab we measured, not a model-home floor.",
-            "Brothers Remodelers, CGC1542451, is at 13542 N Florida Ave in Tampa. The Riverview coating remains a county matter only when a remodel makes it one. The two-year workmanship warranty does not depend on a permit existing.",
+            "Brothers Remodelers, CGC1542451, is at 1005 W Busch Blvd Ste 201D in Tampa. The Riverview coating remains a county matter only when a remodel makes it one. The two-year workmanship warranty does not depend on a permit existing.",
         ],
         cost: [
             "The price is the area, the grind, the crack patching, and the coating you select. Moisture that stops the film removes the coating from what you are buying. We will not smooth that into a rate per square foot offered before the visit.",
@@ -273,7 +273,7 @@ export const epoxyEssays = {
         ],
         local: [
             "The drive toward Tampa tempts people to talk about Hillsborough permits. Wesley Chapel is Pasco. A coating that needs no permit needs no county either. A coating inside a remodel needs Pasco County, not the City of Tampa and not Accela or ePermitHub.",
-            "The office at 13542 N Florida Ave is where Brothers Remodelers is based. CGC1542451 is the license that warrants the workmanship for two years. Geography of the office is not the geography of the permit.",
+            "The office at 1005 W Busch Blvd Ste 201D is where Brothers Remodelers is based. CGC1542451 is the license that warrants the workmanship for two years. Geography of the office is not the geography of the permit.",
         ],
         cost: [
             "Area, the coating you select, crack patching, and the grind set the written number. Moisture that ends the coating changes the scope in the open. We do not offer a Wesley Chapel price per square foot from a photo of the floor.",
@@ -309,7 +309,7 @@ export const epoxyEssays = {
         ],
         local: [
             "Two coatings a few streets apart can be a city remodel and a county remodel, or they can be two floors with no permit at all. We will not average them into one counter. The parcel decides the office, and only when an office is actually required.",
-            "Brothers Remodelers holds CGC1542451 at 13542 N Florida Ave, Tampa. Tampa portals are not how a Largo floor is filed. The two-year workmanship warranty follows the coating, city parcel or county parcel.",
+            "Brothers Remodelers holds CGC1542451 at 1005 W Busch Blvd Ste 201D, Tampa. Tampa portals are not how a Largo floor is filed. The two-year workmanship warranty follows the coating, city parcel or county parcel.",
         ],
         cost: [
             "You are paying for area, grinding, crack repair, and the coating you chose. A moisture failure removes the coating from the price rather than hiding inside it. The rates in the table are the market, not a standing Largo quote.",
@@ -330,7 +330,7 @@ export const epoxyEssays = {
         included: [
             "The ranch is unincorporated, split by a county line. Manatee County is one side. Sarasota County is the other. Neither side is a city. A coating on the existing slab usually needs no building permit on either side. The county matters when the coating is inside a larger remodel, because then it rides with that county's permit.",
             "Bring a written community rule if the finish is something your documents actually govern. An interior coating often is not. The rule would still not measure moisture. We grind the concrete, patch the cracks, and apply the coating you select only when the slab will accept it.",
-            "The proposal names the county only when a remodel gives us a county to name. Otherwise it says the coating stands without a building permit. Workmanship on the installed coating is warranted for two years. The license is CGC1542451. The office is 13542 N Florida Ave, Tampa.",
+            "The proposal names the county only when a remodel gives us a county to name. Otherwise it says the coating stands without a building permit. Workmanship on the installed coating is warranted for two years. The license is CGC1542451. The office is 1005 W Busch Blvd Ste 201D, Tampa.",
         ],
         steps: [
             { title: "Line, then silence", text: "We place the address in Manatee County or Sarasota County. If the coating is alone, the proposal says a permit is usually not required. If a remodel is open, the floor rides with that county." },
@@ -345,7 +345,7 @@ export const epoxyEssays = {
         ],
         local: [
             "Calling the whole ranch one place is fine for directions and wrong for a remodel permit. We will name Manatee or Sarasota in the proposal when a permit exists. When the work is only the coating, we will say so, and we will not pick a county for sport.",
-            "Tampa's Accela site and ePermitHub are not involved. Our address, 13542 N Florida Ave, explains where Brothers Remodelers is. CGC1542451 explains the license. The two-year workmanship warranty explains the coating. The county line explains the remodel, if there is one.",
+            "Tampa's Accela site and ePermitHub are not involved. Our address, 1005 W Busch Blvd Ste 201D, explains where Brothers Remodelers is. CGC1542451 explains the license. The two-year workmanship warranty explains the coating. The county line explains the remodel, if there is one.",
         ],
         cost: [
             "Area, grind, patches, and the coating you select are the price. The county line does not add a rate. Moisture that stops the film changes the scope before you are billed for a coating we refused to apply. The rates in the table are the market, not a quote for the ranch.",
