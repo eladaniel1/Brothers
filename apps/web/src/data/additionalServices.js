@@ -631,7 +631,7 @@ const additionalServicesRaw = [
             ['Hardcoat vs. EIFS', 'Traditional hardcoat stucco is breathable; synthetic EIFS systems can trap water if not detailed correctly. Knowing which is on your home drives the right repair.'],
         ],
         faqs: [
-            ['Do I need a permit for stucco work in Florida?', 'Full stucco installation typically requires a permit; small repairs usually do not. We confirm what applies to your project and file where required.'],
+            ['Do I need a permit for stucco work in Florida?', 'Full stucco installation typically requires a permit; small repairs usually do not, and stucco work under $7,500 may be exempt on request under a 2026 state law. We confirm what applies to your project and file where required.'],
             ['Why does stucco crack in Florida?', 'Stucco moves with temperature and humidity. Without proper control joints and the right mix, that movement shows up as cracks. Small cracks should be sealed before they let water behind the wall.'],
             ['What is a weep screed?', 'A weep screed is a metal trim at the bottom of a stucco wall that lets water trapped behind the stucco drain out. It is one of the most important details in a Florida stucco wall.'],
             ['Can you match the color and texture of my existing stucco?', 'We color-match repairs to the existing finish as closely as possible. A perfect match is not always possible on an older wall, and we set expectations at the estimate.'],

@@ -209,7 +209,7 @@ export const serviceEnhancements = {
     },
     stucco: {
         timeline: 'A written schedule after the wall is seen. Each new coat has to cure before the next.',
-        permitTypes: 'Permit typically required for full installation; small repairs usually do not need one.',
+        permitTypes: 'Permit typically required for full installation; small repairs usually do not, and stucco work under $7,500 may be exempt on request under a 2026 state law need one.',
         costDrivers: 'Square footage and height, stucco system, repair vs. resurfacing, moisture barrier, finish.',
         costFactors: [
             ['Square footage and wall height', 'Cost scales with the area of wall covered and the height of the work. Taller walls require lifts or scaffolding, which adds labor and equipment.'],
@@ -217,7 +217,7 @@ export const serviceEnhancements = {
             ['Repair vs. full resurfacing', 'Targeted crack repair and color matching cost a fraction of a full resurface. We tell you honestly when a repair is enough and when the wall needs resurfacing.'],
             ['Moisture barrier and flashing', 'A proper moisture barrier behind the stucco, with weep screeds at the bottom and flashing at openings, lets water drain out. This detailing is what prevents most stucco failure and is part of the assembly.'],
             ['Color and texture matching', 'Matching a new finish or repair to an existing wall is labor-intensive and not always perfect on an older wall. We set expectations at the estimate.'],
-            ['Permits and inspections', 'Full stucco installation typically requires a permit; small repairs usually do not, and that department’s fee is a line in the proposal.'],
+            ['Permits and inspections', 'Full stucco installation typically requires a permit; small repairs usually do not, and stucco work under $7,500 may be exempt on request under a 2026 state law, and that department’s fee is a line in the proposal.'],
         ],
         whyIcon: Droplets,
         whyTitle: 'Moisture-managed',

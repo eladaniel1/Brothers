@@ -8,13 +8,14 @@ import { company } from '@/data/site';
 import { BUSINESS_IMAGE, ORGANIZATION_ID } from '@/data/schema';
 
 const DATE_PUBLISHED = '2026-10-28';
-const DATE_MODIFIED = '2026-11-29';
+const DATE_MODIFIED = '2027-01-01';
 
 const ORG_URL = 'https://brothersremodelers.com/';
 const GUIDE_URL = 'https://brothersremodelers.com/guides/remodeling-permits-tampa-bay-sarasota/';
 
 const toc = [
     { id: 'which-remodels-need-a-permit', label: 'Which remodels need a permit' },
+    { id: 'small-jobs-under-7500', label: 'Small jobs under $7,500' },
     { id: 'how-to-tell-if-your-home-is-inside-city-limits', label: 'How to tell if your home is inside city limits' },
     { id: 'city-or-county-by-area', label: 'City or county, by area' },
     { id: 'the-notice-of-commencement', label: 'The Notice of Commencement' },
@@ -154,7 +155,7 @@ const RemodelingPermitsGuidePage = () => (
                 <div className="guide-top">
                     <div>
                         <p className="lead">{intro}</p>
-                        <p className="t-label mt-4">Last reviewed October 2026</p>
+                        <p className="t-label mt-4">Last reviewed January 2027</p>
                     </div>
                     <nav className="guide-toc" aria-label="Table of contents">
                         <p className="t-label">On this page</p>
@@ -178,7 +179,22 @@ const RemodelingPermitsGuidePage = () => (
                         <ul className="mt-4 space-y-3">
                             {needPermit.map((item) => <Bullet key={item}>{item}</Bullet>)}
                         </ul>
-                        <p className="t-body mt-4">Work that often doesn&apos;t need a permit includes painting, most flooring, and replacing cabinets or countertops without moving plumbing or electrical. Rules vary by city and county, so check before you start.</p>
+                        <p className="t-body mt-4">Work that often doesn&apos;t need a permit includes painting, most flooring, and replacing cabinets or countertops without moving plumbing or electrical. Rules vary by city and county, so check before you start. For one room in detail, see{' '}
+                            <Link to="/guides/bathroom-remodel-permit-florida/" className="link">which bathroom jobs need a permit</Link>.</p>
+                    </div>
+                </section>
+
+                <section id="small-jobs-under-7500" className="scroll-mt-28">
+                    <h2 className="t-h2">Small jobs under $7,500</h2>
+                    <div className="cols">
+                        <p className="t-body mt-4">
+                            Since July 1, 2026, Florida law lets a single-family homeowner ask for a permit exemption on work valued under $7,500. It does not cover electrical, plumbing, structural, mechanical or gas work, or any property in a flood hazard area. You send a written request with the contract before the work starts.
+                        </p>
+                        <p className="t-body mt-4">
+                            Departments read it differently. Hillsborough County says window replacement may qualify, and Sarasota County says it does not. Our guide to the{' '}
+                            <Link to="/guides/florida-7500-permit-exemption/" className="link">$7,500 permit exemption</Link>
+                            {' '}compares them.
+                        </p>
                     </div>
                 </section>
 

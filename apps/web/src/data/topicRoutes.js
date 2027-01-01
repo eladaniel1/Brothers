@@ -81,6 +81,8 @@ export const topicRoutes = [
     '/guides/my-safe-florida-home-grant',
     '/guides/wind-mitigation-inspection-florida',
     '/guides/hurricane-proof-house-florida',
+    '/guides/florida-7500-permit-exemption',
+    '/guides/bathroom-remodel-permit-florida',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -149,6 +151,8 @@ export const topicIndex = [
     { group: 'Guides', label: 'My Safe Florida Home grant', to: '/guides/my-safe-florida-home-grant/', blurb: 'Who qualifies for up to $10,000, the income limits, and the steps in order.' },
     { group: 'Guides', label: 'Wind mitigation inspection', to: '/guides/wind-mitigation-inspection-florida/', blurb: 'What the 2026 state form checks, what a visit costs, and who can sign it.' },
     { group: 'Guides', label: 'Hurricane-resistant house', to: '/guides/hurricane-proof-house-florida/', blurb: 'The order FEMA puts storm upgrades in, and what the openings cost.' },
+    { group: 'Guides', label: 'Bathroom remodel permits', to: '/guides/bathroom-remodel-permit-florida/', blurb: 'Which bathroom jobs need a permit, and how the city and county lists differ.' },
+    { group: 'Guides', label: '$7,500 permit exemption', to: '/guides/florida-7500-permit-exemption/', blurb: 'The 2026 law on small jobs: what it covers, what it leaves out, and how to ask.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -188,6 +192,7 @@ export const hubLinks = {
     bathroom: {
         heading: 'Bathroom projects',
         links: [
+            link('Does a bathroom remodel need a permit?', '/guides/bathroom-remodel-permit-florida/'),
             link('Walk-in shower cost', '/guides/walk-in-shower-cost-florida/'),
             link('Cost to add a bathroom', '/guides/cost-to-add-a-bathroom-florida/'),
             link('Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'),
@@ -221,6 +226,7 @@ export const hubLinks = {
     windows: {
         heading: 'Window pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
             link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
             link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
@@ -290,6 +296,7 @@ export const hubLinks = {
     stucco: {
         heading: 'Stucco pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
             link('Stucco repair cost', '/guides/stucco-repair-cost-florida/'),
             link('Stucco in Tampa', '/services/stucco/tampa/'),
             link('Stucco repair in Bradenton', '/services/stucco/bradenton/'),
@@ -322,6 +329,7 @@ export const hubLinks = {
     'garage-doors': {
         heading: 'Garage door pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
             link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
             link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('Garage door replacement cost', '/guides/garage-door-replacement-cost-florida/'),
@@ -355,6 +363,7 @@ export const hubLinks = {
     doors: {
         heading: 'Door pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
             link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
             link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),

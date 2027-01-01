@@ -140,7 +140,7 @@ const tradeServicesRaw = [
             ['Salt air corrosion', 'Near the coast, galvanized hardware and corrosion-resistant springs and rollers last longer.'],
         ],
         faqs: [
-            ['Do I need a permit to replace a garage door in Florida?', 'Yes, garage door replacement generally needs a permit, because the door must meet the wind load for your location. We file it.'],
+            ['Do I need a permit to replace a garage door in Florida?', 'Usually, because the door must meet the wind load for your location. Since July 2026, some counties can exempt a door that costs less than $7,500 in total, if you ask first and the house is not in a flood hazard area. We check with your department and file what it asks for.'],
             ['What is a wind-rated garage door?', 'A door tested to withstand a specific wind pressure. The rating your home needs depends on your wind zone, exposure and the size of the opening.'],
             ['Do I need an impact-rated garage door?', 'In wind-borne debris regions, openings must be impact-rated or protected. We confirm what applies to your address.'],
             ['Can you repair a broken spring?', 'Yes. Torsion springs are under high tension and should be replaced by a technician. We replace springs in pairs so the door stays balanced.'],

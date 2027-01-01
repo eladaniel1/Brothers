@@ -164,7 +164,7 @@ const localTradesAll = [
         phrase: 'garage door',
         timeline: 'Most garage door replacements take one day once the door arrives.',
         costDrivers: 'Door size, wind and impact rating, insulation, opener and reinforcement.',
-        permit: 'Garage door replacement generally needs a permit for wind-load compliance.',
+        permit: 'Garage door replacement usually needs a permit for wind-load compliance. A 2026 state law lets some jobs under $7,500 be exempted on request.',
         stormTie: 'Garage doors are one of the most common failure points in a hurricane, and a wind-rated replacement keeps wind pressure out of the house in the next storm.',
         answer: (c) => `Brothers Remodelers replaces and repairs garage doors and openers in ${c.name}, ${c.county}. Replacement doors are matched to the design wind pressure for your address, permitted with ${c.permitOffice}, and installed with the bracing and track the wind rating depends on.`,
         notes: (c) => [
@@ -177,7 +177,7 @@ const localTradesAll = [
                 : ['Springs and safety', 'Torsion springs are under high tension and should be replaced by a technician, in pairs, so the door stays balanced.'],
         ],
         faqs: (c) => [
-            [`Do I need a permit to replace a garage door in ${c.name}?`, `Generally yes, because the door must meet the wind load for your location. We file with ${c.permitOffice}.`],
+            [`Do I need a permit to replace a garage door in ${c.name}?`, `Usually, because the door must meet the wind load for your location. A 2026 state law lets some jobs under $7,500 be exempted on request, outside flood hazard areas. We confirm it with ${c.permitOffice} and file what is needed.`],
             ['Do I need an impact-rated garage door?', 'In wind-borne debris regions, openings must be impact-rated or protected. We confirm what applies to your address.'],
             ['Can you repair a broken spring?', 'Yes. We replace torsion springs in pairs and rebalance the door.'],
             ['How long does replacement take?', 'Most single garage door replacements are done in one day once the door arrives.'],
@@ -213,7 +213,7 @@ const localTradesAll = [
         phrase: 'impact window',
         timeline: 'Most homes are installed in a few days once custom windows arrive; lead times vary by manufacturer.',
         costDrivers: 'Number and size of openings, impact rating, frame material, glass type and opening repairs.',
-        permit: 'Window replacement requires a permit and inspection.',
+        permit: 'Window replacement usually requires a permit and inspection. Some counties can exempt a job under $7,500 on request.',
         stormTie: 'Impact windows protect every opening from wind-borne debris without putting up shutters, which many homeowners decided they wanted after the 2024 season.',
         answer: (c) => `Brothers Remodelers replaces windows with impact-rated and energy-efficient units in ${c.name}, ${c.county}, installed to Florida wind code and energy requirements. We measure every opening, confirm the design pressure for your address, permit the job with ${c.permitOffice} and pass inspection.`,
         notes: (c) => [

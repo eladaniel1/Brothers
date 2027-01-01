@@ -187,7 +187,7 @@ export const hubTradeCopy = {
     },
     'garage-doors': {
         permit: [
-            'A garage door replacement generally needs a permit because the door is the largest opening in the wall. Florida Statutes § 553.79 covers that alteration. In a wind-borne debris region the door needs a Florida product approval for the design pressure at the address, or another approved protection the code allows for that opening. These five counties are outside the high-velocity hurricane zone. The inspector checks the approved door, the track as installed, and the wind rating that was filed. Brothers Remodelers files the permit under CGC1542451.',
+            'A garage door replacement generally needs a permit because the door is the largest opening in the wall. Florida Statutes § 553.79 covers that alteration. Since July 2026 the same law lets a department exempt some single-family work under $7,500 on written request, outside flood hazard areas, and departments differ on whether a door qualifies. In a wind-borne debris region the door needs a Florida product approval for the design pressure at the address, or another approved protection the code allows for that opening. These five counties are outside the high-velocity hurricane zone. The inspector checks the approved door, the track as installed, and the wind rating that was filed. Brothers Remodelers files the permit under CGC1542451.',
             'The City of Sarasota reviews a door inside the city. Unincorporated Sarasota County reviews one outside it. A spring repair on an existing approved door is not the same filing as a new door, and we confirm that with the department before we order. The two-year workmanship warranty covers the installation.',
         ],
         pay: [

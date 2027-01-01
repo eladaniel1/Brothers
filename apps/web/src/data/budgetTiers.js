@@ -42,6 +42,8 @@ const byPath = {
     '/guides/my-safe-florida-home-grant/': mid,
     '/guides/wind-mitigation-inspection-florida/': mid,
     '/guides/hurricane-proof-house-florida/': mid,
+    '/guides/florida-7500-permit-exemption/': small,
+    '/guides/bathroom-remodel-permit-florida/': mid,
     '/guides/inground-pool-cost-florida/': major,
     '/services/accessory-dwelling-units/in-law-suites/': major,
     '/services/kitchen-remodeling/cabinet-installation/': mid,

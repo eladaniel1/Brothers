@@ -67,6 +67,8 @@ import { secondStoryCostPage } from './batch11/secondStory.js';
 import { loadBearingWallPage } from './batch12/loadBearingWall.js';
 import { safeHomeGrantPage } from './batch12/safeHomeGrant.js';
 import { hurricaneProofPage } from './batch13/hurricaneProof.js';
+import { bathroomPermitPage } from './batch14/bathroomPermit.js';
+import { permitExemptionPage } from './batch14/permitExemption.js';
 import { windMitigationPage } from './batch13/windMitigation.js';
 
 const mergeDepth = (...maps) => {
@@ -99,7 +101,7 @@ const withDepth = (page) => {
     };
 };
 
-const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, cabinetPage, enclosurePage, paintingSarasotaPage, sliderPage, wholeHomeTampaPage, drywallTampaPage, refacingSarasotaPage, gcTampaPage, concreteTampaPage, concreteSarasotaPage, drywallBrandonPage, stuccoBradentonPage, stuccoSarasotaPage, wholeHomeLwrPage, wholeHomeClearwaterPage, doorsSarasotaPage, floridaRoomPage, sewerPage, sunroomCostPage, additionCostPage, tubShowerCostPage, poolCageCostPage, garageConversionCostPage, addBathroomCostPage, paverPatioCostPage, walkInShowerCostPage, cabinetRefacingCostPage, pergolaCostPage, stuccoRepairCostPage, aduCostPage, outdoorKitchenCostPage, secondStoryCostPage, poolResurfacingCostPage, loadBearingWallPage, safeHomeGrantPage, windMitigationPage, hurricaneProofPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
+const pages = [...servicePages, lvpPage, tilePage, paverPage, shutterPage, curblessPage, showerDoorPage, countertopPage, inLawPage, bathtubPage, ...cityPages, ...guidePages, tanklessPage, waterHeaterPage, windowsCostPage, garageCostPage, foundationCostPage, poolCostPage, generatorCostPage, drivewayCostPage, epoxyCostPage, acCostPage, walkInTubCostPage, cabinetPage, enclosurePage, paintingSarasotaPage, sliderPage, wholeHomeTampaPage, drywallTampaPage, refacingSarasotaPage, gcTampaPage, concreteTampaPage, concreteSarasotaPage, drywallBrandonPage, stuccoBradentonPage, stuccoSarasotaPage, wholeHomeLwrPage, wholeHomeClearwaterPage, doorsSarasotaPage, floridaRoomPage, sewerPage, sunroomCostPage, additionCostPage, tubShowerCostPage, poolCageCostPage, garageConversionCostPage, addBathroomCostPage, paverPatioCostPage, walkInShowerCostPage, cabinetRefacingCostPage, pergolaCostPage, stuccoRepairCostPage, aduCostPage, outdoorKitchenCostPage, secondStoryCostPage, poolResurfacingCostPage, loadBearingWallPage, safeHomeGrantPage, windMitigationPage, hurricaneProofPage, bathroomPermitPage, permitExemptionPage, ...localPages, ...localPagesB, ...localPagesC].map(withDepth);
 
 const normalize = (pathname) => {
     const path = (pathname || '/').split('?')[0].split('#')[0];
