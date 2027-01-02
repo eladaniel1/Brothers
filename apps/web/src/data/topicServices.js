@@ -407,6 +407,7 @@ export const servicePages = [
             { label: 'Hurricane impact window installation', to: '/services/windows/impact-windows/' },
             { label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/' },
             { label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/' },
+            { label: 'Sunrooms in Tampa', to: '/services/sunrooms-lanais/tampa/' },
             { label: 'Sunroom addition cost', to: '/guides/sunroom-lanai-addition-cost-florida/' },
         ],
     },

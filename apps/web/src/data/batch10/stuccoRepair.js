@@ -56,7 +56,7 @@ export const stuccoRepairCostPage = {
                         ],
                     },
                 },
-                { p: ['To see whether a crack is growing, mark both ends with a pencil, write the date and check it each month. If it widens, or if doors start to stick, read our ', { t: 'foundation repair cost guide', to: '/guides/foundation-repair-cost-florida/' }, ' before you spend money on stucco.'] },
+                { p: ['To see whether a crack is growing, mark both ends with a pencil, write the date and check it each month. If it widens, or if doors start to stick, read our ', { t: 'foundation repair cost guide', to: '/guides/foundation-repair-cost-florida/' }, ' before you spend money on stucco. Our guide to ', { t: 'stucco cracks', to: '/guides/stucco-cracks-florida/' }, ' gives the repair for each width.'] },
             ],
         },
         {
@@ -99,6 +99,7 @@ export const stuccoRepairCostPage = {
         notOurPrice,
     ],
     related: [
+        { label: 'Stucco cracks: when to worry', to: '/guides/stucco-cracks-florida/' },
         { label: 'Stucco', to: '/services/stucco/' },
         { label: 'Stucco in Tampa', to: '/services/stucco/tampa/' },
         { label: 'Stucco repair in Sarasota', to: '/services/stucco/sarasota/' },

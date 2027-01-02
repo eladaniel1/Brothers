@@ -525,3 +525,17 @@ export const stormUpgradePrices = section({
     note: 'The garage door prices are not for a wind-rated door. The rating your address needs can add to them.',
     sources: [SRC.angiImpact, SRC.angiGarageDoor],
 });
+
+export const sunroomTampaPrices = section({
+    h2: 'What sunrooms cost in Tampa',
+    intro: 'These are published Tampa ranges from one renovation guide. They are not a Brothers Remodelers quote.',
+    caption: 'Published Tampa prices for sunrooms and screened lanais',
+    columns: ['Project', 'Published Tampa price'],
+    rows: [
+        ['Screened lanai, about 200 square feet', '$15,000 to $40,000'],
+        ['Three-season sunroom', '$40,000 to $80,000'],
+        ['Fully enclosed Florida room', '$100 to $200 per square foot'],
+    ],
+    note: 'Our sunroom cost guide compares these with national figures and explains what moves the price.',
+    sources: [SRC.blockAdditions],
+});

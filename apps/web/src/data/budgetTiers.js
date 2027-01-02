@@ -44,6 +44,8 @@ const byPath = {
     '/guides/hurricane-proof-house-florida/': mid,
     '/guides/florida-7500-permit-exemption/': small,
     '/guides/bathroom-remodel-permit-florida/': mid,
+    '/guides/stucco-cracks-florida/': small,
+    '/services/sunrooms-lanais/tampa/': major,
     '/guides/inground-pool-cost-florida/': major,
     '/services/accessory-dwelling-units/in-law-suites/': major,
     '/services/kitchen-remodeling/cabinet-installation/': mid,

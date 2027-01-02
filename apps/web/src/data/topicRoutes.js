@@ -83,6 +83,8 @@ export const topicRoutes = [
     '/guides/hurricane-proof-house-florida',
     '/guides/florida-7500-permit-exemption',
     '/guides/bathroom-remodel-permit-florida',
+    '/guides/stucco-cracks-florida',
+    '/services/sunrooms-lanais/tampa',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -153,6 +155,7 @@ export const topicIndex = [
     { group: 'Guides', label: 'Hurricane-resistant house', to: '/guides/hurricane-proof-house-florida/', blurb: 'The order FEMA puts storm upgrades in, and what the openings cost.' },
     { group: 'Guides', label: 'Bathroom remodel permits', to: '/guides/bathroom-remodel-permit-florida/', blurb: 'Which bathroom jobs need a permit, and how the city and county lists differ.' },
     { group: 'Guides', label: '$7,500 permit exemption', to: '/guides/florida-7500-permit-exemption/', blurb: 'The 2026 law on small jobs: what it covers, what it leaves out, and how to ask.' },
+    { group: 'Guides', label: 'Stucco cracks', to: '/guides/stucco-cracks-florida/', blurb: 'How to measure a crack, what its shape means, and the repair for each width.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -165,6 +168,7 @@ export const topicIndex = [
     { group: 'Cities', label: 'Concrete contractors in Sarasota', to: '/services/concrete-foundations/sarasota/', blurb: 'High-water-table slabs, lanai pours, and pool decks. City or county permits.' },
     { group: 'Cities', label: 'Drywall repair in Brandon', to: '/services/drywall/brandon/', blurb: 'Brandon, Valrico, and Riverview. County permits, moisture-resistant board, texture match.' },
     { group: 'Cities', label: 'Stucco repair in Bradenton', to: '/services/stucco/bradenton/', blurb: 'Three-coat on block, hairline versus structural cracks, city or Manatee County.' },
+    { group: 'Cities', label: 'Sunrooms in Tampa', to: '/services/sunrooms-lanais/tampa/', blurb: 'Sunroom categories, city and county permit papers, setbacks and flood zones.' },
     { group: 'Cities', label: 'Stucco repair in Sarasota', to: '/services/stucco/sarasota/', blurb: 'Salt-air spalling, bands, parapets, and association color match.' },
     { group: 'Cities', label: 'Home remodeling in Lakewood Ranch', to: '/services/whole-home-remodeling/lakewood-ranch/', blurb: 'Manatee or Sarasota County permit, plus HOA and CDD review, in one sequence.' },
     { group: 'Cities', label: 'Home remodeling in Clearwater', to: '/services/whole-home-remodeling/clearwater/', blurb: 'Coastal ranches and split-levels, wind-borne debris, and the FEMA 50 percent rule.' },
@@ -210,6 +214,7 @@ export const hubLinks = {
     additions: {
         heading: 'Addition pages',
         links: [
+            link('Sunrooms in Tampa', '/services/sunrooms-lanais/tampa/'),
             link('Is the wall load-bearing?', '/guides/load-bearing-wall/'),
             link('Second-story addition cost', '/guides/second-story-addition-cost-florida/'),
             link('ADU cost', '/guides/adu-cost-florida/'),
@@ -296,6 +301,7 @@ export const hubLinks = {
     stucco: {
         heading: 'Stucco pages',
         links: [
+            link('Stucco cracks: when to worry', '/guides/stucco-cracks-florida/'),
             link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
             link('Stucco repair cost', '/guides/stucco-repair-cost-florida/'),
             link('Stucco in Tampa', '/services/stucco/tampa/'),
@@ -387,6 +393,7 @@ export const hubLinks = {
     'sunrooms-lanais': {
         heading: 'Sunroom and lanai pages',
         links: [
+            link('Sunrooms in Tampa', '/services/sunrooms-lanais/tampa/'),
             link('Pergola cost', '/guides/pergola-cost-florida/'),
             link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
             link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),

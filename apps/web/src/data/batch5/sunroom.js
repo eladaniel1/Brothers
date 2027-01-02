@@ -96,6 +96,7 @@ export const sunroomCostPage = {
         { q: 'Are these Brothers Remodelers prices?', a: 'No. They are published market prices with the source beside each one. Your price is the written proposal after we see the house.' },
     ],
     related: [
+        { label: 'Sunrooms in Tampa', to: '/services/sunrooms-lanais/tampa/' },
         { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
         { label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/' },
         { label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/' },
