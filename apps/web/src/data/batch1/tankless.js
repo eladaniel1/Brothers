@@ -22,7 +22,7 @@ export const tanklessPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Tankless Water Heater Cost in Florida: Installed Prices for Tampa Bay & Sarasota',
-    metaTitle: 'Tankless Water Heater Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Tankless Water Heater Cost in Tampa Bay & Sarasota',
     metaDescription: 'Tankless water heater cost: published prices average $2,527 installed nationally. See what gas lines, panels and permits add in Tampa Bay and Sarasota.',
     serviceType: 'Tankless water heater installation',
     serviceName: 'Plumbing',

@@ -1,3 +1,4 @@
+import { acPrices } from '../marketPrices.js';
 import {
     ACCA_J,
     CFR_SEER,
@@ -48,7 +49,7 @@ export const acCostPage = {
     date: DATE,
     h1: 'AC Replacement Cost in Florida: Tampa Bay & Sarasota Pricing by Tonnage & SEER2',
     metaTitle: 'AC Replacement Cost in Tampa Bay & Sarasota | Brothers Remodelers',
-    metaDescription: 'AC replacement cost drivers in Tampa Bay and Sarasota: Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.',
+    metaDescription: 'AC replacement in Tampa averages $5,552 in published prices, with projects from $4,100 to $7,003. Compare central, heat pump and duct costs, SEER2 and rebates.',
     serviceType: 'Air conditioner replacement',
     serviceName: 'HVAC',
     defaultCity: 'Hillsborough County',
@@ -60,18 +61,20 @@ export const acCostPage = {
         { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
         { label: 'AC replacement cost' },
     ],
-    hero: 'A pricing guide for replacing a central air conditioner or a heat pump in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Tonnage and SEER2 are the labels. They are not a price list.',
+    hero: 'A pricing guide for replacing a central air conditioner or a heat pump in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Start with the published prices, then see what moves them.',
     byline,
-    bylineNote: 'This page does not publish a price per ton. The written proposal is the price. Mechanical work is performed by a licensed HVAC specialty trade partner, coordinated under CGC1542451. Brothers Remodelers does not claim that mechanical license.',
+    bylineNote: 'The prices below are published market figures, not our quote. Mechanical work is performed by a licensed HVAC specialty trade partner, coordinated under CGC1542451. Brothers Remodelers does not claim that mechanical license.',
     answerHeading: 'How much does AC replacement cost in Tampa Bay and Sarasota?',
-    answer: 'The price is the line-item proposal after a load calculation and a look at the ducts, not a rate per ton pulled off a nameplate. Florida is in the Department of Energy’s hot-humid Southeast region. A DOE FAQ issued October 5, 2022, says split-system air conditioners installed on or after January 1, 2023, in that region have to meet a higher SEER2 than the national manufacture minimum, and that SEER2 is not the old SEER number with a new name. The same FAQ’s nationwide table lists split-system heat pumps manufactured on or after that date at 14.3 SEER2 and 7.5 HSPF2. What moves a Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota replacement is the matched equipment, a coil that can live in salt air when the lot is coastal, duct leakage and a drain pan, a permit, and whether Tampa Electric or Duke Energy Florida will actually rebate that account. A licensed HVAC specialty trade partner does the mechanical work. Brothers Remodelers coordinates it under CGC1542451. The workmanship warranty on the work we coordinate is two years.',
+    answer: 'AC replacement in Tampa averages $5,552 in published prices, with projects from $4,100 to $7,003. A second guide lists $4,500 to $9,500 for a central system and $5,000 to $12,500 for a heat pump. These are market prices, not a Brothers Remodelers quote. Florida is in the Department of Energy’s hot-humid Southeast region. A DOE FAQ issued October 5, 2022, says split-system air conditioners installed on or after January 1, 2023, in that region have to meet a higher SEER2 than the national manufacture minimum, and that SEER2 is not the old SEER number with a new name. The same FAQ’s nationwide table lists split-system heat pumps manufactured on or after that date at 14.3 SEER2 and 7.5 HSPF2. What moves a Tampa, St. Petersburg, Clearwater, Largo, Brandon, Riverview, Wesley Chapel, Bradenton, Lakewood Ranch, or Sarasota replacement is the matched equipment, a coil that can live in salt air when the lot is coastal, duct leakage and a drain pan, a permit, and whether Tampa Electric or Duke Energy Florida will actually rebate that account. A licensed HVAC specialty trade partner does the mechanical work. Brothers Remodelers coordinates it under CGC1542451. The workmanship warranty on the work we coordinate is two years.',
     stats: [
+        { num: '$5,552', label: 'Published Tampa average for AC replacement, all system types' },
+        { num: '$5,000–$12,500', label: 'Published Tampa range for an air-source heat pump, installed' },
         { num: '14.3', label: 'Southeast SEER2 for a split air conditioner under 45,000 Btu/h, installed since 2023' },
         { num: '13.8', label: 'Southeast SEER2 when that split air conditioner is 45,000 Btu/h or larger' },
-        { num: '7.5', label: 'HSPF2 on the DOE nationwide minimum for a split heat pump manufactured since 2023' },
-        { num: 'Written bid', label: 'The only local price. This page does not invent a dollar per ton' },
-    ],
+                    ],
+    updated: '2026-12-29',
     sections: [
+        acPrices,
         {
             h2: 'SEER2 in the Southeast is an installation rule for split air conditioners',
             blocks: [
@@ -145,7 +148,7 @@ export const acCostPage = {
     quoteText: 'Tell us the city and whether the outdoor unit is a heat pump or straight cool. A licensed HVAC specialty trade partner sizes the load, looks at the ducts, and the proposal names the AHRI match, the duct scope, and the permit.',
     cta: 'Request an HVAC estimate',
     faqs: [
-        { q: 'How much does it cost to replace an AC in Tampa Bay?', a: 'The local price is the written proposal after the load and the ducts are seen. Equipment match, a coastal coil when the lot needs one, duct repair or replacement, the pad and the drain pan, the permit, and the electrical circuit are the lines. We do not publish a dollar per ton. A rebate from Tampa Electric or Duke Energy Florida is not subtracted until that utility accepts it.' },
+        { q: 'How much does it cost to replace an AC in Tampa Bay?', a: 'AC replacement in Tampa averages $5,552 in Angi’s guide, with projects from $4,100 to $7,003. HomeGuide lists $4,500 to $9,500 for a central system and $5,000 to $12,500 for a heat pump. Those are market figures, not our quote. Equipment match, a coastal coil, duct work, the pad and the drain pan, the permit, and the electrical circuit move the price. A rebate from Tampa Electric or Duke Energy Florida is not subtracted until that utility accepts it.' },
         { q: 'What SEER2 is required in Florida?', a: 'Florida is in the Department of Energy’s Southeast region. For a split-system air conditioner installed on or after January 1, 2023, the CFR table posted by the Florida Building Commission lists 14.3 SEER2 under 45,000 Btu per hour and 13.8 SEER2 at or above that. The October 5, 2022 DOE FAQ says SEER2 is not the old SEER scale. A split heat pump manufactured on or after that date is on the FAQ’s nationwide line of 14.3 SEER2 and 7.5 HSPF2. Higher ratings are a choice, not the floor.' },
         { q: 'Is 14.3 SEER2 the same as 14.3 SEER?', a: 'No. The DOE FAQ says the new ratings are not directly comparable to the old ones, and compliance is judged on the SEER2, HSPF2, or EER2 test. A brochure that converts an old SEER sticker into SEER2 by subtracting a round number is not the rating. The AHRI certificate for the matched indoor and outdoor pair is the rating we put on the proposal.' },
         { q: 'Do I replace the air handler with the condenser?', a: 'The rating is a combination. A new outdoor unit on an old coil can miss the SEER2 the combination was certified at, and Duke Energy Florida’s rebate page says the condensing unit and the air handler are changed together for that rebate. Tampa’s inspection list looks at the air handler, the secondary pan, and the ducts, not only the box outside. The proposal says whether the indoor unit stays. “Condenser only” is a different scope, and we name it when it is actually allowed.' },

@@ -23,9 +23,9 @@ export const gcTampaPage = {
     serviceName: 'General Contracting',
     defaultCity: 'Hillsborough County',
     image: '/images/service-general-contracting.webp',
-    imageAlt: 'A remodeling project coordinated from drawings through closeout',
+    imageAlt: 'Two workers in hard hats on a concrete deck with steel reinforcement',
     photo: '/images/whole-home.webp',
-    photoAlt: 'An interior after a coordinated whole-house renovation',
+    photoAlt: 'Shingle-sided house with a wraparound porch',
     crumbs: [
         { label: 'General contracting', to: '/services/general-contracting' },
         { label: 'Tampa' },

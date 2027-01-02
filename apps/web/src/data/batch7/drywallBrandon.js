@@ -19,7 +19,7 @@ export const drywallBrandonPage = {
     serviceName: 'Drywall',
     defaultCity: 'Hillsborough County',
     image: '/images/service-drywall.webp',
-    imageAlt: 'An interior wall opened for drywall repair',
+    imageAlt: 'Pink insulation being fitted between wall studs before drywall',
     photo: '/images/hero-great-room.webp',
     photoAlt: 'A finished living room after drywall and paint',
     crumbs: [

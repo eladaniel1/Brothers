@@ -112,6 +112,7 @@ export const enclosurePage = {
         { q: 'What should two cage bids both list?', a: 'Frame or re-screen, beam and gutter sizes, mesh, fastener type, footing or anchor detail, and whether HOA drawings are included.' },
     ],
     related: [
+        { label: 'Pool cage cost', to: '/guides/pool-cage-cost-florida/' },
         { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
         { label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/' },
         { label: 'Pools', to: '/services/pools/' },

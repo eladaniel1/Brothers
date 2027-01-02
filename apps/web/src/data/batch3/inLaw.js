@@ -1,3 +1,4 @@
+import { SARASOTA_ZONING_FAQ } from '../batch11/sources.js';
 import { ACCESS, BRADENTON, CLEARWATER, DATE, DBPR, FBC, FEMA_MSC, HILLS, HILLS_ZONING, LARGO, MANATEE, PASCO, PINELLAS, PINELLAS_ADU, PINELLAS_AFF, S163, S553, S553_79, S713, SARASOTA_2019, SARASOTA_CITY, SARASOTA_CO, SARASOTA_HOUSING, STPETE, TAMPA, TAMPA_ADU, TAMPA_ADU_GUIDE, TAMPA_ADU_NEWS, byline } from './sources.js';
 const sources = [{
   href: S163,
@@ -20,6 +21,9 @@ const sources = [{
 }, {
   href: SARASOTA_HOUSING,
   label: 'Sarasota County, affordable housing and ADU ordinance summary'
+}, {
+  href: SARASOTA_ZONING_FAQ,
+  label: 'Sarasota County, zoning FAQ (updated February 3, 2026)'
 }, {
   href: SARASOTA_2019,
   label: 'Sarasota County Ordinance 2019-024, section 124-76'
@@ -74,13 +78,13 @@ export const inLawPage = {
   kind: 'service',
   date: DATE,
   h1: 'In-Law Suites in Tampa Bay & Sarasota: Attached, Detached & Garage Conversions',
-  metaTitle: 'In-Law Suites & Guest Suites in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'In-Law Suites & Guest Suites in Tampa Bay & Sarasota',
   metaDescription: 'In-law suites in Tampa Bay and Sarasota: attached or detached, kitchen rules, and aging-in-place layouts. Zoning is read before we draw.',
   serviceType: 'In-law suite',
   serviceName: 'Accessory Dwelling Units',
   defaultCity: 'Hillsborough County',
-  image: '/images/service-adu.webp',
-  imageAlt: 'Small stucco cottage beside a larger house, the scale of a detached suite',
+  image: '/images/palm-cottage.webp',
+  imageAlt: 'Small stucco cottage under a palm, the scale of a detached suite',
   photo: '/images/palm-cottage.webp',
   photoAlt: 'A small stucco cottage under a palm on a Florida lot',
   crumbs: [{
@@ -105,7 +109,7 @@ export const inLawPage = {
     label: 'Pinellas cap, or 750 in the coastal storm or flood areas the affidavit names'
   }, {
     num: '750 sq ft',
-    label: 'Sarasota County limit the housing page states for RE and RSF'
+    label: 'Sarasota County limit in RE and RSF zoning'
   }, {
     num: '2 years',
     label: 'Workmanship warranty under CGC1542451'
@@ -255,7 +259,7 @@ export const inLawPage = {
     a: "In the unincorporated county, the September 9, 2024 update says an ADU needs a separate entrance, sleeping quarters, a bathroom, and a full kitchen."
   }, {
     q: 'How big can an ADU be in Sarasota County?',
-    a: "The county housing page says Ordinance 2025-13 set the limit at 750 square feet in the RE and RSF districts, and it points to earlier ordinances for OUE, OUR, and the original allowance."
+    a: "The county’s zoning FAQ, updated February 3, 2026, says an ADU cannot exceed 750 square feet in the RE and RSF districts. It also says ADUs are not allowed on the barrier islands or in cluster subdivisions."
   }, {
     q: 'Does Hillsborough County allow a second kitchen?',
     a: "It depends on the zoning district. The county’s zoning counseling page points you to the Land Development Code and the map, not to one countywide square-foot cap."

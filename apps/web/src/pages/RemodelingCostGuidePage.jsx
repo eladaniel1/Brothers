@@ -114,7 +114,7 @@ const Numbered = ({ items }) => (
 const RemodelingCostGuidePage = () => (
     <SiteLayout>
         <Helmet>
-            <title>What Affects Remodeling Costs in Tampa Bay &amp; Sarasota | Brothers Remodelers</title>
+            <title>What Affects Remodeling Costs in Tampa Bay &amp; Sarasota</title>
             <meta name="description" content="Scope, block walls, slab plumbing, wind code, flood zones and hidden damage all shape what a Florida remodel costs. Here's what drives the price and how to compare bids." />
             <link rel="canonical" href={GUIDE_URL} />
             <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
@@ -122,7 +122,7 @@ const RemodelingCostGuidePage = () => (
             <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         </Helmet>
         <Seo
-            title="What Affects Remodeling Costs in Tampa Bay & Sarasota | Brothers Remodelers"
+            title="What Affects Remodeling Costs in Tampa Bay & Sarasota"
             description="Scope, block walls, slab plumbing, wind code, flood zones and hidden damage all shape what a Florida remodel costs. Here's what drives the price and how to compare bids."
             url={GUIDE_URL}
             siteName={company.name}

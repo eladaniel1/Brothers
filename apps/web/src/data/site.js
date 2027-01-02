@@ -121,7 +121,7 @@ const coreServices = [
         title: 'Commercial Build-Outs',
         summary: 'Office, shop, and light tenant interiors in Tampa Bay and Sarasota, permitted with the city or county that has the address.',
         image: '/images/service-commercial.webp',
-        metaTitle: 'Commercial Build-Outs in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Commercial Build-Outs in Tampa Bay & Sarasota',
         metaDescription: 'Office, shop, and tenant build-outs in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Permitted under the Florida Building Code, with licensed electrical and air-conditioning partners.',
         intro: 'Commercial tenants are paying rent from day one. We plan build-outs around landlord rules, long-lead equipment and inspection sequencing so you open on the date you advertised.',
         scope: [
@@ -140,8 +140,8 @@ const coreServices = [
         slug: 'concrete-foundations',
         title: 'Concrete & Foundations',
         summary: 'Footings and structural slabs in Tampa Bay and Sarasota, inspected before the pour under the Florida Building Code.',
-        image: '/images/service-concrete.webp',
-        metaTitle: 'Concrete and Foundations in Tampa Bay & Sarasota | Brothers Remodelers',
+        image: '/images/concrete-footing.webp',
+        metaTitle: 'Concrete and Foundations in Tampa Bay & Sarasota',
         metaDescription: 'Footings and structural slabs in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Reinforcement is inspected before the pour. Driveways have their own page.',
         intro: 'Concrete is unforgiving, so we document it: mix designs, slump and cylinder tests, rebar inspection photos and cure logs for every structural pour.',
         scope: [
@@ -206,22 +206,6 @@ export const areas = [
         neighborhoods: ['Bradenton', 'Lakewood Ranch', 'Palmetto', 'Parrish', 'Ellenton', 'Bradenton Beach', 'Holmes Beach', 'Anna Maria', 'Cortez', 'Myakka City'],
         notes: 'Manatee County mixes 1950s-era Bradenton housing with rapid growth in Parrish and Lakewood Ranch. We tailor assemblies for coastal exposure on Anna Maria Island and inland humidity alike.',
     },
-];
-
-export const projects = [
-    { title: 'Tampa Whole-Home Renovation', place: 'Hillsborough, FL', scope: 'Full remodel, kitchen, three baths', value: '$742,000', image: brownstoneImage },
-    { title: 'Sarasota Kitchen & Baths', place: 'Sarasota, FL', scope: 'Kitchen, two baths, millwork', value: '$268,000', image: kitchenImage },
-    { title: 'Bradenton Office Build-Out', place: 'Manatee, FL', scope: '6,400 sq ft tenant improvement', value: '$1.1M', image: officeImage },
-    { title: 'Wesley Chapel Foundation & Driveway', place: 'Pasco, FL', scope: 'Footings, drainage, slab, driveway', value: '$186,000', image: concreteImage },
-    { title: 'St. Petersburg Second-Story Addition', place: 'Pinellas, FL', scope: 'Second-story addition, new mechanicals', value: '$524,000', image: heroImage },
-    { title: 'Venice Kitchen & Lanai Conversion', place: 'Sarasota, FL', scope: 'Kitchen remodel, lanai enclosure', value: '$213,000', image: kitchenImage },
-];
-
-export const testimonials = [
-    { quote: 'They gave us a schedule in week one and hit it within four days on a 19-week whole-home renovation. The site was swept every evening.', name: 'Dana R.', role: 'Homeowner, Tampa' },
-    { quote: 'Our lease clock was running. Brothers Remodelers worked nights, cleared inspections, and we opened the showroom on the advertised date.', name: 'Marcus H.', role: 'Retail Operations Director, St. Petersburg' },
-    { quote: 'The foundation work was documented better than anything my engineer had seen from a contractor this size.', name: 'Elena V.', role: 'Homeowner, Wesley Chapel' },
-    { quote: 'Change orders were priced before the work happened, in writing. That alone made them worth it.', name: 'Priya S.', role: 'Homeowner, Bradenton' },
 ];
 
 export const processSteps = [

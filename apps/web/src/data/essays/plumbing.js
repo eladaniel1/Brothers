@@ -6,7 +6,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Tampa by Brothers Remodelers, CGC1542451. City Accela permits, or Hillsborough County outside the limits.',
         answer:
-            'Brothers Remodelers does plumbing in Tampa under license CGC1542451, from the office at 1005 W Busch Blvd Ste 201D. Inside the city limits we file with the Construction Services Center. A Tampa mailing address in Carrollwood, Town \'n\' Country, Westchase, or Lake Magdalene is a Hillsborough County permit. Workmanship is covered for two years.',
+            "Brothers Remodelers handles plumbing for remodels and repairs in Tampa, including moved fixtures, new supply and drain lines, and water heaters. A licensed plumbing contractor does the pipe work. City homes are permitted by Tampa’s Construction Services Center. Carrollwood, Town 'n' Country, Westchase and Lake Magdalene are permitted by Hillsborough County. Workmanship is warranted for two years.",
         included: [
             'A Tampa plumbing visit starts with the fixture you want to change and the slab or the wall that hides the pipe. We mark the shower, the tub, the vanity, and the water heater as they sit. You say which of those stay. A fixture that stays on its drain is a trim change. A fixture that leaves that drain is a new run, and the proposal says which one you are buying.',
             'Supply lines, drain lines, and a water-heater move are written as separate lines when the house needs them. An allowance covers a faucet, a valve, or a heater you have not picked. The allowance is a number you can see. It is not a blank we fill in after the wall is open.',
@@ -72,7 +72,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in St. Petersburg by Brothers Remodelers. City of St. Petersburg permits, license CGC1542451, two-year workmanship warranty.',
         answer:
-            'Plumbing in St. Petersburg is filed with the City of St. Petersburg when the pipes actually change. Brothers Remodelers, CGC1542451, writes that scope after a visit and carries a two-year workmanship warranty. A faucet that stays in its hole is a different job from a water heater or a shower that has to be replumbed.',
+            "Brothers Remodelers handles plumbing in St. Petersburg, from a water heater to a shower that needs new pipes. A licensed plumbing contractor does the pipe work. The City of St. Petersburg requires a permit when the piping changes. Replacing a faucet in the same spot is a much smaller job, and we price it that way.",
         included: [
             'We start at the water heater and the fixtures it feeds. If the heater stays and only a valve or a supply stops is failing, that is a repair. If the heater moves, or the vent and the pan have to be rebuilt, the proposal describes that relocation before the old unit comes out.',
             'Drain work is separate from the heater. A tub that stays on its trap is trim. A tub that becomes a shower in a new footprint takes a new trap arm, and we say so. Venting is checked when the fixture moves, because a pretty shower with a bad vent is not a finished bath.',
@@ -138,7 +138,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Clearwater by Brothers Remodelers. City of Clearwater permits inside the limits. License CGC1542451.',
         answer:
-            'Clearwater plumbing that changes a drain or a supply is filed with the City of Clearwater. Brothers Remodelers writes the scope under CGC1542451 after we see the kitchen or the bath, and the workmanship warranty is two years. A faucet that never leaves its hole is not described as a remodel.',
+            "Brothers Remodelers handles plumbing in Clearwater, mostly for kitchens and bathrooms where a drain or a supply line has to move. A licensed plumbing contractor does the pipe work, and the City of Clearwater issues the permit. We see the room before we write the price. Workmanship is warranted for two years.",
         included: [
             'The Clearwater kitchens we are usually asked about are sink moves. We measure from the existing drain to the new bowl, including a dishwasher that has to follow the sink. If the sink stays, the job is a faucet, a disposal, and the condition of the stops. If the sink moves, the supply and the trap are new work and they are drawn.',
             'A bath on the same visit is kept separate on the proposal. A shower valve in the same wall is one line. A valve that moves to a different wall is another, because the opening and the inspection change.',
@@ -204,7 +204,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Sarasota by Brothers Remodelers. City of Sarasota inside the limits, Sarasota County outside. CGC1542451.',
         answer:
-            'Sarasota plumbing starts by naming the reviewer. Inside the city limits, Brothers Remodelers files with the City of Sarasota. Outside them, a Sarasota address is Sarasota County. The license is CGC1542451. Workmanship is warranted for two years. The pipes are drawn only after that desk is known.',
+            "Brothers Remodelers handles plumbing in Sarasota for kitchens, bathrooms and repairs. A licensed plumbing contractor does the pipe work. The City of Sarasota permits homes inside the city limits, and Sarasota County permits homes outside them, even with a Sarasota mailing address. Workmanship is warranted for two years.",
         included: [
             'We treat a primary bath as its own drawing. The shower, the tub, the toilet, and the vanity are marked stay or move. Waterproofing is noted where the wall will be opened. Plumbing and the bath finish are not mashed into one lump, because the inspector is looking at the pipes, not the tile sample.',
             'A kitchen sink on the same project is a second sheet if it moves. Leaving it on the existing drain keeps it a trim item. Adding an ice line or a pot-filler is new supply, and it is written that way.',
@@ -270,7 +270,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Bradenton by Brothers Remodelers. City of Bradenton or Manatee County, by the address. CGC1542451.',
         answer:
-            'Bradenton plumbing is a city permit only inside the city limits. Outside them, Brothers Remodelers files with Manatee County even if the mail still says Bradenton. The license is CGC1542451. Workmanship coverage is two years. We write the piping scope after the visit, not from a photograph.',
+            "Brothers Remodelers handles plumbing in Bradenton, including new bathrooms, moved sinks and replaced pipes. A licensed plumbing contractor does the pipe work. The permit comes from the City of Bradenton, or from Manatee County if your home is outside the city limits. We price the piping after a visit, not from a photo.",
         included: [
             'A laundry move is the Bradenton example we write carefully. A washer that stays on its standpipe is a machine swap. A laundry that moves across the house is a new drain, a new vent, and new supplies, and those three are on the drawing. The dryer vent is noted if the new spot needs it, so the plumber\'s page and the rest of the remodel do not argue later.',
             'Bath fixtures on the same job are listed one by one. A toilet that stays is not described as a relocation. A vanity that slides three feet is a relocation. The words match the pipe.',
@@ -336,7 +336,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Brandon by Brothers Remodelers. Unincorporated Hillsborough County permits. License CGC1542451.',
         answer:
-            'Brandon has no city building department. Plumbing permits go to Hillsborough County, and Brothers Remodelers files them under CGC1542451. The workmanship warranty is two years. We still look at the house before we price a slab leak, a shower move, or a simple valve.',
+            "Brothers Remodelers handles plumbing in Brandon, from a leaking valve to a slab leak or a moved shower. A licensed plumbing contractor does the pipe work. Hillsborough County issues the permit when one is needed. We look at the house before we price it, and our workmanship is warranted for two years.",
         included: [
             'A slab leak and a full repipe are not the same Brandon scope, and the proposal will not blur them. A leak repair is the access, the failed section, and the patch. A repipe is a drawn system. If you ask for the repair, you get the repair, with a note if the rest of the line looks close to the same age.',
             'Shower and tub changes are listed beside that, not inside it. A drain that stays is trim. A drain that moves is a cut, a trap, and an inspection. Combining them hides the number you should be comparing.',
@@ -402,7 +402,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Riverview by Brothers Remodelers. Hillsborough County permits only. License CGC1542451.',
         answer:
-            'Riverview plumbing is a Hillsborough County permit, because the community is unincorporated. Brothers Remodelers files that county work under CGC1542451 and warrants the workmanship for two years. We are often asked to add a bath or move a kitchen sink, and the drawing says which pipes are new.',
+            "Brothers Remodelers handles plumbing in Riverview, such as adding a bathroom or moving a kitchen sink. A licensed plumbing contractor does the pipe work. Our drawing shows which pipes are new, and Hillsborough County permits and inspects them. Workmanship is warranted for two years.",
         included: [
             'An added bathroom is the Riverview scope we spell out fixture by fixture. The new toilet, lavatory, and shower each need a drain, a vent, and a supply. Those are not implied by the words "add a bath." They are drawn, and the proposal can be compared with anyone else\'s drawing.',
             'If the project is only a kitchen faucet and a disposal on the existing sink, we keep it that small. Expanding it into a repipe because we are already there is not the contract.',
@@ -436,7 +436,7 @@ export const plumbingEssays = {
             'South Hillsborough inspections are on our schedule once the permit is in. You are not asked to chase them. The Tampa office at 1005 W Busch Blvd Ste 201D is where the Riverview set is drawn, and the county still owns the review.',
         ],
         cost: [
-            'A new bath costs according to the number of fixtures, the length of the drains, and the tie-in. A faucet on an existing sink does not. Fixture grade is the other lever. No dollar figure is printed on this page.',
+            'A new bath costs according to the number of fixtures, the length of the drains, and the tie-in. A faucet on an existing sink does not. Fixture grade is the other lever. Our own price comes after the visit.',
             'If the existing stack cannot accept the new bath, the revision is priced before we pretend the first drawing still works. The workmanship warranty remains two years.',
         ],
         faqs: [
@@ -468,7 +468,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Wesley Chapel by Brothers Remodelers. Pasco County permits. License CGC1542451. Two-year workmanship warranty.',
         answer:
-            'Wesley Chapel is unincorporated Pasco County, so plumbing permits are Pasco County permits. Brothers Remodelers files them under CGC1542451 after a visit, with a two-year workmanship warranty. Replacing a tank in the same spot is not written up as a replumb.',
+            "Brothers Remodelers handles plumbing in Wesley Chapel, including water heaters, showers and new bathrooms. A licensed plumbing contractor does the pipe work. Pasco County issues the permit. If your water heater goes back in the same spot, we price it as that and not as a repipe. Workmanship is warranted for two years.",
         included: [
             'Water heaters are the Wesley Chapel conversation we keep precise. A tank replaced on the same stands, with the same flue or the same electric feed, is a replacement. A tankless unit in a new location, with a new vent or a new gas line or a new circuit, is a different scope and a different permit. The proposal picks one.',
             'The bath or kitchen that brought us there is still itemized. We do not let the heater swallow the fixture list. You should be able to delete the heater and still understand the rest.',
@@ -502,7 +502,7 @@ export const plumbingEssays = {
             'A heater decision made from a catalog photo is how the vent gets forgotten. We look at the closet, the attic path, and the panel before we specify tankless. Pasco County will ask about those same items if the diagram changed, so they belong in the proposal either way.',
         ],
         cost: [
-            'Same-spot replacement and a relocated tankless unit are different prices because the vent, the fuel, and the pad change. Fixture work elsewhere on the job is extra, not hidden in the heater. No rate card is published here.',
+            'Same-spot replacement and a relocated tankless unit are different prices because the vent, the fuel, and the pad change. Fixture work elsewhere on the job is extra, not hidden in the heater. We do not work from a flat rate card.',
             'If the closet cannot take the unit you wanted, we reprice the location before we order. Workmanship is covered for two years.',
         ],
         faqs: [
@@ -534,7 +534,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Largo by Brothers Remodelers. City of Largo inside the limits, Pinellas County outside. CGC1542451.',
         answer:
-            'Inside Largo, Brothers Remodelers files plumbing with the City of Largo. Outside the limits, a Largo address is Pinellas County. The license is CGC1542451, and the workmanship warranty is two years. A tub that becomes a shower is drawn before the old tub comes out.',
+            "Brothers Remodelers handles plumbing in Largo, including tub-to-shower changes, moved sinks and replaced pipes. A licensed plumbing contractor does the pipe work. The City of Largo issues the permit inside the city limits, and Pinellas County does outside them. We draw the new layout before the old tub comes out.",
         included: [
             'A tub-to-shower conversion is the Largo job we refuse to describe vaguely. If the drain and the valve stay, the work is a surround and a valve trim. If either moves, it is new piping, a new waterproofing limit, and an inspection. The proposal says which, with the opening sized.',
             'The shower head height and the curb or the curbless entry are noted because they change the valve and the floor. They are not left for the tile setter to invent.',
@@ -568,7 +568,7 @@ export const plumbingEssays = {
             'Once that is settled, the conversion is a normal sequence: protect the room, open what the drawing opens, pass inspection, then build the surround. Largo\'s desk, city or county, does not change the order. It changes who is invited to the rough.',
         ],
         cost: [
-            'Keeping the drain is cheaper than moving it, and keeping the valve is cheaper than opening a new wall. Those two choices dominate the price, ahead of the finish. No price list is offered here.',
+            'Keeping the drain is cheaper than moving it, and keeping the valve is cheaper than opening a new wall. Those two choices dominate the price, ahead of the finish. Our own price comes after the visit.',
             'Tile and glass can be allowances. A rotten subfloor under the tub is not an allowance. It is priced when found. Workmanship warranty: two years.',
         ],
         faqs: [
@@ -600,7 +600,7 @@ export const plumbingEssays = {
         description:
             'Plumbing in Lakewood Ranch by Brothers Remodelers. Manatee or Sarasota County, by the address. CGC1542451.',
         answer:
-            'Lakewood Ranch plumbing is not a city permit. The house is in Manatee County or Sarasota County, and Brothers Remodelers files with that county under CGC1542451. Workmanship is covered for two years. We draw the fixtures before we name the desk, then we file only the pipes that move.',
+            "Brothers Remodelers handles plumbing in Lakewood Ranch for kitchens, bathrooms and repairs. A licensed plumbing contractor does the pipe work. Manatee County or Sarasota County issues the permit, depending on your address, and it covers only the pipes that change. Workmanship is warranted for two years.",
         included: [
             'A primary bath package is listed fixture by fixture. Shower, tub if it remains, toilet, and both lavatories if there are two. Each drain is marked stay or move. A freestanding tub that needs a new floor drain is new piping, not a furniture delivery.',
             'The linen closet and the heater, if they are in the bath zone, are mentioned only so we do not block a cleanout or a pan drain. They become contract work if you add them.',

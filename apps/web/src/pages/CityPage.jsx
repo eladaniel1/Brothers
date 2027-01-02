@@ -133,7 +133,7 @@ const CityPage = () => {
 
             {/* Local homeowner information */}
             <Section width="wide" className="border-t border-neutral-200">
-                <h2 className="t-h2">What a {city.name} Homeowner Should Know Before Starting</h2>
+                <h2 className="t-h2">What {city.name} Homeowners Should Know Before Starting</h2>
                 <p className="t-body mt-4">
                     A successful remodel is decided before demolition starts. These are the eight things we tell every
                     homeowner to work through — with us or with any contractor.
@@ -182,7 +182,7 @@ const CityPage = () => {
             </Section>
 
             <LocalTradeLinks areaUrl={`/areas-we-serve/${countySlug}/${citySlug}`} />
-            <CtaBand heading={`Planning a ${city.name} remodeling project?`} text="Send us your scope and we will come out, measure, and return a line-item proposal within five business days." />
+            <CtaBand heading={`Planning a remodeling project in ${city.name}?`} text="Send us your scope and we will come out, measure, and return a line-item proposal within five business days." />
         </SiteLayout>
     );
 };

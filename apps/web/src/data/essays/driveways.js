@@ -53,7 +53,7 @@ export const drivewayEssays = {
         permits: [
             "The City of St. Petersburg reviews the apron when it occupies public right of way. That is the usual reason a driveway that reaches the street needs a permit in this city. Removal, the compacted base, and the new concrete or pavers are described in the same proposal so the build matches the filing.",
             "This is coastal Pinellas. If the department requires flood or wind information because of the address, both come from that address. We leave zone labels and wind speeds out of the proposal. The driveway scope stays the surface, the base, the slope, and the apron.",
-            "A driveway application received through December 30, 2026 is reviewed on the 8th Edition (2023) of the Florida Building Code. The edition became effective December 31, 2023. It remains the review book until the 9th Edition is effective on December 31, 2026.",
+            "A driveway application received through December 30, 2026 is reviewed on the 8th Edition (2023) of the Florida Building Code. The edition became effective December 31, 2023. The 9th Edition is effective from December 31, 2026.",
         ],
         local: [
             "Many city drives meet a sidewalk and a curb the owner does not control. That meeting is the apron. Replacing the slabs by the house and leaving a broken public edge unfinished is why the permit and the demolition are scheduled together.",
@@ -125,7 +125,7 @@ export const drivewayEssays = {
         permits: [
             "Two departments divide Sarasota driveway aprons. The City of Sarasota permits an address inside the city limits. Sarasota County permits the rest of the area people still call Sarasota. The apron is often public right of way, which is the reason the permit is in the job.",
             "The private pavement is specified with the filing: old surface removed, base compacted, concrete or pavers, water away from the house. Coastal lots add flood and wind only when the department requires them, taken from the address, with no zone name and no wind speed written by us.",
-            "City and county stay on one code book. A driveway application through December 30, 2026 is reviewed as the Florida Building Code, 8th Edition (2023), effective December 31, 2023. The 9th Edition does not become effective until December 31, 2026.",
+            "City and county stay on one code book. A driveway application through December 30, 2026 is reviewed as the Florida Building Code, 8th Edition (2023), effective December 31, 2023. The 9th Edition is effective from December 31, 2026.",
         ],
         local: [
             "The mistake we see is a homeowner who files the city because the electric bill says Sarasota, then learns the apron is a county edge. We would rather lose an hour on the parcel than lose the schedule in the wrong queue. The drive still has to shed water.",
@@ -175,7 +175,7 @@ export const drivewayEssays = {
             { q: "Is the permit the city's or the county's?", a: "The City of Bradenton inside the limits. Manatee County if the address is unincorporated. The apron is often public right of way and needs the matching permit." },
             { q: "How do you keep water off the house?", a: "By removing the old surface, compacting the base, and setting concrete or pavers to slope away from the house. The old pitch is not copied if it runs the wrong way." },
             { q: "When is the apron broken out?", a: "After the permit for that public edge is filed. We do not open the right of way while the application is still unaddressed." },
-            { q: "What building code edition applies?", a: "The 8th Edition (2023), effective December 31, 2023, for an application through December 30, 2026. The 9th Edition is not effective until December 31, 2026." },
+            { q: "What building code edition applies?", a: "The 8th Edition (2023), effective December 31, 2023, for an application through December 30, 2026. The 9th Edition is effective from December 31, 2026." },
             { q: "What warranty comes with the drive?", a: "Two years on workmanship, Brothers Remodelers, license CGC1542451." },
         ],
     },
@@ -204,7 +204,7 @@ export const drivewayEssays = {
             "The work still happens at your house: removal, compaction, a surface you chose, and a slope that protects the garage. License CGC1542451 and a two-year workmanship warranty are the company terms, not a change of jurisdiction.",
         ],
         cost: [
-            "Area, concrete versus pavers, how much old pavement leaves the site, and the apron in the right of way make the written price. We measure those. We do not publish a Brandon price per square foot.",
+            "Area, concrete versus pavers, how much old pavement leaves the site, and the apron in the right of way make the written price. We measure those. Our price is a written total, not a rate per square foot.",
             "The proposal lists the Hillsborough County path and a two-year workmanship warranty. Compare that document. A front-width times a guessed depth is not a base, and it is not an apron.",
         ],
         faqs: [
@@ -240,7 +240,7 @@ export const drivewayEssays = {
             "The Tampa office at 1005 W Busch Blvd Ste 201D does not pull this job into the City of Tampa. Accela and ePermitHub stay unused. License CGC1542451 covers the build. Hillsborough County covers the apron review.",
         ],
         cost: [
-            "Price follows area, the surface you select, the quantity of old pavement removed, and the right-of-way apron. A written proposal holds those figures. A price per square foot does not, because we will not invent one.",
+            "Price follows area, the surface you select, the quantity of old pavement removed, and the right-of-way apron. A written proposal holds those figures. A flat rate per square foot does not, because the removal and the apron differ from house to house.",
             "Look for the county permit and the two-year workmanship warranty on that page. Those are part of what you are buying, along with a drive that leaves water off the house.",
         ],
         faqs: [

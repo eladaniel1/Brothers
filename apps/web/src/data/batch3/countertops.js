@@ -38,7 +38,7 @@ export const countertopPage = {
   kind: 'service',
   date: DATE,
   h1: 'Countertop Installation in Tampa Bay & Sarasota: Quartz, Granite & More',
-  metaTitle: 'Countertop Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Countertop Installation in Tampa Bay & Sarasota',
   metaDescription: 'Quartz, granite, quartzite, and porcelain countertops in Tampa Bay and Sarasota. Templating, overhangs, and cutouts. The bid is written.',
   serviceType: 'Countertop installation',
   serviceName: 'Kitchen Remodeling',

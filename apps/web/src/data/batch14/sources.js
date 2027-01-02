@@ -1,0 +1,11 @@
+export const CHECKED = '2027-01-01';
+export const S553_79_2026 = 'https://www.flsenate.gov/Laws/Statutes/2026/553.79';
+export const HB803_SUMMARY = 'https://flsenate.gov/Committees/BillSummaries/2026/html/803';
+export const PINELLAS_7500 = 'https://pinellas.gov/permit-exemptions-for-work-under-7500/';
+export const SARASOTA_7500 = 'https://www.scgov.net/home/showpublisheddocument/75747/639173673081830000';
+export const TAMPA_TRADE = 'https://www.tampa.gov/sites/default/files/document/2026/trade-permit-limitations-by-discipline-accessible.pdf';
+export const TAMPA_HOWDOI = 'https://www.tampa.gov/construction-services/how-do-i';
+export const TAMPA_ALTERATION = 'https://www.tampa.gov/sites/default/files/document/2024/permit_application_guide_residential_alteration.pdf';
+export const PINELLAS_PAN = 'https://pinellas.gov/wp-content/uploads/2026/08/Offline-Reports-PLUMBING-Shower-Pan-Replacement.pdf';
+export const PINELLAS_RESIDENTIAL = 'https://pinellas.gov/residential-permits/';
+export const SARASOTA_CITY_LIST = 'https://www.sarasotafl.gov/files/assets/city/v/1/ds/documents/building-amp-permitting/whenbpisneede.pdf';

@@ -61,6 +61,30 @@ export const topicRoutes = [
     '/services/whole-home-remodeling/clearwater',
     '/services/doors/sarasota',
     '/guides/florida-room-vs-sunroom-vs-lanai',
+    '/guides/sewer-line-replacement-cost-florida',
+    '/guides/sunroom-lanai-addition-cost-florida',
+    '/guides/home-addition-cost-florida',
+    '/guides/tub-to-shower-conversion-cost-florida',
+    '/guides/pool-cage-cost-florida',
+    '/guides/garage-conversion-cost-florida',
+    '/guides/cost-to-add-a-bathroom-florida',
+    '/guides/paver-patio-cost-florida',
+    '/guides/walk-in-shower-cost-florida',
+    '/guides/cabinet-refacing-cost-florida',
+    '/guides/pergola-cost-florida',
+    '/guides/stucco-repair-cost-florida',
+    '/guides/adu-cost-florida',
+    '/guides/outdoor-kitchen-cost-florida',
+    '/guides/second-story-addition-cost-florida',
+    '/guides/pool-resurfacing-cost-florida',
+    '/guides/load-bearing-wall',
+    '/guides/my-safe-florida-home-grant',
+    '/guides/wind-mitigation-inspection-florida',
+    '/guides/hurricane-proof-house-florida',
+    '/guides/florida-7500-permit-exemption',
+    '/guides/bathroom-remodel-permit-florida',
+    '/guides/stucco-cracks-florida',
+    '/services/sunrooms-lanais/tampa',
 ];
 
 const link = (label, to) => ({ label, to });
@@ -109,6 +133,29 @@ export const topicIndex = [
     { group: 'Guides', label: 'AC replacement cost', to: '/guides/ac-replacement-cost-florida/', blurb: 'Southeast SEER2, Manual J, ducts, and utility rebates. The proposal is the price.' },
     { group: 'Guides', label: 'Walk-in tub cost', to: '/guides/walk-in-tub-cost-florida/', blurb: 'Fill, drain, and power versus a curbless shower. The proposal is the installed price.' },
     { group: 'Guides', label: 'Florida room vs sunroom vs lanai', to: '/guides/florida-room-vs-sunroom-vs-lanai/', blurb: 'What each name means, and the five sunroom categories in the Florida code.' },
+    { group: 'Guides', label: 'Sewer line replacement cost', to: '/guides/sewer-line-replacement-cost-florida/', blurb: 'Published Tampa prices for a trench, a liner and pipe bursting.' },
+    { group: 'Guides', label: 'Sunroom addition cost', to: '/guides/sunroom-lanai-addition-cost-florida/', blurb: 'Published Tampa prices for lanais, Florida rooms and year-round sunrooms.' },
+    { group: 'Guides', label: 'Home addition cost', to: '/guides/home-addition-cost-florida/', blurb: 'Price per square foot, plus suites, bathrooms and second stories.' },
+    { group: 'Guides', label: 'Tub to shower conversion cost', to: '/guides/tub-to-shower-conversion-cost-florida/', blurb: 'Published Tampa Bay prices, from a ready-made base to custom tile.' },
+    { group: 'Guides', label: 'Pool cage cost', to: '/guides/pool-cage-cost-florida/', blurb: 'Published Sarasota and Florida prices for a new cage, a rescreen and a repair.' },
+    { group: 'Guides', label: 'Garage conversion cost', to: '/guides/garage-conversion-cost-florida/', blurb: 'Price by room type, plus the flood and parking checks that come first.' },
+    { group: 'Guides', label: 'Cost to add a bathroom', to: '/guides/cost-to-add-a-bathroom-florida/', blurb: 'Published Tampa prices for a half bath, a full bath and an addition.' },
+    { group: 'Guides', label: 'Paver patio cost', to: '/guides/paver-patio-cost-florida/', blurb: 'Price per square foot, totals by size, and what is under the pavers.' },
+    { group: 'Guides', label: 'Walk-in shower cost', to: '/guides/walk-in-shower-cost-florida/', blurb: 'Published Tampa prices for prefab and tile showers, plus what the extras cost.' },
+    { group: 'Guides', label: 'Cabinet refacing cost', to: '/guides/cabinet-refacing-cost-florida/', blurb: 'Refacing next to painting, refinishing and new cabinets, with prices per foot.' },
+    { group: 'Guides', label: 'Pergola cost', to: '/guides/pergola-cost-florida/', blurb: 'Kits, custom wood and louvered roofs by size, and what Florida wind adds.' },
+    { group: 'Guides', label: 'Stucco repair cost', to: '/guides/stucco-repair-cost-florida/', blurb: 'What cracks, holes and wet walls cost, and how to read a crack.' },
+    { group: 'Guides', label: 'ADU cost', to: '/guides/adu-cost-florida/', blurb: 'Sarasota and Tampa prices by type, and the size limit in each city.' },
+    { group: 'Guides', label: 'Outdoor kitchen cost', to: '/guides/outdoor-kitchen-cost-florida/', blurb: 'Prices by size and by part, and the materials that survive Florida weather.' },
+    { group: 'Guides', label: 'Second-story addition cost', to: '/guides/second-story-addition-cost-florida/', blurb: 'Tampa prices per square foot, and what the house has to carry.' },
+    { group: 'Guides', label: 'Pool resurfacing cost', to: '/guides/pool-resurfacing-cost-florida/', blurb: 'Plaster, quartz, pebble and tile by price and by how long each lasts.' },
+    { group: 'Guides', label: 'Load-bearing walls', to: '/guides/load-bearing-wall/', blurb: 'How to tell if a wall holds up the house, and what removing it costs.' },
+    { group: 'Guides', label: 'My Safe Florida Home grant', to: '/guides/my-safe-florida-home-grant/', blurb: 'Who qualifies for up to $10,000, the income limits, and the steps in order.' },
+    { group: 'Guides', label: 'Wind mitigation inspection', to: '/guides/wind-mitigation-inspection-florida/', blurb: 'What the 2026 state form checks, what a visit costs, and who can sign it.' },
+    { group: 'Guides', label: 'Hurricane-resistant house', to: '/guides/hurricane-proof-house-florida/', blurb: 'The order FEMA puts storm upgrades in, and what the openings cost.' },
+    { group: 'Guides', label: 'Bathroom remodel permits', to: '/guides/bathroom-remodel-permit-florida/', blurb: 'Which bathroom jobs need a permit, and how the city and county lists differ.' },
+    { group: 'Guides', label: '$7,500 permit exemption', to: '/guides/florida-7500-permit-exemption/', blurb: 'The 2026 law on small jobs: what it covers, what it leaves out, and how to ask.' },
+    { group: 'Guides', label: 'Stucco cracks', to: '/guides/stucco-cracks-florida/', blurb: 'How to measure a crack, what its shape means, and the repair for each width.' },
     { group: 'Services', label: 'Cabinet installation', to: '/services/kitchen-remodeling/cabinet-installation/', blurb: 'New cabinet boxes, stock through custom, leveled before the counters are templated.' },
     { group: 'Services', label: 'Pool enclosures', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/', blurb: 'Engineered screen cages over the pool, separate from a conditioned sunroom.' },
     { group: 'Cities', label: 'Painters in Sarasota', to: '/services/painting/sarasota/', blurb: 'Stucco, salt air, and association colors from Siesta Key to Palmer Ranch.' },
@@ -121,6 +168,7 @@ export const topicIndex = [
     { group: 'Cities', label: 'Concrete contractors in Sarasota', to: '/services/concrete-foundations/sarasota/', blurb: 'High-water-table slabs, lanai pours, and pool decks. City or county permits.' },
     { group: 'Cities', label: 'Drywall repair in Brandon', to: '/services/drywall/brandon/', blurb: 'Brandon, Valrico, and Riverview. County permits, moisture-resistant board, texture match.' },
     { group: 'Cities', label: 'Stucco repair in Bradenton', to: '/services/stucco/bradenton/', blurb: 'Three-coat on block, hairline versus structural cracks, city or Manatee County.' },
+    { group: 'Cities', label: 'Sunrooms in Tampa', to: '/services/sunrooms-lanais/tampa/', blurb: 'Sunroom categories, city and county permit papers, setbacks and flood zones.' },
     { group: 'Cities', label: 'Stucco repair in Sarasota', to: '/services/stucco/sarasota/', blurb: 'Salt-air spalling, bands, parapets, and association color match.' },
     { group: 'Cities', label: 'Home remodeling in Lakewood Ranch', to: '/services/whole-home-remodeling/lakewood-ranch/', blurb: 'Manatee or Sarasota County permit, plus HOA and CDD review, in one sequence.' },
     { group: 'Cities', label: 'Home remodeling in Clearwater', to: '/services/whole-home-remodeling/clearwater/', blurb: 'Coastal ranches and split-levels, wind-borne debris, and the FEMA 50 percent rule.' },
@@ -131,6 +179,8 @@ export const hubLinks = {
     kitchen: {
         heading: 'More kitchen pages',
         links: [
+            link('Is the wall load-bearing?', '/guides/load-bearing-wall/'),
+            link('Cabinet refacing cost', '/guides/cabinet-refacing-cost-florida/'),
             link('Cabinet refacing', '/services/cabinet-refacing/'),
             link('Kitchen remodel cost', '/guides/kitchen-remodel-cost/'),
             link('Kitchen remodeling in Venice, FL', '/services/kitchen-remodeling/venice/'),
@@ -146,6 +196,9 @@ export const hubLinks = {
     bathroom: {
         heading: 'Bathroom projects',
         links: [
+            link('Does a bathroom remodel need a permit?', '/guides/bathroom-remodel-permit-florida/'),
+            link('Walk-in shower cost', '/guides/walk-in-shower-cost-florida/'),
+            link('Cost to add a bathroom', '/guides/cost-to-add-a-bathroom-florida/'),
             link('Tub to shower conversion', '/services/bathroom-remodeling/tub-to-shower-conversion/'),
             link('Walk-in showers', '/services/bathroom-remodeling/walk-in-showers/'),
             link('Curbless and roll-in showers', '/services/bathroom-remodeling/curbless-roll-in-showers/'),
@@ -154,12 +207,20 @@ export const hubLinks = {
             link('Bathtub replacement', '/services/bathroom-remodeling/bathtub-replacement/'),
             link('Walk-in tub cost', '/guides/walk-in-tub-cost-florida/'),
             link('Bathroom remodel cost', '/guides/bathroom-remodel-cost/'),
+            link('Tub to shower conversion cost', '/guides/tub-to-shower-conversion-cost-florida/'),
             link('Bathroom remodeling in Venice, FL', '/services/bathroom-remodeling/venice/'),
         ],
     },
     additions: {
         heading: 'Addition pages',
         links: [
+            link('Sunrooms in Tampa', '/services/sunrooms-lanais/tampa/'),
+            link('Is the wall load-bearing?', '/guides/load-bearing-wall/'),
+            link('Second-story addition cost', '/guides/second-story-addition-cost-florida/'),
+            link('ADU cost', '/guides/adu-cost-florida/'),
+            link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
+            link('Home addition cost', '/guides/home-addition-cost-florida/'),
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Home additions in Tampa', '/services/home-additions/tampa/'),
             link('Home additions in St. Petersburg', '/services/home-additions/st-petersburg/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
@@ -170,6 +231,10 @@ export const hubLinks = {
     windows: {
         heading: 'Window pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
+            link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
+            link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
+            link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
             link('Hurricane impact window installation', '/services/windows/impact-windows/'),
             link('Hurricane shutters vs impact windows', '/services/windows/hurricane-shutters-vs-impact-windows/'),
             link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
@@ -180,6 +245,8 @@ export const hubLinks = {
     'accessory-dwelling-units': {
         heading: 'Related living space',
         links: [
+            link('ADU cost', '/guides/adu-cost-florida/'),
+            link('Garage conversion cost', '/guides/garage-conversion-cost-florida/'),
             link('Garage conversions', '/services/garage-conversions/'),
             link('Home additions', '/services/home-additions/'),
             link('ADUs in Tampa', '/services/accessory-dwelling-units/tampa/'),
@@ -189,6 +256,8 @@ export const hubLinks = {
     pools: {
         heading: 'Pool pages',
         links: [
+            link('Pool resurfacing cost', '/guides/pool-resurfacing-cost-florida/'),
+            link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
             link('Inground pool cost', '/guides/inground-pool-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
@@ -232,6 +301,9 @@ export const hubLinks = {
     stucco: {
         heading: 'Stucco pages',
         links: [
+            link('Stucco cracks: when to worry', '/guides/stucco-cracks-florida/'),
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
+            link('Stucco repair cost', '/guides/stucco-repair-cost-florida/'),
             link('Stucco in Tampa', '/services/stucco/tampa/'),
             link('Stucco repair in Bradenton', '/services/stucco/bradenton/'),
             link('Stucco repair in Sarasota', '/services/stucco/sarasota/'),
@@ -253,6 +325,7 @@ export const hubLinks = {
     plumbing: {
         heading: 'Plumbing pages',
         links: [
+            link('Sewer line replacement cost', '/guides/sewer-line-replacement-cost-florida/'),
             link('Tankless water heater cost', '/guides/tankless-water-heater-cost-florida/'),
             link('Water heater replacement cost', '/guides/water-heater-replacement-cost-florida/'),
             link('Bathroom remodeling', '/services/bathroom-remodeling/'),
@@ -262,6 +335,9 @@ export const hubLinks = {
     'garage-doors': {
         heading: 'Garage door pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
+            link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
+            link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
             link('Garage door replacement cost', '/guides/garage-door-replacement-cost-florida/'),
             link('Window replacement cost', '/guides/window-replacement-cost-florida/'),
             link('Epoxy garage floors', '/services/epoxy-flooring/'),
@@ -281,6 +357,8 @@ export const hubLinks = {
     driveways: {
         heading: 'Driveway and patio pages',
         links: [
+            link('Pergola cost', '/guides/pergola-cost-florida/'),
+            link('Paver patio cost', '/guides/paver-patio-cost-florida/'),
             link('Driveway cost', '/guides/driveway-cost-florida/'),
             link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
             link('Pools', '/services/pools/'),
@@ -291,6 +369,10 @@ export const hubLinks = {
     doors: {
         heading: 'Door pages',
         links: [
+            link('$7,500 permit exemption', '/guides/florida-7500-permit-exemption/'),
+            link('Hurricane-proofing a house', '/guides/hurricane-proof-house-florida/'),
+            link('Wind mitigation inspection', '/guides/wind-mitigation-inspection-florida/'),
+            link('My Safe Florida Home grant', '/guides/my-safe-florida-home-grant/'),
             link('Impact sliding glass doors', '/services/doors/impact-sliding-glass-doors/'),
             link('Door installation in Sarasota', '/services/doors/sarasota/'),
             link('Windows', '/services/windows/'),
@@ -311,9 +393,23 @@ export const hubLinks = {
     'sunrooms-lanais': {
         heading: 'Sunroom and lanai pages',
         links: [
+            link('Sunrooms in Tampa', '/services/sunrooms-lanais/tampa/'),
+            link('Pergola cost', '/guides/pergola-cost-florida/'),
+            link('Pool cage cost', '/guides/pool-cage-cost-florida/'),
+            link('Sunroom addition cost', '/guides/sunroom-lanai-addition-cost-florida/'),
             link('Pool enclosures', '/services/sunrooms-lanais/pool-enclosures-screen-rooms/'),
             link('Home additions', '/services/home-additions/'),
             link('Pools', '/services/pools/'),
+        ],
+    },
+    pergolas: {
+        heading: 'Pergola and patio pages',
+        links: [
+            link('Outdoor kitchen cost', '/guides/outdoor-kitchen-cost-florida/'),
+            link('Pergola cost', '/guides/pergola-cost-florida/'),
+            link('Paver patios and pool decks', '/services/driveways/paver-patios/'),
+            link('Outdoor kitchens', '/services/outdoor-kitchens/'),
+            link('Sunrooms and lanais', '/services/sunrooms-lanais/'),
         ],
     },
     'general-contracting': {

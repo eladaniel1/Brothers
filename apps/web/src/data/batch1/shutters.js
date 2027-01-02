@@ -13,7 +13,7 @@ const sources = [{
   label: 'Florida Building Commission annual report, FY 2025–2026'
 }, {
   href: ICC_FBC,
-  label: '2026 Florida Building Code, Building, Ninth Edition, in effect since Dec 31, 2026'
+  label: '2026 Florida Building Code, Building, Ninth Edition, effective December 31, 2026'
 }, {
   href: S553,
   label: 'Florida Statutes § 553.73'
@@ -29,7 +29,7 @@ export const shutterPage = {
   kind: 'service',
   date: DATE,
   h1: 'Hurricane Shutters vs Impact Windows: Cost, Code & Insurance in Tampa Bay & Sarasota',
-  metaTitle: 'Hurricane Shutters vs Impact Windows in Tampa Bay | Brothers Remodelers',
+  metaTitle: 'Hurricane Shutters vs Impact Windows in Tampa Bay',
   metaDescription: 'An honest comparison of hurricane shutters and impact windows for Tampa Bay and Sarasota: code, insurance credits, and cost. We install impact windows, not shutters.',
   serviceType: 'Impact window installation',
   serviceName: 'Impact windows',
@@ -92,7 +92,7 @@ export const shutterPage = {
         href: FBC
       }, '.']
     }, {
-      p: ["The 9th Edition (2026) has been in effect since Dec 31, 2026. The International Code Council listing for the 9th Edition building volume records that date, and the Florida Building Commission annual report for fiscal year 2025–2026 says the approved changes have been in effect since Dec 31, 2026.", {
+      p: ["The 9th Edition (2026) takes effect December 31, 2026. The International Code Council listing for the 9th Edition building volume records that date, and the Florida Building Commission annual report for fiscal year 2025–2026 gives the same date for the approved changes.", {
         t: 'section 553.73',
         href: S553
       }, '. Code notice: ', {
@@ -128,10 +128,13 @@ export const shutterPage = {
     }, {
       p: "That statute does not say your premium falls by a number we can print. Two neighbors with the same windows can see different credits because the rest of the roof, the opening count, the deductible, and the carrier are not the same."
     }, {
-      p: ['My Safe Florida Home is the state program homeowners ask about for inspections and opening-protection grants. The applicant portal was live when we checked it. Eligibility and funding move with the program. Look at ', {
+      p: ['My Safe Florida Home is a state program that inspects homes and can pay up to $10,000 toward protecting windows and doors. Grants are limited to low- and moderate-income owners. See ', {
+        t: 'who qualifies and how to apply',
+        to: '/guides/my-safe-florida-home-grant/'
+      }, ', and check ', {
         t: 'mysafeflhome.com',
         href: MSFH
-      }, ' before you subtract a grant from a window bid. We will not put a grant dollar on a proposal.']
+      }, ' before you subtract a grant from a window bid. We will not put a grant dollar on a proposal until the program approves it.']
     }]
   }, {
     h2: 'Cost, in the only way that is honest',
@@ -212,10 +215,10 @@ export const shutterPage = {
     a: "It is the approval the building department looks for on a window, a door, or a shutter, matched to the design pressure of the wall. A famous label from a different pressure is not a substitute."
   }, {
     q: 'Will the 2026 code change this choice?',
-    a: "The 9th Edition has been in effect since Dec 31, 2026. The edition on the permit application date governs that permit."
+    a: "The 9th Edition takes effect December 31, 2026. The edition on the permit application date governs that permit."
   }, {
     q: 'What is My Safe Florida Home right now?',
-    a: "It is the state program for wind-mitigation help, and the applicant portal was open when this page was updated. Grants and rules change. Check mysafeflhome. com before you subtract a grant from a bid. We will not print a grant amount."
+    a: "It is a state program that offers wind-mitigation inspections and grants of up to $10,000 to low- and moderate-income owners who meet its rules. The site said its new portal was live on December 30, 2026. Funding changes, so check mysafeflhome.com before you subtract a grant from a bid."
   }, {
     q: 'Do impact windows lower my energy bill?',
     a: "New glass is specified to the energy code for the opening. Replacing a leaking single-pane window changes the opening."

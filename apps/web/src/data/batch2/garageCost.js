@@ -47,7 +47,7 @@ export const garageCostPage = {
     kind: 'guide',
     date: DATE,
     h1: 'Garage Door Replacement Cost in Florida: Wind-Rated Prices for Tampa Bay & Sarasota',
-    metaTitle: 'Garage Door Replacement Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Garage Door Replacement Cost in Tampa Bay & Sarasota',
     metaDescription: 'Garage door replacement cost in Tampa Bay, and why a 2025 insulated-door benchmark is not a wind-rated Florida price. Bid is written.',
     serviceType: 'Garage door replacement',
     serviceName: 'Garage Doors',
@@ -55,7 +55,7 @@ export const garageCostPage = {
     image: '/images/garage-section.webp',
     imageAlt: 'Suburban house with a light-colored sectional garage door',
     photo: '/images/garage-palms.webp',
-    photoAlt: 'House with a garage and palm trees under a blue sky',
+    photoAlt: 'White coastal houses behind palms, with a garage door at the right',
     crumbs: [
         { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
         { label: 'Garage door replacement cost' },

@@ -56,7 +56,7 @@ export const showerDoorPage = {
   kind: 'service',
   date: DATE,
   h1: 'Shower Door Installation in Tampa Bay & Sarasota: Frameless & Semi-Frameless',
-  metaTitle: 'Shower Door Installation in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Shower Door Installation in Tampa Bay & Sarasota',
   metaDescription: 'Frameless, semi-frameless, and bypass shower doors in Tampa Bay and Sarasota. Tempered safety glass, coatings, and curb details. CGC1542451.',
   serviceType: 'Shower door installation',
   serviceName: 'Bathroom Remodeling',
@@ -64,7 +64,7 @@ export const showerDoorPage = {
   image: '/images/walk-in-shower.webp',
   imageAlt: 'Glass walk-in shower enclosure with a wall valve and a tiled wet wall',
   photo: '/images/project-bath.webp',
-  photoAlt: 'Bathroom with a soaking tub and a glass opening toward the wet area',
+  photoAlt: 'Bright bathroom with a freestanding tub, a vanity and a narrow window',
   crumbs: [{
     label: 'Services',
     to: '/services'
@@ -222,7 +222,7 @@ export const showerDoorPage = {
       p: ["We do not publish a dollar per door. Width, height, thickness, coating, and whether the wall has to be opened for blocking are the lines.", {
         t: 'DBPR record',
         href: DBPR
-      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) has been in effect since Dec 31, 2026. That date and the application-date rule are on the ', {
+      }, '. The Florida Building Code edition that applies is the one in force on the permit-application date. The 9th Edition (2026) takes effect December 31, 2026. That date and the application-date rule are on the ', {
         t: 'Florida Building Commission',
         href: FBC
       }, ' site and in ', {

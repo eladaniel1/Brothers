@@ -22,7 +22,7 @@ export const wholeHomeLwrPage = {
     serviceName: 'Whole-home remodel',
     defaultCity: 'Manatee County',
     image: '/images/whole-home.webp',
-    imageAlt: 'An open living area after a whole-home remodel',
+    imageAlt: 'Shingle-sided house with a wraparound porch',
     photo: '/images/hero-great-room.webp',
     photoAlt: 'A great room after walls, finishes, and flooring were updated together',
     crumbs: [

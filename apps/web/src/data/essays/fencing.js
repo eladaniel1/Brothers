@@ -235,7 +235,7 @@ export const fencingEssays = {
         permits: [
             "Hillsborough County is the only building department for a Riverview fence. The place is unincorporated, south of Brandon. A new fence on your side of the property line is what we file, survey attached to the thinking even when the county's form asks for less.",
             "Most new fences need the permit. Replacing a builder fence is not a quiet exception when the posts are new. Pool-barrier work adds the Florida Building Code rules for height, gaps, and a self-closing, self-latching gate on top of the ordinary fence permit.",
-            "Submit the Riverview fence through December 30, 2026 and the Florida Building Code edition on the review is the 8th Edition (2023). It became effective December 31, 2023. The 9th Edition does not become effective before December 31, 2026. This is inland county ground. Flood and wind are not added unless the department actually requires them for the address.",
+            "Submit the Riverview fence through December 30, 2026 and the Florida Building Code edition on the review is the 8th Edition (2023). It became effective December 31, 2023. The 9th Edition is effective from December 31, 2026. This is inland county ground. Flood and wind are not added unless the department actually requires them for the address.",
         ],
         local: [
             "Riverview and Brandon share a county and do not share a city. South of Brandon is still Hillsborough County, with the same kind of county fence file and the same need for your survey. The yards differ. The counter does not.",

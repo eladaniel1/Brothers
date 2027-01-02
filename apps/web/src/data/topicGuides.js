@@ -133,7 +133,7 @@ export const guidePages = [
         image: '/images/service-bathroom.webp',
         imageAlt: 'Remodeled bathroom',
         photo: '/images/project-bath.webp',
-        photoAlt: 'Walk-in shower and vanity in a remodeled bathroom',
+        photoAlt: 'Freestanding soaking tub and a vanity in a bright bathroom',
         crumbs: [
             { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
             { label: 'Bathroom remodel cost' },

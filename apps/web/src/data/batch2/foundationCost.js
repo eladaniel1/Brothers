@@ -43,7 +43,7 @@ export const foundationCostPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Foundation Repair Cost in Florida: Slab, Sinkhole & Settlement Pricing for Tampa Bay & Sarasota',
-    metaTitle: 'Foundation Repair Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Foundation Repair Cost in Tampa Bay & Sarasota',
     metaDescription: 'Foundation repair in Florida averages $8,500 in published prices. See Tampa price ranges by severity, sinkhole testing rules and what changes the cost.',
     serviceType: 'Foundation repair',
     serviceName: 'Concrete & Foundations',

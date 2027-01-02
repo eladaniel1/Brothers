@@ -110,7 +110,7 @@ const tradeServicesRaw = [
         title: 'Garage Doors',
         summary: 'Wind-rated and impact garage doors for Tampa Bay and Sarasota, specified to the design pressure at the address, with a Florida product approval and a permit.',
         image: '/images/service-garage-doors.webp',
-        metaTitle: 'Wind-Rated Garage Doors in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Wind-Rated Garage Doors in Tampa Bay & Sarasota',
         metaDescription: 'Wind-rated and impact garage doors in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota. Florida product approval for the design pressure at your address. Permits and inspections.',
         intro: 'A garage door is usually the largest opening in the house, so Florida treats it as structure. Brothers Remodelers replaces and repairs garage doors in Tampa Bay and Sarasota. The new door is wind-rated for the design pressure at the address. In a wind-borne debris region it is also impact-rated, or protected another way the code allows. The product needs a Florida product approval, and we file the permit.',
         scope: [
@@ -140,7 +140,7 @@ const tradeServicesRaw = [
             ['Salt air corrosion', 'Near the coast, galvanized hardware and corrosion-resistant springs and rollers last longer.'],
         ],
         faqs: [
-            ['Do I need a permit to replace a garage door in Florida?', 'Yes, garage door replacement generally needs a permit, because the door must meet the wind load for your location. We file it.'],
+            ['Do I need a permit to replace a garage door in Florida?', 'Usually, because the door must meet the wind load for your location. Since July 2026, some counties can exempt a door that costs less than $7,500 in total, if you ask first and the house is not in a flood hazard area. We check with your department and file what it asks for.'],
             ['What is a wind-rated garage door?', 'A door tested to withstand a specific wind pressure. The rating your home needs depends on your wind zone, exposure and the size of the opening.'],
             ['Do I need an impact-rated garage door?', 'In wind-borne debris regions, openings must be impact-rated or protected. We confirm what applies to your address.'],
             ['Can you repair a broken spring?', 'Yes. Torsion springs are under high tension and should be replaced by a technician. We replace springs in pairs so the door stays balanced.'],
@@ -207,7 +207,7 @@ const tradeServicesRaw = [
         slug: 'epoxy-flooring',
         title: 'Epoxy Garage Floors',
         summary: 'Epoxy and polyaspartic garage and patio floor coatings with full diamond-grind prep, moisture testing and slip-resistant flake finishes.',
-        image: '/images/service-epoxy-flooring.webp',
+        image: '/images/epoxy-garage.webp',
         metaTitle: 'Epoxy Garage Floors in Tampa Bay & Sarasota | Brothers Remodelers',
         metaDescription: 'Epoxy and polyaspartic garage floor coatings in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Diamond-grind prep, moisture testing, flake finishes. Free estimates.',
         intro: 'An epoxy floor is only as good as the concrete prep underneath it, and in Florida that also means dealing with moisture coming up through the slab. Brothers Remodelers grinds, repairs and moisture-tests the concrete before applying epoxy or polyaspartic coatings, so the floor bonds properly and does not peel under hot tires.',
@@ -257,7 +257,7 @@ const tradeServicesRaw = [
         title: 'Painting',
         summary: 'Interior and exterior painting with full prep, stucco crack repair and Florida-grade exterior coatings that stand up to sun, rain and humidity.',
         image: '/images/service-painting.webp',
-        metaTitle: 'Interior & Exterior Painting in Tampa Bay & Sarasota | Brothers Remodelers',
+        metaTitle: 'Interior & Exterior Painting in Tampa Bay & Sarasota',
         metaDescription: 'Interior and exterior house painting in Hillsborough, Pinellas, Pasco, Sarasota and Manatee counties. Pressure washing, stucco crack repair, premium coatings. Free estimates.',
         intro: 'Florida sun fades paint and Florida rain finds every crack, so an exterior paint job is mostly about the prep and the coating. Brothers Remodelers pressure washes, repairs stucco cracks and wood rot, primes where needed and applies coatings made for this climate, inside and out, under one Florida Certified General Contractor license.',
         scope: [

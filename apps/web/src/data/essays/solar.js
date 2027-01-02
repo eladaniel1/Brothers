@@ -4,7 +4,8 @@ export const solarEssays = {
     tampa: {
         title: "Solar Installation in Tampa, FL | Brothers Remodelers",
         description: "Tampa solar: array layout, electrical path, building permit, and utility interconnection. Roofs are not replaced. License CGC1542451.",
-        answer: "A Tampa solar project starts with the roof that is already there. Brothers Remodelers does not replace roofs. If that roof cannot carry the array, we say so before the job is scheduled. When it can, the layout, the electrical path, the building permit, and the utility interconnection are one scope under CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Tampa, from the roof check to the utility connection. A licensed solar or electrical contractor installs the panels and makes the connection. The first question is whether your roof can carry them. If it cannot, we tell you before anything is scheduled, because we do not replace roofs.",
         included: [
             "Layout is drawn on the planes you have, with shade from the house itself noted, not from a hopeful aerial. Modules are grouped where the structure and the fire setbacks can both live. A pretty full roof that blocks a required path is not the layout we propose.",
             "The electrical path is the inverter or its equivalent, the disconnects, and the landing in the existing service. If the service cannot accept that landing, the limit is stated before equipment is ordered. A licensed electrician builds that path. The building permit covers the array on the roof.",
@@ -38,7 +39,7 @@ export const solarEssays = {
             "The utility that serves the house is the utility on the interconnection. We do not guess a second company for convenience. Workmanship on the array and the electrical path we install is warranted for two years.",
         ],
         cost: [
-            "There is no price on this page. The proposal, after the roof is seen, reflects the layout, the electrical path, and whether the service can take it. A roof that cannot carry the array stops the number. We will not price modules for a roof we would have to decline.",
+            "The table above is the market, not our quote. Our proposal, after the roof is seen, reflects the layout, the electrical path, and whether the service can take it. A roof that cannot carry the array stops the number. We will not price modules for a roof we would have to decline.",
             "Permit fees are the city's or the county's, named. Utility interconnection is not given a fake allowance. If the service must change before an array is honest, that limit is a line, not a surprise on install morning.",
         ],
         faqs: [
@@ -67,7 +68,8 @@ export const solarEssays = {
     "st-petersburg": {
         title: "Solar Installation in St. Petersburg, FL | Brothers Remodelers",
         description: "St. Petersburg arrays laid out only after the roof is judged. Building permit, electrical path, and utility interconnection included.",
-        answer: "St. Petersburg solar is refused, politely, when the roof cannot carry it. Brothers Remodelers does not put a new roof on in order to say yes. On a roof that can, we lay out the array, build the electrical path, pull the city building permit, and follow the utility interconnection. License CGC1542451. The city is incorporated and coastal.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in St. Petersburg. A licensed solar or electrical contractor installs the panels. We check the roof first, then handle the layout, the City of St. Petersburg building permit and the utility application as one job. We do not replace roofs, so a worn one has to be dealt with before solar.",
         included: [
             "Hip roofs and flat additions get different module counts, and we count the one you have. Setbacks and walkways are drawn before a production story. Shade from a neighboring story of your own house is marked. We do not promise a full south plane that the chimney already owns.",
             "The electrical path lands where the service can take it. A licensed electrician does that work. Disconnects are located so the utility and the inspector can find them. If the landing is impossible without a service change, the proposal says impossible, or it says the change, before a schedule exists.",
@@ -130,7 +132,8 @@ export const solarEssays = {
     clearwater: {
         title: "Solar Installation in Clearwater, FL | Brothers Remodelers",
         description: "Clearwater solar layout, electrical path, city building permit, and utility interconnection. Unfit roofs are declined before scheduling.",
-        answer: "Clearwater solar is a layout, an electrical path, a City of Clearwater building permit, and a utility interconnection. It is not a roof replacement. Brothers Remodelers, CGC1542451, looks at the existing roof and says, before any schedule, whether it can carry the array. Clearwater is an incorporated coastal city in Pinellas County.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Clearwater, including the panel layout, the City of Clearwater permit and the utility connection. A licensed solar or electrical contractor installs the panels. We look at your roof before we give you a date, and we tell you if it is not ready for panels.",
         included: [
             "We walk the roof rather than trace a marketing outline. Planes that are too cut up for a sensible array are left out, even if they face the right way. Flashing at each attachment is part of the layout conversation, because a module plan that cannot be flashed is not a plan.",
             "The electrical path is drawn to the service you have. A licensed electrician installs it. If that service cannot take the backfeed, we stop and say so. Ordering equipment into a panel that cannot land it is how projects stall with crates in the driveway.",
@@ -164,13 +167,13 @@ export const solarEssays = {
             "Our office is in Tampa at 1005 W Busch Blvd Ste 201D. The permit is Clearwater's. The utility is whoever serves the meter. Workmanship coverage, if the array is built, is two years.",
         ],
         cost: [
-            "We do not publish a Clearwater solar price. After a roof that qualifies, the proposal reflects layout and electrical path. A roof that does not qualify produces no module number at all.",
+            "The table above is the market, not a Clearwater quote. After a roof that qualifies, the proposal reflects layout and electrical path. A roof that does not qualify produces no module number at all.",
             "City fees are listed as city fees. Interconnection is not priced as if it were a piece of hardware. A service limitation is explained before it can become an extra on the day of delivery.",
         ],
         faqs: [
             {
                 q: "Does the solar price include a new roof?",
-                a: "There is no price here, and there is no roof replacement. If the existing roof cannot carry the array, we say so before scheduling and we stop.",
+                a: "Our price comes after the roof is seen, and it does not include a roof replacement. If the existing roof cannot carry the array, we say so before scheduling and we stop.",
             },
             {
                 q: "Where is the Clearwater array permitted?",
@@ -193,7 +196,8 @@ export const solarEssays = {
     sarasota: {
         title: "Solar Installation in Sarasota, FL | Brothers Remodelers",
         description: "Sarasota arrays permitted by the city or Sarasota County. Layout, electrical path, interconnection. Roofs are not replaced.",
-        answer: "Sarasota solar permits follow the lot. The City of Sarasota reviews an array inside the limits. Sarasota County reviews one outside them. Brothers Remodelers lays out the modules, builds the electrical path, and pursues utility interconnection under CGC1542451. If the roof cannot carry the array, we say so before scheduling. We do not replace roofs.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Sarasota. A licensed solar or electrical contractor installs the panels, and we coordinate the permit and the utility application. The City of Sarasota permits homes inside the city limits, and Sarasota County permits the rest. If your roof cannot carry the panels, you hear that before scheduling.",
         included: [
             "Two building departments do not mean two qualities of layout. The planes, the setbacks, and the attachments are drawn for the roof, then sent to the desk that owns the parcel. A coastal house and a house slightly inland can share a mailing city and not share a roof. We specify the one we walked.",
             "The electrical path is designed to land cleanly. A licensed electrician installs it. Service equipment that cannot accept the connection is identified at the proposal, which is early enough to stop. Interconnection is with the utility on the meter, and it is part of the job rather than a brochure promise.",
@@ -227,7 +231,7 @@ export const solarEssays = {
             "1005 W Busch Blvd Ste 201D in Tampa is our office. It does not decide city versus county, and it does not interconnect the meter. Workmanship on a completed installation is warranted for two years.",
         ],
         cost: [
-            "No dollar figure is stated. A qualifying roof produces a proposal based on layout and electrical path. A roof that cannot carry modules produces a clear no, which is cheaper than a drawing of a job we should not build.",
+            "A qualifying roof produces a proposal based on layout and electrical path. A roof that cannot carry modules produces a clear no, which is cheaper than a drawing of a job we should not build.",
             "Fees are named for the city or the county. Utility steps are named as utility steps. A required change at the service is written before it can hide inside the array.",
         ],
         faqs: [
@@ -245,7 +249,7 @@ export const solarEssays = {
             },
             {
                 q: "Are savings estimated on this page?",
-                a: "No. We do not publish a price or a savings claim. The visit and the utility path come first.",
+                a: "No. We do not quote a price or claim a saving first. The visit and the utility path come first.",
             },
             {
                 q: "What warranty covers the install?",
@@ -256,7 +260,8 @@ export const solarEssays = {
     bradenton: {
         title: "Solar Installation in Bradenton, FL | Brothers Remodelers",
         description: "Bradenton solar layout and electrical path. City or Manatee County permit. Interconnection included. No roof replacement.",
-        answer: "Before a Bradenton array is scheduled, the roof has to be able to carry it. Brothers Remodelers does not replace roofs, so an unfit one is a stop. A fit one gets a layout, an electrical path, a building permit, and utility interconnection. Inside the limits the city permits it. Unincorporated addresses are Manatee County. CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Bradenton. We start with the roof, because panels should not go on one that will need replacing soon. A licensed solar or electrical contractor installs the panels. The building permit comes from the City of Bradenton, or from Manatee County outside the city limits.",
         included: [
             "We measure planes and note the equipment already on the roof, because a layout that fights a plumbing vent is not clever. Modules are placed where attachments can be flashed and where a person can still move if the permit requires a path. The drawing is dull and buildable.",
             "Electrical equipment is located with the service in mind, not with the shortest wire as the only virtue. A licensed electrician installs the path. Interconnection paperwork goes to the utility that bills the house. If the service cannot accept the array, you hear it before a schedule is offered.",
@@ -319,7 +324,8 @@ export const solarEssays = {
     brandon: {
         title: "Solar Installation in Brandon, FL | Brothers Remodelers",
         description: "Brandon solar for roofs that can carry an array. Hillsborough County building permit, electrical path, and utility interconnection.",
-        answer: "Brandon is unincorporated, so a solar building permit is Hillsborough County and only Hillsborough County. Brothers Remodelers checks that the roof can carry the array before scheduling anything. We do not replace roofs. A qualifying roof gets a layout, an electrical path, and utility interconnection under license CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Brandon, with the layout, the Hillsborough County permit and the utility connection in one scope. A licensed solar or electrical contractor installs the panels. We confirm that the roof can carry the panels first. We do not replace roofs.",
         included: [
             "Repeating houses do not have repeating roofs once a repair or a tree shadow is personal. We lay modules out on your planes. Vents, a satellite, and the service landing are in the drawing. A licensed electrician owns the electrical path. The county owns the building review.",
             "If the rafters or the covering cannot take the array, the visit ends as information. There is no second chapter in which we reroof. Interconnection, when the project lives, is with the utility serving the meter, started while the permit is alive rather than after the fact.",
@@ -382,7 +388,8 @@ export const solarEssays = {
     riverview: {
         title: "Solar Installation in Riverview, FL | Brothers Remodelers",
         description: "Riverview solar south of Brandon: county building permit, array layout, electrical path, and utility interconnection. No reroof.",
-        answer: "South of Brandon, Riverview solar is still a Hillsborough County building permit. Brothers Remodelers will not schedule an array on a roof that cannot carry it, and we will not replace that roof. When the roof is fit, the work is layout, electrical path, and utility interconnection, under CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Riverview. A licensed solar or electrical contractor installs the panels, and Hillsborough County issues the building permit. We check the roof and the electrical panel before we lay out the system, then follow the utility application through to approval.",
         included: [
             "Newer roofs are not given a free pass. We look at structure, covering, and the planes that are actually clear. A layout that ignores a hip or a vent just to enlarge the count is rejected in our own office before a reviewer has to. The electrical path is drawn to a service that can take it.",
             "A licensed electrician installs the path, including disconnects a person can find. Interconnection is opened with the utility for this meter while the county permit is the building permit. These are parallel, not a surprise sequence.",
@@ -445,7 +452,8 @@ export const solarEssays = {
     "wesley-chapel": {
         title: "Solar Installation in Wesley Chapel, FL | Brothers Remodelers",
         description: "Wesley Chapel arrays permitted by Pasco County after the roof is accepted. Electrical path and utility interconnection included. No reroof.",
-        answer: "Wesley Chapel solar permits belong to Pasco County, because the community is unincorporated. Brothers Remodelers first decides whether the roof can carry an array and will not schedule one that cannot. We do not replace roofs. The living project is layout, electrical path, building permit, and utility interconnection, license CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Wesley Chapel. A licensed solar or electrical contractor installs the panels. Pasco County issues the building permit, and your utility has to approve the connection before the system runs. We handle both applications once we know the roof can carry the panels.",
         included: [
             "Two-story roofs with cut-up hips are drawn as they are, not squared into a larger rectangle. The electrical path is often a longer run than a compact house, and the proposal shows that run. A licensed electrician installs it. If the service cannot accept the connection, the layout does not proceed as if it could.",
             "Pasco is the building department. The utility is whoever serves the meter, and interconnection is started as part of the work. We do not bring a Hillsborough solar habit across the county line and call it close enough.",
@@ -508,7 +516,8 @@ export const solarEssays = {
     largo: {
         title: "Solar Installation in Largo, FL | Brothers Remodelers",
         description: "Largo solar filed with the city or Pinellas County. Roof judged before scheduling. Electrical path and utility interconnection included.",
-        answer: "A Largo array is permitted by the City of Largo inside the limits and by Pinellas County outside them. Brothers Remodelers will not schedule it unless the existing roof can carry the modules, and we do not replace roofs. The scope that proceeds is layout, electrical path, building permit, and utility interconnection. CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Largo, including the roof check, the layout and the utility connection. A licensed solar or electrical contractor installs the panels. The building permit comes from the City of Largo inside the city limits and from Pinellas County outside them.",
         included: [
             "Coastal roofs get a careful look at the covering and at how attachments will be flashed, and inland-feeling roofs in the same city name get the look they earned. We do not assign one exposure to every Largo house. The layout leaves the paths the permit will expect.",
             "The electrical path is installed by a licensed electrician and aimed at a service that can receive it. If it cannot, you are told before equipment is ordered and before a week is promised. Interconnection uses the utility on the bill.",
@@ -542,7 +551,7 @@ export const solarEssays = {
             "The Tampa office at 1005 W Busch Blvd Ste 201D coordinates the paperwork. The inspection is local, city or county. Workmanship coverage is two years on the work we install.",
         ],
         cost: [
-            "A Largo solar figure exists only as a proposal after a qualified roof, and it is built from layout and electrical path. This page has no price. An unqualified roof ends in a no, without a module allowance to soften it.",
+            "A Largo solar figure exists only as a proposal after a qualified roof, and it is built from layout and electrical path. The figures above are the market, not that proposal. An unqualified roof ends in a no, without a module allowance to soften it.",
             "Fees follow the city or Pinellas County. Interconnection is its own named step. Service constraints are disclosed while there is still time to stop ordering.",
         ],
         faqs: [
@@ -571,7 +580,8 @@ export const solarEssays = {
     "lakewood-ranch": {
         title: "Solar Installation in Lakewood Ranch, FL | Brothers Remodelers",
         description: "Lakewood Ranch solar, Manatee or Sarasota County by the lot. Not coastal. Roof checked before scheduling. No roof replacement.",
-        answer: "Lakewood Ranch is unincorporated and not coastal. The solar building permit is Manatee County or Sarasota County, by the side of the line the house is on. Brothers Remodelers lays out the array and the electrical path, and files utility interconnection, only after the roof proves it can carry the modules. We do not replace roofs. CGC1542451.",
+        answer:
+            "Brothers Remodelers manages solar panel projects in Lakewood Ranch. A licensed solar or electrical contractor installs the panels, after we confirm that the roof can carry them. Manatee County or Sarasota County issues the building permit, depending on your address, and we file the utility application with it.",
         included: [
             "Large roofs still get measured plane by plane. A long hip is not a reason to sprinkle modules without a path. The electrical run to a service in a garage on the far side is drawn, not assumed short. A licensed electrician installs that path. If the service cannot take it, the drawing stops being a sales sheet and becomes a limit.",
             "Not coastal means we do not copy a waterfront attachment habit onto a ranch roof. It does not mean we skip structure. The county on the title block is the county of the parcel. Interconnection is the utility's, for this meter.",
@@ -623,7 +633,7 @@ export const solarEssays = {
             },
             {
                 q: "Will I see a price before the visit?",
-                a: "No. We do not publish a price or a savings claim ahead of the roof and the service.",
+                a: "No. We do not quote a price or claim a saving before we have seen the roof and the service.",
             },
             {
                 q: "What covers the installation labor?",

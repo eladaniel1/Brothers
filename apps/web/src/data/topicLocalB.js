@@ -39,8 +39,8 @@ export const localPagesB = [
         serviceName: 'Accessory Dwelling Units (ADUs)',
         defaultCity: 'Hillsborough County',
         areaServed: tampaArea,
-        image: '/images/service-adu.webp',
-        imageAlt: 'Detached accessory dwelling beside a house',
+        image: '/images/palm-cottage.webp',
+        imageAlt: 'Small stucco cottage under a palm',
         crumbs: [
             { label: 'Services', to: '/services' },
             { label: 'Accessory dwelling units', to: '/services/accessory-dwelling-units' },
@@ -69,7 +69,7 @@ export const localPagesB = [
             {
                 h2: 'Wind, flood, and the new structure',
                 blocks: [
-                    { p: ['A detached ADU is a new structure under the Florida Building Code. The 8th Edition (2023) is the edition in force until the 9th Edition takes effect on December 31, 2026, per the ', { t: 'Florida Building Commission', href: FBC }, '. Hillsborough County is outside the high-velocity hurricane zone, which is Miami-Dade and Broward. The structure is still designed for the wind speed that applies to the lot, with a foundation and tie-downs that match the drawings.'] },
+                    { p: ['A detached ADU is a new structure under the Florida Building Code. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026), per the ', { t: 'Florida Building Commission', href: FBC }, '. Hillsborough County is outside the high-velocity hurricane zone, which is Miami-Dade and Broward. The structure is still designed for the wind speed that applies to the lot, with a foundation and tie-downs that match the drawings.'] },
                     { p: ['If the lot is in a mapped flood hazard area, the finished floor and the equipment have to meet the flood rules for that zone. ', { t: 'FEMA floodplain management', href: FEMA }, ' is the federal frame. The city or the county flood reviewer applies it to the parcel. We do not promise that a backyard cottage is above the flood elevation until the survey says so.'] },
                     { p: noc },
                 ],
@@ -109,7 +109,7 @@ export const localPagesB = [
             { q: 'Is a Tampa mailing address enough?', a: 'No. Unincorporated Hillsborough, including many Carrollwood, Town \'n\' Country, Westchase, and Lake Magdalene lots, is not the city ADU map. The county reviews those addresses.' },
             { q: 'Is a garage conversion an ADU?', a: 'Only if it is a separate dwelling with cooking, bathing, and sleeping, and the zoning allows it. A garage opened into the house without a kitchen is living space. That is a different permit.' },
             { q: 'Does an ADU need a building permit?', a: 'Yes. Zoning approval and a building permit are both real steps. The building permit is filed on Accela inside the city, or through HillsGovHub in the unincorporated county, under Fla. Stat. § 553.79.' },
-            { q: 'What code edition applies?', a: 'The Florida Building Code, 8th Edition (2023), is in force until the 9th Edition takes effect on December 31, 2026. A detached unit is designed for the wind speed on that lot. Tampa is outside the high-velocity hurricane zone.' },
+            { q: 'What code edition applies?', a: 'The filing date decides. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026). A detached unit is designed for the wind speed on that lot. Tampa is outside the high-velocity hurricane zone.' },
             { q: 'What if the lot is in a flood zone?', a: 'The finished floor and the equipment have to meet the flood rules for the mapped zone. We do not assume a backyard is above the required elevation. The survey and the flood reviewer decide.' },
             { q: 'Is $160,428 the price of a Tampa ADU?', a: 'No. That figure is the 2025 Cost vs. Value Report\'s Sarasota market price for one defined accessory dwelling project. A Tampa unit is priced from the lot, the utilities, and the flood rule, in a line-item proposal.' },
             { q: 'Do you run new water and power to the unit?', a: 'When the unit needs them, yes. The city guide says a separate utility meter is permitted. The proposal lists the connections. It does not assume the existing service is large enough.' },
@@ -118,6 +118,7 @@ export const localPagesB = [
             { q: 'When is the notice of commencement required?', a: 'When the direct contract is greater than $5,000, under Fla. Stat. § 713.135, before the first inspection.' },
         ],
         related: [
+            { label: 'ADU cost', to: '/guides/adu-cost-florida/' },
             { label: 'Accessory dwelling units', to: '/services/accessory-dwelling-units/' },
             { label: 'Garage conversions', to: '/services/garage-conversions/' },
             { label: 'Home additions in Tampa', to: '/services/home-additions/tampa/' },
@@ -150,7 +151,7 @@ export const localPagesB = [
             {
                 h2: 'City of Sarasota or Sarasota County',
                 blocks: [
-                    { p: ['The City of Sarasota Building and Permitting office reviews projects inside the city. Its permitting page states that applications are under the Florida Building Code, 8th Edition (2023), until the 9th Edition takes effect on December 31, 2026. That page is ', { t: 'Building and Permitting', href: SARA }, '. City Hall is at 1565 1st Street, and permitting is handled with the city\'s development services offices.'] },
+                    { p: ['The City of Sarasota Building and Permitting office reviews projects inside the city. Under the city\'s permitting page, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026). That page is ', { t: 'Building and Permitting', href: SARA }, '. City Hall is at 1565 1st Street, and permitting is handled with the city\'s development services offices.'] },
                     { p: ['An address that says Sarasota but sits outside the city limits is ', { t: 'Sarasota County', href: SCGOV }, '. Siesta Key, the mainland south of the city, and many Palmer Ranch and Bee Ridge lots are not the same desk. We look up the parcel. Mixing the two is how a gas line review stalls.'] },
                     { p: ['A permit is required when the work adds gas, electrical, or plumbing, under ', { t: 'Fla. Stat. § 553.79', href: S553 }, '. The city\'s own residential checklists cover homeowner remodels. An outdoor kitchen that only sets a grill cabinet on an existing slab, with no new utility, is a smaller scope, and the proposal says so.'] },
                 ],
@@ -172,9 +173,9 @@ export const localPagesB = [
                 ],
             },
             {
-                h2: 'There is no Sarasota outdoor-kitchen price on this page',
+                h2: 'What sets the price of a Sarasota outdoor kitchen',
                 blocks: [
-                    { p: 'The 2025 Cost vs. Value Report\'s Sarasota table does not publish a row we will treat as an outdoor kitchen. Gas, electric, a sink, the counter material, and whether a new cover is required are the drivers. You get a line-item proposal after the visit. A number borrowed from an indoor kitchen would be the wrong project.' },
+                    { p: ['We found no published Sarasota average for outdoor kitchens. Nationally, Angi lists an average of $16,425, with most projects between $6,310 and $26,903. Gas, electric, a sink, the counter material, and whether a new cover is required move the number. The ', { t: 'outdoor kitchen cost guide', to: '/guides/outdoor-kitchen-cost-florida/' }, ' gives prices by size and by part. You get a line-item proposal after the visit.'] },
                     { p: 'The workmanship warranty is two years under CGC1542451. Manufacturer warranties on the grill and the other equipment are separate and are in the closeout. Financing through Service Finance, Ygrene, Renew Financial, and GreenSky is available, subject to credit approval.' },
                 ],
             },
@@ -205,14 +206,15 @@ export const localPagesB = [
             { q: 'Is Sarasota in the high-velocity hurricane zone?', a: 'No. That zone is Miami-Dade and Broward. A new cover is still designed to the Florida Building Code wind speed for the address.' },
             { q: 'Do associations review outdoor kitchens?', a: 'Often. Fla. Stat. § 720.3035 limits the board to the recorded standards. A visible grill or a new cover is a common architectural review even when the cabinet box itself is not.' },
             { q: 'Can a condo balcony get a built-in grill?', a: 'Only if the association documents allow it. Fla. Stat. § 718.113 covers material alterations of common elements. Many associations prohibit grills on balconies.' },
-            { q: 'What code edition is in effect?', a: 'The City of Sarasota permitting page says the 8th Edition (2023) applies until the 9th Edition takes effect on December 31, 2026.' },
-            { q: 'Why is there no price range on this page?', a: 'The Sarasota Cost vs. Value table does not have a row we will treat as an outdoor kitchen. The price is the line-item proposal after we see the slab, the gas, and the cover.' },
+            { q: 'What code edition is in effect?', a: 'The filing date decides. In the City of Sarasota, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
+            { q: 'How much does an outdoor kitchen cost in Sarasota?', a: 'We found no published Sarasota average. Angi lists $16,425 as the national average, with most projects between $6,310 and $26,903. Your price is the line-item proposal after we see the slab, the gas, and the cover.' },
             { q: 'Who pulls the permit?', a: 'Brothers Remodelers files it, with the city or the county that owns the parcel. License CGC1542451.' },
             { q: 'What warranty applies?', a: 'Two years on workmanship, plus the manufacturer warranties on the grill and the other installed equipment.' },
             { q: 'When is the notice of commencement required?', a: 'When the direct contract is greater than $5,000, under Fla. Stat. § 713.135, before the first inspection.' },
             { q: 'Do you work only in Sarasota?', a: 'This page is the Sarasota address. The company also serves Hillsborough, Pinellas, Pasco, and Manatee. We do not take work outside those five counties.' },
         ],
         related: [
+            { label: 'Outdoor kitchen cost', to: '/guides/outdoor-kitchen-cost-florida/' },
             { label: 'Outdoor kitchens', to: '/services/outdoor-kitchens/' },
             { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
             { label: 'Sarasota service area', to: '/areas-we-serve/sarasota/sarasota/' },
@@ -260,7 +262,7 @@ export const localPagesB = [
             {
                 h2: 'Associations and the wind rule',
                 blocks: [
-                    { p: ['Golf and lake communities commonly have architectural review. ', { t: 'Fla. Stat. § 720.3035', href: S720 }, ' limits the board to the recorded standards. Interior cabinet work is often a scheduling rule. A new window over the sink is an exterior change and a wind-borne opening. Pinellas is outside the high-velocity hurricane zone. The Florida Building Code still sets the design pressure for that opening. The edition in force is the 8th Edition (2023) until December 31, 2026, per the ', { t: 'Florida Building Commission', href: FBC }, '.'] },
+                    { p: ['Golf and lake communities commonly have architectural review. ', { t: 'Fla. Stat. § 720.3035', href: S720 }, ' limits the board to the recorded standards. Interior cabinet work is often a scheduling rule. A new window over the sink is an exterior change and a wind-borne opening. Pinellas is outside the high-velocity hurricane zone. The Florida Building Code still sets the design pressure for that opening. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026), per the ', { t: 'Florida Building Commission', href: FBC }, '.'] },
                     { p: 'We do not promise an insurance premium change because a kitchen was remodeled. Wind-mitigation paperwork is about the envelope, not the cabinets. If a window is in the scope, the product approval is in the permit set.' },
                 ],
             },
@@ -295,7 +297,7 @@ export const localPagesB = [
             { q: 'Are Ozona and Crystal Beach the same permit desk as Lansbrook?', a: 'Yes. They are all unincorporated Pinellas. The houses are not the same. Waterfront lots are more often in a flood zone. Inland golf communities are more often an association review.' },
             { q: 'Why does moving the sink cost more?', a: 'Most of these houses are on a slab. Moving the sink means cutting the slab, rerouting the drain, and patching it. Leaving the sink on its center avoids that work.' },
             { q: 'Is Palm Harbor in the high-velocity hurricane zone?', a: 'No. That zone is Miami-Dade and Broward. A new window is still rated for the design pressure on that wall under the Florida Building Code.' },
-            { q: 'Which code edition applies?', a: 'The 8th Edition (2023) until the 9th Edition takes effect on December 31, 2026.' },
+            { q: 'Which code edition applies?', a: 'The filing date decides. Applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
             { q: 'Do golf-course associations review a kitchen?', a: 'They often review work hours, dumpsters, and any exterior opening. Fla. Stat. § 720.3035 limits them to the recorded standards. Interior cabinet work is usually a schedule, not a design denial.' },
             { q: 'Are the Sarasota Cost vs. Value numbers a Palm Harbor bid?', a: 'No. They are the report\'s Sarasota market prices for three defined kitchens: $28,579, $81,115, and $161,192. Your price is the line-item proposal for the house we measure.' },
             { q: 'Will a new kitchen lower my insurance?', a: 'We do not promise that. Wind-mitigation forms are about the envelope. Cabinets are not the envelope. A window in the scope is documented with its product approval.' },

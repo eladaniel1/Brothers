@@ -6,11 +6,11 @@ export const hvacEssays = {
         description:
             'Heating and cooling replacement in Tampa, including duct connections that change with the equipment. City of Tampa permit when the system is swapped.',
         answer:
-            'Replacing the attic air handler in a Tampa house usually means rebuilding the plenum that meets the new cabinet, not forcing the old sheet metal to fit. Brothers Remodelers writes that change-out, including the duct work that belongs with it, and files a mechanical permit when the equipment is replaced.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Tampa, including the duct connections a new air handler needs. A licensed air-conditioning contractor does the mechanical work, and we coordinate the job from permit to startup. A replacement needs a mechanical permit from the City of Tampa, or from Hillsborough County if you live outside the city limits.",
         included: [
             'The old cabinet rarely shares a footprint with the new one. Supply and return openings move an inch or two, and a crushed adapter is how a new system whistles and sweats. We rebuild the plenum and the first section of trunk so the metal meets the cabinet the manufacturer actually shipped. Flex that is torn at that joint is replaced there. The rest of a healthy duct system is left alone.',
             'Heating and cooling are both part of the same machine in these houses. The visit confirms the heat still answers, not only the cooling. If a repair of the existing equipment will honestly restore both, that smaller scope is written too. It does not inherit a duct rebuild or a permit it does not need.',
-            'Workmanship on what we install or reconnect is covered for two years. The license on a mechanical application is CGC1542451, and the office is 1005 W Busch Blvd Ste 201D in Tampa. You approve one scope. We do not start demolition of the old cabinet on a hallway yes.',
+            'Workmanship on what we install or reconnect is covered for two years. The mechanical work and its permit are handled by a licensed air-conditioning contractor. Brothers Remodelers, CGC1542451, coordinates it from 1005 W Busch Blvd Ste 201D in Tampa. You approve one scope. We do not start demolition of the old cabinet on a hallway yes.',
         ],
         steps: [
             {
@@ -62,7 +62,7 @@ export const hvacEssays = {
             },
             {
                 q: 'What coverage follows the installation?',
-                a: 'Two years on the workmanship, in the closeout set. Equipment makers keep their own papers. License CGC1542451 is the contractor license on the mechanical application.',
+                a: 'Two years on the workmanship, in the closeout set. Equipment makers keep their own papers. The mechanical work and its permit are handled by a licensed air-conditioning contractor, and Brothers Remodelers coordinates the job under general contractor license CGC1542451.',
             },
         ],
     },
@@ -71,11 +71,11 @@ export const hvacEssays = {
         description:
             'Heating and cooling in St. Petersburg, repaired or replaced. The city permits an equipment change, not a narrow repair.',
         answer:
-            'A St. Petersburg morning that is actually cool will show a heat section that no longer answers while the cooling still runs. We test that heat, then the cooling, and write a repair of the equipment you have beside a replacement when the comparison is fair. Duct edits appear only if a new system requires them.',
+            "Brothers Remodelers replaces heating and cooling systems in St. Petersburg. The heat and the cooling are both tested first, and if a repair makes sense you see it priced beside the replacement. A licensed air-conditioning contractor does the mechanical work. A new system needs a mechanical permit from the City of St. Petersburg.",
         included: [
             'Heat that has quietly died is easy to miss until the first cold front. Electric heat or the heating mode of a heat pump is checked under load, not assumed from a thermostat icon. If the fault is a control, a sequencer, or a connection we can restore, the repair says so. Cooling is run in the same visit so a second failure is not left for July.',
             'Replacement enters the writing when the equipment will not honestly do both jobs. Indoor gear and the outdoor unit are described together. Duct changes are limited to what the new cabinet forces: a shifted return, a collar of the wrong size, a short run that has to be rehung. We do not treat a heat complaint as a license to redraw the whole air system.',
-            'The City of St. Petersburg sees a mechanical application only for that replacement, and only for an address the city covers. Labor we perform carries a two-year warranty. CGC1542451 is the license named on the filing.',
+            'The City of St. Petersburg sees a mechanical application only for that replacement, and only for an address the city covers. Labor we perform carries a two-year warranty. A licensed air-conditioning contractor does the mechanical work, and Brothers Remodelers, CGC1542451, coordinates it.',
         ],
         steps: [
             {
@@ -136,11 +136,11 @@ export const hvacEssays = {
         description:
             'Clearwater heating and cooling work, including duct repairs that belong to a new system. The city permits equipment replacement, not a minor repair.',
         answer:
-            'In Clearwater the complaint is often airflow: a return crushed behind the air handler, discovered because the equipment itself is being replaced. We write the new heat-and-cool pair and the duct correction that goes with that cabinet. Saving the machine you have, when that is still honest, leaves the duct work off the page.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Clearwater. Weak airflow is checked as part of the job, because a crushed or undersized return will hold back a new unit too. A licensed air-conditioning contractor does the mechanical work, and the City of Clearwater issues the mechanical permit.",
         included: [
             'A crushed return does not get a speech about the whole attic. It gets measured, photographed, and listed as a correction tied to the new cabinet. If the return can serve the new equipment once it is opened back up and rehung, that is the line. If the collar size changes, the new collar is part of the same line. Unrelated branch runs are not collected into the bid for company.',
             'Heating and cooling equipment are specified as a pair if you go ahead with a change-out. We say what leaves and what stays, including line set, pad, and disconnect if those are reused or replaced. The repair alternative, when the machine you have can be saved, is a separate block that does not pretend to include sheet metal.',
-            'City of Clearwater is the mechanical desk for lots inside its boundary. Brothers Remodelers puts license CGC1542451 on that application. Once the job is complete, labor is warranted for two years.',
+            'City of Clearwater is the mechanical desk for lots inside its boundary. The mechanical work and its permit are handled by a licensed air-conditioning contractor, coordinated by Brothers Remodelers, CGC1542451. Once the job is complete, labor is warranted for two years.',
         ],
         steps: [
             {
@@ -201,11 +201,11 @@ export const hvacEssays = {
         description:
             'Sarasota heating and cooling replacement as a matched pair, with duct joints at the new cabinet. City or county permit follows the lot.',
         answer:
-            'Being told to swap only the outdoor unit is how a Sarasota house ends up with a coil and a condenser that were never meant to run together. We write the heat-and-cool set as a pair, plus the duct joints a new handler forces. The permit office follows the lot, city or county.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Sarasota. The indoor and outdoor units are priced as a matched pair, because replacing only one can leave you with parts that were not made to run together. A licensed air-conditioning contractor does the mechanical work. The permit comes from the City of Sarasota or Sarasota County, depending on your address.",
         included: [
             'Outdoor unit and indoor coil share a job. Changing one and hoping is how capacity, oil return, and the heating mode get muddy. The proposal either repairs the pair you have or replaces them together, and it says which. Line set, pad, and thermostat are called out as reused or new so you are not guessing.',
             'At the air handler, the supply and return connections are remade if the new cabinet demands it. That is the duct change that belongs to this work. A comfortable branch in a far bedroom is not torn out to make the paperwork look larger.',
-            'Inside the incorporated city, the City of Sarasota receives a mechanical change-out. Sarasota County covers the Sarasota area beyond the incorporated line. Brothers Remodelers files under CGC1542451. You are given a two-year warranty on the labor.',
+            'Inside the incorporated city, the City of Sarasota receives a mechanical change-out. Sarasota County covers the Sarasota area beyond the incorporated line. A licensed air-conditioning contractor does that work, and Brothers Remodelers coordinates it under CGC1542451. You are given a two-year warranty on the labor.',
         ],
         steps: [
             {
@@ -257,7 +257,7 @@ export const hvacEssays = {
             },
             {
                 q: 'Where is the workmanship term?',
-                a: 'In the closeout: two years on workmanship, apart from the manufacturer. If a mechanical file is opened, it carries license CGC1542451.',
+                a: 'In the closeout: two years on workmanship, apart from the manufacturer. If the job needs a mechanical permit, a licensed air-conditioning contractor does that work.',
             },
         ],
     },
@@ -266,11 +266,11 @@ export const hvacEssays = {
         description:
             'Bradenton heating and cooling service that separates a repair from a full equipment change. City and county permits are not the same desk.',
         answer:
-            'Bradenton homeowners often reach us when both heat and cool have gone weak, and the useful product is a page that separates a repair from a new heat-and-cool pair. Duct changes are written only where a new air handler makes them necessary. The city or Manatee County permits the change, depending on the lot.',
+            "Brothers Remodelers replaces heating and cooling systems in Bradenton and puts repair and replacement side by side in writing when both are real choices. A licensed air-conditioning contractor does the mechanical work. A new system needs a mechanical permit from the City of Bradenton, or from Manatee County if your home is outside the city limits.",
         included: [
             'Weak heat and weak cooling together can be one fault or two. The visit runs both modes, looks at the air handler and the outdoor section, and says which findings belong to a repair. If the equipment can be put back to honest service, that is a complete proposal. It is not a prelude we are obliged to outgrow.',
             'When replacement is the sound recommendation, indoor and outdoor equipment are listed as a set, and the duct connections at the new handler are listed with them. A platform that must be altered to accept the cabinet is named. Branches that already deliver air are not drafted into the work for symmetry.',
-            'Choosing the change-out adds the mechanical permit. Choosing the repair does not. The City of Bradenton or Manatee County is named from the parcel before that application exists. Workmanship coverage on our labor is two years, handed across at the end, under CGC1542451.',
+            'Choosing the change-out adds the mechanical permit. Choosing the repair does not. The City of Bradenton or Manatee County is named from the parcel before that application exists. Workmanship coverage on our labor is two years, handed across at the end. Brothers Remodelers is a licensed general contractor, CGC1542451.',
         ],
         steps: [
             {
@@ -331,11 +331,11 @@ export const hvacEssays = {
         description:
             'Brandon heating and cooling replacement with only the duct seams the new equipment requires. Hillsborough County is the permit authority.',
         answer:
-            'Brandon attic systems often reach us when a new air handler is the right call and the old supply seams at the cabinet leak into the insulation. Those seams are corrected because the equipment is changing, not as a standalone duct project. Hillsborough County is the only permit authority, and only the change-out needs it.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Brandon, including air handlers in the attic. Leaking duct joints at the old unit are corrected when the new one goes in. A licensed air-conditioning contractor does the mechanical work, and Hillsborough County issues the mechanical permit.",
         included: [
             'This is an inland, unincorporated part of Hillsborough County. Nothing with the Brandon name on the door issues building permits. A mechanical application for a new heat-and-cool set goes to the county. A repair that retains what is installed usually goes nowhere but the attic.',
             'At the cabinet we reseal or rebuild the supply connection that the new handler will actually use, and the return if it no longer matches. Boots and branches that are tight stay tight. The goal is a cabinet that can deliver what the new equipment is capable of, not a tour of every register.',
-            'Startup commissions heating and then cooling. The writing that got us there either repaired the old pair or replaced it, and you will have chosen which. Two years covers the workmanship. CGC1542451 is on the county application when there is one.',
+            'Startup commissions heating and then cooling. The writing that got us there either repaired the old pair or replaced it, and you will have chosen which. Two years covers the workmanship. A licensed air-conditioning contractor does the mechanical work, coordinated by Brothers Remodelers, CGC1542451.',
         ],
         steps: [
             {
@@ -386,8 +386,8 @@ export const hvacEssays = {
                 a: 'So a coastal permit story is not implied. Flood and wind are not part of this page. The county reviews the address it is given on a change-out.',
             },
             {
-                q: 'Which license is on the county form?',
-                a: 'Florida CGC CGC1542451. The closeout also states a two-year labor warranty, separate from the equipment maker.',
+                q: 'Who does the mechanical work?',
+                a: 'A licensed air-conditioning contractor. Brothers Remodelers coordinates the job under general contractor license CGC1542451. The closeout also states a two-year labor warranty, separate from the equipment maker.',
             },
         ],
     },
@@ -396,11 +396,11 @@ export const hvacEssays = {
         description:
             'Riverview heat and cool work south of Brandon, repair or a full change. Hillsborough County permits a system change and the duct collars that go with it.',
         answer:
-            'South of Brandon, a Riverview closet handler that heats poorly and cools poorly gets a written fork: repair the equipment in place, or replace the heat-and-cool pair and remake the short collars at the new cabinet. Hillsborough County permits only the second path.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Riverview, including air handlers in closets. You get the repair and the replacement in writing when both make sense. A licensed air-conditioning contractor does the mechanical work. Hillsborough County requires a mechanical permit for the replacement.",
         included: [
             'The closet, not a story about the river, sets the labor. A handler shoehorned beside a water heater needs a plan for how the new cabinet comes out and goes in. We measure that path before we promise a model. Supply and return collars that will not meet the new openings are rebuilt. Longer runs that are already right are not taken apart for practice.',
             'Both modes are tested on the equipment you have. A repair that restores them is a finished recommendation. It does not smuggle in new collars. Replacement, when it is the better recommendation, lists the pair, the collars, the condensate, and the electrical connection as separate readable lines.',
-            'Riverview is unincorporated Hillsborough County, south of Brandon, and it is inland. The county is the only reviewer, and only for the change-out. Workmanship on the labor is covered two years. The license is CGC1542451.',
+            'Riverview is unincorporated Hillsborough County, south of Brandon, and it is inland. The county is the only reviewer, and only for the change-out. Workmanship on the labor is covered two years. A licensed air-conditioning contractor does the mechanical work, coordinated by Brothers Remodelers, CGC1542451.',
         ],
         steps: [
             {
@@ -452,7 +452,7 @@ export const hvacEssays = {
             },
             {
                 q: 'What is warranted at the end?',
-                a: 'The labor, for two years. Equipment warranties remain the manufacturer\'s. CGC1542451 is the license when a county mechanical application is required.',
+                a: 'The labor, for two years. Equipment warranties remain the manufacturer\'s. The mechanical work and its permit are handled by a licensed air-conditioning contractor when the county requires one.',
             },
         ],
     },
@@ -461,11 +461,11 @@ export const hvacEssays = {
         description:
             'Wesley Chapel heating and cooling change-outs permitted by Pasco County, including the duct changes that travel with new equipment.',
         answer:
-            'A Wesley Chapel change-out is a Pasco County mechanical permit plus the heating and cooling equipment, plus whatever duct connection the new cabinet cannot inherit. A fix that leaves your current system in place is written separately and usually never sees the county. Wesley Chapel has no city government and sits well inland.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Wesley Chapel. The proposal lists the equipment, the duct connections and the Pasco County mechanical permit as separate lines. A licensed air-conditioning contractor does the mechanical work, and we coordinate the visit, the inspection and the startup.",
         included: [
             'Lead with the filing, because that is what people mis-time. The mechanical application describes the equipment coming out, the equipment going in, and the duct transitions required at the new handler. It is submitted before the old cabinet is demolished. Pasco County is the reviewer. Wesley Chapel has no city hall to receive it instead.',
             'The duct piece is as narrow as the cabinet forces it to be. A shifted supply opening, a return that must be re-collared, a short flex joint torn off during the swap: those are in. A comfortable system of branch ducts is not redrawn for appearances.',
-            'If tests show the machine in place can heat and cool once repaired, that recommendation is allowed to win. It carries neither the permit nor the sheet-metal lines. License CGC1542451 goes on the county form when the larger scope is the one you choose. Labor coverage lasts two years.',
+            'If tests show the machine in place can heat and cool once repaired, that recommendation is allowed to win. It carries neither the permit nor the sheet-metal lines. The mechanical work and its permit are handled by a licensed air-conditioning contractor when the larger scope is the one you choose. Labor coverage lasts two years.',
         ],
         steps: [
             {
@@ -517,7 +517,7 @@ export const hvacEssays = {
             },
             {
                 q: 'What license and coverage should I see?',
-                a: 'CGC1542451 on a county mechanical form, and labor coverage for two years at the end. Product papers from the maker stay separate.',
+                a: 'A licensed air-conditioning contractor for the mechanical work, general contractor license CGC1542451 for Brothers Remodelers, and labor coverage for two years at the end. Product papers from the maker stay separate.',
             },
         ],
     },
@@ -526,11 +526,11 @@ export const hvacEssays = {
         description:
             'Largo heat-and-cool replacement, with short duct runs rebuilt at the new handler. City of Largo or Pinellas County, matching the address.',
         answer:
-            'Largo change-outs often turn on a closet air handler and the short flex runs that have to be rebuilt onto the new cabinet. We write that heating and cooling pair, those runs, and the correct permit desk: City of Largo inside the city, Pinellas County when the lot lies outside the city.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Largo, including closet air handlers and the short duct runs that connect to them. A licensed air-conditioning contractor does the mechanical work. The mechanical permit comes from the City of Largo, or from Pinellas County if your home is outside the city limits.",
         included: [
             'The city line is confirmed while the closet is being measured, not after the equipment has shipped. Largo is an incorporated coastal city in Pinellas County. A lot inside Largo proper is a City of Largo mechanical file on a change-out. An address people still call Largo, outside the city, is Pinellas County. Fixing gear you keep does not need either file.',
             'Short flex at the handler is where these jobs actually change the ducts. We replace the runs that cannot meet the new collars and we support them so they do not kink on the way out of the closet. A long, sound trunk is not condemned because the collar changed. Heating and cooling are specified together so the closet is opened once.',
-            'Brothers Remodelers carries CGC1542451 on the mechanical file. The workmanship warranty you keep is two years and covers the labor, including the duct connections we rebuilt. It does not rewrite a manufacturer\'s equipment warranty.',
+            'The mechanical work and its permit are handled by a licensed air-conditioning contractor, and Brothers Remodelers coordinates the job under CGC1542451. The workmanship warranty you keep is two years and covers the labor, including the duct connections we rebuilt. It does not rewrite a manufacturer\'s equipment warranty.',
         ],
         steps: [
             {
@@ -582,7 +582,7 @@ export const hvacEssays = {
             },
             {
                 q: 'What does the warranty cover?',
-                a: 'Labor for two years, including duct connections we rebuilt. The equipment maker\'s warranty is theirs. CGC1542451 is the license on the mechanical file.',
+                a: 'Labor for two years, including duct connections we rebuilt. The equipment maker\'s warranty is theirs. A licensed air-conditioning contractor does the mechanical work.',
             },
         ],
     },
@@ -591,11 +591,11 @@ export const hvacEssays = {
         description:
             'Lakewood Ranch heating and cooling change-outs. Manatee County or Sarasota County permits the job, depending on which side of the line the house is on.',
         answer:
-            'At Lakewood Ranch the permit question on a heating and cooling change-out is which side of the Manatee and Sarasota county line the lot sits on. The work itself is the equipment pair and the supply reconnection the new air handler needs. Lakewood Ranch is not a city and does not touch the coast.',
+            "Brothers Remodelers replaces air conditioning and heating systems in Lakewood Ranch. A licensed air-conditioning contractor does the mechanical work, and we coordinate the equipment, the duct connections and the inspection. The mechanical permit comes from Manatee County or Sarasota County, depending on which side of the line your home is on.",
         included: [
             'There is no city to file with. One side of the line is Manatee County. The other is Sarasota County. A mailing name of Lakewood Ranch does not choose. We place the parcel before a mechanical application is typed, and we do not schedule demolition until that county is named. Keeping the old gear rarely needs that answer at all.',
             'The supply trunk is reconnected where the new handler demands a different opening or a different height. That reconnection is the duct change in the scope. We do not take the opportunity to redesign branches that already do their job. Startup runs heating and then cooling, since each mode was a reason to change the pair.',
-            'The county you actually sit in receives the file under license CGC1542451. At turnover you get a written labor warranty that runs two years. The inland setting does not add a coastal permit exhibit that this address does not have.',
+            'The county you live in issues the mechanical permit, and a licensed air-conditioning contractor does the work. At turnover you get a written labor warranty that runs two years. The inland setting does not add a coastal permit exhibit that this address does not have.',
         ],
         steps: [
             {
@@ -647,7 +647,7 @@ export const hvacEssays = {
             },
             {
                 q: 'What should the turnover include?',
-                a: 'Proof of heat and cool, the reconnection that was actually built, two years of workmanship coverage, and CGC1542451 on the county file if a file existed.',
+                a: 'Proof of heat and cool, the reconnection that was actually built, two years of workmanship coverage, and the county permit record if a permit was needed.',
             },
         ],
     },

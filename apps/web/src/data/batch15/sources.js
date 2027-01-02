@@ -1,0 +1,10 @@
+export const CHECKED = '2027-01-02';
+export const BOWLSBY = 'https://iibec.org/wp-content/uploads/2010-BES-bowlsby.pdf';
+export const SIKA_REPAIR = 'https://usa.sika.com/dam/dms/us01/2/us-senergy-tb-procedure-reparing-stucco.pdf';
+export const BEHR_CRACK = 'https://behr.com/how-to/exterior/how-to-repair-a-crack-on-a-stucco-surface';
+export const QUIKRETE_STUCCO = 'https://www.Quikrete.com/PDFs/Projects/RepairingStucco.pdf';
+export const DEP_SINKHOLE = 'https://floridadep.gov/fgs/sinkholes/content/sinkhole-faq';
+export const S95_11 = 'https://www.flsenate.gov/laws/statutes/2026/95.11';
+export const SUNROOM_CLASSES = 'https://www.putnam-fl.gov/wp-content/uploads/2026/03/Sunroom-Classification.pdf';
+export const TAMPA_ENCLOSURES = 'https://tampa.gov/construction-services/residential-permits/enclosures';
+export const TAMPA_VRB = 'https://www.tampa.gov/sites/default/files/document/2026/vrb-may-12-2026-minutes-ada.pdf';

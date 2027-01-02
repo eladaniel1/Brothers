@@ -45,7 +45,7 @@ export const walkInTubCostPage = {
     image: '/images/bathroom.webp',
     imageAlt: 'Bathroom with a bathtub and a glass shower side by side',
     photo: '/images/walk-in-shower.webp',
-    photoAlt: 'Walk-in shower with a seat, the bathing option that is not a tub',
+    photoAlt: 'Marble-tiled walk-in shower with a low curb',
     crumbs: [
         { label: 'Remodeling costs', to: '/guides/remodeling-cost-tampa-bay' },
         { label: 'Walk-in tub cost' },

@@ -6,11 +6,11 @@ export const acRepairEssays = {
         description:
             'Capacitor, contactor, and drain checks for Tampa houses, plus a written replacement comparison. City paperwork only if a new system goes in.',
         answer:
-            'On a Tampa house, a humming outdoor unit with a fan that will not turn is often a failed capacitor, sometimes a worn contactor beside it. Brothers Remodelers tests both, clears the condensate drain, and looks for a refrigerant leak. The repair is written out, with full system replacement beside it when that choice is real.',
+            "Brothers Remodelers arranges AC repair in Tampa. A licensed air-conditioning contractor does the diagnosis and the repair. The first checks are the capacitor, the contactor and the drain line, then a refrigerant leak if cooling is still weak. An outdoor unit that hums while the fan stands still often has a failed capacitor. You get the repair in writing, beside a replacement when that is a fair choice.",
         included: [
             'The condenser is where that visit begins. Power comes off at the disconnect, the capacitor is discharged, and the meter reading is set against the rating printed on the can. A weak part leaves the fan idle while the cabinet buzzes. Burned contactor points are reported the same way, before anything is replaced.',
             'The condensate drain is handled in that same hour. A slow outlet, growth in the line, or a float that already opened the circuit will stop cooling just as surely as a bad electrical part. If those pieces test sound and the rooms still will not hold a temperature, the refrigerant circuit is checked for a leak.',
-            'You leave with a page, not a verbal shrug. The repair names the part and the drain work. When the equipment is tired enough that replacing the whole system is a fair alternative, that scope sits beside the repair so the two can be compared without a second appointment. Workmanship on the repair is covered for two years. The office behind the paperwork is 1005 W Busch Blvd Ste 201D, Tampa, and the license is CGC1542451.',
+            'You leave with a page, not a verbal shrug. The repair names the part and the drain work. When the equipment is tired enough that replacing the whole system is a fair alternative, that scope sits beside the repair so the two can be compared without a second appointment. Workmanship on the repair is covered for two years. A licensed air-conditioning contractor does the repair, coordinated by Brothers Remodelers, CGC1542451, from 1005 W Busch Blvd Ste 201D in Tampa.',
         ],
         steps: [
             {
@@ -61,8 +61,8 @@ export const acRepairEssays = {
                 a: 'The diagnosed repair, including the named part and any drain work, set next to full system replacement if that option was earned. Workmanship coverage on the labor runs two years.',
             },
             {
-                q: 'Who signs the license line?',
-                a: 'Brothers Remodelers, Florida CGC CGC1542451, files the mechanical permit when the system is replaced and meets the inspection. A capacitor swap should not send you to learn the portal.',
+                q: 'Who does the mechanical work?',
+                a: 'A licensed air-conditioning contractor. When the system is replaced, that contractor’s work is permitted and inspected, and Brothers Remodelers, CGC1542451, coordinates it. A capacitor swap should not send you to learn the portal.',
             },
         ],
     },
@@ -71,11 +71,11 @@ export const acRepairEssays = {
         description:
             'St. Petersburg AC repair for attic condensate trouble, contactors, and leak checks. The city permits system replacement; a narrow repair usually does not.',
         answer:
-            'A brown ring on a ceiling often starts at the condensate drain, not at the shingles. On a St. Petersburg call we open the attic air handler, clear that line, and test the float that should have shut the unit down. Capacitors and contactors are checked while the panel is open. The repair is written before parts are changed.',
+            "Brothers Remodelers arranges AC repair in St. Petersburg. A licensed air-conditioning contractor does the diagnosis and the repair. A brown ring on the ceiling often starts at a blocked condensate drain in the attic, not at the roof. The line is cleared, the safety float is tested, and the electrical parts are checked. The repair is written down before any part is changed.",
         included: [
             'Attic equipment hides its leaks above the insulation. The primary pan, the secondary pan, and the line leaving the coil are looked at together. Algae at the outlet, a sag that holds water, or a float stuck in the open position explains a stain that showed up overnight. The ceiling finish is outside this scope. Stopping the water is not.',
             'While the panel is off, the outdoor start components are tested too. A second fault is common enough that we do not close up after the drain alone. If the electrical parts are healthy and the supply air is still warm, a refrigerant leak check is the next measurement, not a guess that the system is finished.',
-            'The document names the clearing, any part, and the leak result. The completed repair carries two years of coverage on workmanship. Replacement of the whole system is written on that same page only when the tests make it a real choice. License CGC1542451 is the one that follows a mechanical filing.',
+            'The document names the clearing, any part, and the leak result. The completed repair carries two years of coverage on workmanship. Replacement of the whole system is written on that same page only when the tests make it a real choice. The mechanical work and its permit are handled by a licensed air-conditioning contractor.',
         ],
         steps: [
             {
@@ -136,11 +136,11 @@ export const acRepairEssays = {
         description:
             'Clearwater AC repair that starts from a silent outdoor unit, names the failed part, and reserves a mechanical permit for replacing the equipment.',
         answer:
-            'In Clearwater, the outdoor unit that clicks and then sits silent is usually a contactor, sometimes the capacitor feeding it. We treat that as a diagnosis, not a curb guess. The drain is checked on that visit. If those parts test fine and the rooms stay warm, we look for refrigerant leaving the circuit.',
+            "Brothers Remodelers arranges AC repair in Clearwater. A licensed air-conditioning contractor does the diagnosis and the repair. An outdoor unit that clicks and then goes silent usually has a bad contactor or capacitor. If those test fine and the rooms stay warm, the next check is for a refrigerant leak. The drain is checked on the same visit.",
         included: [
             'A single click from the contactor, then silence, is a start-circuit story. The points are inspected for pitting and welding. The coil of the contactor is checked so a weak magnet is not mistaken for a failed compressor that nobody has proved. The capacitor is read at the same time, because the two parts share the symptom and only one of them may be at fault.',
             'If the outdoor unit then runs and the house still feels heavy, attention moves to the condensate drain and the way air is leaving the supply. Warm rooms with a running condenser push the visit toward a refrigerant leak check. That result is what the recommendation uses. It is not a reason to skip the writing.',
-            'The labor is warranted for two years under Brothers Remodelers, license CGC1542451. The proposal lists the part, the drain if it was in the fault, and a full system replacement only when the measurements say the comparison belongs on the page.',
+            'The labor is warranted for two years by Brothers Remodelers, license CGC1542451. The proposal lists the part, the drain if it was in the fault, and a full system replacement only when the measurements say the comparison belongs on the page.',
         ],
         steps: [
             {
@@ -201,11 +201,11 @@ export const acRepairEssays = {
         description:
             'Sarasota AC repair built around a refrigerant leak check and a written repair-or-replacement page. City or county review depends on the address.',
         answer:
-            'Cooling that holds at breakfast and fades by late afternoon often means refrigerant is leaving the system. The visit rules out the capacitor, the contactor, and a blocked condensate drain before the leak check stands as the finding. Both the repair and a full replacement are written when the comparison is the honest next step.',
+            "Brothers Remodelers arranges AC repair in Sarasota. A licensed air-conditioning contractor does the diagnosis and the repair. Cooling that is fine at breakfast and weak by late afternoon can mean the system is losing refrigerant. The capacitor, contactor and drain are ruled out first. You then see the repair in writing, beside a replacement if both are real choices.",
         included: [
             'Afternoon fade is a clue, not a diagnosis. The outdoor capacitor is read, the contactor is inspected, and the condensate drain is proved clear so a simple fault is not dressed up as a refrigerant problem. Only after those are sound does the leak check carry the recommendation.',
             'A confirmed leak becomes a written repair if the system can be returned to service properly, or a written replacement if the equipment makes that the fairer comparison. Both descriptions are specific. Nobody should have to choose between a sentence and a shrug.',
-            'Brothers Remodelers performs that work under Florida CGC CGC1542451. You keep a two-year warranty on workmanship once the repair is complete. The page also says whether a mechanical permit will be part of a replacement, which depends on where the address actually sits.',
+            'A licensed air-conditioning contractor does that work, and Brothers Remodelers coordinates it under CGC1542451. You keep a two-year warranty on workmanship once the repair is complete. The page also says whether a mechanical permit will be part of a replacement, which depends on where the address actually sits.',
         ],
         steps: [
             {
@@ -266,11 +266,11 @@ export const acRepairEssays = {
         description:
             'Bradenton AC repair that sets a diagnosed repair beside full system replacement. City limits and unincorporated addresses are permitted apart.',
         answer:
-            'Some calls are not a mystery. The failed part is already clear, and the useful question is whether a repair or a full system replacement belongs on the page. Both are written when replacement is a real alternative, once the capacitor, contactor, condensate drain, and any refrigerant loss have been accounted for.',
+            "Brothers Remodelers arranges AC repair in Bradenton. A licensed air-conditioning contractor does the diagnosis and the repair. If the failed part is already known, the useful question is whether to repair the system or replace it. You get both in writing when replacement is a real alternative, after the electrical parts, the drain and the refrigerant have been checked.",
         included: [
             'The comparison is the product of the visit. A capacitor or contactor that restores the outdoor unit is described as that repair. A drain that explains the shutdown is described as that repair. Neither is quietly expanded into a system change. If refrigerant loss or the state of the equipment makes replacement a genuine alternative, the second description is just as concrete.',
             'What the tests covered is listed, including the parts that passed. You should be able to see why the failed piece was the failed piece. Diagnosis without that trail is how a homeowner gets talked into equipment they did not need.',
-            'A system change, if you choose it, adds the mechanical filing and the replacement of the equipment to the scope. The repair path does not carry that filing. Workmanship coverage lasts two years and is handed over at the end. The license on permitted work is CGC1542451.',
+            'A system change, if you choose it, adds the mechanical filing and the replacement of the equipment to the scope. The repair path does not carry that filing. Workmanship coverage lasts two years and is handed over at the end. The mechanical work and its permit are handled by a licensed air-conditioning contractor.',
         ],
         steps: [
             {
@@ -331,12 +331,12 @@ export const acRepairEssays = {
         description:
             'Attic air-handler repair in Brandon, plus pans and outdoor start parts. Hillsborough County permits a system change; a small repair usually does not.',
         answer:
-            'In Brandon, the attic air handler is where the repair often starts, because the secondary pan speaks before the thermostat does. The condensate drain is cleared, the float is confirmed, and the capacitor and contactor are measured outside after that. If the coil is why the rooms will not dry, we search for a refrigerant leak.',
+            "Brothers Remodelers arranges AC repair in Brandon. A licensed air-conditioning contractor does the diagnosis and the repair. In homes with the air handler in the attic, water in the overflow pan is often the first warning. The drain is cleared and the float tested, then the outdoor capacitor and contactor are measured. A leak check follows if the coil is the problem.",
         included: [
             'Attic access is planned before the panel screws come out. The secondary pan is the witness: water in it means the primary drain has already failed at least once. The line is cleared, the float is proved so it will trip again if the line refills, and the pan is dried so the next visit is not chasing an old puddle.',
             'The outdoor unit still gets its own tests. A weak capacitor or a burned contactor can sit behind an attic complaint, or beside it. We do not finish in the attic and assume the yard is innocent. Readings are written down while they are fresh.',
             'If the coil is freezing or the supply air is warm after the drain and the start parts are corrected, searching for a refrigerant leak is the remaining step. The result either supports a repair or justifies writing a full system replacement next to it. There is no third option made of hints.',
-            'Hillsborough County reviews permits for the whole of this unincorporated place, so a mechanical permit for a system change has one destination. A pan cleaning does not travel with it. A two-year term covers the workmanship. CGC1542451 is the license attached to permitted work.',
+            'Hillsborough County reviews permits for the whole of this unincorporated place, so a mechanical permit for a system change has one destination. A pan cleaning does not travel with it. A two-year term covers the workmanship. The mechanical work and its permit are handled by a licensed air-conditioning contractor.',
         ],
         steps: [
             {
@@ -358,7 +358,7 @@ export const acRepairEssays = {
         ],
         permits: [
             'Brandon is unincorporated Hillsborough County and inland. It has no municipal building counter of its own. Hillsborough County is the sole authority for a residential permit here.',
-            'Do not expect an early jump to the 9th Edition. Filings through December 30, 2026 remain under the 8th Edition, the 2023 Florida Building Code, effective December 31, 2023. The newer edition\'s first day is December 31, 2026.',
+            'Filings through December 30, 2026 remain under the 8th Edition, the 2023 Florida Building Code, effective December 31, 2023. The newer edition\'s first day is December 31, 2026.',
             'Clearing a drain, replacing a capacitor, or replacing a contactor is ordinarily done without a permit. A full equipment change is what Hillsborough County must permit, and that mechanical application is submitted first.',
         ],
         local: [
@@ -387,8 +387,8 @@ export const acRepairEssays = {
                 a: 'It means this is not a coastal permit conversation. The diagnosis is still drain, capacitor, contactor, and a leak search when the coil is at fault.',
             },
             {
-                q: 'Where is the license stated?',
-                a: 'CGC1542451 is the Florida CGC license on a mechanical application and on the closeout packet, next to the two-year workmanship term.',
+                q: 'Who does the mechanical work?',
+                a: 'A licensed air-conditioning contractor. The closeout packet lists Brothers Remodelers’ general contractor license, CGC1542451, and the two-year workmanship term.',
             },
         ],
     },
@@ -397,7 +397,7 @@ export const acRepairEssays = {
         description:
             'Riverview AC repair centered on condensate drain lines and the parts that actually stop cooling. Hillsborough County permits system replacement only.',
         answer:
-            'A system that stopped because a float switch opened is a drain-line problem until the tests say otherwise. In Riverview we clear that line, reset the switch for a reason, and still examine the capacitor and contactor so a second fault is not missed. A leak check follows if the coil has been freezing.',
+            "Brothers Remodelers arranges AC repair in Riverview. A licensed air-conditioning contractor does the diagnosis and the repair. If the system shut itself off, a full drain line may have tripped the safety float. The line is cleared before the switch is reset, and the capacitor and contactor are tested so a second fault is not missed.",
         included: [
             'The float is a safety, not a diagnosis. It opened because water rose. The line is cleared from the handler toward the termination, then the switch is checked so it can open next time rather than being tied down or bypassed. A bypassed float is how a ceiling gets wet the next time. We do not leave one that way.',
             'A clog is not a verdict on the whole system. After the drain moves water, the outdoor start parts are tested on their merits. If the coil was freezing, the refrigerant leak check explains whether ice was a dirty drain, low charge from a leak, or both. Each result is written as its own line.',
@@ -423,7 +423,7 @@ export const acRepairEssays = {
         ],
         permits: [
             'Riverview is unincorporated Hillsborough County, south of Brandon, and inland. County permits are the only permits. There is no city counter, and Brandon\'s name on a nearby sign does not move the file.',
-            'The edition effective December 31, 2023 is still the one a reviewer opens for an application dated December 30, 2026 or earlier. It is the 8th Edition (2023). The 9th Edition waits until December 31, 2026.',
+            'The edition effective December 31, 2023 is still the one a reviewer opens for an application dated December 30, 2026 or earlier. It is the 8th Edition (2023). The 9th Edition starts December 31, 2026.',
             'Drain work, a float, a capacitor, and a contactor are typically unpermitted repairs. Replacing the system crosses the line into a mechanical permit with Hillsborough County, and that application leads the work.',
         ],
         local: [
@@ -462,11 +462,11 @@ export const acRepairEssays = {
         description:
             'Wesley Chapel cooling repair, including the Pasco County mechanical permit required when a new system is installed rather than patched.',
         answer:
-            'When the diagnosis in Wesley Chapel already points past a part, the useful work is a written system replacement set next to the repair that would still be possible. Capacitors, contactors, drains, and a check for refrigerant loss are how that line is drawn. A mechanical permit enters only with the replacement.',
+            "Brothers Remodelers arranges AC repair in Wesley Chapel. A licensed air-conditioning contractor does the diagnosis and the repair. The capacitor, contactor, drain and refrigerant are checked first. If the system is past a simple repair, you get a written replacement beside the repair that is still possible. Only the replacement needs a Pasco County mechanical permit.",
         included: [
             'This visit is framed as a decision, not as a hunt for a story. If refrigerant loss and how worn the equipment is say a new system is the sound recommendation, that scope is written completely: equipment out, equipment in, and the county filing. The repair that remains available, if one does, is written with the same care so you are not steered by omission.',
             'A failed capacitor, a failed contactor, or a stopped condensate drain that fully explains the complaint never gets inflated into that replacement. The tests are allowed to end in a small repair. Wesley Chapel does not change the parts. It only changes, when replacement is chosen, which county receives the file.',
-            'Pasco County is that county, because Wesley Chapel is unincorporated and inland. Brothers Remodelers carries license CGC1542451 onto the mechanical application. Closeout of either path includes two years of coverage for workmanship.',
+            'Pasco County is that county, because Wesley Chapel is unincorporated and inland. The mechanical work and its permit are handled by a licensed air-conditioning contractor. Closeout of either path includes two years of coverage for workmanship.',
         ],
         steps: [
             {
@@ -527,7 +527,7 @@ export const acRepairEssays = {
         description:
             'Largo AC repair for a failed outdoor capacitor or contactor, with the City of Largo or Pinellas County named before any system change is filed.',
         answer:
-            'A Largo visit often ends on a capacitor once the reading says so, with the contactor checked in the same breath and the condensate drain proved clear. We write that repair before talking about a new system. A hunt for escaping refrigerant is reserved for cooling loss the electrical parts do not explain.',
+            "Brothers Remodelers arranges AC repair in Largo. A licensed air-conditioning contractor does the diagnosis and the repair. The capacitor is a common failure, so it is tested first, along with the contactor and the drain line. A refrigerant leak search comes next only if those parts do not explain the loss of cooling. You approve the repair in writing before parts are changed.",
         included: [
             'The address is confirmed while the meter is still in the bag. Largo is an incorporated city in Pinellas County, and it is coastal. Inside the city limits, a later system change would be sent to the City of Largo. An unincorporated address that people still call Largo would go to Pinellas County. A capacitor repair needs that fact only as a note, so nobody files a permit the job does not require.',
             'The outdoor capacitor is discharged and read against its rating. The contactor is inspected for burned points. If either part is the fault and the rest of the unit starts and cools, the scope stops. The drain is still checked, because a second, quieter fault should not ride home with us.',
@@ -592,11 +592,11 @@ export const acRepairEssays = {
         description:
             'Drain-line diagnosis first at Lakewood Ranch. Manatee County or Sarasota County permits the change-out, on the side of the line where the lot sits.',
         answer:
-            'At Lakewood Ranch the first practical question on a system change is which side of the county line the lot occupies. The repair itself still starts at the equipment: a condensate drain that is backing up, then the outdoor capacitor and contactor, and, if cooling is unexplained, a search for lost refrigerant.',
+            "Brothers Remodelers arranges AC repair in Lakewood Ranch. A licensed air-conditioning contractor does the diagnosis and the repair. The visit starts at the drain line, then the outdoor capacitor and contactor, then refrigerant if the cause is still unclear. If you choose a new system instead, the permit comes from Manatee County or Sarasota County, depending on your address.",
         included: [
             'Lakewood Ranch is unincorporated and it straddles the Manatee County and Sarasota County line. It is not coastal. The permit county, if a permit is needed, is whichever side of that line holds the address. A drain repair rarely needs the answer. A system replacement always does. We settle it from the parcel before a mechanical application is filled out.',
             'The example we see often enough to describe honestly is a condensate line that has started to back into the emergency pan. The line is opened, the float is exercised, and those outdoor start parts are read so the pan is not accused of a start failure. Rooms that stay warm after that are checked for refrigerant loss instead of a second cleaning.',
-            'The writing splits the repair from full system replacement. You can take the clearing and the part without adopting the replacement. Workmanship carries a two-year warranty, separate from any part maker\'s paper. Permitted replacements are filed under CGC1542451 with the county the parcel selects.',
+            'The writing splits the repair from full system replacement. You can take the clearing and the part without adopting the replacement. Workmanship carries a two-year warranty, separate from any part maker\'s paper. A replacement is permitted by the county your address is in, and a licensed air-conditioning contractor does the work.',
         ],
         steps: [
             {
@@ -647,8 +647,8 @@ export const acRepairEssays = {
                 a: 'Workmanship carries a two-year warranty, separate from the maker\'s paper on a part. It is in the turnover packet whether or not a county permit was involved.',
             },
             {
-                q: 'Who is the contractor on a county filing?',
-                a: 'Brothers Remodelers under Florida CGC CGC1542451. The permit names the county the address requires. The diagnosis is still what happened at the equipment.',
+                q: 'Who does the mechanical work?',
+                a: 'A licensed air-conditioning contractor, coordinated by Brothers Remodelers, CGC1542451. The permit names the county the address requires. The diagnosis is still what happened at the equipment.',
             },
         ],
     },

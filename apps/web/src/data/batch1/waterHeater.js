@@ -29,7 +29,7 @@ export const waterHeaterPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Water Heater Replacement Cost in Tampa Bay & Sarasota (Florida Pricing)',
-    metaTitle: 'Water Heater Replacement Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Water Heater Replacement Cost in Tampa Bay & Sarasota',
     metaDescription: 'Water heater replacement in Florida averages $1,216 in published prices. See what tankless, heat-pump and code work add in Tampa Bay and Sarasota.',
     serviceType: 'Water heater replacement',
     serviceName: 'Plumbing',

@@ -4,7 +4,8 @@ export const windowsEssays = {
     tampa: {
         title: "Impact & Replacement Windows in Tampa, FL | Brothers Remodelers",
         description: "Tampa window replacement starts at the opening. Brothers Remodelers details flashing and files with the city or Hillsborough County.",
-        answer: "A Tampa window is replaced from the opening outward. Brothers Remodelers measures the frame, specifies the new unit, and details the flashing before glass is ordered. The permit follows the parcel, city or Hillsborough County. Impact-rated glass is required only when the building department says so for that address.",
+        answer:
+            "Brothers Remodelers replaces windows in Tampa, including impact-rated windows. We measure each opening, write down the window and the flashing it needs, and get the permit before glass is ordered. City homes go to the City of Tampa, and the rest to Hillsborough County. The building department’s wind rules for your address decide whether the openings need impact protection.",
         included: [
             "Measurement is the job in miniature. Each opening is checked at the head, the middle, and the sill, then again for depth, so a new frame is not forced into a bowed block jamb. The notes record the stool and the exterior finish. Soft wood at a corner is called out before anyone orders glass.",
             "The page you approve names the unit, the sill pan, and the head and jamb flashing. Those layers are specified, not left for the morning of the set. Interior stops, a replacement stool when the old one has swollen, and a tooled exterior sealant joint sit on the same page.",
@@ -38,7 +39,7 @@ export const windowsEssays = {
             "A block wall and a later stucco patch can share a street and still want different frames. One opening may have a wood buck, the next a fin buried in foam. They are measured as separate holes. The two-year workmanship warranty covers the setting and the flashing. The manufacturer covers the unit itself.",
         ],
         cost: [
-            "The figure follows the count of openings, the sizes, the frame type, and any sill that has to be rebuilt. One odd unit can take longer to arrive than a run of standard sizes, and the proposal says that plainly. No price is printed before the house is seen.",
+            "The figure follows the count of openings, the sizes, the frame type, and any sill that has to be rebuilt. One odd unit can take longer to arrive than a run of standard sizes, and the proposal says that plainly. We quote our own price after the house is seen.",
             "A first-floor opening on a flat yard is a different day from a second-story unit over a planted bed. Casing that must be saved and put back is its own line. Permit fees belong to the city or the county, and they are identified instead of buried in a vague allowance.",
         ],
         faqs: [
@@ -65,9 +66,10 @@ export const windowsEssays = {
         ],
     },
     "st-petersburg": {
-        title: "Impact & Replacement Windows in St. Petersburg, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in St. Petersburg, FL",
         description: "St. Petersburg window replacement by Brothers Remodelers. Openings measured, flashed, and permitted with the City of St. Petersburg.",
-        answer: "St. Petersburg window work starts with a tape on the existing opening and ends with a flashed unit and a city permit. Brothers Remodelers, license CGC1542451, writes the scope before glass is ordered. The City of St. Petersburg is the building department. Impact products are specified only when that department requires them for the lot.",
+        answer:
+            "Brothers Remodelers replaces windows in St. Petersburg, with standard or impact-rated glass. We measure the openings, specify the unit and the flashing, and file with the City of St. Petersburg under license CGC1542451. The city’s wind rules for your lot decide whether impact protection is required. You see the full scope before any glass is ordered.",
         included: [
             "Coastal air in an incorporated Pinellas city is hard on cheap hardware. The visit looks at the operator, the lock, and the weep holes, not only the glass. A sash that still slides can be hiding a sill that has gone soft. We probe that sill and photograph it so the proposal is about the opening you have.",
             "Full-frame replacement and an insert are different products. An insert leaves the old frame and is only right when that frame is square, solid, and wide enough. A full frame comes out to the buck, which is where new flashing can actually be tied in. The proposal picks one and says why.",
@@ -94,7 +96,7 @@ export const windowsEssays = {
         permits: [
             "Replacing windows here is typically permitted work. The reviewing office is the City of St. Petersburg. Brothers Remodelers files that application and meets the inspection. There is no second story in which an unincorporated pocket uses a different portal. The city is the desk for addresses inside the limits.",
             "The department, not a map we draw, decides whether the address calls for impact-rated products. We ask that question from the lot and wait for the answer before the order. A coastal incorporated city can contain more than one exposure. Treating every street the same is how the wrong glass gets specified.",
-            "While the 8th Edition (2023) of the Florida Building Code remains the adopted text, a St. Petersburg window application received by December 30, 2026 is reviewed on it. The edition has been in force since December 31, 2023. The 9th Edition becomes the review text on December 31, 2026.",
+            "A St. Petersburg window application received by December 30, 2026 is reviewed on the 8th Edition (2023) of the Florida Building Code. That edition has been in force since December 31, 2023. The 9th Edition becomes the review text on December 31, 2026.",
         ],
         local: [
             "Pinellas salt does not stop at the glass. It sits in the track and on the screws. For a St. Petersburg house that actually takes that air, the proposal names hardware and a finish with that in mind. Inland-feeling blocks in the same city are not given a beach specification they do not need.",
@@ -128,9 +130,10 @@ export const windowsEssays = {
         ],
     },
     clearwater: {
-        title: "Impact & Replacement Windows in Clearwater, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Clearwater, FL",
         description: "Clearwater windows measured, flashed, and permitted with the City of Clearwater. Brothers Remodelers, license CGC1542451.",
-        answer: "Clearwater replacements are scoped at the house by Brothers Remodelers under license CGC1542451. We measure the opening, specify the new window and its flashing, and file with the City of Clearwater. The city is incorporated and coastal, in Pinellas County. Impact-rated glass is a department decision for the address, not a blanket we throw over the city.",
+        answer:
+            "Brothers Remodelers replaces windows in Clearwater, one opening or the whole house. We measure at the home, specify the window and flashing, and file with the City of Clearwater under license CGC1542451. Whether you need impact protection depends on the wind rules for your address, and we confirm that before you order.",
         included: [
             "Stucco is where Clearwater window jobs get quiet or get messy. A finned unit has to meet a cut that is square, and the paper or wrap behind the stucco has to lap onto the flange in the right order. We draw that sequence in the proposal so the finish coat is not hiding a backward lap.",
             "The old sashes come out only after the new units are on site and checked against the measure. Openings are not left open to the weather on a hope. Each unit is labeled to a room. Hardware is matched to the handing you approved, including which windows you actually want to open.",
@@ -191,9 +194,10 @@ export const windowsEssays = {
         ],
     },
     sarasota: {
-        title: "Impact & Replacement Windows in Sarasota, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Sarasota, FL",
         description: "Sarasota window replacement, measured and flashed. City permits inside the limits, Sarasota County outside them. License CGC1542451.",
-        answer: "Sarasota splits the paperwork before it splits the glass. A lot inside the municipal boundary is a City of Sarasota permit. Beyond that boundary the same spoken name can be Sarasota County. Brothers Remodelers measures the opening and flashes the new unit under CGC1542451. That department says whether impact-rated glass belongs on the address.",
+        answer:
+            "Brothers Remodelers replaces windows in Sarasota, including impact-rated units. The City of Sarasota permits homes inside the city limits, and Sarasota County permits homes outside them. We confirm which office covers you, ask what wind protection it requires, then measure, order and install under license CGC1542451.",
         included: [
             "Odd openings are common enough that we do not trust a nominal size. A unit that was site-built decades ago may be a half inch off every catalog width. We measure the daylight and the frame, then order the size that fits the hole, not the size that almost fits.",
             "Flashing on a coastal Sarasota house has to respect the wall type we find: wood, block, or a later cladding over either. The pan, the jambs, and the head are described in that order in the proposal. Caulk is the closure, not the waterproofing.",
@@ -220,7 +224,7 @@ export const windowsEssays = {
         permits: [
             "Window replacement is typically permitted in this region. A house inside Sarasota city limits is a City of Sarasota permit. A Sarasota-area address outside those limits is Sarasota County. Brothers Remodelers looks that up rather than asking you to guess from a mailing city.",
             "The coast does not give every lot the same product rule. Impact-rated windows are specified when the reviewing department requires them for the address on the application. We do not claim a rating for the city as a whole.",
-            "Submit the set by December 30, 2026 and the review, city or county, still runs on the Florida Building Code 8th Edition (2023). That edition became effective December 31, 2023. Wait until December 31, 2026 and the 9th Edition is the book the reviewer opens.",
+            "Submit the set by December 30, 2026 and the review, city or county, still runs on the Florida Building Code 8th Edition (2023). That edition became effective December 31, 2023. From December 31, 2026, the 9th Edition is the book the reviewer opens.",
         ],
         local: [
             "Sarasota is coastal. That fact changes finishes and sealants on houses that take the weather, and it changes nothing about a unit buried on a sheltered wall except the care of the joint. We specify the wall we are in, not a postcard of the city.",
@@ -228,7 +232,7 @@ export const windowsEssays = {
         ],
         cost: [
             "Custom sizes, coastal hardware, and sill repairs move the proposal more than a slogan about quality does. A house of twenty openings is not priced as twenty copies of the first one if the openings disagree. You see the differences line by line.",
-            "No dollar figure is offered before the visit. Lead time is part of the cost of choosing a special finish, and we would rather tell you the weeks than surprise you with them. Permit fees are the department's fees, identified as such.",
+            "Our own price comes after the visit. Lead time is part of the cost of choosing a special finish, and we would rather tell you the weeks than surprise you with them. Permit fees are the department's fees, identified as such.",
         ],
         faqs: [
             {
@@ -254,9 +258,10 @@ export const windowsEssays = {
         ],
     },
     bradenton: {
-        title: "Impact & Replacement Windows in Bradenton, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Bradenton, FL",
         description: "Bradenton windows measured and permitted with the city or Manatee County, depending on the lot. Flashing included in the written scope.",
-        answer: "Bradenton window replacement follows the lot line first. Inside the city, the permit is the City of Bradenton's. An unincorporated address is Manatee County. Brothers Remodelers measures, flashes, and installs under license CGC1542451. Impact-rated products are ordered only after the reviewing department ties that requirement to the address.",
+        answer:
+            "Brothers Remodelers replaces windows in Bradenton. We measure each opening, install and flash the new unit, and handle the permit, which comes from the City of Bradenton inside the city limits and from Manatee County outside them. That office also decides whether your address needs impact protection. Our license is CGC1542451.",
         included: [
             "We start at the sill, because that is where a coastal house tells the truth. A pretty sash over a soft sill is not a replacement, it is a delay. The probe, the photo, and the note go into the proposal so you are not buying glass for an opening that still needs carpentry.",
             "New units are specified with a pan, jamb flashing, and a head that sheds. The exterior joint is designed as a closure over those layers. Interior casing is listed as salvage, patch, or new. You should be able to read the scope without a salesman in the room.",
@@ -291,7 +296,7 @@ export const windowsEssays = {
         ],
         cost: [
             "Sill carpentry, custom sizes, and a required impact product move the proposal. So does the simple count of openings. We keep those lines apart so a repair at one window does not disappear into a lump sum for the elevation.",
-            "There is no price on this page because a price without a measure is a guess. After the visit you get a written figure. City or county fees are called fees. They are not disguised as part of the window.",
+            "The table above is the market. After we measure, you get our written figure for your openings. City or county fees are called fees. They are not disguised as part of the window.",
         ],
         faqs: [
             {
@@ -319,7 +324,8 @@ export const windowsEssays = {
     brandon: {
         title: "Impact & Replacement Windows in Brandon, FL | Brothers Remodelers",
         description: "Brandon window replacement permitted with Hillsborough County. Openings measured and flashed by Brothers Remodelers, CGC1542451.",
-        answer: "Brandon is unincorporated Hillsborough County, so a window permit is a county permit and only a county permit. Brothers Remodelers measures each opening, specifies the new window and the flashing, and files with the county under license CGC1542451. Impact-rated products are included when the county requires them for that address, and not because a neighboring city would have.",
+        answer:
+            "Brothers Remodelers replaces windows in Brandon, with standard or impact-rated glass. Hillsborough County issues the permit, because Brandon has no city building department. We measure each opening, specify the window and flashing, and file under license CGC1542451. If the county requires impact protection at your address, it is in the proposal from the start.",
         included: [
             "Subdivision windows often look identical from the driveway and differ by a quarter inch at the sill. We measure every one. Builder flanges, forgotten screws, and a bead of dried caulk are not a flashing system, so the new work describes a pan and a lap that the old installation skipped.",
             "The scope can be one elevation or the house. Either way the proposal lists operation, color, screen, and what happens to the existing interior casing. If the drywall return is the trim, we say how that return is finished. You should not have to infer the paint.",
@@ -380,9 +386,10 @@ export const windowsEssays = {
         ],
     },
     riverview: {
-        title: "Impact & Replacement Windows in Riverview, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Riverview, FL",
         description: "Riverview window work for unincorporated Hillsborough County, south of Brandon. Measured openings, flashing, and a county permit.",
-        answer: "South of Brandon, still unincorporated Hillsborough, a Riverview window never sees a city counter. The county permit is the whole filing. Measurement and a written flashing sequence come before any glass is ordered. Brothers Remodelers holds license CGC1542451. Impact-rated glass is added only when the county's reading of that address demands it.",
+        answer:
+            "Brothers Remodelers replaces windows in Riverview. The permit comes from Hillsborough County, and we file it under license CGC1542451. We measure every opening and write down how it will be flashed before glass is ordered. Impact-rated windows are an option for any home, and the county decides whether your address requires them.",
         included: [
             "Newer stucco openings still deserve a tape. A fin that was nearly right on the day the house was built may sit crooked now, or the sill may hold water because the pan was a bead of sealant. We record what is there and specify a replacement that can be flashed, not a sash dropped into a shrug.",
             "The written scope covers removal, the new unit, the pan and jamb treatment, exterior closure, and the interior return. Paint is included only to the extent the proposal says. A whole-room repaint is a different job and is not quietly assumed.",
@@ -443,9 +450,10 @@ export const windowsEssays = {
         ],
     },
     "wesley-chapel": {
-        title: "Impact & Replacement Windows in Wesley Chapel, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Wesley Chapel, FL",
         description: "Wesley Chapel windows measured, flashed, and permitted with Pasco County. Brothers Remodelers, Florida license CGC1542451.",
-        answer: "Pasco County, not a city hall, permits windows in unincorporated Wesley Chapel. The tape goes on each unit, the flashing is written, and only then does anyone talk about glass ratings. Whatever Pasco requires for the specific address is what gets ordered. Hillsborough habits stay in Hillsborough. The license on the card is CGC1542451.",
+        answer:
+            "Brothers Remodelers replaces windows in Wesley Chapel, including impact-rated windows for owners who want them. Pasco County issues the permit and tells us what wind protection your address needs. We measure each opening, specify the unit and flashing, and install under license CGC1542451.",
         included: [
             "Master-planned houses repeat a window size until they do not. A morning room bumps out. A stair landing is a different height. We measure the repeats and the exceptions, and the order is split that way so a single odd unit is not forced into a standard box.",
             "Flashing details are written for the wall we open: the fin, the weather barrier, the pan, the head. Stucco or trim is closed back to a clean line. Interior returns are finished to the extent the proposal states, and that extent is readable.",
@@ -480,7 +488,7 @@ export const windowsEssays = {
         ],
         cost: [
             "The proposal moves with count, operation, story, and any opening that is not the house standard. A garden window or a tall stair unit is not priced like a bedroom single-hung. You will see that without a footnote.",
-            "We have no published price for Wesley Chapel windows, because the house sets the number. After the measure, the figure is written. Pasco fees are called Pasco fees. Lead time on a special laminate or color is stated in weeks, not in adjectives.",
+            "The table above is the market, and the house sets our number. After the measure, the figure is written. Pasco fees are called Pasco fees. Lead time on a special laminate or color is stated in weeks, not in adjectives.",
         ],
         faqs: [
             {
@@ -508,7 +516,8 @@ export const windowsEssays = {
     largo: {
         title: "Impact & Replacement Windows in Largo, FL | Brothers Remodelers",
         description: "Largo window replacement filed with the City of Largo or Pinellas County, matching the lot. Measured, flashed, and warranted for two years.",
-        answer: "Largo keeps two possible reviewers, and only one of them is yours. City limits mean the City of Largo. Past those limits the Largo name can still be Pinellas County. We measure, flash, and order impact-rated glass only when the office that has the file attaches that requirement to the address. License CGC1542451 is on the application.",
+        answer:
+            "Brothers Remodelers replaces windows in Largo. We measure and flash each opening and get the permit from the City of Largo, or from Pinellas County if your home is outside the city limits. That office’s wind rules decide whether the glass needs impact protection. Our license is CGC1542451.",
         included: [
             "Established houses here often have a window that was replaced once already, badly. We look for a frame inside a frame, a sill that was packed with trim, and screws that missed the buck. The new scope undoes that if it is in the way of a straight, flashed unit.",
             "Coastal Pinellas air is written into the hardware choice when the house sees it. A sheltered wall does not get the same speech. Screens, limit devices where you want them, and the lock hand are selected before fabrication so the unit arrives ready to use.",
@@ -569,9 +578,10 @@ export const windowsEssays = {
         ],
     },
     "lakewood-ranch": {
-        title: "Impact & Replacement Windows in Lakewood Ranch, FL | Brothers Remodelers",
+        title: "Impact & Replacement Windows in Lakewood Ranch, FL",
         description: "Lakewood Ranch windows, permitted by Manatee or Sarasota County according to the lot. Measured and flashed, not a coastal specification.",
-        answer: "There is no city permit in Lakewood Ranch, and no coastline to imitate. The lot is either Manatee County or Sarasota County, and that is the application we prepare. Openings are measured one by one, wide units included, and flashed when replaced. CGC1542451 is the license. Any impact rating is that county's call for the address.",
+        answer:
+            "Brothers Remodelers replaces windows in Lakewood Ranch, including wide openings and sliding units. The permit comes from Manatee County or Sarasota County, depending on your address. We measure each opening, flash the new unit, and follow that county’s wind rules for the lot. Our license is CGC1542451.",
         included: [
             "Large window walls and ordinary bedroom units should not share a careless quantity. We measure the mulled openings as mullions, not as one romantic pane, and we specify the reinforcement the manufacturer requires for that assembly. A pretty elevation that racks is not what you are buying.",
             "The flashing is drawn for the cladding on the house, which is often stucco over a weather barrier. Pan at the sill, laps at the jambs, head flashing that the stucco can close against. Interior drywall returns are patched to a paintable line if that is the line we wrote.",

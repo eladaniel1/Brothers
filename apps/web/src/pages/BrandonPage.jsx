@@ -92,7 +92,7 @@ const brandonUrl = `${SITE}/areas-we-serve/hillsborough/brandon/`;
 const structuredData = [
     areaGraph({
         url: brandonUrl,
-        name: 'Brandon Home Remodeling & General Contractor | Brothers Remodelers',
+        name: 'Home Remodeling & General Contractor in Brandon, FL',
         description: 'Brothers Remodelers serves Brandon, FL homeowners with kitchen and bathroom remodeling, additions, whole-home renovations and concrete work. Request a free quote.',
         serviceName: 'Home remodeling in Brandon',
         placeName: 'Brandon',
@@ -111,7 +111,7 @@ const structuredData = [
 const BrandonPage = () => (
     <SiteLayout>
         <Helmet>
-            <title>Brandon Home Remodeling &amp; General Contractor | Brothers Remodelers</title>
+            <title>Home Remodeling &amp; General Contractor in Brandon, FL</title>
             <meta
                 name="description"
                 content="Brothers Remodelers serves Brandon, FL homeowners with kitchen and bathroom remodeling, additions, whole-home renovations and concrete work. Request a free quote."

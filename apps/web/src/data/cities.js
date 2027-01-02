@@ -84,7 +84,7 @@ const hAreaParasFor = (name, locationDesc, permitJurisdiction, isCity, coastal) 
 const buildHillsboroughCity = ({ slug, name, locationDesc, permitJurisdiction, isCity, coastal, kitchenText, whyIntro }) => ({
     slug,
     name,
-    metaTitle: name.length > 16 ? `${name} Home Remodeling | Brothers Remodelers` : `${name} Home Remodeling & General Contractor | Brothers Remodelers`,
+    metaTitle: name.length > 16 ? `Home Remodeling in ${name}, FL` : `Home Remodeling & General Contractor in ${name}, FL`,
     metaDescription: `Brothers Remodelers serves ${name}, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.`,
     heroIntro: hHeroIntro(name),
     quickAnswer: hQuickAnswer(name, locationDesc, permitJurisdiction, isCity),
@@ -102,7 +102,7 @@ export const hillsboroughCities = [
     {
         slug: 'riverview',
         name: 'Riverview',
-        metaTitle: 'Riverview Home Remodeling & General Contractor | Brothers Remodelers',
+        metaTitle: 'Home Remodeling & General Contractor in Riverview, FL',
         metaDescription:
             'Brothers Remodelers serves Riverview, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.',
         heroIntro:
@@ -148,7 +148,7 @@ export const hillsboroughCities = [
     {
         slug: 'westchase',
         name: 'Westchase',
-        metaTitle: 'Westchase Home Remodeling & General Contractor | Brothers Remodelers',
+        metaTitle: 'Home Remodeling & General Contractor in Westchase, FL',
         metaDescription:
             'Brothers Remodelers serves Westchase, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.',
         heroIntro:
@@ -194,7 +194,7 @@ export const hillsboroughCities = [
     {
         slug: 'lutz',
         name: 'Lutz',
-        metaTitle: 'Lutz Home Remodeling & General Contractor | Brothers Remodelers',
+        metaTitle: 'Home Remodeling & General Contractor in Lutz, FL',
         metaDescription:
             'Brothers Remodelers serves Lutz, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.',
         heroIntro:
@@ -240,7 +240,7 @@ export const hillsboroughCities = [
     {
         slug: 'odessa',
         name: 'Odessa',
-        metaTitle: 'Odessa Home Remodeling & General Contractor | Brothers Remodelers',
+        metaTitle: 'Home Remodeling & General Contractor in Odessa, FL',
         metaDescription:
             'Brothers Remodelers serves Odessa, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.',
         heroIntro:
@@ -286,7 +286,7 @@ export const hillsboroughCities = [
     {
         slug: 'fishhawk',
         name: 'FishHawk',
-        metaTitle: 'FishHawk Home Remodeling & General Contractor | Brothers Remodelers',
+        metaTitle: 'Home Remodeling & General Contractor in FishHawk, FL',
         metaDescription:
             'Brothers Remodelers serves FishHawk and Lithia, FL homeowners with kitchen and bathroom remodeling, home additions, whole-home renovations and concrete work. Request a free quote.',
         heroIntro:
@@ -380,3 +380,38 @@ export const cityPageByNeighborhood = {
 };
 
 export const getHillsboroughCity = (slug) => hillsboroughCities.find((c) => c.slug === slug);
+
+// Communities next to each town, for the nearby links on its page.
+const nearbySlugs = {
+    'apollo-beach': ['ruskin', 'gibsonton', 'sun-city-center', 'riverview'],
+    'balm': ['wimauma', 'fishhawk', 'sun-city-center', 'riverview'],
+    'carrollwood-northdale': ['lake-magdalene', 'citrus-park', 'town-n-country', 'lutz'],
+    'citrus-park': ['carrollwood-northdale', 'westchase', 'keystone', 'town-n-country'],
+    'dover': ['plant-city', 'seffner', 'valrico-bloomingdale', 'thonotosassa'],
+    'fishhawk': ['riverview', 'valrico-bloomingdale', 'balm', 'brandon'],
+    'gibsonton': ['riverview', 'apollo-beach', 'ruskin', 'brandon'],
+    'keystone': ['odessa', 'citrus-park', 'westchase', 'lutz'],
+    'lake-magdalene': ['carrollwood-northdale', 'lutz', 'temple-terrace', 'tampa'],
+    'lutz': ['lake-magdalene', 'carrollwood-northdale', 'keystone', 'odessa'],
+    'mango': ['seffner', 'brandon', 'thonotosassa', 'temple-terrace'],
+    'odessa': ['keystone', 'citrus-park', 'westchase', 'lutz'],
+    'plant-city': ['dover', 'thonotosassa', 'seffner', 'valrico-bloomingdale'],
+    'riverview': ['gibsonton', 'brandon', 'fishhawk', 'balm'],
+    'ruskin': ['apollo-beach', 'sun-city-center', 'wimauma', 'gibsonton'],
+    'seffner': ['mango', 'brandon', 'dover', 'valrico-bloomingdale'],
+    'sun-city-center': ['ruskin', 'wimauma', 'apollo-beach', 'balm'],
+    'temple-terrace': ['tampa', 'thonotosassa', 'mango', 'lake-magdalene'],
+    'thonotosassa': ['temple-terrace', 'seffner', 'plant-city', 'mango'],
+    'town-n-country': ['westchase', 'citrus-park', 'carrollwood-northdale', 'tampa'],
+    'valrico-bloomingdale': ['brandon', 'seffner', 'fishhawk', 'dover'],
+    'westchase': ['citrus-park', 'town-n-country', 'keystone', 'odessa'],
+    'wimauma': ['sun-city-center', 'balm', 'ruskin', 'apollo-beach'],
+};
+
+// Tampa and Brandon have their own page components, so they are not in the city list.
+const ownPages = { tampa: 'Tampa', brandon: 'Brandon' };
+
+export const nearbyHillsborough = (slug) => (nearbySlugs[slug] || []).map((s) => ({
+    slug: s,
+    name: ownPages[s] ?? getHillsboroughCity(s).name,
+}));

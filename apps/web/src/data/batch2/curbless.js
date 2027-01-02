@@ -32,7 +32,7 @@ export const curblessPage = {
   kind: 'service',
   date: DATE,
   h1: 'Curbless & Roll-In Showers in Tampa Bay & Sarasota',
-  metaTitle: 'Curbless & Roll-In Showers in Tampa Bay & Sarasota | Brothers Remodelers',
+  metaTitle: 'Curbless & Roll-In Showers in Tampa Bay & Sarasota',
   metaDescription: 'Zero-threshold roll-in showers on Tampa Bay slabs: recess or ramp, linear drains, waterproofing, and grab-bar blocking. CGC1542451.',
   serviceType: 'Curbless roll-in shower',
   serviceName: 'Bathroom Remodeling',
@@ -40,7 +40,7 @@ export const curblessPage = {
   image: '/images/walk-in-shower.webp',
   imageAlt: 'Tiled walk-in shower with a glass enclosure',
   photo: '/images/project-bath.webp',
-  photoAlt: 'Bathroom with a tiled shower opening',
+  photoAlt: 'Bright bathroom with a freestanding tub and a vanity',
   crumbs: [{
     label: 'Services',
     to: '/services'

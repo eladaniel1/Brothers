@@ -37,7 +37,7 @@ export const epoxyCostPage = {
     date: DATE,
     updated: PRICES_CHECKED,
     h1: 'Epoxy Garage Floor Cost in Florida: Prices for Tampa Bay & Sarasota Garages',
-    metaTitle: 'Epoxy Garage Floor Cost in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Epoxy Garage Floor Cost in Tampa Bay & Sarasota',
     metaDescription: 'Epoxy garage floors run $3 to $12 per square foot in published prices. See Tampa two-car garage costs, prep work and moisture testing.',
     serviceType: 'Garage floor coating',
     serviceName: 'Epoxy Garage Floors',
@@ -123,7 +123,7 @@ export const epoxyCostPage = {
                 {
                     figure: {
                         src: '/images/garage-palms.webp',
-                        alt: 'Garage of a house with palms nearby',
+                        alt: 'White coastal houses with balconies behind a row of palms',
                         caption: 'A garage that stays open in the afternoon is the one where an epoxy resin can amber. Not a documented Brothers Remodelers project.',
                     },
                 },

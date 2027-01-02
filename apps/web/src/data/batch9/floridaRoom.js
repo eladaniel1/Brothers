@@ -150,6 +150,7 @@ export const floridaRoomPage = {
         { q: 'Can I put glass in the openings of my screened lanai?', a: 'Sometimes. Glass changes the wind load on the posts, roof, and connections, so an engineer has to check the structure first. It also moves the room out of Category I.' },
     ],
     related: [
+        { label: 'Sunrooms in Tampa', to: '/services/sunrooms-lanais/tampa/' },
         { label: 'Sunrooms and lanais', to: '/services/sunrooms-lanais/' },
         { label: 'Pool enclosures and screen rooms', to: '/services/sunrooms-lanais/pool-enclosures-screen-rooms/' },
         { label: 'Home additions', to: '/services/home-additions/' },

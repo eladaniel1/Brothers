@@ -13,7 +13,7 @@ export const sliderPage = {
     kind: 'service',
     date: DATE,
     h1: 'Impact Sliding Glass Doors in Tampa Bay & Sarasota',
-    metaTitle: 'Impact Sliding Glass Doors in Tampa Bay & Sarasota | Brothers Remodelers',
+    metaTitle: 'Impact Sliding Glass Doors in Tampa Bay & Sarasota',
     metaDescription: 'Impact sliding glass doors in Tampa Bay and Sarasota: Florida Product Approval, panels, and sill pans. HVHZ is a different region. CGC1542451.',
     serviceType: 'Impact sliding glass door installation',
     serviceName: 'Doors',

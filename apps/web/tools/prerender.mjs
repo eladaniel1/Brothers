@@ -130,6 +130,8 @@ try {
             '# 301 redirect the Sarasota County Lakewood Ranch page to the Manatee',
             '# County page (the canonical one). Runs before the 404 rule.',
             '    RewriteRule ^service-areas/?$ /areas-we-serve/ [R=301,L]',
+            '    RewriteRule ^contact-us/?$ /contact/ [R=301,L]',
+            '    RewriteRule ^(about-us|team|our-team|meet-the-team|leadership)/?$ /about/ [R=301,L]',
             '    RewriteRule ^services/roofing(/.*)?$ /services/ [R=301,L]',
             '    RewriteRule ^services/roof-repair(/.*)?$ /services/ [R=301,L]',
             '    RewriteRule ^services/roof-insulation(/.*)?$ /services/ [R=301,L]',
@@ -371,28 +373,22 @@ try {
             if (entry.isDirectory()) await walkHtml(full);
             else if (entry.name.endsWith('.html')) {
                 let html = await fs.readFile(full, 'utf8');
-                const clip = (value, max) => {
+                // Shorten a long description at the end of a sentence, never mid-phrase.
+                // Search engines trim an overlong one themselves, so keep it if no
+                // sentence ends in a useful place.
+                const clipSentence = (value, max) => {
                     const clean = value.replace(/\s+/g, ' ').trim();
                     if (clean.length <= max) return clean;
-                    const cut = clean.slice(0, max);
-                    const sp = cut.lastIndexOf(' ');
-                    return (sp > max * 0.6 ? cut.slice(0, sp) : cut).trim();
+                    const end = clean.slice(0, max + 1).lastIndexOf('. ');
+                    return end >= 80 ? clean.slice(0, end + 1) : clean;
                 };
                 const rawTitle = (html.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1].trim();
-                let title = rawTitle.replace(/ \| Brothers$/, ' | Brothers Remodelers');
+                const title = rawTitle.replace(/ \| Brothers$/, ' | Brothers Remodelers');
                 let desc = (html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/i) || html.match(/<meta[^>]*content="([^"]*)"[^>]*name="description"/i) || [, ''])[1];
-                // Keep the full brand suffix. Clipping at 60 characters was cutting
-                // "| Brothers Remodelers" off the longer service titles.
-                const shortTitle = title.endsWith(' | Brothers Remodelers') ? title : clip(title, 60);
-                const shortDesc = clip(desc, 155);
+                const shortDesc = clipSentence(desc, 160);
                 let dirty = false;
                 if (title !== rawTitle) {
                     html = html.replaceAll(rawTitle, title);
-                    dirty = true;
-                }
-                if (shortTitle !== title) {
-                    html = html.replaceAll(title, shortTitle);
-                    title = shortTitle;
                     dirty = true;
                 }
                 if (shortDesc && shortDesc !== desc) {

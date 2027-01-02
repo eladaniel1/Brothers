@@ -164,7 +164,7 @@ export const cityPages = [
                             name: 'Downtown and the older island blocks',
                             tag: 'Tight lots and older services',
                             fact: 'Houses with smaller electrical services and kitchens that were not wired for a second oven or a heavier microwave.',
-                            note: 'Any new circuit is listed beside the cabinets. The city reviews the kitchen under the Florida Building Code, 8th Edition (2023), which is the code its plan reviewers cite.',
+                            note: 'Any new circuit is listed beside the cabinets. The city reviews the kitchen under the Florida Building Code edition in effect on the day the permit is filed.',
                         },
                         {
                             name: 'Inland gated and active-adult communities',
@@ -184,7 +184,7 @@ export const cityPages = [
             {
                 h2: 'The Venice permit desk',
                 blocks: [
-                    { p: ['City permits are filed with the Building Department at 401 West Venice Avenue, Venice, FL 34285, through ', { t: 'eTRAKiT', href: VENICE_PORTAL }, '. The city\'s permitting page describes the office hours and the electronic-only rule. Plan review for construction documents follows the Florida Building Code, 8th Edition (2023). County permits, for lots outside the limits, go to ', { t: 'Sarasota County', href: SCGOV }, '.'] },
+                    { p: ['City permits are filed with the Building Department at 401 West Venice Avenue, Venice, FL 34285, through ', { t: 'eTRAKiT', href: VENICE_PORTAL }, '. The city\'s permitting page describes the office hours and the electronic-only rule. Plan review follows the Florida Building Code edition in effect on the filing date. Statewide, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026). County permits, for lots outside the limits, go to ', { t: 'Sarasota County', href: SCGOV }, '.'] },
                     { p: noc },
                     { p: ['National kitchen benchmarks, which are not a Venice quote, are on the ', { t: 'kitchen remodel cost', to: '/guides/kitchen-remodel-cost/' }, ' page. Cabinet doors on sound boxes are ', { t: 'cabinet refacing', to: '/services/cabinet-refacing/' }, '.'] },
                     { sources: [
@@ -204,7 +204,7 @@ export const cityPages = [
             { q: 'Who remodels kitchens in Venice, FL?', a: 'Brothers Remodelers, license CGC1542451. Venice is in Sarasota County, inside the five counties we serve.' },
             { q: 'Who files the kitchen permit in Venice?', a: 'We do. Inside the city limits it is the City of Venice Building Department at 401 West Venice Avenue, through eTRAKiT. Outside the city limits it is Sarasota County.' },
             { q: 'Does the City of Venice still take paper permits?', a: 'No. The city stopped accepting paper applications on October 1, 2021. Applications are electronic.' },
-            { q: 'Which building code does Venice use?', a: 'The city\'s plan reviewers cite the Florida Building Code, 8th Edition (2023), for construction documents.' },
+            { q: 'Which building code does Venice use?', a: 'The Florida Building Code. Statewide, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
             { q: 'Can you reface Venice cabinets instead of replacing them?', a: 'Yes, when the boxes are sound and the sink and appliances stay. If the drain moves, the job is a remodel with a permit, not a door swap.' },
             { q: 'Do inland communities add rules?', a: 'Many do. Work hours, parking, and dumpsters are association rules on top of the building permit. We schedule around them.' },
             { q: 'What does a Venice kitchen cost?', a: 'The written proposal, after a visit. National averages for three defined kitchens are on our kitchen remodel cost page. They are not a Venice price.' },
@@ -246,7 +246,7 @@ export const cityPages = [
                 h2: 'What Venice bathrooms are up against',
                 blocks: [
                     { p: 'On Venice Island, the common bathroom is a hall bath or a primary bath in a ranch on a slab, often still arranged around a tub. Humidity and a slab drain are the two facts that matter. The membrane behind the tile is what keeps the wall dry. The drain location is what decides whether the slab is cut. Inland active-adult houses often want the tub gone and a lower entry in its place, and the association wants the work scheduled inside its hours.' },
-                    { p: 'Coastal hardware and fans live in salt air on the island. We specify corrosion-resistant finishes there and do not use the same exterior spec on an inland lot that has no salt exposure. The code edition the city cites for plan review is the Florida Building Code, 8th Edition (2023).' },
+                    { p: 'Coastal hardware and fans live in salt air on the island. We specify corrosion-resistant finishes there and do not use the same exterior spec on an inland lot that has no salt exposure. Statewide, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
                 ],
             },
             {
@@ -304,7 +304,7 @@ export const cityPages = [
             { q: 'Who files the bathroom permit in Venice?', a: 'We file it. City of Venice Building Department, 401 West Venice Avenue, through eTRAKiT, for lots inside the city. Sarasota County for lots outside it.' },
             { q: 'Can you convert a Venice tub to a shower?', a: 'Yes. If the drain stays, the new shower is built in the alcove. If the drain moves, the slab is cut and the new plumbing is inspected.' },
             { q: 'Do you build curbless showers in Venice?', a: 'Yes, when the floor can be sloped to a drain. When it cannot, the proposal shows a low curb instead of a promise the structure cannot keep.' },
-            { q: 'What code applies?', a: 'The City of Venice plan review page cites the Florida Building Code, 8th Edition (2023).' },
+            { q: 'What code applies?', a: 'The Florida Building Code. Statewide, applications filed through December 30, 2026 use the 8th Edition (2023), and applications filed from December 31, 2026 use the 9th Edition (2026).' },
             { q: 'What does a Venice bathroom cost?', a: 'The proposal after a visit. National averages from the Cost vs. Value Report are on our bathroom remodel cost page and are not a local bid.' },
             { q: 'Do active-adult communities add rules?', a: 'Often. Work hours and how debris leaves the property are association rules. We schedule inside them and still pull the building permit.' },
             { q: 'What warranty covers the bathroom?', a: 'Two years on workmanship under CGC1542451, plus manufacturer warranties on the valve, the membrane, the tile, and the glass.' },
